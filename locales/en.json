@@ -380,5 +380,19 @@
     "current_label": "current",
     "historical_note": "This is an earlier version of the document, kept so that you can see how it has changed.",
     "go_current": "Current version of the document"
+  },
+  "droga": {
+    "aria": "Map of a message's path",
+    "stan": {
+      "sprawdzone": "Checked by us",
+      "na_slowo": "Taken on trust",
+      "otwarte": "Unresolved"
+    },
+    "typ": {
+      "jawna": "Content visible",
+      "szyfrowana": "Content encrypted",
+      "podstawa": "Underpinnings"
+    },
+    "razem": "Total"
   }
 }

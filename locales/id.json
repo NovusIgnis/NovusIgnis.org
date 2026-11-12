@@ -380,5 +380,19 @@
     "current_label": "saat ini",
     "historical_note": "Ini adalah versi lama dokumen ini, yang kami simpan agar terlihat bagaimana dokumen ini berubah.",
     "go_current": "Versi dokumen saat ini"
+  },
+  "droga": {
+    "aria": "Peta jalur pesan",
+    "stan": {
+      "sprawdzone": "Sudah kami periksa",
+      "na_slowo": "Berdasarkan kepercayaan",
+      "otwarte": "Belum terselesaikan"
+    },
+    "typ": {
+      "jawna": "Konten terlihat",
+      "szyfrowana": "Konten terenkripsi",
+      "podstawa": "Landasan"
+    },
+    "razem": "Jumlah"
   }
 }

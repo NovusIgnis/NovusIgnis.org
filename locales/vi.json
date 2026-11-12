@@ -380,5 +380,19 @@
     "current_label": "hiện tại",
     "historical_note": "Đây là một phiên bản trước đây của tài liệu, được lưu lại để có thể thấy tài liệu đã thay đổi như thế nào.",
     "go_current": "Phiên bản hiện tại của tài liệu"
+  },
+  "droga": {
+    "aria": "Bản đồ đường đi của thông điệp",
+    "stan": {
+      "sprawdzone": "Chúng tôi đã kiểm tra",
+      "na_slowo": "Dựa trên lòng tin",
+      "otwarte": "Chưa giải quyết"
+    },
+    "typ": {
+      "jawna": "Nội dung thấy được",
+      "szyfrowana": "Nội dung được mã hóa",
+      "podstawa": "Nền móng"
+    },
+    "razem": "Tổng cộng"
   }
 }

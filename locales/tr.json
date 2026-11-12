@@ -380,5 +380,19 @@
     "current_label": "güncel",
     "historical_note": "Bu, belgenin daha önceki bir sürümüdür; nasıl değiştiği görülebilsin diye saklıyoruz.",
     "go_current": "Belgenin güncel sürümü"
+  },
+  "droga": {
+    "aria": "Mesajın yolunun haritası",
+    "stan": {
+      "sprawdzone": "Tarafımızdan sınanmış",
+      "na_slowo": "Güvene dayalı",
+      "otwarte": "Çözülmemiş"
+    },
+    "typ": {
+      "jawna": "İçerik görünür",
+      "szyfrowana": "İçerik şifreli",
+      "podstawa": "Temel"
+    },
+    "razem": "Toplam"
   }
 }

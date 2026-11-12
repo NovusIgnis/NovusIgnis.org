@@ -380,5 +380,19 @@
     "current_label": "huidige",
     "historical_note": "Dit is een eerdere versie van het document. We bewaren die, zodat zichtbaar blijft hoe het is veranderd.",
     "go_current": "Huidige versie van het document"
+  },
+  "droga": {
+    "aria": "Kaart van de route van het bericht",
+    "stan": {
+      "sprawdzone": "Door ons getoetst",
+      "na_slowo": "Op goed vertrouwen",
+      "otwarte": "Onopgelost"
+    },
+    "typ": {
+      "jawna": "Inhoud zichtbaar",
+      "szyfrowana": "Inhoud versleuteld",
+      "podstawa": "Fundament"
+    },
+    "razem": "Totaal"
   }
 }

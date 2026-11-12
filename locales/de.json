@@ -380,5 +380,19 @@
     "current_label": "aktuell",
     "historical_note": "Dies ist eine frühere Fassung des Dokuments. Wir bewahren sie auf, damit sichtbar bleibt, wie es sich verändert hat.",
     "go_current": "Aktuelle Fassung des Dokuments"
+  },
+  "droga": {
+    "aria": "Karte des Weges einer Nachricht",
+    "stan": {
+      "sprawdzone": "Von uns geprüft",
+      "na_slowo": "Auf Vertrauen",
+      "otwarte": "Ungelöst"
+    },
+    "typ": {
+      "jawna": "Inhalt sichtbar",
+      "szyfrowana": "Inhalt verschlüsselt",
+      "podstawa": "Grundlage"
+    },
+    "razem": "Insgesamt"
   }
 }

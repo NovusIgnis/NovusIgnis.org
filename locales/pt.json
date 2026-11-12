@@ -380,5 +380,19 @@
     "current_label": "atual",
     "historical_note": "Esta é uma versão anterior do documento, conservada para que se possa ver como ele mudou.",
     "go_current": "Versão atual do documento"
+  },
+  "droga": {
+    "aria": "Mapa do percurso de uma mensagem",
+    "stan": {
+      "sprawdzone": "Verificado por nós",
+      "na_slowo": "Na base da confiança",
+      "otwarte": "Não resolvido"
+    },
+    "typ": {
+      "jawna": "Conteúdo visível",
+      "szyfrowana": "Conteúdo criptografado",
+      "podstawa": "Base"
+    },
+    "razem": "Total"
   }
 }

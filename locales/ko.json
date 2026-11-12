@@ -380,5 +380,19 @@
     "current_label": "현재",
     "historical_note": "이 문서의 과거 버전입니다. 문서가 어떻게 바뀌어 왔는지 볼 수 있도록 보관합니다.",
     "go_current": "이 문서의 현재 버전"
+  },
+  "droga": {
+    "aria": "메시지 경로 지도",
+    "stan": {
+      "sprawdzone": "우리가 확인함",
+      "na_slowo": "신뢰에 의존",
+      "otwarte": "미해결"
+    },
+    "typ": {
+      "jawna": "내용이 보임",
+      "szyfrowana": "내용이 암호화됨",
+      "podstawa": "기반"
+    },
+    "razem": "합계"
   }
 }

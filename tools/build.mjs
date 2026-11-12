@@ -585,6 +585,13 @@ function makeCtx(entry, lang, pagePath) {
         const mark = tl !== lang ? ' <span class="doc-lang-mark">(' + tl.toUpperCase() + ')</span>' : '';
         return '<a href="' + esc(url) + '"' + t + (tl !== lang ? ' hreflang="' + tl + '"' : '') + '>' + textHtml + '</a>' + mark;
       }
+      // Odnośnik do strony generowanej (np. acta.html), której nie ma w tym języku: wersja zastępcza z dopiskiem języka.
+      const gp = Object.values(siteData.pages).find(x => x.generated && x.path === p);
+      if (gp && !gp.langs.includes(lang)) {
+        const tl = gp.langs.includes(gp.fallback) ? gp.fallback : (gp.langs.includes(SRC) ? SRC : gp.langs[0]);
+        const url = relPath(pagePath, tl + '/' + p) + (hash ? '#' + hash : '');
+        return '<a href="' + esc(url) + '"' + t + ' hreflang="' + tl + '">' + textHtml + '</a> <span class="doc-lang-mark">(' + tl.toUpperCase() + ')</span>';
+      }
       return '<a href="' + esc(href) + '"' + t + '>' + textHtml + '</a>';
     }
   };
@@ -625,6 +632,97 @@ function terminologiaMd(lang, part) {
     return table(langs.map(name), rows);
   }
   return '';
+}
+
+// Mapa drogi wiadomości (podstrona suveria-droga): {{droga}} zamienia się na mapę zbudowaną z sekcji „## <liczba>. <tytuł>”,
+// które stoją po niej, aż do pierwszego nagłówka ## bez numeru. Znaczniki niezależne od języka:
+//   pierwszy akapit sekcji: {jawna} (stacja), {szyfrowana} (łącznik), {podstawa} (pas pod mapą);
+//   punkty listy: {sprawdzone}, {na-slowo}, {otwarte} (plakietki stanu; w sekcjach mapy liczone na mapie).
+// Mapa to zwykły HTML (<ol> z odnośnikami #sN), działa bez skryptów. Napisy interfejsu: locales/*.json, klucz „droga”.
+const DROGA_STANY = ['sprawdzone', 'na-slowo', 'otwarte'];
+const DROGA_TYPY = ['jawna', 'szyfrowana', 'podstawa'];
+const drogaKey = s => s.replace(/-/g, '_');
+const DROGA_ICON = {
+  sprawdzone: '<svg class="droga-ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="7" fill="currentColor"/><path d="M4.6 8.2l2.4 2.4 4.4-4.8" fill="none" stroke="#050508" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  'na-slowo': '<svg class="droga-ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 1.8L14.6 13.6H1.4Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 6.4v3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="11.7" r="0.9" fill="currentColor"/></svg>',
+  otwarte: '<svg class="droga-ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="2.6 2"/><path d="M6.2 6.3a1.9 1.9 0 1 1 2.7 1.7c-.6.3-.9.7-.9 1.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="11.7" r="0.85" fill="currentColor"/></svg>'
+};
+const DROGA_TYP_ICON = {
+  jawna: '<svg class="droga-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M1.8 12S5.6 5 12 5s10.2 7 10.2 7-3.8 7-10.2 7S1.8 12 1.8 12Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>',
+  szyfrowana: '<svg class="droga-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4.5" y="10.5" width="15" height="10" rx="2" fill="currentColor"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+  podstawa: '<svg class="droga-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 9h18M3 14h18M3 19h18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>'
+};
+function drogaStan(stan, lang, withWord = true) {
+  const w = locales[lang].droga.stan[drogaKey(stan)];
+  return '<span class="droga-stan droga-stan--' + stan + '">' + DROGA_ICON[stan] + (withWord ? '<span class="droga-stan__word">' + esc(w) + '</span>' : '') + '</span>';
+}
+// Etap 1 (Markdown → Markdown): znaczniki zamieniamy na znaczniki pomocnicze {{stan:x}}, {{stacja:x}}, {{droga-mapa}}
+// i zbieramy dane stacji. Zwraca { md, stacje } (stacje puste, gdy nie ma {{droga}}).
+function drogaPrepare(body, pagePath) {
+  const lines = body.split('\n');
+  const stacje = [];
+  let start = lines.findIndex(l => l.trim() === '{{droga}}');
+  let cur = null, fence = false, endMap = lines.length;
+  for (let i = 0; i < lines.length; i++) {
+    let l = lines[i];
+    if (/^\s*(```|~~~)/.test(l)) fence = !fence;
+    if (fence) continue;
+    if (i === start) { lines[i] = '{{droga-mapa}}'; continue; }
+    const inMap = start >= 0 && i > start && i < endMap;
+    if (inMap) {
+      const h = l.match(/^##\s+(.*)$/);
+      if (h) {
+        const num = h[1].match(/^(\d+)\.\s+(.+?)\s*#*$/);
+        if (!num) { endMap = i; cur = null; }
+        else { cur = { num: num[1], title: num[2], typ: '', lead: '', counts: { sprawdzone: 0, 'na-slowo': 0, otwarte: 0 } }; stacje.push(cur); }
+        continue;
+      }
+      if (cur && !cur.typ) {
+        const m = l.match(/^\{(jawna|szyfrowana|podstawa)\}\s*(.*)$/);
+        if (m) {
+          cur.typ = m[1];
+          const txt = [m[2]];
+          let j = i + 1;
+          while (j < lines.length && lines[j].trim() !== '' && !/^\s*(#|[-*]\s|\d+\.\s)/.test(lines[j])) txt.push(lines[j++]);
+          cur.lead = txt.join(' ').trim();
+          lines[i] = '{{stacja:' + m[1] + '}} ' + m[2];
+          continue;
+        }
+      }
+      const s = l.match(/^\s*[-*]\s+\{(sprawdzone|na-slowo|otwarte)\}/);
+      if (cur && s) cur.counts[s[1]]++;
+    }
+    lines[i] = lines[i].replace(/^(\s*[-*]\s+)\{(sprawdzone|na-slowo|otwarte)\}\s*/, '$1{{stan:$2}} ');
+  }
+  for (const s of stacje) if (!s.typ) { warn(pagePath + ': sekcja „' + s.num + '. ' + s.title + '” nie zaczyna się od {jawna}, {szyfrowana} ani {podstawa}; rysuję ją jako stację'); s.typ = 'jawna'; }
+  return { md: lines.join('\n'), stacje };
+}
+// Etap 2 (HTML): mapa i plakietki.
+function drogaMapaHtml(stacje, lang, ctx) {
+  const L = locales[lang].droga;
+  const total = { sprawdzone: 0, 'na-slowo': 0, otwarte: 0 };
+  const lead = s => { const t = s.lead.replace(/\[\^[^\]]*\]/g, ''); return t ? '<p class="droga__lead">' + esc(plain(inline(t, ctx))) + '</p>' : ''; };
+  const counts = s => '<ul class="droga__counts">' + DROGA_STANY.map(k => {
+    const n = s.counts[k]; total[k] += n;
+    const w = L.stan[drogaKey(k)];
+    return '<li class="droga__count droga__count--' + k + (n ? '' : ' droga__count--zero') + '" title="' + esc(w) + '">' + DROGA_ICON[k] + '<span class="droga__n">' + n + '</span><span class="droga__sr"> ' + esc(w) + '</span></li>';
+  }).join('') + '</ul>';
+  const stop = s => '<li class="droga__stop droga__stop--' + s.typ + '"><span class="droga__marker" aria-hidden="true">' + DROGA_TYP_ICON[s.typ] + '</span>' +
+    '<div class="droga__body"><span class="droga__kind">' + esc(L.typ[s.typ]) + '</span>' +
+    '<a class="droga__title" href="#s' + s.num + '"><span class="droga__num">' + s.num + '.</span> ' + esc(s.title) + '</a>' + lead(s) + counts(s) + '</div></li>';
+  const road = stacje.filter(s => s.typ !== 'podstawa'), base = stacje.filter(s => s.typ === 'podstawa');
+  const roadHtml = road.map(stop).join('\n');
+  const baseHtml = base.map(s => '<div class="droga__base"><span class="droga__marker" aria-hidden="true">' + DROGA_TYP_ICON.podstawa + '</span><div class="droga__body"><span class="droga__kind">' + esc(L.typ.podstawa) + '</span>' +
+    '<a class="droga__title" href="#s' + s.num + '"><span class="droga__num">' + s.num + '.</span> ' + esc(s.title) + '</a>' + lead(s) + counts(s) + '</div></div>').join('\n');
+  const sum = '<p class="droga__sum"><strong>' + esc(L.razem) + '</strong> ' + DROGA_STANY.map(k => drogaStan(k, lang) + ' <span class="droga__sumn">' + total[k] + '</span>').join(' ') + '</p>';
+  return '<nav class="droga" aria-label="' + esc(L.aria) + '">\n<ol class="droga__line">\n' + roadHtml + '\n</ol>\n' + baseHtml + '\n' + sum + '\n</nav>';
+}
+function drogaPost(html, stacje, lang, ctx) {
+  html = html.replace(/<p>\{\{droga-mapa\}\}<\/p>/, () => drogaMapaHtml(stacje, lang, ctx))
+    .replace(/<p>\{\{stacja:(jawna|szyfrowana|podstawa)\}\} ?/g, (m, t) => '<p class="droga-lead droga-lead--' + t + '"><span class="droga-kind droga-kind--' + t + '">' + DROGA_TYP_ICON[t] + esc(locales[lang].droga.typ[t]) + '</span> ')
+    .replace(/<ul>\n(?=<li>\{\{stan:)/g, '<ul class="droga-stany">\n')
+    .replace(/\{\{stan:(sprawdzone|na-slowo|otwarte)\}\} ?/g, (m, k) => drogaStan(k, lang) + ' ');
+  return html;
 }
 
 // Strona „Statystyki strony”: {{statystyki}} w treści zamienia się na tabele z content/statystyki.json
@@ -689,7 +787,10 @@ for (const p of pages) {
     const pagePath = lang + '/' + p.html;
     let body = p.body[lang].replace('{{statystyki}}', () => statystykiMd(lang)).replace(/\{\{terminologia:(nazwy|przeklady)\}\}/g, (m, part) => terminologiaMd(lang, part));
     if (!/^\s{0,3}#[ \t]+\S/.test(stripComments(body).replace(/^\s+/, ''))) body = '# ' + p.title[lang] + '\n\n' + body;
-    const r = renderDoc(body, makeCtx(p, lang, pagePath));
+    const droga = drogaPrepare(body, pagePath);
+    const ctx = makeCtx(p, lang, pagePath);
+    const r = renderDoc(droga.md, ctx);
+    r.body = drogaPost(r.body, droga.stacje, lang, ctx);
     r.title = p.title[lang];
     if (p.meta[lang].opis) r.description = p.meta[lang].opis;
     siteData.pages[p.slug].desc[lang] = r.description;

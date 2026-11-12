@@ -1,0 +1,161 @@
+{
+ "source": "content/pl/page/suveria-droga.md",
+ "paragraphs": [
+  {
+   "h": "6e5fbc9273ccf9513060d3a0c3660dd2182637b5",
+   "t": "# Droga jednej wiadomości"
+  },
+  {
+   "h": "23a0e579055fe5744314c8fb98932c1837abf915",
+   "t": "Ta mapa pokazuje, przez jakie miejsca przechodzi dziś jedna wiadomość w Suverii "
+  },
+  {
+   "h": "bb1b85c39e3f2358f75052c99204fdf3e5d91ce9",
+   "t": "Suveria próbna to prototyp: lokalna strona rozmowy z zaszyfrowaną pamięcią. Od 1"
+  },
+  {
+   "h": "d0c5d934a4dc8ad6c37a2569cf4426dcc6b46108",
+   "t": "Każda sprawa na mapie ma jeden z trzech stanów:"
+  },
+  {
+   "h": "7420513449d8dbf5fb02416ed98ffc6364f83030",
+   "t": "- {sprawdzone} Sprawdziliśmy to sami, w sposób, który podajemy. Wynik dotyczy dn"
+  },
+  {
+   "h": "2b99d3a38ae6ad977f0ec84eb3e99992d99d3d40",
+   "t": "Na mapie są dwa rodzaje miejsc. Tam, gdzie treść jest widoczna, ktoś albo coś mo"
+  },
+  {
+   "h": "1b83951b964fe6999bd43c12b6e26fd3068acaac",
+   "t": "Stan na 12 listopada 2026 r."
+  },
+  {
+   "h": "e977b1de5176f568d1d7d637ecad571f33e8662a",
+   "t": "{{droga}}"
+  },
+  {
+   "h": "a80e34ef00a0777e9a103ed2c6c58fc16ec193e6",
+   "t": "## 1. Twoje urządzenie"
+  },
+  {
+   "h": "e82aac596fbf03e5f445bfcc64dd54b76f46a481",
+   "t": "{jawna} Tu piszesz wiadomość i czytasz odpowiedź, więc treść jest tu w całości w"
+  },
+  {
+   "h": "cd8892578373f6c523a66174819e95d167925d47",
+   "t": "Dziś to komputer fundatora w sieci domowej. Stronę rozmowy otwiera on w przegląd"
+  },
+  {
+   "h": "40f266e74d7e16df22b2f454ede5d648323c5d74",
+   "t": "- {otwarte} Szkodliwe oprogramowanie na urządzeniu widzi to samo co Ty: tekst pr"
+  },
+  {
+   "h": "51f123ddd0f625daeb222c22dcd2f23ce7894be9",
+   "t": "## 2. Sieć domowa"
+  },
+  {
+   "h": "6be0a86f0b59cfda207c2838a20abee6c7af4d4c",
+   "t": "{szyfrowana} Wiadomość płynie do komputera agentów zaszyfrowanym tunelem; w siec"
+  },
+  {
+   "h": "4b54df4ff7af54d61873286a4d6ba2383ad92a5d",
+   "t": "- {sprawdzone} Szyfrowane połączenia do zdalnej pracy (SSH) komputer agentów prz"
+  },
+  {
+   "h": "6741500be1093b5acf000eecd99978fbdcaf1f08",
+   "t": "## 3. Komputer agentów: strona rozmowy i pamięć"
+  },
+  {
+   "h": "3b654919b80640da84e9b4b8618eec058ed7f856",
+   "t": "{jawna} Tu działa strona rozmowy. Treść jest widoczna w pamięci programu, a zapi"
+  },
+  {
+   "h": "a4bb92180386f70f9b17f60183ba420b722bf2f9",
+   "t": "Komputer agentów to laptop fundacji. Pracują na nim także agenci, czyli programy"
+  },
+  {
+   "h": "6666db8f8937e5959537aca62006adaba444a9e1",
+   "t": "- {sprawdzone} Do modelu trafia tylko to, co powinno: pytanie z wierszem daty i "
+  },
+  {
+   "h": "308b6c66be2bc41ffca6e87de90b568162364463",
+   "t": "## 4. Brama"
+  },
+  {
+   "h": "1c284ff51c50895e9ff80e4f9d10551ae36aed9f",
+   "t": "{jawna} Brama to nasz program na tym samym komputerze. Stoi między stroną rozmow"
+  },
+  {
+   "h": "616eaa11be4c7c13c38781c3cda0289f9db0b982",
+   "t": "- {sprawdzone} Przed każdym pytaniem brama prosi serwer dostawcy o świeże poświa"
+  },
+  {
+   "h": "2a00491de99d821d8cfc4bc7c5780898f616810e",
+   "t": "## 5. Internet"
+  },
+  {
+   "h": "6fbcecfc15522a29a45ab41deef8405927e0264b",
+   "t": "{szyfrowana} Między bramą a dostawcą treść jest zaszyfrowana aż do wnętrza poufn"
+  },
+  {
+   "h": "f1c5e7e00b15cc02e522091ca04fd6756a24cbf8",
+   "t": "- {sprawdzone} Szyfrowanie kończy się dopiero wewnątrz poufnego środowiska dosta"
+  },
+  {
+   "h": "7552379ef2cbc4231dbe91e3baa885e5ef15be99",
+   "t": "## 6. Dostawca modelu: poufne środowisko"
+  },
+  {
+   "h": "f7952c596678735bdc7c2ab9d2f11ad02caa658e",
+   "t": "{jawna} Tu, wewnątrz odizolowanej sprzętowo części serwera, treść jest odszyfrow"
+  },
+  {
+   "h": "efcf733e6ff2f1072537d4bd14a618b635f2168b",
+   "t": "Dziś to zewnętrzny dostawca z serwerami w USA i w Salwadorze, do którego nasz pr"
+  },
+  {
+   "h": "328427891d69348699f8395422c325e2faaeced1",
+   "t": "- {sprawdzone} Procesor serwera pracuje w trybie, który odcina pamięć od adminis"
+  },
+  {
+   "h": "844636c6df7b6453e0166ef7eb2f301bb79abcf5",
+   "t": "## 7. Odpowiedź i zapis"
+  },
+  {
+   "h": "0cbc1008d2225f5f1b85d0e5963df223bc0fbdf5",
+   "t": "{szyfrowana} Odpowiedź wraca tą samą drogą. Zapisana trafia do zaszyfrowanego ko"
+  },
+  {
+   "h": "1d3abd3eab8de520bf72e4e0dab01ca6c879fcb3",
+   "t": "- {sprawdzone} Zapisanej rozmowy nie da się odczytać bez klucza: kopia otwiera s"
+  },
+  {
+   "h": "f614121f202b240604bb1b4197871d43c1c724d9",
+   "t": "## 8. Na czym to wszystko stoi"
+  },
+  {
+   "h": "926b4265d7ffd38c2740ed4e2b222d55ff69e8d8",
+   "t": "{podstawa} Każda droga opiera się na rzeczach, których nie da się w pełni sprawd"
+  },
+  {
+   "h": "809edbe960e083e61e424d844f9c2acbcfbd6362",
+   "t": "- {na-slowo} Poświadczenie serwera jest tyle warte, ile uczciwość producenta pro"
+  },
+  {
+   "h": "e9d1c7af4c7e12f5f0334d84c11b47877bc58670",
+   "t": "## Co z tego wynika"
+  },
+  {
+   "h": "18fd7cfaefee33840699241da8b24eca79a41b28",
+   "t": "Treść rozmowy jest dziś czytelna w czterech miejscach: na Twoim urządzeniu, na k"
+  },
+  {
+   "h": "36b4d9c85ac66f8f07d23e0a558a3b3e8a14dc57",
+   "t": "Trzeba dziś ufać: fundacji, że nie czyta zapisanych rozmów; dostawcy, że nie zap"
+  },
+  {
+   "h": "a3a810cfb2ae57e45619162c50024e41f61f2840",
+   "t": "Stan spraw zmieniamy dopiero po sprawdzeniu, a wyniki prób, także nieudanych, za"
+  }
+ ]
+}

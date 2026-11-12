@@ -380,5 +380,19 @@
     "current_label": "actuelle",
     "historical_note": "Ceci est une version antérieure du document, conservée pour que l’on puisse voir comment il a évolué.",
     "go_current": "Version actuelle du document"
+  },
+  "droga": {
+    "aria": "Carte du parcours d’un message",
+    "stan": {
+      "sprawdzone": "Vérifié par nous",
+      "na_slowo": "Sur parole",
+      "otwarte": "Non résolu"
+    },
+    "typ": {
+      "jawna": "Contenu visible",
+      "szyfrowana": "Contenu chiffré",
+      "podstawa": "Socle"
+    },
+    "razem": "Total"
   }
 }

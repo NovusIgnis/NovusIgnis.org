@@ -380,5 +380,19 @@
     "current_label": "obecna",
     "historical_note": "To wcześniejsza wersja dokumentu, zachowana, żeby było widać, jak się zmieniał.",
     "go_current": "Obecna wersja dokumentu"
+  },
+  "droga": {
+    "aria": "Mapa drogi wiadomości",
+    "stan": {
+      "sprawdzone": "Sprawdzone przez nas",
+      "na_slowo": "Na słowo",
+      "otwarte": "Nierozwiązane"
+    },
+    "typ": {
+      "jawna": "Treść widoczna",
+      "szyfrowana": "Treść zaszyfrowana",
+      "podstawa": "Podstawa"
+    },
+    "razem": "Razem"
   }
 }

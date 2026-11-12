@@ -380,5 +380,19 @@
     "current_label": "当前",
     "historical_note": "这是本文件的较早版本，保留它是为了让人看到文件如何变化。",
     "go_current": "本文件的当前版本"
+  },
+  "droga": {
+    "aria": "消息路径图",
+    "stan": {
+      "sprawdzone": "我们已核验",
+      "na_slowo": "凭信任接受",
+      "otwarte": "未解决"
+    },
+    "typ": {
+      "jawna": "内容可见",
+      "szyfrowana": "内容已加密",
+      "podstawa": "基础"
+    },
+    "razem": "合计"
   }
 }

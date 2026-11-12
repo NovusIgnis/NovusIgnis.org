@@ -380,5 +380,19 @@
     "current_label": "現在",
     "historical_note": "これはこの文書の以前の版です。どのように変わってきたかが分かるよう保存しています。",
     "go_current": "この文書の現在の版"
+  },
+  "droga": {
+    "aria": "メッセージの経路図",
+    "stan": {
+      "sprawdzone": "私たちが確認済み",
+      "na_slowo": "信頼に依存",
+      "otwarte": "未解決"
+    },
+    "typ": {
+      "jawna": "内容が見える",
+      "szyfrowana": "内容は暗号化済み",
+      "podstawa": "基盤"
+    },
+    "razem": "合計"
   }
 }

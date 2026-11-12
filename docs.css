@@ -202,3 +202,57 @@
 .ov-choice { display: flex; gap: 10px; align-items: flex-start; line-height: 1.5; }
 .ov-choice input { margin-top: 0.3em; flex: none; }
 .ov-trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+
+/* Mapa drogi wiadomości (podstrona suveria-droga): <nav class="droga"> z <ol>, bez skryptów; plakietki stanu {sprawdzone} {na-slowo} {otwarte} */
+.droga-stan { display: inline-flex; align-items: center; gap: 0.35em; font-size: 0.82rem; font-weight: 600; line-height: 1.3; padding: 0.1em 0.6em 0.1em 0.45em; border: 1px solid currentColor; border-radius: 999px; white-space: nowrap; vertical-align: 0.05em; }
+.droga-stan--sprawdzone { color: #3DDC97; } .droga-stan--na-slowo { color: #FFB800; } .droga-stan--otwarte { color: #CDBBFF; }
+.droga-stan--otwarte { border-style: dashed; }
+.droga__count--sprawdzone { color: #3DDC97; } .droga__count--na-slowo { color: #FFB800; } .droga__count--otwarte { color: #CDBBFF; }
+.droga-ico { width: 1em; height: 1em; flex: none; }
+.droga-stany { list-style: none; padding-inline-start: 0; }
+.droga-stany > li { padding: 0.2em 0; }
+.droga-lead { font-size: 1.12rem; font-weight: 500; color: #fff; padding-inline-start: 0.9em; border-inline-start: 4px solid var(--ni-flame-main); }
+.droga-lead--szyfrowana { border-inline-start-style: dashed; border-inline-start-color: var(--ni-cyan); }
+.droga-lead--podstawa { border-inline-start-color: var(--ni-amber); }
+.droga-kind { display: inline-flex; align-items: center; gap: 0.4em; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ni-flame-light); margin-inline-end: 0.6em; }
+.droga-lead--szyfrowana .droga-kind { color: #7FEFFF; } .droga-lead--podstawa .droga-kind { color: var(--ni-amber); }
+.droga-kind .droga-ico { width: 1.25em; height: 1.25em; }
+
+.doc .droga { margin: 1.6em 0; padding: 0; }
+.droga__line { list-style: none; margin: 0; padding: 0; }
+.doc .droga__line > li + li { margin-top: 0; }
+.droga__stop { position: relative; display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 12px; padding-bottom: 1.1em; }
+.droga__stop:last-child { padding-bottom: 0.4em; }
+.droga__stop::before { content: ""; position: absolute; inset-block: 0; inset-inline-start: 18px; border-inline-start: 4px solid var(--ni-flame-main); }
+.droga__stop:first-child::before { inset-block-start: 20px; }
+.droga__stop--szyfrowana::before { border-inline-start: 3px dashed var(--ni-cyan); inset-inline-start: 19px; opacity: 0.85; }
+.droga__marker { position: relative; z-index: 1; grid-row: 1; justify-self: center; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--ni-flame-main); color: #050508; border: 3px solid #050508; box-shadow: 0 0 0 2px var(--ni-flame-main); }
+.droga__marker .droga-ico { width: 22px; height: 22px; }
+.droga__stop--szyfrowana .droga__marker { width: 26px; height: 26px; margin-top: 6px; background: #050508; color: #7FEFFF; border: 2px dashed var(--ni-cyan); box-shadow: none; }
+.droga__stop--szyfrowana .droga__marker .droga-ico { width: 14px; height: 14px; }
+.droga__body { grid-column: 2; min-width: 0; }
+.droga__stop--jawna .droga__body { padding: 0.5em 0.9em 0.7em; background: rgba(255, 107, 0, 0.08); border: 1px solid rgba(255, 107, 0, 0.4); border-radius: 10px; }
+.droga__stop--szyfrowana .droga__body { padding: 0.15em 0 0.1em; font-size: 0.93rem; line-height: 1.5; color: #CFCFDA; }
+.droga__kind { display: block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ni-flame-light); }
+.droga__stop--szyfrowana .droga__kind { color: #7FEFFF; }
+.doc .droga__title { display: block; font-family: var(--font-display); font-weight: 600; font-size: 1.12rem; line-height: 1.3; color: #fff; text-decoration: none; }
+.doc .droga__stop--szyfrowana .droga__title { font-size: 1rem; font-weight: 500; color: #E4E4EC; }
+.doc .droga__title:hover { text-decoration: underline; color: var(--ni-flame-light); }
+.droga__num { color: var(--ni-flame-light); font-variant-numeric: tabular-nums; }
+.droga__lead { margin: 0.3em 0 0; font-size: 0.93rem; line-height: 1.5; color: #CFCFDA; }
+.droga__counts { list-style: none; margin: 0.5em 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.85rem; }
+.doc .droga__counts > li { margin: 0; display: inline-flex; align-items: center; gap: 0.3em; font-weight: 700; }
+.droga__count--zero { opacity: 0.45; font-weight: 400 !important; }
+.droga__n { font-variant-numeric: tabular-nums; }
+.droga__sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.droga__base { margin-top: 0.6em; display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 12px; align-items: start; padding: 0.7em 0.9em; background: repeating-linear-gradient(135deg, rgba(255, 184, 0, 0.1) 0 10px, rgba(255, 184, 0, 0.05) 10px 20px); border: 1px solid rgba(255, 184, 0, 0.5); border-radius: 10px; }
+.droga__base .droga__marker { background: var(--ni-amber); box-shadow: 0 0 0 2px var(--ni-amber); }
+.droga__base .droga__kind { color: var(--ni-amber); }
+.droga__sum { margin: 1em 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 0.95rem; }
+.droga__sumn { font-weight: 700; color: #fff; font-variant-numeric: tabular-nums; margin-inline-end: 0.4em; }
+@media (min-width: 900px) {
+  .droga__stop--jawna .droga__body { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1.2em; align-items: end; }
+  .droga__stop--jawna .droga__kind, .droga__stop--jawna .droga__title, .droga__stop--jawna .droga__lead { grid-column: 1; }
+  .droga__stop--jawna .droga__counts { grid-column: 2; grid-row: 1 / span 3; align-self: center; flex-direction: column; margin: 0; }
+}
+@media print { .droga__stop, .droga__base { break-inside: avoid; } }
