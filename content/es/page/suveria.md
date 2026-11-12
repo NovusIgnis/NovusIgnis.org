@@ -33,7 +33,7 @@ Más información: [whitepaper de Suveria, capítulo 1](../whitepaper-suveria.md
 
 ## Frente a qué protege y qué falta todavía
 
-La protección ha de basarse en salvaguardas que puedan comprobarse de forma independiente, y no en la confianza en la fundación, tampoco en nosotros como personas que atienden la infraestructura. A día de hoy no se ha realizado ninguna comprobación de ese tipo.
+La protección ha de basarse en salvaguardas que puedan comprobarse de forma independiente, y no en la confianza en la fundación, tampoco en nosotros como personas que atienden la infraestructura. Las primeras comprobaciones del prototipo las hicimos nosotros mismos, en una sola computadora y con datos inventados; todavía no ha habido ninguna comprobación por parte de alguien independiente de la fundación. Lo que funciona hoy y lo que falta todavía lo muestra la página [El recorrido de un mensaje](suveria-droga.md).
 
 Comparamos varias formas de trabajar, porque cada una protege frente a algo distinto:
 
@@ -64,7 +64,7 @@ Más información: [whitepaper de Suveria, capítulo 8](../whitepaper-suveria.md
 
 ## Estado del trabajo
 
-El whitepaper lleva un registro de resultados. Su estado a 29 de octubre de 2026: todavía no hemos realizado ninguna de las pruebas descritas, no hemos alquilado GPU ni hemos ejecutado un modelo en Suveria. Planeamos la primera medición en una sola GPU confidencial con un modelo más pequeño.
+El whitepaper lleva un registro de resultados; su último estado es del 29 de octubre de 2026, y los resultados posteriores los anotamos en los [registros de la fundación](acta.html). El 9 y el 10 de noviembre se hicieron las primeras pruebas de aceptación del prototipo, en una sola computadora y con datos inventados: 4 de 9 superadas, 5 parcialmente. Desde el 10 de noviembre funciona la Suveria de prueba, usada solo por el fundador y únicamente para contenidos sin datos personales; el modelo responde a través de la API confidencial de un proveedor externo. No hemos alquilado GPU, y la primera medición en una sola GPU confidencial con un modelo más pequeño sigue pendiente.
 
 La prueba más importante: un equipo con permisos de operador intenta leer las conversaciones de cuentas de prueba en las que se han ocultado cadenas secretas de caracteres. Si alguien las extrae, incluidos nosotros, la prueba ha fallado.
 

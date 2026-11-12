@@ -33,7 +33,7 @@ Xem thêm: [sách trắng Suveria, chương 1](../whitepaper-suveria.md#s1).
 
 ## Bảo vệ khỏi điều gì và điều gì vẫn chưa có
 
-Sự bảo vệ cần dựa vào những biện pháp có thể kiểm tra độc lập, thay vì lòng tin đối với quỹ, kể cả chúng tôi với tư cách người vận hành hạ tầng. Đến nay chưa có cuộc kiểm tra như vậy.
+Sự bảo vệ cần dựa vào những biện pháp có thể kiểm tra độc lập, thay vì lòng tin đối với quỹ, kể cả chúng tôi với tư cách người vận hành hạ tầng. Những lần kiểm tra đầu tiên đối với nguyên mẫu do chính chúng tôi thực hiện, trên một máy tính và với dữ liệu hư cấu; chưa có ai độc lập với quỹ kiểm tra. Điều gì hôm nay đã hoạt động và điều gì chưa có được trình bày ở trang [Đường đi của một thông điệp](suveria-droga.md).
 
 Chúng tôi so sánh vài cách làm việc, vì mỗi cách bảo vệ khỏi những điều khác nhau:
 
@@ -64,7 +64,7 @@ Xem thêm: [sách trắng Suveria, chương 8](../whitepaper-suveria.md#s8). Xem
 
 ## Tình trạng công việc
 
-Sách trắng duy trì nhật ký kết quả. Tình trạng ngày 29 tháng 10 năm 2026: chúng tôi chưa thực hiện thử nghiệm nào được mô tả, chưa thuê card đồ họa và chưa chạy mô hình trong Suveria. Chúng tôi dự kiến đo lần đầu trên một card bảo vệ tính bí mật với mô hình nhỏ hơn.
+Sách trắng duy trì nhật ký kết quả; tình trạng cuối cùng của nhật ký là ngày 29 tháng 10 năm 2026, còn các kết quả sau đó được ghi trong [hồ sơ của quỹ](acta.html). Ngày 9 và 10 tháng 11 đã diễn ra các thử nghiệm nghiệm thu đầu tiên của nguyên mẫu, trên một máy tính và với dữ liệu hư cấu: 4 trên 9 đạt, 5 đạt một phần. Từ ngày 10 tháng 11, Suveria thử nghiệm đã hoạt động; chỉ người sáng lập dùng nó, và chỉ cho nội dung không có dữ liệu cá nhân; mô hình trả lời tại một nhà cung cấp API bảo vệ tính bí mật bên ngoài. Chúng tôi chưa thuê card đồ họa, và lần đo đầu tiên trên một card bảo vệ tính bí mật với mô hình nhỏ hơn vẫn còn ở phía trước.
 
 Thử nghiệm quan trọng nhất: nhóm có quyền người vận hành cố đọc cuộc trò chuyện của tài khoản thử nghiệm có giấu các chuỗi ký tự bí mật. Nếu bất kỳ ai lấy được, kể cả chúng tôi, thử nghiệm không đạt.
 

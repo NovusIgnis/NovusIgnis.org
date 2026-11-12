@@ -33,7 +33,7 @@ Daha fazlası: [Suveria teknik raporu, 1. bölüm](../whitepaper-suveria.md#s1).
 
 ## Nelere karşı koruyor ve henüz neler yok
 
-Korumanın, vakfa ve altyapıyı işleten kişiler olarak bize güvenmeye değil, bağımsız olarak denetlenebilen güvenlik önlemlerine dayanması amaçlanıyor. Bugüne kadar böyle bir denetleme henüz yapılmadı.
+Korumanın, vakfa ve altyapıyı işleten kişiler olarak bize güvenmeye değil, bağımsız olarak denetlenebilen güvenlik önlemlerine dayanması amaçlanıyor. Prototipin ilk denetlemelerini kendimiz, tek bir bilgisayarda ve uydurma verilerle yaptık; vakıftan bağımsız birinin yaptığı bir denetleme henüz olmadı. Bugün neyin çalıştığını ve neyin henüz olmadığını [Tek bir mesajın yolu](suveria-droga.md) sayfası gösteriyor.
 
 Her biri farklı bir şeye karşı koruduğu için birkaç çalışma biçimini karşılaştırıyoruz:
 
@@ -64,7 +64,7 @@ Daha fazlası: [Suveria teknik raporu, 8. bölüm](../whitepaper-suveria.md#s8).
 
 ## Çalışmaların durumu
 
-Teknik rapor bir sonuç günlüğü tutuyor. 29 Ekim 2026 itibarıyla durumu: anlatılan denemelerin hiçbirini henüz yapmadık, ekran kartı kiralamadık ve Suveria’da bir model çalıştırmadık. İlk ölçümü, daha küçük bir modelle gizlilik korumalı tek bir ekran kartı üzerinde planlıyoruz.
+Teknik rapor bir sonuç günlüğü tutuyor; son durumu 29 Ekim 2026 tarihli, sonraki sonuçları ise [vakfın kayıtlarına](acta.html) yazıyoruz. 9 ve 10 Kasım’da prototipin ilk kabul denemeleri tek bir bilgisayarda ve uydurma verilerle yapıldı: 9 denemeden 4’ü başarılı, 5’i kısmen başarılı oldu. 10 Kasım’dan beri Suveria deneme sürümü çalışıyor; onu yalnızca kurucu, yalnızca kişisel veri içermeyen içerikler için kullanıyor; model, gizlilik korumalı API sunan dış bir sağlayıcıda yanıt veriyor. Ekran kartı kiralamadık; daha küçük bir modelle gizlilik korumalı tek bir ekran kartı üzerindeki ilk ölçüm ise hâlâ önümüzde.
 
 En önemli deneme: işletmeci yetkilerine sahip ekip, gizli karakter dizileri yerleştirilmiş test hesaplarının konuşmalarını okumaya çalışır. Biz de dâhil herhangi biri bunları çıkarırsa deneme başarısızdır.
 

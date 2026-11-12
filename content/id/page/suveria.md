@@ -33,7 +33,7 @@ Selengkapnya: [whitepaper Suveria, bab 1](../whitepaper-suveria.md#s1).
 
 ## Perlindungan yang dituju dan apa yang belum tersedia
 
-Perlindungan dimaksudkan bertumpu pada mekanisme pengamanan yang dapat diperiksa secara independen, bukan kepercayaan kepada yayasan, termasuk kepada kami sebagai pengelola infrastruktur. Hingga kini belum ada pemeriksaan semacam itu.
+Perlindungan dimaksudkan bertumpu pada mekanisme pengamanan yang dapat diperiksa secara independen, bukan kepercayaan kepada yayasan, termasuk kepada kami sebagai pengelola infrastruktur. Pemeriksaan pertama atas prototipe kami lakukan sendiri, pada satu komputer dan dengan data rekaan; pemeriksaan oleh pihak yang independen dari yayasan belum pernah ada. Apa yang sudah berfungsi saat ini dan apa yang belum ada ditunjukkan oleh halaman [Jalur satu pesan](suveria-droga.md).
 
 Kami membandingkan beberapa cara kerja karena masing-masing melindungi dari hal yang berbeda:
 
@@ -64,7 +64,7 @@ Selengkapnya: [whitepaper Suveria, bab 8](../whitepaper-suveria.md#s8). Lihat ju
 
 ## Status pekerjaan
 
-Whitepaper memuat catatan hasil. Statusnya pada 29 Oktober 2026: kami belum menjalankan satu pun percobaan yang dijelaskan, belum menyewa kartu grafis, dan belum menjalankan model di Suveria. Pengukuran pertama kami rencanakan pada satu kartu grafis konfidensial dengan model yang lebih kecil.
+Whitepaper memuat catatan hasil; statusnya yang terakhir adalah 29 Oktober 2026, sedangkan hasil sesudahnya kami catat dalam [arsip yayasan](acta.html). Pada 9 dan 10 November berlangsung uji penerimaan pertama atas prototipe, pada satu komputer dan dengan data rekaan: 4 dari 9 lulus, 5 lulus sebagian. Sejak 10 November, Suveria versi percobaan berjalan; penggunanya hanya pendiri, dan hanya untuk konten tanpa data pribadi; model menjawab pada penyedia eksternal API konfidensial. Kami belum menyewa kartu grafis, dan pengukuran pertama pada satu kartu grafis konfidensial dengan model yang lebih kecil masih akan kami lakukan.
 
 Percobaan terpenting: tim dengan kewenangan operator berusaha membaca percakapan akun uji yang disisipi rangkaian karakter rahasia. Jika siapa pun berhasil mengambilnya, termasuk kami, percobaan gagal.
 

@@ -394,5 +394,30 @@
       "podstawa": "Podstawa"
     },
     "razem": "Razem"
+  },
+  "obietnice": {
+    "aria": "Obietnice fundacji, pogrupowane według dokumentów",
+    "stan": {
+      "dziala": "Działa",
+      "zrobione": "Zrobione",
+      "wtoku": "W toku",
+      "projekt": "Projekt",
+      "hipoteza": "Hipoteza",
+      "wizja": "Wizja"
+    },
+    "rodzaj": {
+      "zobowiązanie": "Zobowiązanie",
+      "zamiar": "Zamiar",
+      "zasada": "Zasada",
+      "warunek": "Warunek",
+      "wizja": "Wizja",
+      "hipoteza": "Hipoteza"
+    },
+    "dowod": "Dowód",
+    "zostalo": "Co zostało",
+    "stan_na": "Stan na",
+    "razem": "Razem",
+    "liczba": "obietnic: {n}",
+    "oa_nazwa": "OmniActa"
   }
 }

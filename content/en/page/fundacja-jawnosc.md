@@ -11,7 +11,7 @@ This page describes how we want to show our work: what we record about decisions
 
 A foundation that asks people for trust should allow them to check how it makes decisions, how it fixes mistakes and how it changes its own rules. We want it to be possible to understand who makes decisions, what resources they have at their disposal, where their authority comes from and how to assess their actions.
 
-**As of 31 October 2026.** Of the public registers, one is operating: the statute change register. The other five are an intention; below we describe what they will contain.
+**As of 12 November 2026.** Four registers are operating: the register of contributions and expenses, the statute change register and, in the [foundation's records](acta.html), the decision log and the register of mistakes. For now the append-only register covers only the records, and the register of benefits does not exist yet; below we describe what they will contain.
 
 More: [Foundation Principles whitepaper, chapter 12](../whitepaper-zasady-fundacji.md#s12) and [manifesto, section 7.1](../manifest.md#s7-1).
 
@@ -21,10 +21,10 @@ More: [Foundation Principles whitepaper, chapter 12](../whitepaper-zasady-fundac
 | --- | --- | --- |
 | Register of contributions and expenses | Every contribution and every expense with a date, amount and description | [operating](fundacja-rejestr.md) |
 | Register of benefits | Benefits and connections of the people who manage the foundation, decide on its expenses or represent it | to be created |
-| Decision log | Important decisions: the goal, variants, basis and budget, and later their result | to be created |
-| Register of mistakes and lessons learned | Significant mistakes, their effects and what we have learned from them | to be created |
+| Decision log | Important decisions: the goal, variants, basis and budget, and later their result | [operating in the records](acta.html) |
+| Register of mistakes and lessons learned | Significant mistakes, their effects and what we have learned from them | [operating in the records](acta.html) |
 | Statute change register | Versions of the statute and planned changes with justification | operating |
-| Append-only register | Fingerprints (short checksums) of the other registers, which reveal any silent change | to be created |
+| Append-only register | Fingerprints (short checksums) of the other registers, which reveal any silent change | [operating for the records](https://github.com/NovusIgnis/OmniActa/blob/main/chain.jsonl) |
 
 The categories of costs, the terms of larger contracts, decisions and their justifications are to be public. At the same time we protect personal data and access credentials: in the register of contributions and expenses we do not publish the reference text of transfers, we prepare the description of each entry ourselves, and we correct an erroneous entry openly.
 

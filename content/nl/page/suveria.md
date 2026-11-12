@@ -33,7 +33,7 @@ Meer: [whitepaper over Suveria, hoofdstuk 1](../whitepaper-suveria.md#s1).
 
 ## Waartegen ze beschermt en wat er nog niet is
 
-De bescherming moet berusten op onafhankelijk controleerbare beveiliging, in plaats van vertrouwen in de stichting, ook in ons als beheerders van de infrastructuur. Zo'n controle heeft nog niet plaatsgevonden.
+De bescherming moet berusten op onafhankelijk controleerbare beveiliging, in plaats van vertrouwen in de stichting, ook in ons als beheerders van de infrastructuur. De eerste controles van het prototype hebben we zelf uitgevoerd, op één computer en met verzonnen gegevens; een controle door iemand die onafhankelijk is van de stichting heeft nog niet plaatsgevonden. Wat vandaag werkt en wat er nog niet is, laat de pagina [De route van één bericht](suveria-droga.md) zien.
 
 We vergelijken verschillende werkwijzen, omdat elke werkwijze tegen iets anders beschermt:
 
@@ -64,7 +64,7 @@ Meer: [whitepaper over Suveria, hoofdstuk 8](../whitepaper-suveria.md#s8). Zie o
 
 ## Stand van het werk
 
-De whitepaper houdt een resultatenlogboek bij. De stand op 29 oktober 2026: we hebben nog geen van de beschreven proeven uitgevoerd, geen grafische kaarten gehuurd en geen model in Suveria gestart. We plannen de eerste meting op één grafische kaart voor vertrouwelijke gegevensverwerking met een kleiner model.
+De whitepaper houdt een resultatenlogboek bij; de laatste stand daarvan is van 29 oktober 2026, en latere resultaten leggen we vast in de [archieven van de stichting](acta.html). Op 9 en 10 november vonden de eerste acceptatieproeven van het prototype plaats, op één computer en met verzonnen gegevens: 4 van de 9 geslaagd, 5 gedeeltelijk. Sinds 10 november draait de proefversie van Suveria, die alleen door de oprichter wordt gebruikt, uitsluitend voor inhoud zonder persoonsgegevens; het model antwoordt via de vertrouwelijke API van een externe aanbieder. Grafische kaarten hebben we niet gehuurd, en de eerste meting op één grafische kaart voor vertrouwelijke gegevensverwerking met een kleiner model moet nog komen.
 
 De belangrijkste proef: een team met beheerdersbevoegdheden probeert de gesprekken van testaccounts uit te lezen waarin geheime tekenreeksen zijn verstopt. Als iemand de geheime tekenreeksen uitleest, ook wijzelf, is de proef mislukt.
 

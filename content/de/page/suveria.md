@@ -33,7 +33,7 @@ Mehr: [Whitepaper zu Suveria, Kapitel 1](../whitepaper-suveria.md#s1).
 
 ## Wovor sie schützt und was es noch nicht gibt
 
-Der Schutz soll auf Schutzmechanismen beruhen, die sich unabhängig überprüfen lassen, und nicht auf dem Vertrauen in die Stiftung, auch nicht in uns als die Personen, die die Infrastruktur betreiben. Bis heute hat noch keine solche Überprüfung stattgefunden.
+Der Schutz soll auf Schutzmechanismen beruhen, die sich unabhängig überprüfen lassen, und nicht auf dem Vertrauen in die Stiftung, auch nicht in uns als die Personen, die die Infrastruktur betreiben. Die ersten Überprüfungen des Prototyps haben wir selbst durchgeführt, auf einem einzigen Rechner und mit erfundenen Daten; eine Überprüfung durch jemanden, der von der Stiftung unabhängig ist, hat noch nicht stattgefunden. Was heute funktioniert und was es noch nicht gibt, zeigt die Seite [Der Weg einer Nachricht](suveria-droga.md).
 
 Wir vergleichen mehrere Arbeitsweisen, weil jede vor etwas anderem schützt:
 
@@ -64,7 +64,7 @@ Mehr: [Whitepaper zu Suveria, Kapitel 8](../whitepaper-suveria.md#s8). Siehe auc
 
 ## Stand der Arbeit
 
-Das Whitepaper führt ein Ergebnisprotokoll. Sein Stand am 29. Oktober 2026: Wir haben noch keinen der beschriebenen Versuche durchgeführt, keine Grafikkarten gemietet und kein Modell in Suveria gestartet. Die erste Messung planen wir auf einer einzelnen vertraulichen Grafikkarte mit einem kleineren Modell.
+Das Whitepaper führt ein Ergebnisprotokoll; sein letzter Stand ist vom 29. Oktober 2026, und spätere Ergebnisse halten wir in den [Akten der Stiftung](acta.html) fest. Am 9. und 10. November fanden die ersten Abnahmetests des Prototyps statt, auf einem einzigen Rechner und mit erfundenen Daten: 4 von 9 bestanden, 5 teilweise. Seit dem 10. November läuft die Test-Suveria, die nur der Stifter nutzt, ausschließlich für Inhalte ohne personenbezogene Daten; das Modell antwortet über die vertrauliche API eines externen Anbieters. Grafikkarten haben wir nicht gemietet, und die erste Messung auf einer einzelnen vertraulichen Grafikkarte mit einem kleineren Modell steht uns noch bevor.
 
 Der wichtigste Versuch: Ein Team mit den Berechtigungen des Betreibers versucht, die Gespräche von Testkonten auszulesen, in denen geheime Zeichenfolgen versteckt sind. Wenn irgendjemand sie ausliest, auch wir, ist der Versuch gescheitert.
 

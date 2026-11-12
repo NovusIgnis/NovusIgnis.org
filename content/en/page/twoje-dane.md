@@ -23,6 +23,10 @@ The controller of your data is the Novus Ignis Foundation, based in Poznań, Pol
 
 You send the message from your own mailbox, even when the "I have a comment" button prepares it for you. We use your address and the content of your message to reply and to deal with the matter, for example a comment on a document. The legal basis is our legitimate interest in conducting this correspondence (Article 6(1)(f) GDPR). We keep messages for as long as they are needed for the matter they concern.
 
+## When digital intelligence helps us
+
+Part of the foundation's work, including correspondence, is done by digital intelligence models: Claude by Anthropic. Since 8 November 2026, a separate program has been copying correspondence with the addresses on a contact list set by the founder, for example with service providers, from our mailbox to the foundation's computer. The founder may pass other messages to the model himself. The model reads them to prepare a draft reply or to deal with the matter; every reply is sent by a human. The content then goes to Anthropic's services, which store data in the USA. The legal basis is our legitimate interest in conducting correspondence (Article 6(1)(f) GDPR). If you do not want digital intelligence to deal with your matter, say so in your message; from then on only a human will deal with it.
+
 ## An entry for OmniVox
 
 - The form [Write to OmniVox](omnivox.html) sends the entry to our server and from there to the OmniVox discussions on GitHub, where it is public. You send a signature you choose yourself (it can be a pseudonym) and the text of the entry.

@@ -33,7 +33,7 @@ More: [Suveria whitepaper, chapter 1](../whitepaper-suveria.md#s1).
 
 ## What it protects against and what does not exist yet
 
-Protection is to rest on safeguards that can be independently verified, not on trust in the foundation, including trust in us as the people who run the infrastructure. No such verification has taken place yet.
+Protection is to rest on safeguards that can be independently verified, not on trust in the foundation, including trust in us as the people who run the infrastructure. We carried out the first checks of the prototype ourselves, on a single computer and on made-up data; no verification by anyone independent of the foundation has taken place yet. The page [The path of a single message](suveria-droga.md) shows what works today and what does not exist yet.
 
 We compare several ways of working, because each one protects against something different:
 
@@ -64,7 +64,7 @@ More: [Suveria whitepaper, chapter 8](../whitepaper-suveria.md#s8). See also: [H
 
 ## Current status
 
-The whitepaper keeps a results log. Its status as of 29 October 2026: we have not yet carried out any of the trials described, we have not rented any GPUs and we have not run a model in Suveria. We plan the first measurement on a single confidential GPU with a smaller model.
+The whitepaper keeps a results log; its latest status is as of 29 October 2026, and we record later results in the [foundation's records](acta.html). On 9 and 10 November the first acceptance trials of the prototype took place, on a single computer and on made-up data: 4 of 9 passed, 5 partially. Since 10 November the trial Suveria has been running, used only by the founder and solely for content without personal data; the model answers through an external provider's confidential API. We have not rented any GPUs, and the first measurement on a single confidential GPU with a smaller model is still ahead of us.
 
 The most important trial: a team with operator privileges tries to read the conversations of test accounts in which secret character strings have been hidden. If anyone extracts them, including us, the trial has failed.
 

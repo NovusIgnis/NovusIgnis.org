@@ -256,3 +256,38 @@
   .droga__stop--jawna .droga__counts { grid-column: 2; grid-row: 1 / span 3; align-self: center; flex-direction: column; margin: 0; }
 }
 @media print { .droga__stop, .droga__base { break-inside: avoid; } }
+
+/* Nasze obietnice: {{obietnice}} (tools/build.mjs); plakietki stanu: słowo i kształt, nie sam kolor */
+.ob-wrap { margin: 1.4em 0; }
+.ob-stan { display: inline-flex; align-items: center; gap: 0.35em; font-size: 0.8rem; font-weight: 600; line-height: 1.3; padding: 0.1em 0.6em 0.1em 0.45em; border: 1px solid currentColor; border-radius: 999px; white-space: nowrap; }
+.ob-stan--dziala, .ob-stan--zrobione, .ob-cnt--dziala, .ob-cnt--zrobione { color: #3DDC97; }
+.ob-stan--wtoku, .ob-cnt--wtoku { color: #FFB800; }
+.ob-stan--projekt, .ob-cnt--projekt { color: #C9C9D6; }
+.ob-stan--hipoteza, .ob-stan--wizja, .ob-cnt--hipoteza, .ob-cnt--wizja { color: #CDBBFF; }
+.ob-stan--hipoteza { border-style: dashed; }
+.ob-stan--projekt { border-style: dotted; }
+.ob-sum { margin-bottom: 1.2em; }
+.ob-sum__list { list-style: none; margin: 0 0 0.6em; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 14px; }
+.doc .ob-sum__list > li { margin: 0; display: inline-flex; align-items: center; gap: 0.35em; }
+.ob-sum__n { font-weight: 700; font-variant-numeric: tabular-nums; }
+.ob-sum__date { margin: 0; font-size: 0.93rem; color: #CFCFDA; }
+.ob-doc { margin: 0.6em 0; border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 10px; background: rgba(255, 255, 255, 0.03); }
+.ob-doc > summary { cursor: pointer; padding: 0.7em 0.9em; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-weight: 600; color: #fff; }
+.ob-doc > summary:focus-visible { outline: 2px solid var(--ni-flame-light); outline-offset: 2px; }
+.ob-doc__name { font-family: var(--font-display); font-size: 1.05rem; flex: 1 1 14em; min-width: 0; overflow-wrap: anywhere; }
+.ob-doc__n { font-size: 0.85rem; font-weight: 500; color: #CFCFDA; }
+.ob-doc__cnts { display: inline-flex; flex-wrap: wrap; gap: 2px 10px; }
+.ob-cnt { display: inline-flex; align-items: center; gap: 0.25em; font-size: 0.85rem; font-weight: 700; }
+.ob-cnt__n { font-variant-numeric: tabular-nums; }
+.ob-list { list-style: none; margin: 0; padding: 0 0.9em 0.6em; }
+.doc .ob-list > li { margin: 0; }
+.ob { padding: 0.8em 0; border-top: 1px solid rgba(255, 255, 255, 0.1); scroll-margin-top: 5rem; }
+.ob__text { margin: 0.4em 0 0; line-height: 1.5; overflow-wrap: anywhere; }
+.ob__meta { margin-top: 0.4em; display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 0.85rem; color: #CFCFDA; }
+.ob__kind { text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.74rem; font-weight: 700; align-self: center; }
+.ob__aktaid { overflow-wrap: anywhere; }
+.ob__proof { min-width: 0; overflow-wrap: anywhere; }
+.ob__label { font-weight: 700; }
+.ob__left { margin-top: 0.4em; font-size: 0.9rem; color: #E4E4EC; }
+.ob__left .ob__todo { margin: 0; }
+@media print { .ob-doc > :not(summary) { content-visibility: visible; } .ob { break-inside: avoid; } .ob-doc { border-color: #999; } }

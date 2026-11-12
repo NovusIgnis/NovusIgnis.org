@@ -33,7 +33,7 @@ Więcej: [whitepaper Suverii, rozdział 1](../whitepaper-suveria.md#s1).
 
 ## Przed czym chroni i czego jeszcze nie ma
 
-Ochrona ma opierać się na zabezpieczeniach, które można niezależnie sprawdzić, a nie na zaufaniu do fundacji, także do nas jako osób obsługujących infrastrukturę. Dziś żadnego takiego sprawdzenia jeszcze nie było.
+Ochrona ma opierać się na zabezpieczeniach, które można niezależnie sprawdzić, a nie na zaufaniu do fundacji, także do nas jako osób obsługujących infrastrukturę. Pierwsze sprawdzenia prototypu przeprowadziliśmy sami, na jednym komputerze i na wymyślonych danych; sprawdzenia przez kogoś niezależnego od fundacji jeszcze nie było. Co dziś działa, a czego jeszcze nie ma, pokazuje strona [Droga jednej wiadomości](suveria-droga.md).
 
 Porównujemy kilka sposobów pracy, bo każdy chroni przed czym innym:
 
@@ -64,7 +64,7 @@ Więcej: [whitepaper Suverii, rozdział 8](../whitepaper-suveria.md#s8). Zobacz 
 
 ## Stan prac
 
-Whitepaper prowadzi dziennik wyników. Jego stan na 29 października 2026 r.: nie przeprowadziliśmy jeszcze żadnej z opisanych prób, nie wynajmowaliśmy kart graficznych i nie uruchomiliśmy modelu w Suverii. Pierwszy pomiar planujemy na jednej poufnej karcie z mniejszym modelem.
+Whitepaper prowadzi dziennik wyników; jego ostatni stan to 29 października 2026 r., a późniejsze wyniki zapisujemy w [aktach fundacji](acta.html). 9 i 10 listopada odbyły się pierwsze próby odbiorowe prototypu, na jednym komputerze i na wymyślonych danych: 4 z 9 zaliczone, 5 częściowo. Od 10 listopada działa Suveria próbna, z której korzysta tylko fundator, wyłącznie do treści bez danych osobowych; model odpowiada u zewnętrznego dostawcy poufnego API. Kart graficznych nie wynajmowaliśmy, a pierwszy pomiar na jednej poufnej karcie z mniejszym modelem nadal jest przed nami.
 
 Najważniejsza próba: zespół z uprawnieniami operatora próbuje odczytać rozmowy kont testowych, w których ukryto tajne ciągi znaków. Jeśli wyciągnie je ktokolwiek, także my, próba się nie udała.
 

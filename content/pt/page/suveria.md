@@ -33,7 +33,7 @@ Saiba mais: [whitepaper da Suveria, capítulo 1](../whitepaper-suveria.md#s1).
 
 ## Contra o que protege e o que ainda não existe
 
-A proteção deverá se apoiar em salvaguardas que possam ser verificadas de forma independente, em vez da confiança na fundação, inclusive em nós, que operamos a infraestrutura. Até hoje, nenhuma verificação desse tipo foi feita.
+A proteção deverá se apoiar em salvaguardas que possam ser verificadas de forma independente, em vez da confiança na fundação, inclusive em nós, que operamos a infraestrutura. As primeiras verificações do protótipo foram feitas por nós mesmos, em um único computador e com dados fictícios; ainda não houve nenhuma verificação por alguém independente da fundação. O que funciona hoje e o que ainda não existe é mostrado na página [O percurso de uma mensagem](suveria-droga.md).
 
 Comparamos várias formas de trabalho, pois cada uma protege contra coisas diferentes:
 
@@ -64,7 +64,7 @@ Saiba mais: [whitepaper da Suveria, capítulo 8](../whitepaper-suveria.md#s8). V
 
 ## Andamento do trabalho
 
-O whitepaper mantém um registro de resultados. Sua situação em 29 de outubro de 2026: ainda não realizamos nenhum dos testes descritos, não alugamos placas de vídeo nem colocamos um modelo em funcionamento na Suveria. Planejamos a primeira medição em uma única placa confidencial, com um modelo menor.
+O whitepaper mantém um registro de resultados; sua situação mais recente é de 29 de outubro de 2026, e anotamos os resultados posteriores nos [registros da fundação](acta.html). Em 9 e 10 de novembro foram realizados os primeiros testes de aceitação do protótipo, em um único computador e com dados fictícios: 4 de 9 aprovados, 5 parcialmente. Desde 10 de novembro funciona a Suveria de teste, usada apenas pelo fundador e somente para conteúdos sem dados pessoais; o modelo responde por meio da API confidencial de um provedor externo. Não alugamos placas de vídeo, e a primeira medição em uma única placa confidencial, com um modelo menor, ainda está por vir.
 
 O teste mais importante: uma equipe com permissões de operador tenta ler as conversas de contas de teste nas quais foram escondidas sequências secretas de caracteres. Se qualquer pessoa conseguir extraí-las, inclusive nós, o teste terá falhado.
 

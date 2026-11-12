@@ -23,6 +23,10 @@ De verwerkingsverantwoordelijke is Stichting Novus Ignis, gevestigd in Poznań, 
 
 Je verstuurt het bericht vanuit je eigen postvak, ook als de knop “Ik heb een opmerking” het voor je opstelt. We gebruiken je adres en berichtinhoud om te antwoorden en de kwestie te behandelen, bijvoorbeeld een opmerking bij een document. De grondslag is ons gerechtvaardigd belang om deze correspondentie te voeren (artikel 6, lid 1, onder f, AVG). We bewaren berichten zolang ze nodig zijn voor de kwestie waarop ze betrekking hebben.
 
+## Als digitale intelligentie ons helpt
+
+Een deel van het werk van de stichting, ook bij de correspondentie, wordt gedaan door modellen van digitale intelligentie: Claude van het bedrijf Anthropic. Sinds 8 november 2026 kopieert een apart programma de correspondentie met adressen van een contactenlijst die de oprichter vaststelt, bijvoorbeeld met dienstverleners, uit ons postvak naar de computer van de stichting. Andere berichten kan de oprichter zelf aan het model doorgeven. Het model leest ze om een conceptantwoord voor te bereiden of de kwestie te behandelen; elk antwoord wordt door een mens verstuurd. De inhoud komt dan terecht bij de diensten van Anthropic, die gegevens in de VS opslaan. De grondslag is ons gerechtvaardigd belang om correspondentie te voeren (artikel 6, lid 1, onder f, AVG). Als je niet wilt dat digitale intelligentie zich met jouw kwestie bezighoudt, schrijf dat dan in je bericht; vanaf dat moment behandelt alleen een mens je kwestie.
+
 ## Een bijdrage aan OmniVox
 
 - Het formulier [Schrijf naar OmniVox](../en/omnivox.html) verstuurt de bijdrage naar onze server en van daaruit naar de OmniVox-discussie op GitHub, waar die openbaar is. Je verstuurt een zelfgekozen naam als ondertekening (dat kan een pseudoniem zijn) en de tekst van de bijdrage.

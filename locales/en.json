@@ -394,5 +394,30 @@
       "podstawa": "Underpinnings"
     },
     "razem": "Total"
+  },
+  "obietnice": {
+    "aria": "The foundation's promises, grouped by document",
+    "stan": {
+      "dziala": "Working",
+      "zrobione": "Done",
+      "wtoku": "In progress",
+      "projekt": "Planned",
+      "hipoteza": "Hypothesis",
+      "wizja": "Vision"
+    },
+    "rodzaj": {
+      "zobowiązanie": "Commitment",
+      "zamiar": "Intention",
+      "zasada": "Principle",
+      "warunek": "Condition",
+      "wizja": "Vision",
+      "hipoteza": "Hypothesis"
+    },
+    "dowod": "Evidence",
+    "zostalo": "What remains",
+    "stan_na": "As of",
+    "razem": "Total",
+    "liczba": "promises: {n}",
+    "oa_nazwa": "OmniActa"
   }
 }

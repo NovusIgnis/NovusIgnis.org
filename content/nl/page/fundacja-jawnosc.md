@@ -11,7 +11,7 @@ Deze pagina vertelt hoe we ons werk willen laten zien: wat we vastleggen bij bes
 
 Een stichting die mensen om vertrouwen vraagt, moet laten controleren hoe ze besluiten neemt, fouten herstelt en haar eigen regels verandert. We willen dat begrijpelijk is wie besluiten neemt, over welke middelen die beschikt, waarop de bevoegdheid berust en hoe het handelen kan worden beoordeeld.
 
-**Stand op 31 oktober 2026.** Van de openbare registers werkt er één: het register van statutenwijzigingen. De andere vijf willen we nog opzetten; hieronder beschrijven we wat erin zal staan.
+**Stand op 12 november 2026.** Er werken vier registers: het register van bijdragen en uitgaven, het register van statutenwijzigingen en, in de [archieven van de stichting](acta.html), het besluitenlogboek en het register van fouten. Het register waaraan alleen kan worden toegevoegd, omvat voorlopig alleen de archieven, en het voordelenregister bestaat nog niet; hieronder beschrijven we wat erin zal staan.
 
 Meer: [whitepaper over de werkingsprincipes van de stichting, hoofdstuk 12](../whitepaper-zasady-fundacji.md#s12) en [manifest, paragraaf 7.1](../manifest.md#s7-1).
 
@@ -21,10 +21,10 @@ Meer: [whitepaper over de werkingsprincipes van de stichting, hoofdstuk 12](../w
 | --- | --- | --- |
 | Register van bijdragen en uitgaven | Elke storting en elke uitgave met datum, bedrag en beschrijving | [werkt](fundacja-rejestr.md) |
 | Voordelenregister | Voordelen en banden van mensen die de stichting besturen, over uitgaven beslissen of haar vertegenwoordigen | zal worden opgezet |
-| Besluitenlogboek | Belangrijke besluiten: doel, varianten, grondslag, budget en later het resultaat | zal worden opgezet |
-| Register van fouten en lessen | Wezenlijke fouten, hun gevolgen en wat we ervan hebben geleerd | zal worden opgezet |
+| Besluitenlogboek | Belangrijke besluiten: doel, varianten, grondslag, budget en later het resultaat | [werkt in de archieven](acta.html) |
+| Register van fouten en lessen | Wezenlijke fouten, hun gevolgen en wat we ervan hebben geleerd | [werkt in de archieven](acta.html) |
 | Register van statutenwijzigingen | Statutenversies en geplande wijzigingen met onderbouwing | werkt |
-| Register waaraan alleen kan worden toegevoegd | Vingerafdrukken (korte controlesommen) van de andere registers die elke ongemerkte wijziging zichtbaar maken | zal worden opgezet |
+| Register waaraan alleen kan worden toegevoegd | Vingerafdrukken (korte controlesommen) van de andere registers die elke ongemerkte wijziging zichtbaar maken | [werkt voor de archieven](https://github.com/NovusIgnis/OmniActa/blob/main/chain.jsonl) |
 
 Kostencategorieën, voorwaarden van grotere overeenkomsten, besluiten en hun onderbouwing moeten openbaar zijn. Daarbij beschermen we persoonsgegevens en toegangsgegevens: in het register van bijdragen en uitgaven publiceren we de omschrijvingen van overschrijvingen niet, schrijven we zelf de beschrijving van elke vermelding en verbeteren we onjuiste vermeldingen openbaar.
 

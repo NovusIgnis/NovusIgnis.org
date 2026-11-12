@@ -23,6 +23,10 @@ Pengendali data adalah Fundacja Novus Ignis yang berkedudukan di Poznań, terdaf
 
 Anda mengirim pesan dari kotak masuk sendiri, juga ketika tombol "Saya punya masukan" menyiapkannya untuk Anda. Alamat dan isi pesan Anda kami gunakan untuk menjawab serta menangani urusannya, misalnya masukan tentang dokumen. Dasarnya adalah kepentingan sah kami dalam menjalankan korespondensi ini (Pasal 6(1)(f) RODO). Pesan kami simpan selama diperlukan untuk urusan yang bersangkutan.
 
+## Ketika kecerdasan digital membantu kami
+
+Sebagian pekerjaan yayasan, termasuk dalam korespondensi, dikerjakan oleh model kecerdasan digital: Claude dari perusahaan Anthropic. Sejak 8 November 2026, sebuah program tersendiri menyalin dari kotak masuk kami ke komputer yayasan korespondensi dengan alamat yang ada dalam daftar kontak yang ditetapkan pendiri, misalnya dengan penyedia layanan. Pesan lain dapat diteruskan sendiri oleh pendiri kepada model. Model membacanya untuk menyiapkan draf jawaban atau menangani urusannya; setiap jawaban dikirim oleh manusia. Pada saat itu, isinya sampai ke layanan Anthropic, yang menyimpan data di Amerika Serikat. Dasarnya adalah kepentingan sah kami dalam menjalankan korespondensi (Pasal 6(1)(f) RODO). Jika Anda tidak ingin urusan Anda ditangani oleh kecerdasan digital, tuliskan hal itu dalam pesan Anda; sejak saat itu urusan tersebut hanya akan ditangani oleh manusia.
+
 ## Kiriman ke OmniVox
 
 - Formulir [Tulis ke OmniVox](../en/omnivox.html) mengirim kiriman ke server kami, lalu dari sana ke diskusi OmniVox di GitHub, tempat kiriman itu bersifat publik. Anda mengirim nama tampilan pilihan Anda sendiri (boleh berupa nama samaran) dan isi kiriman.

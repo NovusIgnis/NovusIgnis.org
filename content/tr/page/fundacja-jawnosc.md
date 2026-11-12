@@ -11,7 +11,7 @@ Bu sayfa, çalışmamızı nasıl göstermek istediğimizi anlatıyor: kararlar,
 
 İnsanlardan güven isteyen vakıf; nasıl karar verdiğini, hataları nasıl düzelttiğini ve kendi ilkelerini nasıl değiştirdiğini denetlemeye olanak vermelidir. Kimin karar verdiğinin, hangi kaynakları kullandığının, yetkisinin nereden geldiğinin ve eylemlerinin nasıl değerlendirileceğinin anlaşılabilmesini istiyoruz.
 
-**31 Ekim 2026 itibarıyla.** Açık sicillerden biri çalışıyor: vakıf senedi değişiklik sicili. Diğer beşi niyettir; aşağıda içeriklerini anlatıyoruz.
+**12 Kasım 2026 itibarıyla.** Dört sicil çalışıyor: gelen ödemeler ve harcamalar sicili, vakıf senedi değişiklik sicili ve [vakfın kayıtlarında](acta.html) karar günlüğü ile hatalar sicili. Yalnızca ekleme yapılabilen sicil şimdilik yalnızca kayıtları kapsıyor, menfaat sicili ise henüz yok; aşağıda içeriklerini anlatıyoruz.
 
 Daha fazlası: [vakıf ilkeleri teknik raporu, 12. bölüm](../whitepaper-zasady-fundacji.md#s12) ve [manifesto, 7.1. madde](../manifest.md#s7-1).
 
@@ -21,10 +21,10 @@ Daha fazlası: [vakıf ilkeleri teknik raporu, 12. bölüm](../whitepaper-zasady
 | --- | --- | --- |
 | Gelen ödemeler ve harcamalar sicili | Her ödeme ve harcama; tarih, tutar ve açıklama | [çalışıyor](fundacja-rejestr.md) |
 | Menfaat sicili | Vakfı yöneten, harcamalara karar veren veya temsil eden kişilerin menfaat ve bağlantıları | oluşturulacak |
-| Karar günlüğü | Önemli kararlar: amaç, seçenekler, dayanak, bütçe ve sonrasında sonuç | oluşturulacak |
-| Hatalar ve çıkarımlar sicili | Önemli hatalar, sonuçları ve bunlardan öğrendiklerimiz | oluşturulacak |
+| Karar günlüğü | Önemli kararlar: amaç, seçenekler, dayanak, bütçe ve sonrasında sonuç | [kayıtlarda çalışıyor](acta.html) |
+| Hatalar ve çıkarımlar sicili | Önemli hatalar, sonuçları ve bunlardan öğrendiklerimiz | [kayıtlarda çalışıyor](acta.html) |
 | Vakıf senedi değişiklik sicili | Vakıf senedi sürümleri ve gerekçeli planlanan değişiklikler | çalışıyor |
-| Yalnızca ekleme yapılabilen sicil | Diğer sicillerin her sessiz değişikliği gösteren izleri (kısa sağlama toplamları) | oluşturulacak |
+| Yalnızca ekleme yapılabilen sicil | Diğer sicillerin her sessiz değişikliği gösteren izleri (kısa sağlama toplamları) | [kayıtlar için çalışıyor](https://github.com/NovusIgnis/OmniActa/blob/main/chain.jsonl) |
 
 Maliyet kategorilerinin, daha büyük sözleşmelerin koşullarının, kararların ve gerekçelerinin açık olması amaçlanıyor. Kişisel verileri ve erişim bilgilerini koruruz: gelen ödemeler ve harcamalar sicilinde havale açıklamalarını yayımlamaz, her kaydın açıklamasını kendimiz hazırlar, yanlış kaydı açıkça düzeltiriz.
 

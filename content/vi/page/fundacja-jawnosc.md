@@ -11,7 +11,7 @@ Trang này kể cách muốn thể hiện công việc: ghi gì về quyết đ�
 
 Quỹ xin lòng tin cần cho phép kiểm tra cách quyết định, sửa sai và đổi nguyên tắc riêng. Chúng tôi muốn có thể hiểu ai quyết định, nắm nguồn lực nào, quyền hạn từ đâu và đánh giá hành động ra sao.
 
-**Tình trạng ngày 31 tháng 10 năm 2026.** Trong các sổ công khai, một sổ hoạt động: sổ ghi thay đổi điều lệ. Năm sổ còn lại là ý định; dưới đây mô tả nội dung sẽ có.
+**Tình trạng ngày 12 tháng 11 năm 2026.** Bốn sổ đang hoạt động: sổ ghi các khoản đóng góp và chi tiêu, sổ ghi thay đổi điều lệ, và trong [hồ sơ của quỹ](acta.html), nhật ký quyết định và sổ sai lầm. Sổ chỉ được thêm mục hiện chỉ bao gồm hồ sơ, còn sổ ghi nhận lợi ích chưa có; dưới đây mô tả nội dung sẽ có.
 
 Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 12](../whitepaper-zasady-fundacji.md#s12) và [tuyên ngôn, mục 7.1](../manifest.md#s7-1).
 
@@ -21,10 +21,10 @@ Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 12](../whitep
 | --- | --- | --- |
 | Sổ ghi các khoản đóng góp và chi tiêu | Mỗi đóng góp, chi tiêu với ngày, số tiền, mô tả | [đang hoạt động](fundacja-rejestr.md) |
 | Sổ ghi nhận lợi ích | Lợi ích, mối liên hệ của người quản lý, quyết định chi tiêu hay đại diện quỹ | sẽ được tạo |
-| Nhật ký quyết định | Quyết định quan trọng: mục tiêu, phương án, cơ sở, ngân sách, sau đó kết quả | sẽ được tạo |
-| Sổ sai lầm và bài học | Sai lầm quan trọng, hệ quả và điều học được | sẽ được tạo |
+| Nhật ký quyết định | Quyết định quan trọng: mục tiêu, phương án, cơ sở, ngân sách, sau đó kết quả | [đang hoạt động trong hồ sơ](acta.html) |
+| Sổ sai lầm và bài học | Sai lầm quan trọng, hệ quả và điều học được | [đang hoạt động trong hồ sơ](acta.html) |
 | Sổ ghi thay đổi điều lệ | Phiên bản điều lệ, thay đổi dự kiến kèm lý giải | đang hoạt động |
-| Sổ chỉ được thêm mục | Dấu vân tay số (mã kiểm tra ngắn) của sổ khác cho thấy mỗi thay đổi âm thầm | sẽ được tạo |
+| Sổ chỉ được thêm mục | Dấu vân tay số (mã kiểm tra ngắn) của sổ khác cho thấy mỗi thay đổi âm thầm | [đang hoạt động cho hồ sơ](https://github.com/NovusIgnis/OmniActa/blob/main/chain.jsonl) |
 
 Các loại chi phí, điều kiện hợp đồng lớn, quyết định và lý giải cần công khai. Đồng thời bảo vệ dữ liệu cá nhân và truy cập: sổ đóng góp, chi tiêu không công bố nội dung chuyển khoản; chúng tôi tự chuẩn bị mô tả mục, sửa mục sai công khai.
 

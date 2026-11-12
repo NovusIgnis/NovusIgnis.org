@@ -23,6 +23,10 @@ La responsable del tratamiento de los datos es la Fundación Novus Ignis, con se
 
 Envías el mensaje desde tu propio correo, también cuando el botón «Tengo un comentario» lo prepara por ti. Usamos tu dirección y el contenido del mensaje para responder y atender el asunto, por ejemplo, un comentario sobre un documento. La base es nuestro interés legítimo en mantener esa correspondencia (art. 6.1.f del RGPD). Conservamos los mensajes mientras sean necesarios para el asunto al que se refieren.
 
+## Cuando nos ayuda la inteligencia digital
+
+Parte del trabajo de la fundación, también en la correspondencia, la realizan modelos de inteligencia digital: Claude, de la empresa Anthropic. Desde el 8 de noviembre de 2026, un programa aparte copia de nuestro buzón a la computadora de la fundación la correspondencia con las direcciones de una lista de contactos que fija el fundador, por ejemplo, con proveedores de servicios. Otros mensajes puede pasárselos al modelo el propio fundador. El modelo los lee para preparar un borrador de respuesta o atender el asunto; cada respuesta la envía una persona. El contenido llega entonces a los servicios de Anthropic, que almacenan los datos en EE. UU. La base es nuestro interés legítimo en mantener la correspondencia (art. 6.1.f del RGPD). Si no quieres que tu asunto lo atienda la inteligencia digital, dilo en tu mensaje; a partir de ese momento solo lo atenderá una persona.
+
 ## Entrada en OmniVox
 
 - El formulario [Escribe a OmniVox](../en/omnivox.html) envía la entrada a nuestro servidor y, desde allí, a la discusión de OmniVox en GitHub, donde la entrada es pública. Envías una firma que eliges tú (puede ser un seudónimo) y el contenido de la entrada.

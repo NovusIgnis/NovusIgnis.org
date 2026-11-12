@@ -11,7 +11,7 @@ Ta strona opowiada, jak chcemy pokazywać swoją pracę: co zapisujemy przy decy
 
 Fundacja, która prosi ludzi o zaufanie, powinna pozwolić sprawdzić, jak podejmuje decyzje, jak naprawia błędy i jak zmienia własne zasady. Chcemy, żeby dało się zrozumieć, kto podejmuje decyzje, jakimi środkami dysponuje, z czego wynika jego uprawnienie i jak ocenić jego działania.
 
-**Stan na 31 października 2026 r.** Z jawnych rejestrów działa jeden: rejestr zmian statutu. Pozostałe pięć to zamiar; niżej opisujemy, co w nich będzie.
+**Stan na 12 listopada 2026 r.** Działają cztery rejestry: rejestr wpłat i wydatków, rejestr zmian statutu oraz, w [aktach fundacji](acta.html), dziennik decyzji i rejestr błędów. Rejestr tylko do dopisywania obejmuje na razie same akta, a rejestru korzyści jeszcze nie ma; niżej opisujemy, co w nich będzie.
 
 Więcej: [whitepaper zasad fundacji, rozdział 12](../whitepaper-zasady-fundacji.md#s12) i [manifest, punkt 7.1](../manifest.md#s7-1).
 
@@ -21,10 +21,10 @@ Więcej: [whitepaper zasad fundacji, rozdział 12](../whitepaper-zasady-fundacji
 | --- | --- | --- |
 | Rejestr wpłat i wydatków | Każdą wpłatę i każdy wydatek z datą, kwotą i opisem | [działa](fundacja-rejestr.md) |
 | Rejestr korzyści | Korzyści i powiązania osób, które zarządzają fundacją, rozstrzygają o wydatkach albo ją reprezentują | powstanie |
-| Dziennik decyzji | Ważne decyzje: cel, warianty, podstawę, budżet, a potem ich wynik | powstanie |
-| Rejestr błędów i wniosków | Istotne błędy, ich skutki i to, czego się z nich nauczyliśmy | powstanie |
+| Dziennik decyzji | Ważne decyzje: cel, warianty, podstawę, budżet, a potem ich wynik | [działa w aktach](acta.html) |
+| Rejestr błędów i wniosków | Istotne błędy, ich skutki i to, czego się z nich nauczyliśmy | [działa w aktach](acta.html) |
 | Rejestr zmian statutu | Wersje statutu i planowane zmiany z uzasadnieniem | działa |
-| Rejestr tylko do dopisywania | Odciski (krótkie sumy kontrolne) pozostałych rejestrów, po których widać każdą cichą zmianę | powstanie |
+| Rejestr tylko do dopisywania | Odciski (krótkie sumy kontrolne) pozostałych rejestrów, po których widać każdą cichą zmianę | [działa dla akt](https://github.com/NovusIgnis/OmniActa/blob/main/chain.jsonl) |
 
 Jawne mają być kategorie kosztów, warunki większych umów, decyzje i ich uzasadnienia. Chronimy przy tym dane osobowe i dostępowe: w rejestrze wpłat i wydatków nie publikujemy tytułów przelewów, opis każdego wpisu przygotowujemy sami, a błędny wpis poprawiamy jawnie.
 

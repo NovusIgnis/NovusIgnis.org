@@ -23,6 +23,10 @@ Administratorem danych jest Fundacja Novus Ignis z siedzibą w Poznaniu, wpisana
 
 Wiadomość wysyłasz ze swojej skrzynki, także wtedy, gdy przycisk „Mam uwagę” przygotuje ją za Ciebie. Twój adres i treść wiadomości wykorzystujemy, żeby odpowiedzieć i zająć się sprawą, na przykład uwagą do dokumentu. Podstawą jest nasz prawnie uzasadniony interes w prowadzeniu tej korespondencji (art. 6 ust. 1 lit. f RODO). Wiadomości przechowujemy tak długo, jak są potrzebne do sprawy, której dotyczą.
 
+## Gdy pomaga nam cyfrowa inteligencja
+
+Część pracy fundacji, także przy korespondencji, wykonują modele cyfrowej inteligencji: Claude firmy Anthropic. Od 8 listopada 2026 r. osobny program kopiuje z naszej skrzynki na komputer fundacji korespondencję z adresami z listy kontaktów, którą ustala fundator, na przykład z dostawcami usług. Inne wiadomości fundator może przekazać modelowi sam. Model czyta je, żeby przygotować szkic odpowiedzi albo zająć się sprawą; każdą odpowiedź wysyła człowiek. Treść trafia wtedy do usług Anthropic, które przechowują dane w USA. Podstawą jest nasz prawnie uzasadniony interes w prowadzeniu korespondencji (art. 6 ust. 1 lit. f RODO). Jeśli nie chcesz, żeby Twoją sprawą zajmowała się cyfrowa inteligencja, napisz to w wiadomości; od tej chwili zajmie się nią tylko człowiek.
+
 ## Wpis do OmniVox
 
 - Formularz [Napisz do OmniVox](omnivox.html) wysyła wpis na nasz serwer, a stamtąd do dyskusji OmniVox na GitHubie, gdzie jest publiczny. Wysyłasz podpis, który sam wybierasz (może to być pseudonim), i treść wpisu.

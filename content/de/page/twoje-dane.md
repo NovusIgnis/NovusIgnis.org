@@ -23,6 +23,10 @@ Verantwortlich für die Daten ist die Stiftung Novus Ignis mit Sitz in Poznań, 
 
 Die Nachricht sendest du aus deinem eigenen Postfach, auch wenn die Schaltfläche „Ich habe eine Anmerkung“ sie für dich vorbereitet. Deine Adresse und den Inhalt der Nachricht verwenden wir, um zu antworten und das Anliegen zu bearbeiten, etwa eine Anmerkung zu einem Dokument. Grundlage ist unser berechtigtes Interesse an dieser Korrespondenz (Art. 6 Abs. 1 Buchst. f DSGVO). Nachrichten bewahren wir so lange auf, wie sie für das betreffende Anliegen benötigt werden.
 
+## Wenn uns digitale Intelligenz hilft
+
+Einen Teil der Arbeit der Stiftung, auch bei der Korrespondenz, erledigen Modelle digitaler Intelligenz: Claude von der Firma Anthropic. Seit dem 8. November 2026 kopiert ein separates Programm die Korrespondenz mit den Adressen aus einer Kontaktliste, die der Stifter festlegt, etwa mit Dienstleistern, aus unserem Postfach auf den Rechner der Stiftung. Andere Nachrichten kann der Stifter dem Modell selbst übergeben. Das Modell liest sie, um einen Antwortentwurf vorzubereiten oder sich um das Anliegen zu kümmern; jede Antwort versendet ein Mensch. Der Inhalt gelangt dabei zu den Diensten von Anthropic, die Daten in den USA speichern. Grundlage ist unser berechtigtes Interesse an der Korrespondenz (Art. 6 Abs. 1 Buchst. f DSGVO). Wenn du nicht möchtest, dass sich digitale Intelligenz mit deinem Anliegen befasst, schreib das in deiner Nachricht; von da an kümmert sich nur ein Mensch darum.
+
 ## Ein Beitrag zu OmniVox
 
 - Das Formular [Schreib an OmniVox](../en/omnivox.html) sendet den Beitrag an unseren Server und von dort in die OmniVox-Diskussion auf GitHub, wo er öffentlich ist. Du sendest den selbst gewählten Namen, unter dem du den Beitrag veröffentlichst (das kann ein Pseudonym sein), und den Inhalt des Beitrags.

@@ -11,7 +11,7 @@ Esta página conta como queremos mostrar nosso trabalho: o que registramos sobre
 
 Uma fundação que pede a confiança das pessoas deve permitir que verifiquem como toma decisões, como corrige erros e como muda seus próprios princípios. Queremos que seja possível compreender quem toma as decisões, de que recursos dispõe, de onde vem sua autoridade e como avaliar suas ações.
 
-**Situação em 31 de outubro de 2026.** Dos registros públicos, um está em funcionamento: o registro de alterações do estatuto. Os outros cinco são uma intenção; abaixo descrevemos o que conterão.
+**Situação em 12 de novembro de 2026.** Quatro registros estão em funcionamento: o registro de entradas e despesas, o registro de alterações do estatuto e, nos [registros da fundação](acta.html), o registro de decisões e o registro de erros. Por enquanto, o registro somente para acréscimos abrange apenas esses registros da fundação, e o registro de benefícios ainda não existe; abaixo descrevemos o que conterão.
 
 Saiba mais: [whitepaper de princípios da fundação, capítulo 12](../whitepaper-zasady-fundacji.md#s12) e [manifesto, seção 7.1](../manifest.md#s7-1).
 
@@ -21,10 +21,10 @@ Saiba mais: [whitepaper de princípios da fundação, capítulo 12](../whitepape
 | --- | --- | --- |
 | Registro de entradas e despesas | Cada entrada e cada despesa com data, valor e descrição | [em funcionamento](fundacja-rejestr.md) |
 | Registro de benefícios | Benefícios e vínculos das pessoas que administram a fundação, decidem sobre despesas ou a representam | será criado |
-| Registro de decisões | Decisões importantes: objetivo, opções, fundamento, orçamento e, depois, seu resultado | será criado |
-| Registro de erros e aprendizados | Erros importantes, seus efeitos e o que aprendemos com eles | será criado |
+| Registro de decisões | Decisões importantes: objetivo, opções, fundamento, orçamento e, depois, seu resultado | [em funcionamento nos registros da fundação](acta.html) |
+| Registro de erros e aprendizados | Erros importantes, seus efeitos e o que aprendemos com eles | [em funcionamento nos registros da fundação](acta.html) |
 | Registro de alterações do estatuto | Versões do estatuto e alterações planejadas com justificativa | em funcionamento |
-| Registro somente para acréscimos | Impressões digitais (pequenas somas de verificação) dos demais registros, que tornam visível cada alteração silenciosa | será criado |
+| Registro somente para acréscimos | Impressões digitais (pequenas somas de verificação) dos demais registros, que tornam visível cada alteração silenciosa | [em funcionamento para o OmniActa](https://github.com/NovusIgnis/OmniActa/blob/main/chain.jsonl) |
 
 As categorias de custos, as condições dos contratos maiores, as decisões e suas justificativas deverão ser públicas. Ao mesmo tempo, protegemos os dados pessoais e de acesso: no registro de entradas e despesas não publicamos as descrições das transferências, preparamos nós mesmos a descrição de cada entrada e corrigimos publicamente uma entrada errada.
 

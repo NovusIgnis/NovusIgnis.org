@@ -23,6 +23,10 @@ Bên kiểm soát dữ liệu là Quỹ Novus Ignis có trụ sở tại Poznań
 
 Bạn gửi từ hộp thư riêng, cả khi nút “Tôi có ý kiến” chuẩn bị thông điệp. Chúng tôi dùng địa chỉ, nội dung để trả lời và xử lý việc, như ý kiến tài liệu. Cơ sở là lợi ích hợp pháp tiến hành thư từ ấy (Điều 6(1)(f) RODO). Thông điệp giữ chừng nào còn cần cho việc liên quan.
 
+## Khi trí tuệ số giúp chúng tôi
+
+Một phần công việc của quỹ, kể cả việc thư từ, do các mô hình trí tuệ số thực hiện: Claude của công ty Anthropic. Từ ngày 8 tháng 11 năm 2026, một chương trình riêng sao chép từ hộp thư của chúng tôi sang máy tính của quỹ các thư từ với những địa chỉ trong danh sách liên hệ do người sáng lập xác định, ví dụ với các nhà cung cấp dịch vụ. Người sáng lập có thể tự chuyển các thông điệp khác cho mô hình. Mô hình đọc chúng để chuẩn bị bản nháp trả lời hoặc xử lý việc; mọi thư trả lời đều do con người gửi. Khi đó nội dung đi đến các dịch vụ của Anthropic, nơi lưu dữ liệu tại Hoa Kỳ. Cơ sở là lợi ích hợp pháp của chúng tôi trong việc tiến hành thư từ (Điều 6(1)(f) RODO). Nếu bạn không muốn trí tuệ số xử lý việc của mình, hãy ghi điều đó trong thông điệp; từ lúc ấy chỉ con người xử lý việc đó.
+
 ## Bài viết gửi tới OmniVox
 
 - Biểu mẫu [Viết cho OmniVox](../en/omnivox.html) gửi bài viết đến máy chủ của chúng tôi, rồi từ đó đến cuộc thảo luận OmniVox trên GitHub, nơi bài viết được công khai. Bạn gửi tên mình chọn để ký (có thể là bút danh) cùng nội dung bài viết.

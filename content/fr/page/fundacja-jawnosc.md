@@ -11,7 +11,7 @@ Cette page décrit comment nous voulons montrer notre travail : ce que nous enr
 
 Une fondation qui demande la confiance des personnes devrait leur permettre de vérifier comment elle prend ses décisions, corrige ses erreurs et modifie ses propres règles. Nous voulons que l’on puisse comprendre qui décide, de quels moyens cette personne dispose, d’où vient son habilitation et comment évaluer ses actions.
 
-**État au 31 octobre 2026.** Un seul registre public fonctionne : le registre des modifications des statuts. Les cinq autres sont une intention ; nous décrivons ci-dessous ce qu’ils contiendront.
+**État au 12 novembre 2026.** Quatre registres fonctionnent : le registre des recettes et des dépenses, le registre des modifications des statuts et, dans les [registres de la fondation](acta.html), le journal des décisions et le registre des erreurs. Pour l’instant, le registre en ajout seul ne couvre que ces registres de la fondation, et le registre des avantages n’existe pas encore ; nous décrivons ci-dessous ce qu’ils contiendront.
 
 Pour en savoir plus : [livre blanc sur les principes de la fondation, chapitre 12](../whitepaper-zasady-fundacji.md#s12) et [manifeste, point 7.1](../manifest.md#s7-1).
 
@@ -21,10 +21,10 @@ Pour en savoir plus : [livre blanc sur les principes de la fondation, chapitre 
 | --- | --- | --- |
 | Registre des recettes et des dépenses | Chaque versement et chaque dépense, avec la date, le montant et la description | [fonctionne](fundacja-rejestr.md) |
 | Registre des avantages | Avantages et liens des personnes qui dirigent la fondation, décident des dépenses ou la représentent | à créer |
-| Journal des décisions | Décisions importantes : but, variantes, fondement, budget, puis leur résultat | à créer |
-| Registre des erreurs et des enseignements | Erreurs importantes, leurs effets et ce que nous en avons appris | à créer |
+| Journal des décisions | Décisions importantes : but, variantes, fondement, budget, puis leur résultat | [fonctionne dans les registres de la fondation](acta.html) |
+| Registre des erreurs et des enseignements | Erreurs importantes, leurs effets et ce que nous en avons appris | [fonctionne dans les registres de la fondation](acta.html) |
 | Registre des modifications des statuts | Versions des statuts et modifications prévues avec leur justification | fonctionne |
-| Registre en ajout seul | Empreintes (courtes sommes de contrôle) des autres registres, qui révèlent toute modification discrète | à créer |
+| Registre en ajout seul | Empreintes (courtes sommes de contrôle) des autres registres, qui révèlent toute modification discrète | [fonctionne pour OmniActa](https://github.com/NovusIgnis/OmniActa/blob/main/chain.jsonl) |
 
 Les catégories de coûts, les conditions des contrats importants, les décisions et leurs justifications doivent être publiques. Nous protégeons en même temps les données personnelles et d’accès : nous ne publions pas les motifs des virements dans le registre des recettes et des dépenses, nous rédigeons nous-mêmes la description de chaque entrée et nous corrigeons publiquement toute entrée erronée.
 

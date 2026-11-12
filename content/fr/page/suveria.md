@@ -33,7 +33,7 @@ Pour en savoir plus : [livre blanc de Suveria, chapitre 1](../whitepaper-suveri
 
 ## Ce qu’elle protège et ce qui n’existe pas encore
 
-La protection doit reposer sur des dispositifs de sécurité que l’on peut vérifier de manière indépendante, et non sur la confiance envers la fondation, y compris envers nous qui exploitons l’infrastructure. Aucune vérification de ce type n’a encore eu lieu.
+La protection doit reposer sur des dispositifs de sécurité que l’on peut vérifier de manière indépendante, et non sur la confiance envers la fondation, y compris envers nous qui exploitons l’infrastructure. Nous avons effectué nous-mêmes les premières vérifications du prototype, sur un seul ordinateur et sur des données fictives ; aucune vérification par quelqu’un d’indépendant de la fondation n’a encore eu lieu. La page [Le parcours d’un message](suveria-droga.md) montre ce qui fonctionne aujourd’hui et ce qui n’existe pas encore.
 
 Nous comparons plusieurs modes de travail, car chacun protège contre des risques différents :
 
@@ -64,7 +64,7 @@ Pour en savoir plus : [livre blanc de Suveria, chapitre 8](../whitepaper-suveri
 
 ## État des travaux
 
-Le livre blanc tient un journal des résultats. État au 29 octobre 2026 : nous n’avons encore réalisé aucun des essais décrits, loué aucune carte graphique ni fait fonctionner de modèle dans Suveria. Nous prévoyons la première mesure sur une seule carte confidentielle avec un modèle plus petit.
+Le livre blanc tient un journal des résultats ; son dernier état date du 29 octobre 2026, et nous consignons les résultats ultérieurs dans les [registres de la fondation](acta.html). Les 9 et 10 novembre ont eu lieu les premiers essais de validation du prototype, sur un seul ordinateur et sur des données fictives : 4 sur 9 réussis, 5 partiellement. Depuis le 10 novembre fonctionne la Suveria d’essai, que seul le fondateur utilise, uniquement pour des contenus sans données personnelles ; le modèle répond par l’intermédiaire de l’API confidentielle d’un fournisseur externe. Nous n’avons pas loué de cartes graphiques, et la première mesure sur une seule carte confidentielle avec un modèle plus petit reste à faire.
 
 L’essai le plus important : une équipe disposant des autorisations de l’opérateur tente de lire les conversations de comptes de test dans lesquelles des chaînes secrètes de caractères ont été cachées. Si quelqu’un les extrait, y compris nous, l’essai a échoué.
 

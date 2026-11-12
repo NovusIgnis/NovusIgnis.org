@@ -23,6 +23,10 @@ Le responsable du traitement est la Fondation Novus Ignis, dont le siège est à
 
 Vous envoyez le message depuis votre propre messagerie, y compris lorsque le bouton « J’ai une remarque » le prépare pour vous. Nous utilisons votre adresse et le contenu du message pour répondre et traiter le sujet, par exemple une remarque sur un document. La base juridique est notre intérêt légitime à mener cette correspondance (article 6, paragraphe 1, point f du RGPD). Nous conservons les messages aussi longtemps qu’ils sont nécessaires au sujet qu’ils concernent.
 
+## Lorsque l’intelligence numérique nous aide
+
+Une partie du travail de la fondation, y compris pour la correspondance, est effectuée par des modèles d’intelligence numérique : Claude, de l’entreprise Anthropic. Depuis le 8 novembre 2026, un programme distinct copie de notre messagerie vers l’ordinateur de la fondation la correspondance avec les adresses d’une liste de contacts fixée par le fondateur, par exemple avec des prestataires de services. Le fondateur peut transmettre lui-même d’autres messages au modèle. Le modèle les lit pour préparer un projet de réponse ou traiter le sujet ; chaque réponse est envoyée par un être humain. Le contenu parvient alors aux services d’Anthropic, qui conservent les données aux États-Unis. La base juridique est notre intérêt légitime à mener la correspondance (article 6, paragraphe 1, point f du RGPD). Si vous ne souhaitez pas que l’intelligence numérique s’occupe de votre sujet, indiquez-le dans votre message ; à partir de ce moment, seul un être humain s’en occupera.
+
 ## Un message dans OmniVox
 
 - Le formulaire [Écrire à OmniVox](../en/omnivox.html) envoie le message à notre serveur, puis de là à la discussion OmniVox sur GitHub, où il est public. Vous envoyez une signature que vous choisissez vous-même (il peut s’agir d’un pseudonyme) et le texte du message.

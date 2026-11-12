@@ -725,6 +725,60 @@ function drogaPost(html, stacje, lang, ctx) {
   return html;
 }
 
+// Strona „Nasze obietnice”: {{obietnice}} zamienia się na podsumowanie stanów i zwijane listy obietnic per dokument
+// z content/obietnice.json (bez skryptów). Napisy: locales/*.json, klucz „obietnice”. Tekst obietnicy: język strony, potem en, potem pl.
+const OB_FILE = path.join(ROOT, 'content', 'obietnice.json');
+const OB = fs.existsSync(OB_FILE) ? JSON.parse(fs.readFileSync(OB_FILE, 'utf8')) : null;
+const OB_STANY = ['działa', 'zrobione', 'w toku', 'projekt', 'hipoteza', 'wizja'];
+const OB_KLASA = { 'działa': 'dziala', zrobione: 'zrobione', 'w toku': 'wtoku', projekt: 'projekt', hipoteza: 'hipoteza', wizja: 'wizja' };
+const OB_DOKS = ['manifest', 'WPF', 'WPS', 'WPO', 'WPB', 'OA'];
+const OB_ICON = {
+  dziala: '<svg class="droga-ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.2" fill="currentColor"/></svg>',
+  zrobione: DROGA_ICON.sprawdzone,
+  wtoku: '<svg class="droga-ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.4a6.6 6.6 0 0 1 0 13.2Z" fill="currentColor"/></svg>',
+  projekt: '<svg class="droga-ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>',
+  hipoteza: DROGA_ICON.otwarte,
+  wizja: '<svg class="droga-ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 1.6L14.4 8 8 14.4 1.6 8Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>'
+};
+function obietnicePost(html, lang, ctx, entry) {
+  if (!OB) return html;
+  const L = locales[lang].obietnice || {};
+  const list = OB.obietnice || [];
+  const pick = o => { for (const l of [lang, 'en', SRC]) if (o && o[l]) return { text: o[l], lang: l }; return { text: '', lang: lang }; };
+  const RTL_L = ['ar', 'he', 'fa', 'ur'];
+  const wrap = (o, cls) => { const p = pick(o); if (!p.text) return ''; const foreign = p.lang !== lang;
+    return '<' + (cls === 'ob__todo' ? 'p' : 'p') + ' class="' + cls + '"' + (foreign ? ' lang="' + p.lang + '" dir="' + (RTL_L.includes(p.lang) ? 'rtl' : 'ltr') + '"' : '') + '>' + esc(p.text) + '</p>'; };
+  const badge = (k, withWord = true) => { const c = OB_KLASA[k] || 'projekt'; const w = (L.stan || {})[c] || k;
+    return '<span class="ob-stan ob-stan--' + c + '">' + OB_ICON[c] + (withWord ? '<span class="ob-stan__word">' + esc(w) + '</span>' : '') + '</span>'; };
+  const count = (arr, k) => arr.filter(o => o.stan === k).length;
+  let dateTxt = OB.stan_na || '';
+  try { const dt = new Date(OB.stan_na + 'T12:00:00Z'); if (!isNaN(dt)) dateTxt = dt.toLocaleDateString(lang, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); } catch (e) { /* zostaje zapis ISO */ }
+  const fmt = (tpl, n) => String(tpl || '{n}').replace('{n}', n);
+  const sum = '<div class="ob-sum"><ul class="ob-sum__list">' + OB_STANY.map(k => '<li class="ob-sum__item">' + badge(k) + ' <span class="ob-sum__n">' + count(list, k) + '</span></li>').join('') + '</ul>' +
+    '<p class="ob-sum__date">' + '<strong>' + esc(L.razem || '') + ' ' + esc(fmt(L.liczba, list.length)) + '</strong>. ' + esc(L.stan_na || '') + ' <time datetime="' + esc(OB.stan_na || '') + '">' + esc(dateTxt) + '</time>.</p></div>';
+  const dokName = dok => { if (dok === 'OA') return L.oa_nazwa || 'OmniActa'; const f = (OB.dokumenty || {})[dok]; const e = f && byFile.get(f); return (e && siteData.docs[e.id] && (siteData.docs[e.id].titles[lang] || siteData.docs[e.id].titles[SRC])) || dok; };
+  const item = o => {
+    const f = (OB.dokumenty || {})[o.dok];
+    const meta = [];
+    if (o.miejsce) meta.push('<span class="ob__place">' + (f && byFile.has(f) && o.kotwica ? ctx.link('../' + f + '#' + o.kotwica, esc(o.miejsce)) : esc(o.miejsce)) + '</span>');
+    meta.push('<span class="ob__kind">' + esc((L.rodzaj || {})[o.rodzaj] || o.rodzaj) + '</span>');
+    const proof = [];
+    for (const id of o.akta || []) proof.push(ctx.link('acta.html#z-' + id, '<span class="ob__aktaid">' + esc(id) + '</span>'));
+    for (const s of o.strony || []) { const te = byFile.get('page/' + s + '.md'); const ti = te && siteData.pages[te.slug || s]; proof.push(ctx.link(s + '.md', esc((ti && (ti.titles[lang] || ti.titles[SRC])) || s))); }
+    for (const u of o.linki || []) proof.push(ctx.link(u, esc(u.replace(/^https?:\/\//, '').replace(/\/$/, ''))));
+    if (proof.length) meta.push('<span class="ob__proof"><span class="ob__label">' + esc(L.dowod || '') + ':</span> ' + proof.join('; ') + '</span>');
+    const todo = (o.stan === 'działa' || o.stan === 'zrobione') ? '' : pick(o.zostalo).text ? '<div class="ob__left"><span class="ob__label">' + esc(L.zostalo || '') + ':</span> ' + wrap(o.zostalo, 'ob__todo').replace('<p ', '<span ').replace('</p>', '</span>') + '</div>' : '';
+    return '<li class="ob" id="o-' + esc(String(o.id).toLowerCase()) + '">' + badge(o.stan) + wrap(o.tekst, 'ob__text') + '<div class="ob__meta">' + meta.join('') + '</div>' + todo + '</li>';
+  };
+  const groups = OB_DOKS.map(dok => {
+    const arr = list.filter(o => o.dok === dok); if (!arr.length) return '';
+    const counts = OB_STANY.filter(k => count(arr, k)).map(k => { const c = OB_KLASA[k]; const w = (L.stan || {})[c] || k;
+      return '<span class="ob-cnt ob-cnt--' + c + '" title="' + esc(w) + '">' + OB_ICON[c] + '<span class="ob-cnt__n">' + count(arr, k) + '</span><span class="droga__sr"> ' + esc(w) + '</span></span>'; }).join('');
+    return '<details class="ob-doc"><summary><span class="ob-doc__name">' + esc(dokName(dok)) + '</span> <span class="ob-doc__n">' + esc(fmt(L.liczba, arr.length)) + '</span><span class="ob-doc__cnts">' + counts + '</span></summary>\n<ol class="ob-list">\n' + arr.map(item).join('\n') + '\n</ol></details>';
+  }).join('\n');
+  return html.replace(/<p>\{\{obietnice\}\}<\/p>/, () => '<div class="ob-wrap" role="group" aria-label="' + esc(L.aria || '') + '">\n' + sum + '\n' + groups + '\n</div>');
+}
+
 // Strona „Statystyki strony”: {{statystyki}} w treści zamienia się na tabele z content/statystyki.json
 // (zbiorcze liczby z tools/statystyki.mjs). Tytuły stron biorą się z siteData, więc działa po renderowaniu dokumentów.
 const STAT_FILE = path.join(ROOT, 'content', 'statystyki.json');
@@ -791,6 +845,7 @@ for (const p of pages) {
     const ctx = makeCtx(p, lang, pagePath);
     const r = renderDoc(droga.md, ctx);
     r.body = drogaPost(r.body, droga.stacje, lang, ctx);
+    r.body = obietnicePost(r.body, lang, ctx, p);
     r.title = p.title[lang];
     if (p.meta[lang].opis) r.description = p.meta[lang].opis;
     siteData.pages[p.slug].desc[lang] = r.description;

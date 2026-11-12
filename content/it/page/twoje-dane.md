@@ -23,6 +23,10 @@ Il titolare del trattamento è Fundacja Novus Ignis, con sede a Poznań, iscritt
 
 Invii il messaggio dalla tua casella di posta, anche quando il pulsante «Ho un'osservazione» lo prepara per te. Usiamo il tuo indirizzo e il contenuto del messaggio per rispondere e occuparci della questione, per esempio di un'osservazione su un documento. La base giuridica è il nostro legittimo interesse a gestire questa corrispondenza (art. 6, par. 1, lett. f, GDPR). Conserviamo i messaggi per il tempo necessario alla questione a cui si riferiscono.
 
+## Quando ci aiuta l'intelligenza digitale
+
+Una parte del lavoro della fondazione, anche nella corrispondenza, la svolgono modelli di intelligenza digitale: Claude dell'azienda Anthropic. Dall'8 novembre 2026 un programma separato copia dalla nostra casella di posta sul computer della fondazione la corrispondenza con gli indirizzi di un elenco di contatti stabilito dal fondatore, per esempio con i fornitori di servizi. Altri messaggi può passarli al modello il fondatore stesso. Il modello li legge per preparare una bozza di risposta oppure per occuparsi della questione; ogni risposta la invia una persona. In quel caso il contenuto arriva ai servizi di Anthropic, che conservano i dati negli USA. La base giuridica è il nostro legittimo interesse a gestire la corrispondenza (art. 6, par. 1, lett. f, GDPR). Se non vuoi che della tua questione si occupi l'intelligenza digitale, scrivilo nel messaggio; da quel momento se ne occuperà solo una persona.
+
 ## Un messaggio a OmniVox
 
 - Il modulo [Scrivi a OmniVox](../en/omnivox.html) invia il messaggio al nostro server e da lì alla discussione OmniVox su GitHub, dove è pubblico. Invii il nome con cui vuoi firmare il messaggio (anche uno pseudonimo) e il testo del messaggio.

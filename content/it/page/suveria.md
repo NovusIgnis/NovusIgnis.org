@@ -33,7 +33,7 @@ Per saperne di più: [whitepaper di Suveria, capitolo 1](../whitepaper-suveria.m
 
 ## Da che cosa protegge e che cosa ancora non c'è
 
-La protezione deve basarsi su misure di sicurezza verificabili in modo indipendente e non sulla fiducia nella fondazione, compresa la fiducia in noi come persone che gestiscono l'infrastruttura. A oggi non è ancora stata eseguita alcuna verifica di questo tipo.
+La protezione deve basarsi su misure di sicurezza verificabili in modo indipendente e non sulla fiducia nella fondazione, compresa la fiducia in noi come persone che gestiscono l'infrastruttura. Le prime verifiche del prototipo le abbiamo eseguite noi stessi, su un solo computer e su dati inventati; una verifica da parte di qualcuno indipendente dalla fondazione non c'è ancora stata. Che cosa funziona oggi e che cosa ancora non c'è lo mostra la pagina [Il percorso di un messaggio](suveria-droga.md).
 
 Confrontiamo diversi modi di lavorare, perché ciascuno protegge da qualcosa di diverso:
 
@@ -64,7 +64,7 @@ Per saperne di più: [whitepaper di Suveria, capitolo 8](../whitepaper-suveria.m
 
 ## Stato dei lavori
 
-Il whitepaper tiene un diario dei risultati. Il suo stato al 29 ottobre 2026: non abbiamo ancora svolto nessuna delle prove descritte, non abbiamo noleggiato GPU né eseguito un modello in Suveria. Pianifichiamo la prima misurazione su una sola GPU confidenziale con un modello più piccolo.
+Il whitepaper tiene un diario dei risultati; il suo ultimo aggiornamento risale al 29 ottobre 2026, mentre i risultati successivi li registriamo negli [atti della fondazione](acta.html). Il 9 e il 10 novembre si sono svolte le prime prove di accettazione del prototipo, su un solo computer e su dati inventati: 4 su 9 superate, 5 in parte. Dal 10 novembre funziona la Suveria di prova, usata solo dal fondatore ed esclusivamente per contenuti senza dati personali; il modello risponde tramite l'API confidenziale di un fornitore esterno. Non abbiamo noleggiato GPU, e la prima misurazione su una sola GPU confidenziale con un modello più piccolo è ancora da fare.
 
 La prova più importante: un gruppo con i permessi dell'operatore cerca di leggere le conversazioni degli account di prova, in cui sono state nascoste stringhe segrete di caratteri. Se qualcuno riesce a estrarle, noi compresi, la prova è fallita.
 

@@ -11,7 +11,7 @@ Halaman ini menjelaskan cara kami ingin menunjukkan pekerjaan kami: catatan tent
 
 Yayasan yang meminta kepercayaan manusia seharusnya memungkinkan pemeriksaan cara mengambil keputusan, memperbaiki kesalahan, dan mengubah prinsipnya sendiri. Kami ingin orang dapat memahami siapa yang mengambil keputusan, sumber daya yang dikuasainya, asal kewenangannya, dan cara menilai tindakannya.
 
-**Status pada 31 Oktober 2026.** Dari daftar terbuka, satu sudah berfungsi: daftar perubahan anggaran dasar. Lima lainnya masih berupa niat; di bawah kami menjelaskan isinya kelak.
+**Status pada 12 November 2026.** Empat daftar sudah berfungsi: daftar setoran dan pengeluaran, daftar perubahan anggaran dasar, serta, dalam [arsip yayasan](acta.html), catatan keputusan dan daftar kesalahan. Daftar yang hanya dapat ditambahi untuk sementara hanya mencakup arsip, dan daftar manfaat belum ada; di bawah kami menjelaskan isinya kelak.
 
 Selengkapnya: [whitepaper prinsip yayasan, bab 12](../whitepaper-zasady-fundacji.md#s12) dan [manifesto, bagian 7.1](../manifest.md#s7-1).
 
@@ -21,10 +21,10 @@ Selengkapnya: [whitepaper prinsip yayasan, bab 12](../whitepaper-zasady-fundacji
 | --- | --- | --- |
 | Daftar setoran dan pengeluaran | Setiap setoran dan pengeluaran dengan tanggal, jumlah, dan uraian | [berfungsi](fundacja-rejestr.md) |
 | Daftar manfaat | Manfaat dan hubungan orang yang mengelola yayasan, memutuskan pengeluaran, atau mewakilinya | akan dibuat |
-| Catatan keputusan | Keputusan penting: tujuan, opsi, dasar, anggaran, dan kemudian hasilnya | akan dibuat |
-| Daftar kesalahan dan pelajaran | Kesalahan penting, akibat, dan apa yang kami pelajari darinya | akan dibuat |
+| Catatan keputusan | Keputusan penting: tujuan, opsi, dasar, anggaran, dan kemudian hasilnya | [berfungsi dalam arsip](acta.html) |
+| Daftar kesalahan dan pelajaran | Kesalahan penting, akibat, dan apa yang kami pelajari darinya | [berfungsi dalam arsip](acta.html) |
 | Daftar perubahan anggaran dasar | Versi anggaran dasar dan perubahan terencana beserta alasannya | berfungsi |
-| Daftar yang hanya dapat ditambahi | Sidik (nilai pemeriksaan singkat) daftar lain yang memperlihatkan setiap perubahan diam-diam | akan dibuat |
+| Daftar yang hanya dapat ditambahi | Sidik (nilai pemeriksaan singkat) daftar lain yang memperlihatkan setiap perubahan diam-diam | [berfungsi untuk arsip](https://github.com/NovusIgnis/OmniActa/blob/main/chain.jsonl) |
 
 Kategori biaya, syarat kontrak lebih besar, keputusan, dan alasannya direncanakan terbuka. Kami tetap melindungi data pribadi dan kredensial akses: dalam daftar setoran dan pengeluaran kami tidak menerbitkan keterangan transfer, uraian setiap entri kami siapkan sendiri, dan entri yang keliru kami perbaiki secara terbuka.
 

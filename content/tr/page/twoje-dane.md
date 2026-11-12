@@ -23,6 +23,10 @@ Veri sorumlusu, Poznań merkezli, Krajowy Rejestr Sądowy sicilinde 0001269575 n
 
 “Bir yorumum var” düğmesi mesajı senin için hazırladığında da kendi e-posta kutundan gönderirsin. Adresini ve mesaj içeriğini yanıt vermek ve örneğin belge yorumuyla ilgilenmek için kullanırız. Dayanak bu yazışmayı yürütmedeki meşru menfaatimizdir (RODO 6(1)(f) maddesi). Mesajları, ilgili mesele için gerektiği sürece saklarız.
 
+## Dijital zekâ bize yardım ettiğinde
+
+Vakfın işlerinin bir kısmını, yazışmalarla ilgili olanlar da dâhil, dijital zekâ modelleri yapıyor: Anthropic şirketine ait Claude. 8 Kasım 2026’dan beri ayrı bir program, kurucunun belirlediği kişi listesindeki adreslerle yapılan yazışmaları, örneğin hizmet sağlayıcılarla olanları, e-posta kutumuzdan vakfın bilgisayarına kopyalıyor. Diğer mesajları kurucu modele kendisi iletebilir. Model bunları bir yanıt taslağı hazırlamak ya da meseleyle ilgilenmek için okur; her yanıtı bir insan gönderir. İçerik bu durumda verileri ABD’de saklayan Anthropic hizmetlerine ulaşır. Dayanak, yazışmayı yürütmedeki meşru menfaatimizdir (RODO 6(1)(f) maddesi). Meselenle dijital zekânın ilgilenmesini istemiyorsan bunu mesajında yaz; o andan itibaren onunla yalnızca bir insan ilgilenir.
+
 ## OmniVox’a gönderi
 
 - [OmniVox’a yaz](../en/omnivox.html) formu, gönderiyi sunucumuza, oradan da GitHub’daki OmniVox tartışmasına gönderir; gönderi orada herkese açıktır. Kendi seçtiğin imzayı (takma ad olabilir) ve gönderinin içeriğini gönderirsin.

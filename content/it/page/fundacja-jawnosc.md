@@ -11,7 +11,7 @@ Questa pagina racconta come vogliamo mostrare il nostro lavoro: che cosa registr
 
 Una fondazione che chiede fiducia alle persone dovrebbe permettere di verificare come prende le decisioni, come corregge gli errori e come cambia le proprie regole. Vogliamo che sia possibile capire chi prende le decisioni, di quali mezzi dispone, da dove deriva il suo potere e come valutarne l'operato.
 
-**Situazione al 31 ottobre 2026.** Dei registri pubblici ne funziona uno: il registro delle modifiche dello statuto. Gli altri cinque sono per ora solo previsti; qui sotto descriviamo che cosa conterranno.
+**Situazione al 12 novembre 2026.** Funzionano quattro registri: il registro delle entrate e delle spese, il registro delle modifiche dello statuto e, negli [atti della fondazione](acta.html), il diario delle decisioni e il registro degli errori. Il registro a sola aggiunta per ora copre solo gli atti, e il registro dei benefici non c'è ancora; qui sotto descriviamo che cosa conterranno.
 
 Per saperne di più: [whitepaper sui principi di funzionamento della fondazione, capitolo 12](../whitepaper-zasady-fundacji.md#s12) e [manifesto, punto 7.1](../manifest.md#s7-1).
 
@@ -21,10 +21,10 @@ Per saperne di più: [whitepaper sui principi di funzionamento della fondazione,
 | --- | --- | --- |
 | Registro delle entrate e delle spese | Ogni versamento e ogni spesa con data, importo e descrizione | [attivo](fundacja-rejestr.md) |
 | Registro dei benefici | Benefici e collegamenti delle persone che gestiscono la fondazione, decidono sulle spese oppure la rappresentano | sarà creato |
-| Diario delle decisioni | Decisioni importanti: scopo, varianti, fondamento, budget e poi il risultato | sarà creato |
-| Registro degli errori e delle lezioni apprese | Errori rilevanti, i loro effetti e ciò che ne abbiamo imparato | sarà creato |
+| Diario delle decisioni | Decisioni importanti: scopo, varianti, fondamento, budget e poi il risultato | [attivo negli atti](acta.html) |
+| Registro degli errori e delle lezioni apprese | Errori rilevanti, i loro effetti e ciò che ne abbiamo imparato | [attivo negli atti](acta.html) |
 | Registro delle modifiche dello statuto | Versioni dello statuto e modifiche previste con motivazione | attivo |
-| Registro a sola aggiunta | Impronte (brevi somme di controllo) degli altri registri che rendono visibile ogni modifica silenziosa | sarà creato |
+| Registro a sola aggiunta | Impronte (brevi somme di controllo) degli altri registri che rendono visibile ogni modifica silenziosa | [attivo per gli atti](https://github.com/NovusIgnis/OmniActa/blob/main/chain.jsonl) |
 
 Devono essere pubbliche le categorie dei costi, le condizioni dei contratti più importanti, le decisioni e le loro motivazioni. Proteggiamo al contempo i dati personali e di accesso: nel registro delle entrate e delle spese non pubblichiamo le causali dei bonifici, prepariamo noi la descrizione di ogni voce e correggiamo pubblicamente le voci errate.
 

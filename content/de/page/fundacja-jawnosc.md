@@ -11,7 +11,7 @@ Diese Seite beschreibt, wie wir unsere Arbeit sichtbar machen wollen: was wir be
 
 Eine Stiftung, die Menschen um Vertrauen bittet, sollte überprüfen lassen, wie sie Entscheidungen trifft, Fehler behebt und ihre eigenen Regeln ändert. Wir wollen, dass sich nachvollziehen lässt, wer entscheidet, über welche Mittel diese Person verfügt, worauf ihre Befugnis beruht und wie sich ihr Handeln beurteilen lässt.
 
-**Stand am 31. Oktober 2026.** Von den öffentlichen Registern funktioniert eines: das Register der Satzungsänderungen. Die übrigen fünf sind geplant; im Folgenden beschreiben wir, was sie enthalten werden.
+**Stand am 12. November 2026.** Vier Register funktionieren: das Register der Einzahlungen und Ausgaben, das Register der Satzungsänderungen und, in den [Akten der Stiftung](acta.html), das Entscheidungsprotokoll und das Register der Fehler. Das Register nur zum Anfügen umfasst vorerst nur die Akten, und das Register der Vorteile gibt es noch nicht; im Folgenden beschreiben wir, was sie enthalten werden.
 
 Mehr: [Whitepaper zu den Arbeitsgrundsätzen der Stiftung, Kapitel 12](../whitepaper-zasady-fundacji.md#s12) und [Manifest, Abschnitt 7.1](../manifest.md#s7-1).
 
@@ -21,10 +21,10 @@ Mehr: [Whitepaper zu den Arbeitsgrundsätzen der Stiftung, Kapitel 12](../whitep
 | --- | --- | --- |
 | Register der Einzahlungen und Ausgaben | Jede Einzahlung und jede Ausgabe mit Datum, Betrag und Beschreibung | [funktioniert](fundacja-rejestr.md) |
 | Register der Vorteile | Vorteile und Verbindungen der Personen, die die Stiftung leiten, über Ausgaben entscheiden oder sie vertreten | wird entstehen |
-| Entscheidungsprotokoll | Wichtige Entscheidungen: Ziel, Varianten, Grundlage, Budget und später ihr Ergebnis | wird entstehen |
-| Register der Fehler und Erkenntnisse | Wesentliche Fehler, ihre Folgen und das, was wir daraus gelernt haben | wird entstehen |
+| Entscheidungsprotokoll | Wichtige Entscheidungen: Ziel, Varianten, Grundlage, Budget und später ihr Ergebnis | [funktioniert in den Akten](acta.html) |
+| Register der Fehler und Erkenntnisse | Wesentliche Fehler, ihre Folgen und das, was wir daraus gelernt haben | [funktioniert in den Akten](acta.html) |
 | Register der Satzungsänderungen | Fassungen der Satzung und geplante Änderungen mit Begründung | funktioniert |
-| Register nur zum Anfügen | Fingerabdrücke (kurze Prüfsummen) der übrigen Register, mit denen sich jede unbemerkte Änderung erkennen lässt | wird entstehen |
+| Register nur zum Anfügen | Fingerabdrücke (kurze Prüfsummen) der übrigen Register, mit denen sich jede unbemerkte Änderung erkennen lässt | [funktioniert für die Akten](https://github.com/NovusIgnis/OmniActa/blob/main/chain.jsonl) |
 
 Öffentlich sein sollen Kostenkategorien, Bedingungen größerer Verträge, Entscheidungen und ihre Begründungen. Dabei schützen wir personenbezogene Daten und Zugangsdaten: Im Register der Einzahlungen und Ausgaben veröffentlichen wir keine Verwendungszwecke von Überweisungen, erstellen die Beschreibung jedes Eintrags selbst und korrigieren fehlerhafte Einträge offen.
 
