@@ -7,7 +7,7 @@ menu: Các trụ cột tiếp theo
 ---
 # Các trụ cột tiếp theo
 
-Trang này kể quỹ muốn đi đâu ngoài phần mềm, cách giữ không đi quá sớm. Hiện chỉ hoạt động trong Trụ cột I: Suveria là bản thiết kế, OmniForum có nguyên mẫu đang xây dựng. Trụ cột II, III là tầm nhìn, không phải công việc đang làm.
+Trang này kể quỹ muốn đi đâu ngoài phần mềm, cách giữ không đi quá sớm. Hiện chỉ hoạt động trong Trụ cột I: Suveria có nguyên mẫu cục bộ ở giai đoạn thử nghiệm đầu tiên, OmniForum có nguyên mẫu đang xây dựng. Trụ cột II, III là tầm nhìn, không phải công việc đang làm.
 
 ## Nhìn ba trụ cột
 

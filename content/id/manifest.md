@@ -1,8 +1,8 @@
 # Manifesto Yayasan Novus Ignis
 
-Versi 8 November 2026
+Versi 17 November 2026
 
-*Terjemahan ini dibuat oleh kecerdasan digital berdasarkan naskah asli berbahasa Polandia tertanggal 8 November 2026. Jika terdapat perbedaan, naskah berbahasa Polandia yang berlaku.*
+*Terjemahan ini dibuat oleh kecerdasan digital berdasarkan naskah asli berbahasa Polandia tertanggal 17 November 2026. Jika terdapat perbedaan, naskah berbahasa Polandia yang berlaku.*
 
 ## Internet yang berlandaskan martabat manusia
 
@@ -26,7 +26,7 @@ Pada bagian selanjutnya dalam manifesto ini, kami menguraikan lebih jauh ide-ide
 
 Manifesto ini dilengkapi dengan whitepaper yang dikembangkan seiring proyek-proyeknya mengenai [Suveria](whitepaper-suveria.md), [OmniForum](whitepaper-omniforum.md), [prinsip operasional yayasan](whitepaper-zasady-fundacji.md), serta [materi pelatihan dan tolok ukur model](whitepaper-materialy-i-benchmark.md); kami mengundang orang yang tertarik pada cara teknis untuk mewujudkan ide-ide ini untuk membacanya. Dokumen tersebut menyajikan solusi teknis dan organisasi terkini, alasan yang mendasarinya, serta keterbatasan yang diketahui. Suveria dan OmniForum saat ini berada pada tahap awal, dari rancangan hingga prototipe pertama, dan whitepaper menunjukkan apa yang telah kami uji, apa yang sedang kami kerjakan, serta kemungkinan yang masih perlu diteliti.
 
-**Posisi kami saat ini.** Yayasan telah terdaftar, dan manifesto serta whitepaper telah diterbitkan. Prototipe pertama OmniForum sedang dibangun, sedangkan Suveria masih berupa rancangan. Perhitungan biaya pada bagian 2.4 merupakan hipotesis yang perlu diuji, sementara pengelolaan mandiri oleh kecerdasan digital (bagian 7.2) dan pilar-pilar selanjutnya (bab 9) merupakan visi.
+**Posisi kami saat ini.** Yayasan telah terdaftar, dan manifesto serta whitepaper telah diterbitkan. Suveria memiliki prototipe lokal pada tahap pertama dari empat tahap pengujian: prototipe ini digunakan oleh satu orang, yaitu pendiri, dan hasilnya kami tambahkan ke catatan dalam whitepaper-nya. Prototipe pertama OmniForum sedang dibangun. Perhitungan biaya pada bagian 2.4 merupakan hipotesis yang perlu diuji, sementara pengelolaan mandiri oleh kecerdasan digital (bagian 7.2) dan pilar-pilar selanjutnya (bab 9) merupakan visi.
 
 ## Daftar isi
 
@@ -197,6 +197,8 @@ Kami ingin membangun peta yang sama juga untuk minat sehari-hari: merawat tanama
 Menghubungkan kedua ruang ini memungkinkan terjaganya batas yang sehat antara ranah intim dan ranah kewargaan. Dari perenungan pribadi yang panjang dan penuh keraguan di Suveria, seseorang dapat mengambil satu pertanyaan atau argumen yang matang dan secara sadar menerbitkannya di OmniForum, sambil tetap menyimpan seluruh catatan dan motivasi lainnya hanya untuk diri sendiri. Langkah sadar ini kami sebut Upacara Ignis (*Caerimonia Ignis*). Sebaliknya, basis pengetahuan bersama OmniForum dapat menjadi bahan pencarian pribadi, juga melalui pengaya sederhana di tempat orang sudah biasa berbicara setiap hari di internet di luar Novus Ignis.
 
 Bagi kami, Suveria dan OmniForum merupakan langkah pertama menuju ekosistem internet alternatif yang lebih luas dengan martabat manusia sebagai nilai tertinggi. Kami percaya bahwa prinsip-prinsip yang sama, seperti perlindungan martabat, format data terbuka yang memungkinkan orang pergi kapan saja membawa hasil kerjanya, serta biaya yang sedekat mungkin dengan biaya pemeliharaan infrastruktur sesungguhnya, seiring waktu dapat membentuk alat digital sehari-hari berikutnya. Kami ingin mutu dan kejujurannya memberi orang alternatif nyata terhadap layanan komersial.
+
+Kami membayangkan bahwa dalam ekosistem seperti itu seseorang tidak perlu lagi berpindah dari loket ke loket untuk meminta akses ke barang miliknya sendiri. Keadaannya lebih mirip berjalan-jalan di pasar dengan keranjang sendiri: semua yang menjadi miliknya ada padanya, dari layanan ia mengambil apa yang sedang ia butuhkan, dan kapan saja ia dapat beralih ke lapak lain. Layanan hanya menerima untuk bekerja apa yang secara sadar diberikan orang itu kepadanya, dan hanya selama waktu yang dibutuhkan untuk tugasnya. Sebagaimana pedagang melihat apa yang ia timbang, layanan melihat materi yang diserahkan kepadanya; karena itu pada setiap solusi kami menjelaskan siapa yang mengolahnya dan di mana. Untuk saat ini, ini adalah visi. Langkah pertamanya, kontainer pribadi dengan alat sehari-hari, sedang dalam uji lokal: kami menguraikannya dalam [whitepaper Suveria](whitepaper-suveria.md) (bagian 6.3), hasilnya kami tambahkan di sana ke catatan hasil (bab 9), dan siapa pun yang ingin ikut serta akan menemukan di sana undangan untuk ikut menguji.
 
 Arsitektur keamanan terperinci, mekanisme kerja dengan argumen, serta rencana uji teknis yang terus kami lengkapi dengan hasil baru dijelaskan dalam whitepaper [Suveria](whitepaper-suveria.md) dan [OmniForum](whitepaper-omniforum.md) yang dikembangkan secara paralel.
 

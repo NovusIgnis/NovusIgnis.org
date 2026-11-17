@@ -17,7 +17,7 @@ Un documento de nivel inferior no puede contradecir a uno superior: el manifiest
 
 ## Lista de documentos
 
-Suveria es un proyecto y OmniForum tiene un prototipo en construcción, por lo que los whitepapers describen intenciones y límites, no servicios en funcionamiento; cada uno lo indica en el primer párrafo. Más información: [manifiesto, introducción](../manifest.md#top).
+Suveria tiene un prototipo local en la primera etapa de pruebas y OmniForum, un prototipo en construcción, por lo que los whitepapers describen intenciones y límites, no servicios en funcionamiento; cada uno lo indica en el primer párrafo. Más información: [manifiesto, introducción](../manifest.md#top).
 
 | Documento | Qué contiene | Versión | Tiempo de lectura | Idioma |
 |---|---|---|---|---|

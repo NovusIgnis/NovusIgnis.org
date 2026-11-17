@@ -2,6 +2,11 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-11-17",
+   "poprzednia": "2026-11-11",
+   "opis": "9. bölüme ilk sonuçları ekledik: üç sağlayıcının tasdikinin ön kontrolü (2 Kasım), prototip üzerindeki ilk denemeler (9–10 Kasım) ve taklitle ev denemesi (13 Kasım’dan beri). 2.1. maddede özel kapsayıcının adını, OmniArca’yı veriyoruz; yeni 6.3. madde bu kapsayıcıyı ve onun üzerinde çalışması amaçlanan gündelik araçları anlatıyor. 8. bölümde ve Confidential AI fiyat listesine ilişkin dipnotta bu teklifin tasdikini hangi kapsamda sınadığımızı belirttik. Bunun dışında belgenin içeriği değişmedi. Sürüm: 17 Kasım 2026."
+  },
+  {
    "data": "2026-11-11",
    "poprzednia": "2026-11-08",
    "opis": "6. bölüme, bu bölümde duyurulan ilk tarihli güncellemeyi ekledik: Kimi K3.1 Pro’nun ağırlıkları herkese açık; 9 Kasım 2026 itibarıyla boyutlarını, lisansı, motor tariflerini ve gizlilik korumalı API’lerde erişilebilirliği anlatıyoruz. Bunun dışında belgenin içeriği değişmedi. Sürüm: 11 Kasım 2026."

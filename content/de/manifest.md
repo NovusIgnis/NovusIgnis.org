@@ -1,8 +1,8 @@
 # Manifest der Stiftung Novus Ignis
 
-Fassung vom 8. November 2026
+Fassung vom 17. November 2026
 
-*Diese Übersetzung wurde von digitaler Intelligenz auf Grundlage des polnischen Originals vom 8. November 2026 erstellt. Bei Abweichungen ist der polnische Text maßgeblich.*
+*Diese Übersetzung wurde von digitaler Intelligenz auf Grundlage des polnischen Originals vom 17. November 2026 erstellt. Bei Abweichungen ist der polnische Text maßgeblich.*
 
 ## Ein Internet, das auf der Würde des Menschen beruht
 
@@ -26,7 +26,7 @@ Im weiteren Verlauf des Manifests erzählen wir ausführlicher von den Ideen, di
 
 Ergänzt wird das Manifest durch die zusammen mit den Projekten weiterentwickelten Whitepaper zu [Suveria](whitepaper-suveria.md), zum [OmniForum](whitepaper-omniforum.md), zu den [Arbeitsgrundsätzen der Stiftung](whitepaper-zasady-fundacji.md) sowie zu [Trainingsmaterialien und Benchmark für Modelle](whitepaper-materialy-i-benchmark.md); zu ihnen laden wir alle ein, die sich für die technischen Wege zur Verwirklichung dieser Ideen interessieren. Sie stellen die aktuellen technischen und organisatorischen Lösungen dar, ihre Begründung und ihre bekannten Grenzen. Suveria und OmniForum befinden sich heute in einem frühen Stadium, zwischen Entwürfen und ersten Prototypen, und die Whitepaper zeigen, was wir bereits überprüft haben, woran wir arbeiten und welche Möglichkeiten noch zu erforschen sind.
 
-**Wo wir heute stehen.** Die Stiftung ist eingetragen, Manifest und Whitepaper sind veröffentlicht. Für das OmniForum entsteht ein erster Prototyp, Suveria ist ein Entwurf. Die Kostenrechnung aus Abschnitt 2.4 ist eine zu überprüfende Hypothese, die eigenständige Verwaltung durch digitale Intelligenz (Abschnitt 7.2) und die weiteren Säulen (Kapitel 9) sind eine Vision.
+**Wo wir heute stehen.** Die Stiftung ist eingetragen, Manifest und Whitepaper sind veröffentlicht. Suveria hat einen lokalen Prototyp in der ersten von vier Versuchsetappen: Ihn nutzt eine einzige Person, der Stifter, und die Ergebnisse tragen wir in das Ergebnisprotokoll in ihrem Whitepaper ein. Für das OmniForum entsteht ein erster Prototyp. Die Kostenrechnung aus Abschnitt 2.4 ist eine zu überprüfende Hypothese, die eigenständige Verwaltung durch digitale Intelligenz (Abschnitt 7.2) und die weiteren Säulen (Kapitel 9) sind eine Vision.
 
 ## Inhalt
 
@@ -197,6 +197,8 @@ Dieselbe Karte wollen wir auch rund um alltägliche Interessen aufbauen: Pflanze
 Die Verbindung beider Räume ermöglicht es, eine gesunde Grenze zwischen dem Intimen und dem Bürgerschaftlichen zu wahren. Aus langem, von Zögern geprägtem privatem Nachdenken in Suveria kann ein Mensch eine einzige durchdachte Frage oder ein Argument herauslösen und bewusst im OmniForum veröffentlichen, während er den Rest seiner Notizen und Beweggründe ausschließlich für sich behält. Diesen bewussten Schritt nennen wir die Ignis-Zeremonie (*Caerimonia Ignis*). Umgekehrt kann die gemeinsame Wissensbasis des OmniForums als Material für private Recherchen dienen, auch mithilfe einfacher Erweiterungen an Orten, an denen Menschen außerhalb von Novus Ignis bereits täglich im Netz miteinander sprechen.
 
 Suveria und OmniForum sind für uns ein erster Schritt zu einem breiteren Ökosystem eines alternativen Internets, dessen höchster Wert die Würde des Menschen ist. Wir glauben, dass dieselben Grundsätze, etwa der Schutz der Würde, offene Datenformate, die es erlauben, jederzeit mit dem eigenen Werk zu gehen, und Gebühren möglichst nahe an den tatsächlichen Kosten für den Unterhalt der Infrastruktur, mit der Zeit weitere alltägliche digitale Werkzeuge prägen können. Wir möchten, dass sie den Menschen durch ihre Qualität und Redlichkeit eine echte Alternative zu kommerziellen Diensten bieten.
+
+Wir stellen uns vor, dass der Mensch in einem solchen Ökosystem nicht mehr von Schalter zu Schalter gehen muss, um Zugang zu seinen eigenen Sachen zu erbitten. Es gleicht eher einem Gang über den Markt mit dem eigenen Korb: Alles, was ihm gehört, hat er bei sich, von den Diensten nimmt er, was er gerade braucht, und jederzeit kann er an einen anderen Stand gehen. Ein Dienst erhält zur Arbeit nur das, was der Mensch ihm bewusst gibt, und nur für die Zeit, die für die Aufgabe nötig ist. So wie die Person am Stand sieht, was sie abwiegt, sieht ein Dienst die ihm übergebenen Materialien; deshalb beschreiben wir bei jeder Lösung, wer sie wo verarbeitet. Das ist vorerst eine Vision. Ihr erster Schritt, ein privater Container mit alltäglichen Werkzeugen, befindet sich in einem lokalen Versuch: Wir beschreiben ihn im [Whitepaper zu Suveria](whitepaper-suveria.md) (Abschnitt 6.3), tragen die Ergebnisse dort in das Ergebnisprotokoll (Kapitel 9) ein, und wer sich beteiligen möchte, findet dort eine Einladung zu den Versuchen.
 
 Die detaillierte Sicherheitsarchitektur, die Mechanik der Arbeit mit Argumenten und den Plan technischer Versuche, in den wir weitere Ergebnisse eintragen, beschreiben wir in den parallel weiterentwickelten Whitepapern zu [Suveria](whitepaper-suveria.md) und zum [OmniForum](whitepaper-omniforum.md).
 

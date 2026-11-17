@@ -11,7 +11,7 @@ Cette page s’adresse aux personnes qui veulent comprendre sur quoi doit repose
 
 Un principe organise l’ensemble : la protection de la vie privée ne peut reposer sur la confiance dans les bonnes intentions de la fondation ou des administrateurs des serveurs, mais seulement sur des dispositifs de sécurité dont le fonctionnement peut être vérifié de manière indépendante. Le manifeste le formule ainsi : « Chaque promesse de sécurité doit avoir sa preuve dans le code et dans le silicium, et pas seulement dans nos paroles. » Vos propres appareils doivent être le lieu principal de conservation des conversations, et nous ne créons pas d’accès cachés aux contenus privés.
 
-Suveria est aujourd’hui un projet. Tout ce qui suit décrit le fonctionnement prévu ; nous n’avons encore réalisé aucun des essais qui doivent le confirmer.
+Suveria est aujourd’hui un projet. Tout ce qui suit décrit le fonctionnement prévu. Les premiers essais sur le prototype (9–10 novembre 2026) ont donné 4 réussis et 5 partiellement, mais nous n’avons pas encore réalisé l’essai le plus important de la protection, dans lequel une équipe disposant des autorisations de l’opérateur recherche des données cachées.
 
 Pour en savoir plus : [manifeste, point 2.2](../manifest.md#s2-2) et [point 3.1](../manifest.md#s3-1).
 
@@ -86,7 +86,7 @@ Pour en savoir plus : [livre blanc de Suveria, chapitre 5](../whitepaper-suveri
 
 L’essai le plus important : une équipe disposant des prérogatives de l’opérateur à l’extérieur de l’environnement confidentiel (passerelle, disques, réseau, journaux) tente de lire les conversations de comptes de test dans lesquelles des chaînes de caractères secrètes ont été cachées. Si quiconque les extrait, y compris nous, l’essai a échoué.
 
-Avant de qualifier une version de confidentielle, nous documenterons notamment une attestation correcte, le refus d’envoyer des données après substitution du code ou de la clé, l’absence de contenu dans les journaux, ainsi que la suppression et la récupération. Les résultats, y compris les échecs, sont consignés dans le journal des résultats. État au 29 octobre 2026 : nous n’avons encore réalisé aucun des essais décrits.
+Avant de qualifier une version de confidentielle, nous documenterons notamment une attestation correcte, le refus d’envoyer des données après substitution du code ou de la clé, l’absence de contenu dans les journaux, ainsi que la suppression et la récupération. Les résultats, y compris les échecs, sont consignés dans le journal des résultats. État au 15 novembre 2026 : les premiers essais sur le prototype, sur un seul ordinateur et sur des données fictives, ont donné 4 réussis et 5 partiellement ; nous n’avons pas encore réalisé l’essai le plus important.
 
 Nous voulons mener les essais ouvertement. Si vous travaillez dans la sécurité, la cryptographie, l’infrastructure ou les applications, ou si vous souhaitez porter un regard critique sur le projet, écrivez à salve@novusignis.org avec l’objet « [Rejoindre] Essais de Suveria ».
 

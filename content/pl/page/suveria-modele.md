@@ -9,7 +9,7 @@ menu: Modele
 
 Model cyfrowej inteligencji to program, który czyta Twoje słowa i układa odpowiedź; na nim ma pracować asystent w Suverii. Ta strona wyjaśnia, skąd bierzemy modele, jak je wybieramy, co się dzieje, gdy model się zmienia, i jakich zasad ma jawnie przestrzegać asystent.
 
-Suveria jest dziś projektem. Dziennik wyników whitepapera (stan na 29 października 2026 r.) mówi wprost: nie uruchomiliśmy jeszcze żadnego modelu w Suverii ani nie przeprowadziliśmy żadnej z opisanych prób. Wszystko poniżej to zamiary i kandydaci, a nie działająca usługa.
+Suveria jest dziś projektem z lokalnym prototypem w próbie. Dziennik wyników whitepapera (stan na 15 listopada 2026 r.) mówi wprost: 10 listopada fundator przeprowadził pierwszą rozmowę w prototypie na komputerze fundacji, z modelem u zewnętrznego dostawcy, ale kart graficznych nie wynajmowaliśmy, a najważniejszej próby ochrony jeszcze nie przeprowadziliśmy. Wszystko poniżej to zamiary i kandydaci, a nie działająca usługa.
 
 Więcej: [whitepaper Suverii, rozdział 9](../whitepaper-suveria.md#s9).
 

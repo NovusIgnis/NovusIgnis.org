@@ -49,7 +49,7 @@ Pour en savoir plus : [manifeste, introduction](../manifest.md#top), [point 3.1
 
 Le manifeste le dit explicitement :
 
-> La fondation est enregistrée, et le manifeste et les livres blancs sont publiés. OmniForum a un premier prototype en construction, et Suveria est un projet. Le calcul des coûts du point 2.4 est une hypothèse à vérifier, tandis que la gestion autonome par l’intelligence numérique (point 7.2) et les piliers suivants (chapitre 9) sont une vision.
+> La fondation est enregistrée, et le manifeste et les livres blancs sont publiés. Suveria a un prototype local à la première des quatre étapes d’essais : une seule personne l’utilise, le fondateur, et nous en ajoutons les résultats au journal des résultats de son livre blanc. OmniForum a un premier prototype en construction. Le calcul des coûts du point 2.4 est une hypothèse à vérifier, tandis que la gestion autonome par l’intelligence numérique (point 7.2) et les piliers suivants (chapitre 9) sont une vision.
 
 Les livres blancs sont des documents qui évoluent avec les projets : ils décrivent les moyens techniques et organisationnels de réaliser ces idées, leur justification et leurs limites connues.
 

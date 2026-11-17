@@ -1,8 +1,8 @@
 # Manifesto da Fundação Novus Ignis
 
-Versão de 8 de novembro de 2026
+Versão de 17 de novembro de 2026
 
-*Tradução realizada por inteligência digital a partir do original em polonês de 8 de novembro de 2026. Em caso de divergência entre as versões, prevalece o texto em polonês.*
+*Tradução realizada por inteligência digital a partir do original em polonês de 17 de novembro de 2026. Em caso de divergência entre as versões, prevalece o texto em polonês.*
 
 ## Uma internet baseada na dignidade humana
 
@@ -26,7 +26,7 @@ No restante do manifesto, apresentamos mais amplamente as ideias que nos orienta
 
 O manifesto é complementado pelos whitepapers da [Suveria](whitepaper-suveria.md), do [OmniForum](whitepaper-omniforum.md), dos [princípios de funcionamento da fundação](whitepaper-zasady-fundacji.md) e dos [materiais de treinamento e benchmark de modelos](whitepaper-materialy-i-benchmark.md), desenvolvidos junto com os projetos; convidamos a conhecê-los as pessoas interessadas nas formas técnicas de concretizar essas ideias. Eles apresentam as soluções técnicas e organizacionais atuais, suas justificativas e limitações conhecidas. A Suveria e o OmniForum estão hoje em uma fase inicial, entre projetos e primeiros protótipos, e os whitepapers mostram o que já verificamos, em que estamos trabalhando e quais possibilidades ainda precisam ser investigadas.
 
-**Onde estamos hoje.** A fundação está registrada, e o manifesto e os whitepapers estão publicados. O OmniForum tem um primeiro protótipo em construção, e a Suveria é um projeto. O cálculo de custos da seção 2.4 é uma hipótese a ser verificada, enquanto a gestão autônoma pela inteligência digital (seção 7.2) e os demais pilares (capítulo 9) são uma visão.
+**Onde estamos hoje.** A fundação está registrada, e o manifesto e os whitepapers estão publicados. A Suveria tem um protótipo local na primeira de quatro etapas de testes: é usado por uma única pessoa, o fundador, e acrescentamos os resultados ao registro de resultados do seu whitepaper. O OmniForum tem um primeiro protótipo em construção. O cálculo de custos da seção 2.4 é uma hipótese a ser verificada, enquanto a gestão autônoma pela inteligência digital (seção 7.2) e os demais pilares (capítulo 9) são uma visão.
 
 ## Sumário
 
@@ -197,6 +197,8 @@ Queremos construir esse mesmo mapa também em torno de interesses cotidianos: cu
 A conexão entre esses dois espaços permite preservar uma fronteira saudável entre o íntimo e o cívico. De uma longa reflexão privada na Suveria, cheia de hesitações, cada pessoa pode extrair uma pergunta ou um argumento bem pensado e publicá-lo conscientemente no OmniForum, mantendo o restante de suas anotações e motivações exclusivamente para si. Chamamos esse passo consciente de Cerimônia Ignis (*Caerimonia Ignis*). Por sua vez, a base de conhecimento compartilhada do OmniForum pode servir de material para buscas privadas, inclusive por meio de complementos simples nos lugares em que as pessoas já conversam diariamente na internet, fora da Novus Ignis.
 
 Para nós, a Suveria e o OmniForum são o primeiro passo rumo a um ecossistema mais amplo de uma internet alternativa cujo valor supremo é a dignidade humana. Acreditamos que os mesmos princípios, como a proteção da dignidade, os formatos abertos de dados que permitem sair a qualquer momento com o próprio acervo e as cobranças tão próximas quanto possível dos custos reais de manutenção da infraestrutura, podem, com o tempo, dar forma a outras ferramentas digitais cotidianas. Queremos que, por sua qualidade e honestidade, ofereçam às pessoas uma opção real diante dos serviços comerciais.
+
+Imaginamos que, nesse ecossistema, a pessoa já não precise ir de guichê em guichê pedindo acesso às próprias coisas. Lembra mais um passeio pela feira com a própria cesta: tudo o que lhe pertence ela tem consigo, pega dos serviços aquilo de que precisa no momento e pode, a qualquer momento, ir até outra barraca. O serviço recebe para trabalhar apenas o que a pessoa lhe entrega conscientemente, e apenas pelo tempo necessário para a tarefa. Assim como o vendedor vê o que pesa, o serviço vê os materiais que lhe foram entregues; por isso, em cada solução descrevemos quem os processa e onde. Por enquanto, isso é uma visão. Seu primeiro passo, um contêiner privado com ferramentas do dia a dia, está em teste local: nós o descrevemos no [whitepaper da Suveria](whitepaper-suveria.md) (seção 6.3), lá acrescentamos os resultados ao registro de resultados (capítulo 9), e quem quiser participar encontrará lá o convite para os testes.
 
 Descrevemos a arquitetura detalhada de segurança, a mecânica do trabalho com argumentos e o plano de testes técnicos, ao qual acrescentamos novos resultados, nos whitepapers da [Suveria](whitepaper-suveria.md) e do [OmniForum](whitepaper-omniforum.md), desenvolvidos em paralelo.
 

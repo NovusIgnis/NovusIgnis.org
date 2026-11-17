@@ -11,7 +11,7 @@ Deze pagina is voor mensen die willen weten hoe de privacybescherming in Suveria
 
 Eén beginsel ordent het geheel: privacy mag niet berusten op vertrouwen in de goede bedoelingen van de stichting of serverbeheerders, maar op bescherming waarvan de werking onafhankelijk kan worden getoetst. Het manifest zegt het zo: “Elke veiligheidsbelofte moet bewijs in code en silicium hebben, niet alleen in onze woorden.” Je eigen apparaten moeten de belangrijkste bewaarplek voor gesprekken zijn en we creëren geen verborgen toegang tot privé-inhoud.
 
-Suveria is nu een ontwerp. Alles hieronder beschrijft hoe ze moet werken; geen van de proeven die dit moeten bevestigen, is al uitgevoerd.
+Suveria is nu een ontwerp. Alles hieronder beschrijft hoe ze moet werken. De eerste proeven op het prototype (9–10 november 2026) leverden 4 geslaagde en 5 gedeeltelijk geslaagde proeven op, maar de belangrijkste beschermingsproef, waarin een team met beheerdersrechten naar verborgen gegevens zoekt, hebben we nog niet uitgevoerd.
 
 Meer: [manifest, paragraaf 2.2](../manifest.md#s2-2) en [paragraaf 3.1](../manifest.md#s3-1).
 
@@ -86,7 +86,7 @@ Meer: [whitepaper Suveria, hoofdstuk 5](../whitepaper-suveria.md#s5).
 
 De belangrijkste proef: een team met beheerdersrechten buiten de vertrouwelijke omgeving (toegangspoort, schijven, netwerk, logboeken) probeert de gesprekken van testaccounts te lezen, waarin geheime tekenreeksen zijn verborgen. Als wie dan ook ze achterhaalt, ook wij, is de proef mislukt.
 
-Voordat we een softwareversie vertrouwelijk noemen, zullen we onder meer de juiste attestatie documenteren, de weigering gegevens te verzenden na vervanging van code of sleutel, de afwezigheid van inhoud in logboeken en het verwijderen en herstellen. Resultaten, ook de mislukte, komen in het resultatenlogboek. Stand op 29 oktober 2026: we hebben nog geen van de beschreven proeven uitgevoerd.
+Voordat we een softwareversie vertrouwelijk noemen, zullen we onder meer de juiste attestatie documenteren, de weigering gegevens te verzenden na vervanging van code of sleutel, de afwezigheid van inhoud in logboeken en het verwijderen en herstellen. Resultaten, ook de mislukte, komen in het resultatenlogboek. Stand op 15 november 2026: de eerste proeven op het prototype, op één computer en met verzonnen gegevens, leverden 4 geslaagde en 5 gedeeltelijk geslaagde proeven op; de belangrijkste proef hebben we nog niet uitgevoerd.
 
 We willen de proeven openlijk uitvoeren. Als je werkt aan beveiliging, cryptografie, infrastructuur of toepassingen, of kritisch naar het ontwerp wilt kijken, schrijf dan naar salve@novusignis.org met het onderwerp “[Doe mee] Proeven met Suveria”.
 

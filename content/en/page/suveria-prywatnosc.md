@@ -11,7 +11,7 @@ This page is for people who want to know what privacy protection in Suveria is m
 
 One principle organizes the whole: privacy cannot rest on trust in the good intentions of the foundation or of server administrators, but only on safeguards whose operation can be independently verified. The manifesto puts it this way: “Every security promise must have proof in code and silicon, not only in our words.” Your own devices are to be the primary place where conversations are stored, and we do not create hidden access to private content.
 
-Today Suveria is at the design stage. Everything below describes how it is meant to work; we have not yet carried out any of the trials that are to confirm it.
+Today Suveria is at the design stage. Everything below describes how it is meant to work. The first trials on the prototype (9–10 November 2026) gave 4 passed and 5 partially passed, but we have not yet carried out the most important trial of the protection, in which a team with operator privileges searches for hidden data.
 
 More: [manifesto, section 2.2](../manifest.md#s2-2) and [section 3.1](../manifest.md#s3-1).
 
@@ -86,7 +86,7 @@ More: [Suveria whitepaper, chapter 5](../whitepaper-suveria.md#s5).
 
 The most important trial: a team with operator privileges outside the confidential environment (gateway, disks, network, logs) tries to read the conversations of test accounts in which secret character strings have been hidden. If anyone extracts them, including us, the trial has failed.
 
-Before we call any release confidential, we will document, among other things, correct attestation, refusal to send data after the code or key has been swapped, no content in logs, and deletion and recovery. The results, including the failed ones, go into the results log. Status as of 29 October 2026: we have not yet carried out any of the trials described.
+Before we call any release confidential, we will document, among other things, correct attestation, refusal to send data after the code or key has been swapped, no content in logs, and deletion and recovery. The results, including the failed ones, go into the results log. Status as of 15 November 2026: the first trials on the prototype, on a single computer and on made-up data, gave 4 passed and 5 partially passed; we have not yet carried out the most important trial.
 
 We want to run the trials openly. If you work in security, cryptography, infrastructure or applications, or want to take a critical look at the project, write to salve@novusignis.org with the subject line “[Dołącz] Próby Suverii”.
 

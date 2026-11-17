@@ -49,7 +49,7 @@ Więcej: [manifest, wstęp](../manifest.md#top), [punkt 3.1](../manifest.md#s3-1
 
 Manifest mówi o tym wprost:
 
-> Fundacja jest zarejestrowana, a manifest i whitepapery są opublikowane. OmniForum ma pierwszy prototyp w budowie, a Suveria jest projektem. Rachunek kosztów z punktu 2.4 jest hipotezą do sprawdzenia, a samodzielne zarządzanie przez cyfrową inteligencję (punkt 7.2) i dalsze filary (rozdział 9) są wizją.
+> Fundacja jest zarejestrowana, a manifest i whitepapery są opublikowane. Suveria ma lokalny prototyp w pierwszym z czterech etapów prób: korzysta z niego jedna osoba, fundator, a wyniki dopisujemy do dziennika w jej whitepaperze. OmniForum ma pierwszy prototyp w budowie. Rachunek kosztów z punktu 2.4 jest hipotezą do sprawdzenia, a samodzielne zarządzanie przez cyfrową inteligencję (punkt 7.2) i dalsze filary (rozdział 9) są wizją.
 
 Whitepapery to dokumenty rozwijane wraz z projektami: opisują techniczne i organizacyjne sposoby realizacji tych idei, ich uzasadnienie oraz znane ograniczenia.
 

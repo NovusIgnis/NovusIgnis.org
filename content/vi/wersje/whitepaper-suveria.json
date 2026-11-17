@@ -2,6 +2,11 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-11-17",
+   "poprzednia": "2026-11-11",
+   "opis": "Ở chương 9, chúng tôi bổ sung những kết quả đầu tiên: kiểm tra sơ bộ chứng thực của ba nhà cung cấp (ngày 2 tháng 11), những thử nghiệm đầu tiên trên nguyên mẫu (ngày 9–10 tháng 11) và thử nghiệm “ngôi nhà” với chương trình giả (từ ngày 13 tháng 11). Ở mục 2.1, chúng tôi nêu tên vùng chứa riêng là OmniArca, còn mục 6.3 mới mô tả vùng chứa này và các công cụ hằng ngày sẽ hoạt động trên nó. Ở chương 8 và trong chú thích về bảng giá Confidential AI, chúng tôi ghi rõ đã kiểm tra chứng thực của chào hàng này trong phạm vi nào. Phần còn lại của tài liệu không thay đổi. Phiên bản: ngày 17 tháng 11 năm 2026."
+  },
+  {
    "data": "2026-11-11",
    "poprzednia": "2026-11-08",
    "opis": "Ở chương 6, chúng tôi bổ sung bản cập nhật có ngày đầu tiên đã báo trước trong chương này: trọng số Kimi K3.1 Pro đã công khai; chúng tôi mô tả kích thước, giấy phép, công thức của các bộ máy và khả năng có sẵn trong API bảo vệ tính bí mật tính đến ngày 9 tháng 11 năm 2026. Phần còn lại của tài liệu không thay đổi. Phiên bản: ngày 11 tháng 11 năm 2026."

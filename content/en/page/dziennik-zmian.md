@@ -9,6 +9,13 @@ menu: Change log
 
 We develop the documents along with our knowledge and experience, keeping a history of changes. Here we record what changed on the site and in the documents, and when, including when a change follows from a reader's comment. The history of changes to the statute itself is kept separately, in the [statute change register](../statut/rejestr-zmian.md).
 
+## 17 November 2026: OmniArca, first results of the Suveria trials and publication by digital intelligence
+
+- In the Suveria whitepaper, in chapter 9, we added the first results: a preliminary check of the attestation of three providers (2 November), the first trials on the prototype (9–10 November) and the home trial with a dummy (since 13 November). In section 2.1 we give the name of the private container, OmniArca, and the new section 6.3 describes this container and the everyday tools that are to run on it. In chapter 8 and in the footnote on the Confidential AI price list we noted to what extent we have checked the attestation of this offer.
+- In the manifesto, in section 3.3, we added a paragraph about one's own basket at the market (a vision), and the paragraph “Where we are today” now says that Suveria has a local prototype in the first of four stages of trials and that one person, the founder, uses it.
+- In the foundation operating principles whitepaper, in section 11.1, we added two principles: short write-ups on ways of working, tools and the results of our own work may be published by digital intelligence according to a public rule, with time to stop the publication and a daily limit; we publish information about a security weakness only after it has been fixed.
+- The pages [What is Suveria](suveria.md), [Suveria privacy and security](suveria-prywatnosc.md), [Digital intelligence models in Suveria](suveria-modele.md), [Why Novus Ignis](dlaczego.md), [Documents](dokumenty.md), [Novus Ignis in brief](w-skrocie.md) and [Further pillars](fundacja-dalsze-filary.md) describe the state of the trials in the same way as the new versions of the documents. The previous wording of each document is kept in its version history.
+
 ## 11 November 2026: first update of the Suveria whitepaper
 
 - In the Suveria whitepaper, in chapter 6, we added the first dated update announced in that chapter: the weights of the Kimi K3.1 Pro model are public; we describe their size, the license, the engines' recipes and availability in confidential APIs as of 9 November 2026. DeepSeek-V4.1-Flash remains the first candidate model for Suveria. The previous wording of the document is kept in its version history.

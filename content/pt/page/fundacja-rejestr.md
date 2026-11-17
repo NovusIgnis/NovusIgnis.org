@@ -13,6 +13,8 @@ Aqui mostramos cada entrada na conta da fundação e cada despesa, com data, val
 
 | Data | Tipo | Valor | Descrição |
 | --- | --- | --- | --- |
+| 17/11/2026 | doação fora da conta | 5,00 USD | O fundador pagou com recursos pessoais créditos do fornecedor Tinfoil (linha abaixo), como doação para fins estatutários |
+| 17/11/2026 | despesa | 5,00 USD | Créditos do fornecedor Tinfoil para consultas a modelos no protótipo da Suveria; a Tinfoil é um dos três fornecedores com que testamos o protótipo. Paga com a doação do fundador da linha acima |
 | 31/10/2026 | doação fora da conta | 84,87 EUR | O fundador pagou com recursos pessoais a fatura de hospedagem da fundação (linha abaixo), como doação para fins estatutários |
 | 31/10/2026 | despesa | 84,87 EUR | Hospedagem do site novusignis.org por um ano, até 30/10/2027 (Infomaniak, fatura 8499471: 69,00 EUR e 15,87 EUR de IVA). O plano gratuito tinha 10 MB e não disponibilizava registros do servidor para estatísticas. Paga com a doação do fundador da linha acima |
 | 31/10/2026 | entrada | 1.000,00 PLN | Fundo de constituição aportado pelo fundador (§ 9, parágrafo 1, do estatuto) |

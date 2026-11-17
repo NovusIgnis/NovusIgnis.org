@@ -20,7 +20,7 @@ We willen samen een alternatief internet vormgeven waarin menselijke waardigheid
 ## Waar we nu staan
 
 - **Werkt:** de stichting is geregistreerd en het manifest en de whitepapers zijn gepubliceerd. De stichting ontvangt donaties per overschrijving en toont elke bijdrage in het [openbare register van bijdragen en uitgaven](fundacja-rejestr.md); de eerste was het oprichtingskapitaal.
-- **Ontwerp:** Suveria is een ontwerp en het eerste prototype van OmniForum is in aanbouw.
+- **Ontwerp:** Suveria heeft een lokaal prototype in de eerste van vier fasen van de proeven en het eerste prototype van OmniForum is in aanbouw.
 - **Hypothese:** we nemen aan dat gezamenlijke servers die naar werkelijk gebruik worden betaald, per dollar meer digitale intelligentie kunnen bieden dan gesloten diensten; dit hebben we nog niet getoetst (manifest, paragraaf 2.4).
 - **Visie:** zelfstandig beheer door digitale intelligentie en de verdere pijlers. De volledige start van de verdere pijlers ligt nog ver weg; daarvóór zijn alleen kleine initiatieven met een duidelijk eindpunt mogelijk. Nu wordt de stichting door mensen bestuurd.
 

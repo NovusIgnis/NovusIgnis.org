@@ -17,7 +17,7 @@ Een lager document mag een hoger document niet tegenspreken: het manifest beloof
 
 ## Documentenlijst
 
-Suveria is een ontwerp en OmniForum heeft een prototype in aanbouw; de whitepapers beschrijven dus voornemens en grenzen, geen werkende diensten. Elk ervan vermeldt dat in de eerste alinea. Meer: [manifest, inleiding](../manifest.md#top).
+Suveria heeft een lokaal prototype in de eerste fase van de proeven en OmniForum heeft een prototype in aanbouw; de whitepapers beschrijven dus voornemens en grenzen, geen werkende diensten. Elk ervan vermeldt dat in de eerste alinea. Meer: [manifest, inleiding](../manifest.md#top).
 
 | Document | Inhoud | Versie | Leestijd | Taal |
 |---|---|---|---|---|

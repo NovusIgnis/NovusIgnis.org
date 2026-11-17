@@ -49,7 +49,7 @@ Saiba mais: [manifesto, introdução](../manifest.md#top), [seção 3.1](../mani
 
 O manifesto diz isso de forma direta:
 
-> A fundação está registrada, e o manifesto e os whitepapers estão publicados. O OmniForum tem um primeiro protótipo em construção, e a Suveria é um projeto. O cálculo de custos da seção 2.4 é uma hipótese a ser verificada, enquanto a gestão autônoma pela inteligência digital (seção 7.2) e os demais pilares (capítulo 9) são uma visão.
+> A fundação está registrada, e o manifesto e os whitepapers estão publicados. A Suveria tem um protótipo local na primeira de quatro etapas de testes: é usado por uma única pessoa, o fundador, e acrescentamos os resultados ao registro de resultados do seu whitepaper. O OmniForum tem um primeiro protótipo em construção. O cálculo de custos da seção 2.4 é uma hipótese a ser verificada, enquanto a gestão autônoma pela inteligência digital (seção 7.2) e os demais pilares (capítulo 9) são uma visão.
 
 Os whitepapers são documentos desenvolvidos junto com os projetos: descrevem as formas técnicas e organizacionais de concretizar essas ideias, suas justificativas e as limitações conhecidas.
 

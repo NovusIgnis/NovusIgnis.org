@@ -20,7 +20,7 @@ Queremos participar da criação de uma internet alternativa cujo valor supremo 
 ## Onde estamos hoje
 
 - **Em funcionamento:** a fundação está registrada, e o manifesto e os whitepapers estão publicados. A fundação aceita doações por transferência bancária e mostra cada entrada no [registro público de entradas e despesas](fundacja-rejestr.md); a primeira foi o fundo de constituição.
-- **Em projeto:** a Suveria é um projeto, e o OmniForum tem um primeiro protótipo em construção.
+- **Em projeto:** a Suveria tem um protótipo local na primeira de quatro etapas de testes, e o OmniForum tem um primeiro protótipo em construção.
 - **Hipótese:** supomos que servidores compartilhados, pagos pelo uso real, possam oferecer mais inteligência digital por dólar do que serviços fechados; ainda não verificamos isso (manifesto, seção 2.4).
 - **Visão:** gestão autônoma pela inteligência digital e os demais pilares. O lançamento pleno dos demais pilares é uma direção distante; antes disso, só são possíveis pequenas iniciativas com término definido. Hoje, a fundação é administrada por pessoas.
 

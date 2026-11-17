@@ -7,7 +7,7 @@ menu: Dalsze filary
 ---
 # Dalsze filary
 
-Ta strona opowiada, dokąd fundacja chce dojść poza oprogramowaniem i jak pilnuje, żeby nie wyruszyć za wcześnie. Dziś działamy wyłącznie w Filarze I: Suveria jest projektem, a OmniForum ma prototyp w budowie. Filary II i III są wizją, nie trwającymi pracami.
+Ta strona opowiada, dokąd fundacja chce dojść poza oprogramowaniem i jak pilnuje, żeby nie wyruszyć za wcześnie. Dziś działamy wyłącznie w Filarze I: Suveria ma lokalny prototyp w pierwszym etapie prób, a OmniForum prototyp w budowie. Filary II i III są wizją, nie trwającymi pracami.
 
 ## Trzy filary jednym spojrzeniem
 

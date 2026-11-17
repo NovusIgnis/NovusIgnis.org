@@ -11,7 +11,7 @@ Esta página es para quienes quieren saber en qué ha de consistir la protecció
 
 Un principio ordena el conjunto: la privacidad no puede basarse en la confianza en las buenas intenciones de la fundación ni de quienes administran los servidores, sino en protecciones cuyo funcionamiento se pueda verificar de forma independiente. El manifiesto lo expresa así: «Toda promesa de seguridad debe tener su prueba en el código y en el silicio, y no solo en nuestras palabras». Tus propios dispositivos han de ser el lugar principal donde se guarden las conversaciones, y no creamos accesos ocultos a los contenidos privados.
 
-Hoy Suveria es un proyecto. Todo lo que sigue describe cómo ha de funcionar; aún no hemos realizado ninguna de las pruebas que han de confirmarlo.
+Hoy Suveria es un proyecto. Todo lo que sigue describe cómo ha de funcionar. Las primeras pruebas en el prototipo (9–10 de noviembre de 2026) dieron 4 superadas y 5 parcialmente, pero aún no hemos realizado la prueba más importante de la protección, en la que un equipo con permisos de operador busca datos ocultos.
 
 Más información: [manifiesto, apartado 2.2](../manifest.md#s2-2) y [apartado 3.1](../manifest.md#s3-1).
 
@@ -86,7 +86,7 @@ Más información: [whitepaper de Suveria, capítulo 5](../whitepaper-suveria.md
 
 La prueba más importante: un equipo con facultades de operador fuera del entorno confidencial (pasarela, discos, red, registros) intenta leer las conversaciones de cuentas de prueba en las que se han ocultado cadenas secretas de caracteres. Si alguien las extrae, incluso nosotros, la prueba ha fallado.
 
-Antes de llamar confidencial a cualquier versión, documentaremos, entre otras cosas, la atestación correcta, la negativa a enviar datos tras sustituir el código o la clave, la ausencia de contenido en los registros y la eliminación y recuperación. Los resultados, también los fallidos, se incorporan al registro de resultados. Estado al 29 de octubre de 2026: aún no hemos realizado ninguna de las pruebas descritas.
+Antes de llamar confidencial a cualquier versión, documentaremos, entre otras cosas, la atestación correcta, la negativa a enviar datos tras sustituir el código o la clave, la ausencia de contenido en los registros y la eliminación y recuperación. Los resultados, también los fallidos, se incorporan al registro de resultados. Estado al 15 de noviembre de 2026: las primeras pruebas en el prototipo, en una sola computadora y con datos inventados, dieron 4 superadas y 5 parcialmente; aún no hemos realizado la prueba más importante.
 
 Queremos realizar las pruebas abiertamente. Si trabajas en seguridad, criptografía, infraestructura o aplicaciones, o quieres examinar el proyecto con una mirada crítica, escribe a salve@novusignis.org con el asunto «[Dołącz] Próby Suverii».
 

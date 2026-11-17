@@ -1,8 +1,8 @@
 # Manifesto of the Novus Ignis Foundation
 
-Version of 8 November 2026
+Version of 17 November 2026
 
-*Translated into English by digital intelligence from the Polish original of 8 November 2026. Where the versions differ, the Polish text prevails.*
+*Translated into English by digital intelligence from the Polish original of 17 November 2026. Where the versions differ, the Polish text prevails.*
 
 ## An internet based on human dignity
 
@@ -26,7 +26,7 @@ In the rest of the manifesto we tell more about the ideas that guide us: where t
 
 The manifesto is complemented by whitepapers, developed along with the projects, on [Suveria](whitepaper-suveria.md), [OmniForum](whitepaper-omniforum.md), [the foundation's operating principles](whitepaper-zasady-fundacji.md) and [materials for training and benchmarking models](whitepaper-materialy-i-benchmark.md); we invite anyone interested in the technical ways of putting these ideas into practice to read them. They present the current technical and organizational solutions, the reasoning behind them and their known limitations. Suveria and OmniForum are at an early stage today, from designs to first prototypes, and the whitepapers show what we have already tested, what we are working on and which possibilities remain to be explored.
 
-**Where we are today.** The foundation is registered, and the manifesto and whitepapers are published. OmniForum has a first prototype under construction, and Suveria is at the design stage. The cost calculation in section 2.4 is a hypothesis to be tested, while autonomous management by digital intelligence (section 7.2) and further pillars (chapter 9) are a vision.
+**Where we are today.** The foundation is registered, and the manifesto and whitepapers are published. Suveria has a local prototype in the first of four stages of trials: one person, the founder, uses it, and we add the results to the log in its whitepaper. OmniForum has a first prototype under construction. The cost calculation in section 2.4 is a hypothesis to be tested, while autonomous management by digital intelligence (section 7.2) and further pillars (chapter 9) are a vision.
 
 ## Table of contents
 
@@ -197,6 +197,8 @@ We want to build the same kind of map around everyday interests as well: caring 
 Combining these two spaces makes it possible to keep a healthy boundary between what is intimate and what is civic. From long private reflection in Suveria, full of hesitation, a person can draw out a single well-considered question or argument and consciously publish it in OmniForum, while keeping the rest of their notes and motivations entirely to themselves. We call this conscious step the Ignis Ceremony (*Caerimonia Ignis*). In turn, the shared knowledge base of OmniForum can serve as material for private exploration, including through simple add-ons in the places where people already talk online every day outside Novus Ignis.
 
 For us, Suveria and OmniForum are a first step toward a wider ecosystem of an alternative internet whose highest value is human dignity. We believe that the same principles, such as the protection of dignity, open data formats that let you leave with your body of work at any moment, and fees as close as possible to the actual cost of maintaining the infrastructure, can over time shape further everyday digital tools. We want them, through their quality and honesty, to give people a real choice alongside commercial services.
+
+We imagine that in such an ecosystem a person no longer has to go from counter to counter asking for access to their own things. It is more like a walk through a market with one's own basket: they keep everything that belongs to them with them, they take from services whatever they need at the moment, and at any moment they can walk over to another stall. A service receives for its work only what the person consciously hands it, and only for as long as the task requires. Just as a vendor sees what they weigh, a service sees the materials passed to it, which is why for every solution we describe who processes them and where. For now this is a vision. Its first step, a private container with everyday tools, is in a local trial: we describe it in the [Suveria whitepaper](whitepaper-suveria.md) (section 6.3), we add the results there to the results log (chapter 9), and anyone who wants to get involved will find an invitation to the trials there.
 
 We describe the detailed security architecture, the mechanics of working with arguments and the plan of technical trials, to which we add new results, in the whitepapers on [Suveria](whitepaper-suveria.md) and [OmniForum](whitepaper-omniforum.md), which are being developed in parallel.
 

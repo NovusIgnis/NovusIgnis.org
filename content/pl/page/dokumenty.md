@@ -17,7 +17,7 @@ Niższy dokument nie może przeczyć wyższemu: manifest nie obiecuje niczego, c
 
 ## Lista dokumentów
 
-Suveria jest projektem, a OmniForum ma prototyp w budowie, więc whitepapery opisują zamiary i granice, nie działające usługi; każdy z nich mówi o tym w pierwszym akapicie. Więcej: [manifest, wstęp](../manifest.md#top).
+Suveria ma lokalny prototyp w pierwszym etapie prób, a OmniForum prototyp w budowie, więc whitepapery opisują zamiary i granice, nie działające usługi; każdy z nich mówi o tym w pierwszym akapicie. Więcej: [manifest, wstęp](../manifest.md#top).
 
 | Dokument | Co w nim jest | Wersja | Czas czytania | Język |
 |---|---|---|---|---|

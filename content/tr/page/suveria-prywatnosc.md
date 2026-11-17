@@ -11,7 +11,7 @@ Bu sayfa, konuşmalarını Suveria’ya emanet etmeden önce mahremiyet korumas�
 
 Bütünü tek ilke düzenler: mahremiyet, vakfın veya sunucu yöneticilerinin iyi niyetine güvenmeye değil, işleyişi bağımsız olarak denetlenebilen güvenlik önlemlerine dayanmalıdır. Manifesto bunu şöyle ifade eder: “Her güvenlik vaadinin yalnızca sözlerimizde değil, kodda ve silisyumda da kanıtı olmalıdır”. Konuşmaların saklandığı temel yerin kendi cihazların olması amaçlanıyor; özel içeriklere gizli erişim yolları oluşturmuyoruz.
 
-Suveria bugün bir tasarımdır. Aşağıdaki her şey nasıl işlemesinin amaçlandığını anlatıyor; bunu doğrulaması amaçlanan denemelerin hiçbirini henüz yapmadık.
+Suveria bugün bir tasarımdır. Aşağıdaki her şey nasıl işlemesinin amaçlandığını anlatıyor. Prototip üzerindeki ilk denemelerde (9–10 Kasım 2026) 4 deneme başarılı, 5 deneme kısmen başarılı oldu; ancak işletmeci yetkilerine sahip bir ekibin gizlenmiş verileri aradığı en önemli koruma denemesini henüz yapmadık.
 
 Daha fazlası: [manifesto, 2.2. madde](../manifest.md#s2-2) ve [3.1. madde](../manifest.md#s3-1).
 
@@ -86,7 +86,7 @@ Daha fazlası: [Suveria teknik raporu, 5. bölüm](../whitepaper-suveria.md#s5).
 
 En önemli deneme: gizlilik korumalı ortamın dışında işletmeci yetkilerine sahip ekip (ağ geçidi, diskler, ağ, günlükler), gizli karakter dizileri yerleştirilmiş test hesaplarının konuşmalarını okumaya çalışır. Biz de dâhil herhangi biri bunları çıkarırsa deneme başarısızdır.
 
-Herhangi bir sürümü gizlilik korumalı olarak adlandırmadan önce, diğerlerinin yanı sıra doğru tasdiki, kod veya anahtar değiştirildiğinde veri göndermenin reddedilmesini, günlüklerde içerik bulunmamasını, silmeyi ve geri kazanmayı belgeleyeceğiz. Başarısız olanlar dâhil sonuçlar sonuç günlüğüne girer. 29 Ekim 2026 itibarıyla: anlatılan denemelerin hiçbirini henüz yapmadık.
+Herhangi bir sürümü gizlilik korumalı olarak adlandırmadan önce, diğerlerinin yanı sıra doğru tasdiki, kod veya anahtar değiştirildiğinde veri göndermenin reddedilmesini, günlüklerde içerik bulunmamasını, silmeyi ve geri kazanmayı belgeleyeceğiz. Başarısız olanlar dâhil sonuçlar sonuç günlüğüne girer. 15 Kasım 2026 itibarıyla: prototip üzerindeki ilk denemelerde, tek bir bilgisayarda ve uydurma verilerle, 4 deneme başarılı, 5 deneme kısmen başarılı oldu; en önemli denemeyi henüz yapmadık.
 
 Denemeleri açık yürütmek istiyoruz. Güvenlik, kriptografi, altyapı veya uygulamalarla ilgileniyorsan ya da tasarıma eleştirel bakmak istiyorsan “[Katıl] Suveria denemeleri” konusuyla salve@novusignis.org adresine yaz.
 

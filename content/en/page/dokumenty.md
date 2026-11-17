@@ -17,7 +17,7 @@ A lower document may not contradict a higher one: the manifesto does not promise
 
 ## List of documents
 
-Suveria is at the design stage, and OmniForum has a prototype under construction, so the whitepapers describe intentions and limits, not working services; each of them says so in its first paragraph. More: [manifesto, introduction](../manifest.md#top).
+Suveria has a local prototype in the first stage of trials, and OmniForum a prototype under construction, so the whitepapers describe intentions and limits, not working services; each of them says so in its first paragraph. More: [manifesto, introduction](../manifest.md#top).
 
 | Document | What it contains | Version | Reading time | Language |
 |---|---|---|---|---|

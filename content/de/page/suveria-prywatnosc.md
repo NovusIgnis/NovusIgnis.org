@@ -11,7 +11,7 @@ Diese Seite richtet sich an Menschen, die wissen möchten, worin der Schutz der 
 
 Ein Grundsatz ordnet das Ganze: Privatsphäre darf nicht auf Vertrauen in die guten Absichten der Stiftung oder der Serveradministration beruhen, sondern auf Schutzmechanismen, deren Funktionsweise sich unabhängig überprüfen lässt. Das Manifest formuliert es so: „Jedes Sicherheitsversprechen muss seinen Beweis in Code und Silizium haben, nicht nur in unseren Worten.“ Gespräche sollen hauptsächlich auf deinen eigenen Geräten gespeichert werden, und wir schaffen keine verborgenen Zugänge zu privaten Inhalten.
 
-Suveria ist heute ein Entwurf. Alles Folgende beschreibt, wie sie funktionieren soll; keinen der Versuche, die das bestätigen sollen, haben wir bisher durchgeführt.
+Suveria ist heute ein Entwurf. Alles Folgende beschreibt, wie sie funktionieren soll. Die ersten Versuche am Prototyp (9.–10. November 2026) ergaben 4 bestandene und 5 teilweise bestandene, aber den wichtigsten Versuch zum Schutz, bei dem ein Team mit Betreiberberechtigungen nach versteckten Daten sucht, haben wir noch nicht durchgeführt.
 
 Mehr: [Manifest, Abschnitt 2.2](../manifest.md#s2-2) und [Abschnitt 3.1](../manifest.md#s3-1).
 
@@ -86,7 +86,7 @@ Mehr: [Whitepaper zu Suveria, Kapitel 5](../whitepaper-suveria.md#s5).
 
 Der wichtigste Versuch: Ein Team mit Betreiberberechtigungen außerhalb der vertraulichen Umgebung (Gateway, Datenträger, Netzwerk, Protokolle) versucht, die Gespräche von Testkonten auszulesen, in denen geheime Zeichenfolgen versteckt sind. Wenn irgendjemand sie ausliest, auch wir, ist der Versuch gescheitert.
 
-Bevor wir eine Fassung als vertraulich bezeichnen, werden wir unter anderem korrekte Attestierung, die Verweigerung des Datenversands nach dem Austausch von Code oder Schlüssel, das Fehlen von Inhalten in Protokollen sowie Löschen und Wiederherstellen dokumentieren. Die Ergebnisse, auch gescheiterte, kommen ins Ergebnisprotokoll. Stand am 29. Oktober 2026: Wir haben noch keinen der beschriebenen Versuche durchgeführt.
+Bevor wir eine Fassung als vertraulich bezeichnen, werden wir unter anderem korrekte Attestierung, die Verweigerung des Datenversands nach dem Austausch von Code oder Schlüssel, das Fehlen von Inhalten in Protokollen sowie Löschen und Wiederherstellen dokumentieren. Die Ergebnisse, auch gescheiterte, kommen ins Ergebnisprotokoll. Stand am 15. November 2026: Die ersten Versuche am Prototyp, auf einem einzigen Rechner und mit erfundenen Daten, ergaben 4 bestandene und 5 teilweise bestandene; den wichtigsten Versuch haben wir noch nicht durchgeführt.
 
 Wir wollen die Versuche offen durchführen. Wenn du dich mit Sicherheit, Kryptografie, Infrastruktur oder Anwendungen beschäftigst oder das Projekt kritisch betrachten möchtest, schreib an salve@novusignis.org mit dem Betreff „[Mitmachen] Versuche mit Suveria“.
 

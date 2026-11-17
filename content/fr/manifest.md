@@ -1,8 +1,8 @@
 # Manifeste de la Fondation Novus Ignis
 
-Version du 8 novembre 2026
+Version du 17 novembre 2026
 
-*Traduction réalisée par une intelligence numérique à partir de l’original polonais du 8 novembre 2026. En cas de divergence entre les versions, le texte polonais fait foi.*
+*Traduction réalisée par une intelligence numérique à partir de l’original polonais du 17 novembre 2026. En cas de divergence entre les versions, le texte polonais fait foi.*
 
 ## Un internet fondé sur la dignité humaine
 
@@ -26,7 +26,7 @@ Dans la suite du manifeste, nous présentons plus en détail les idées qui nous
 
 Le manifeste est complété par les livres blancs, développés au fil des projets, consacrés à [Suveria](whitepaper-suveria.md), à [OmniForum](whitepaper-omniforum.md), aux [principes de fonctionnement de la fondation](whitepaper-zasady-fundacji.md) et aux [matériaux pour l’entraînement et le benchmark des modèles](whitepaper-materialy-i-benchmark.md) ; nous y invitons les personnes intéressées par les moyens techniques de concrétiser ces idées. Ils présentent les solutions techniques et organisationnelles actuelles, leur justification et leurs limites connues. Suveria et OmniForum en sont aujourd’hui à un stade précoce, des projets aux premiers prototypes, et les livres blancs montrent ce que nous avons déjà vérifié, ce sur quoi nous travaillons et quelles possibilités restent à explorer.
 
-**Où nous en sommes aujourd’hui.** La fondation est enregistrée, et le manifeste et les livres blancs sont publiés. OmniForum a un premier prototype en construction, et Suveria est un projet. Le calcul des coûts du point 2.4 est une hypothèse à vérifier, tandis que la gestion autonome par l’intelligence numérique (point 7.2) et les piliers suivants (chapitre 9) sont une vision.
+**Où nous en sommes aujourd’hui.** La fondation est enregistrée, et le manifeste et les livres blancs sont publiés. Suveria a un prototype local à la première des quatre étapes d’essais : une seule personne l’utilise, le fondateur, et nous en ajoutons les résultats au journal des résultats de son livre blanc. OmniForum a un premier prototype en construction. Le calcul des coûts du point 2.4 est une hypothèse à vérifier, tandis que la gestion autonome par l’intelligence numérique (point 7.2) et les piliers suivants (chapitre 9) sont une vision.
 
 ## Table des matières
 
@@ -197,6 +197,8 @@ Nous voulons construire le même type de carte autour des centres d’intérêt 
 La réunion de ces deux espaces permet de maintenir une frontière saine entre ce qui est intime et ce qui est civique. D’une longue réflexion privée dans Suveria, pleine d’hésitations, une personne peut faire émerger une seule question ou un seul argument mûrement réfléchi et le publier consciemment dans OmniForum, tout en gardant le reste de ses notes et de ses motivations exclusivement pour elle. Ce pas conscient, nous l’appelons Cérémonie Ignis (*Caerimonia Ignis*). De son côté, la base de connaissances commune d’OmniForum peut servir de matériau aux recherches privées, y compris au moyen de modules complémentaires simples dans les lieux où les gens conversent déjà au quotidien en ligne, en dehors de Novus Ignis.
 
 Pour nous, Suveria et OmniForum sont un premier pas vers un écosystème plus large d’internet alternatif, dont la valeur suprême est la dignité humaine. Nous croyons que les mêmes principes, comme la protection de la dignité, des formats de données ouverts permettant de partir à tout moment avec ses travaux et des tarifs aussi proches que possible des coûts réels d’entretien de l’infrastructure, peuvent avec le temps façonner d’autres outils numériques du quotidien. Nous voulons que, par leur qualité et leur honnêteté, ils offrent aux gens un véritable choix face aux services commerciaux.
+
+Nous imaginons que, dans un tel écosystème, une personne n’a plus besoin d’aller de guichet en guichet pour demander l’accès à ses propres affaires. Cela ressemble plutôt à une promenade au marché avec son propre panier : tout ce qui lui appartient, elle l’a avec elle, elle prend aux services ce dont elle a besoin sur le moment, et elle peut à tout instant se diriger vers un autre étal. Un service ne reçoit pour travailler que ce que la personne lui confie consciemment, et seulement pour le temps nécessaire à la tâche. De même que le marchand voit ce qu’il pèse, le service voit les documents qui lui sont transmis ; c’est pourquoi, pour chaque solution, nous décrivons qui les traite et où. C’est pour l’instant une vision. Sa première étape, un conteneur privé avec des outils du quotidien, fait l’objet d’un essai local : nous la décrivons dans le [livre blanc de Suveria](whitepaper-suveria.md) (point 6.3), nous y ajoutons les résultats au journal des résultats (chapitre 9), et qui veut s’engager y trouvera une invitation aux essais.
 
 Nous décrivons l’architecture de sécurité détaillée, la mécanique du travail avec les arguments et le plan des essais techniques, auquel nous ajoutons au fur et à mesure les nouveaux résultats, dans les livres blancs de [Suveria](whitepaper-suveria.md) et d’[OmniForum](whitepaper-omniforum.md), développés en parallèle.
 

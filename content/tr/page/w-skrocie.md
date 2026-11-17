@@ -20,7 +20,7 @@ En yüksek değeri insan onuru ve bundan doğan mahremiyet ile özgürlük olan 
 ## Bugün bulunduğumuz nokta
 
 - **Çalışıyor:** vakıf tescil edildi, manifesto ve teknik raporlar yayımlandı. Vakıf banka havalesiyle bağış kabul ediyor ve her ödemeyi [kamuya açık gelen ödemeler ve harcamalar sicilinde](fundacja-rejestr.md) gösteriyor; bunların ilki kuruluş fonuydu.
-- **Tasarım:** Suveria bir tasarımdır; OmniForum’un ilk prototipi ise yapım aşamasındadır.
+- **Tasarım:** Suveria’nın dört deneme aşamasının ilkinde yerel bir prototipi var; OmniForum’un ilk prototipi ise yapım aşamasındadır.
 - **Hipotez:** gerçek kullanıma göre ödenen ortak sunucuların her dolar için kapalı hizmetlerden daha fazla dijital zekâ sağlayabileceğini varsayıyoruz; bunu henüz sınamadık (manifesto, 2.4. madde).
 - **Vizyon:** dijital zekâ tarafından bağımsız yönetim ve sonraki sütunlar. Sonraki sütunların tam olarak başlatılması uzak bir yöndür; öncesinde yalnızca sonu belirlenmiş küçük girişimler mümkündür. Bugün vakfı insanlar yönetiyor.
 

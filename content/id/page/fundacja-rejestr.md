@@ -13,6 +13,8 @@ Di sini kami menunjukkan setiap setoran ke rekening yayasan dan setiap pengeluar
 
 | Tanggal | Jenis | Jumlah | Uraian |
 | --- | --- | --- | --- |
+| 17.11.2026 | donasi di luar rekening | 5,00 USD | Pendiri membayar sendiri kredit pada penyedia Tinfoil (baris di bawah) dan memberikannya sebagai donasi untuk tujuan yang ditetapkan dalam anggaran dasar |
+| 17.11.2026 | pengeluaran | 5,00 USD | Kredit pada penyedia Tinfoil untuk permintaan ke model dalam prototipe Suveria; Tinfoil adalah salah satu dari tiga penyedia yang kami gunakan untuk menguji prototipe. Dibayar melalui donasi pendiri pada baris di atas |
 | 31.10.2026 | donasi di luar rekening | 84,87 EUR | Pendiri membayar sendiri faktur yayasan untuk hosting (baris di bawah) dan memberikannya sebagai donasi untuk tujuan yang ditetapkan dalam anggaran dasar |
 | 31.10.2026 | pengeluaran | 84,87 EUR | Hosting situs novusignis.org selama satu tahun hingga 30.10.2027 (Infomaniak, faktur 8499471: 69,00 EUR dan 15,87 EUR VAT). Saat itu, paket gratis memiliki 10 MB dan tidak menyediakan log server untuk statistik. Dibayar melalui donasi pendiri pada baris di atas |
 | 31.10.2026 | setoran | 1.000,00 PLN | Dana pendirian yang disumbangkan pendiri (§ 9(1) anggaran dasar) |

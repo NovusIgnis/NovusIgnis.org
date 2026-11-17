@@ -17,7 +17,7 @@ Dokumen yang lebih rendah tidak boleh bertentangan dengan yang lebih tinggi: man
 
 ## Daftar dokumen
 
-Suveria masih berupa rancangan, sedangkan OmniForum memiliki prototipe yang sedang dibangun, sehingga whitepaper menguraikan niat dan batas, bukan layanan yang sudah berfungsi; masing-masing menyatakannya pada paragraf pertama. Selengkapnya: [manifesto, pendahuluan](../manifest.md#top).
+Suveria memiliki prototipe lokal pada tahap pertama percobaan, sedangkan OmniForum memiliki prototipe yang sedang dibangun, sehingga whitepaper menguraikan niat dan batas, bukan layanan yang sudah berfungsi; masing-masing menyatakannya pada paragraf pertama. Selengkapnya: [manifesto, pendahuluan](../manifest.md#top).
 
 | Dokumen | Isi | Versi | Waktu membaca | Bahasa |
 |---|---|---|---|---|

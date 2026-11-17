@@ -7,7 +7,7 @@ menu: Pilar selanjutnya
 ---
 # Pilar selanjutnya
 
-Halaman ini menjelaskan tujuan yayasan di luar perangkat lunak dan cara menjaga agar tidak melangkah terlalu awal. Saat ini kami hanya bekerja dalam Pilar I: Suveria masih berupa rancangan, sedangkan prototipe OmniForum sedang dibangun. Pilar II dan III merupakan visi, bukan pekerjaan yang sedang berjalan.
+Halaman ini menjelaskan tujuan yayasan di luar perangkat lunak dan cara menjaga agar tidak melangkah terlalu awal. Saat ini kami hanya bekerja dalam Pilar I: Suveria memiliki prototipe lokal pada tahap pertama percobaan, sedangkan prototipe OmniForum sedang dibangun. Pilar II dan III merupakan visi, bukan pekerjaan yang sedang berjalan.
 
 ## Tiga pilar sekilas
 

@@ -49,7 +49,7 @@ Selengkapnya: [manifesto, pendahuluan](../manifest.md#top), [bagian 3.1](../mani
 
 Manifesto menyatakannya dengan jelas:
 
-> Yayasan telah terdaftar, dan manifesto serta whitepaper telah diterbitkan. Prototipe pertama OmniForum sedang dibangun, sedangkan Suveria masih berupa rancangan. Perhitungan biaya pada bagian 2.4 merupakan hipotesis yang perlu diuji, sementara pengelolaan mandiri oleh kecerdasan digital (bagian 7.2) dan pilar-pilar selanjutnya (bab 9) merupakan visi.
+> Yayasan telah terdaftar, dan manifesto serta whitepaper telah diterbitkan. Suveria memiliki prototipe lokal pada tahap pertama dari empat tahap pengujian: prototipe ini digunakan oleh satu orang, yaitu pendiri, dan hasilnya kami tambahkan ke catatan dalam whitepaper-nya. Prototipe pertama OmniForum sedang dibangun. Perhitungan biaya pada bagian 2.4 merupakan hipotesis yang perlu diuji, sementara pengelolaan mandiri oleh kecerdasan digital (bagian 7.2) dan pilar-pilar selanjutnya (bab 9) merupakan visi.
 
 Whitepaper adalah dokumen yang dikembangkan seiring proyek-proyeknya: menguraikan cara teknis dan organisasi untuk mewujudkan ide-ide ini, alasan pendukungnya, serta keterbatasan yang diketahui.
 

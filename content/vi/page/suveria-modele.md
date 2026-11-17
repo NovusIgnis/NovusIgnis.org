@@ -9,7 +9,7 @@ menu: Các mô hình
 
 Mô hình trí tuệ số là chương trình đọc lời bạn và tạo câu trả lời; trợ lý trong Suveria được dự kiến hoạt động trên mô hình ấy. Trang này giải thích nguồn mô hình, cách chọn, điều xảy ra khi đổi mô hình và các nguyên tắc trợ lý cần công khai tuân theo.
 
-Suveria hiện là bản thiết kế. Nhật ký kết quả của sách trắng (tình trạng ngày 29 tháng 10 năm 2026) nói rõ: chúng tôi chưa chạy mô hình nào trong Suveria hay thực hiện thử nghiệm nào đã mô tả. Mọi điều dưới đây là ý định và ứng viên, không phải dịch vụ đang hoạt động.
+Suveria hiện là bản thiết kế có nguyên mẫu cục bộ đang thử nghiệm. Nhật ký kết quả của sách trắng (tình trạng ngày 15 tháng 11 năm 2026) nói rõ: ngày 10 tháng 11, người sáng lập đã thực hiện cuộc trò chuyện đầu tiên trong nguyên mẫu trên máy tính của quỹ, với mô hình tại một nhà cung cấp bên ngoài, nhưng chúng tôi chưa thuê card đồ họa và chưa thực hiện thử nghiệm bảo vệ quan trọng nhất. Mọi điều dưới đây là ý định và ứng viên, không phải dịch vụ đang hoạt động.
 
 Xem thêm: [sách trắng Suveria, chương 9](../whitepaper-suveria.md#s9).
 

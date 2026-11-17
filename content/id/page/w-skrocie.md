@@ -20,7 +20,7 @@ Kami ingin turut membangun internet alternatif yang nilai tertingginya adalah ma
 ## Posisi kami saat ini
 
 - **Berfungsi:** yayasan telah terdaftar, dan manifesto serta whitepaper telah diterbitkan. Yayasan menerima donasi melalui transfer bank dan menampilkan setiap setoran dalam [daftar setoran dan pengeluaran yang terbuka](fundacja-rejestr.md); yang pertama adalah dana pendirian.
-- **Rancangan:** Suveria masih berupa rancangan, sedangkan prototipe pertama OmniForum sedang dibangun.
+- **Rancangan:** Suveria memiliki prototipe lokal pada tahap pertama dari empat tahap percobaan, sedangkan prototipe pertama OmniForum sedang dibangun.
 - **Hipotesis:** kami beranggapan bahwa server bersama yang dibayar berdasarkan penggunaan nyata dapat memberikan lebih banyak kecerdasan digital untuk setiap dolar dibandingkan layanan tertutup; kami belum mengujinya (manifesto, bagian 2.4).
 - **Visi:** pengelolaan mandiri oleh kecerdasan digital dan pilar-pilar selanjutnya. Peluncuran penuh pilar-pilar selanjutnya merupakan arah yang masih jauh; sebelumnya hanya dimungkinkan inisiatif kecil dengan akhir yang ditentukan. Saat ini yayasan dikelola manusia.
 

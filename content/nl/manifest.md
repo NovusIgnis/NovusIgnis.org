@@ -1,8 +1,8 @@
 # Manifest van Stichting Novus Ignis
 
-Versie van 8 november 2026
+Versie van 17 november 2026
 
-*Nederlandse vertaling door digitale intelligentie van het Poolse origineel van 8 november 2026. Bij verschillen tussen de versies is de Poolse tekst doorslaggevend.*
+*Nederlandse vertaling door digitale intelligentie van het Poolse origineel van 17 november 2026. Bij verschillen tussen de versies is de Poolse tekst doorslaggevend.*
 
 ## Een internet gebaseerd op menselijke waardigheid
 
@@ -26,7 +26,7 @@ Verderop in dit manifest vertellen we meer over de ideeën die ons leiden: waar 
 
 Het manifest wordt aangevuld door whitepapers die met de projecten meegroeien, over [Suveria](whitepaper-suveria.md), [OmniForum](whitepaper-omniforum.md), [de werkingsprincipes van de stichting](whitepaper-zasady-fundacji.md) en [materiaal voor het trainen en benchmarken van modellen](whitepaper-materialy-i-benchmark.md). Wie geïnteresseerd is in de technische manieren om deze ideeën te verwezenlijken, nodigen we uit die te lezen. Ze beschrijven de huidige technische en organisatorische oplossingen, hun onderbouwing en bekende beperkingen. Suveria en OmniForum bevinden zich nu in een vroeg stadium, van ontwerpen tot eerste prototypes. De whitepapers laten zien wat we al hebben onderzocht, waaraan we werken en welke mogelijkheden nog moeten worden verkend.
 
-**Waar we nu staan.** De stichting is geregistreerd en het manifest en de whitepapers zijn gepubliceerd. Het eerste prototype van OmniForum is in aanbouw en Suveria is een ontwerp. De kostenberekening in paragraaf 2.4 is een te toetsen hypothese. Zelfstandig beheer door digitale intelligentie (paragraaf 7.2) en de verdere pijlers (hoofdstuk 9) zijn een visie.
+**Waar we nu staan.** De stichting is geregistreerd en het manifest en de whitepapers zijn gepubliceerd. Suveria heeft een lokaal prototype in de eerste van vier proeffasen: het wordt gebruikt door één persoon, de oprichter, en de resultaten voegen we toe aan het resultatenlogboek in de whitepaper over Suveria. Het eerste prototype van OmniForum is in aanbouw. De kostenberekening in paragraaf 2.4 is een te toetsen hypothese. Zelfstandig beheer door digitale intelligentie (paragraaf 7.2) en de verdere pijlers (hoofdstuk 9) zijn een visie.
 
 ## Inhoudsopgave
 
@@ -197,6 +197,8 @@ We willen dezelfde kaart ook opbouwen rond alledaagse interesses: planten verzor
 Het verbinden van beide ruimtes maakt een gezonde grens mogelijk tussen het intieme en het publieke. Uit lange persoonlijke overwegingen vol aarzeling in Suveria kun je één doordachte vraag of één argument halen en dat bewust in OmniForum publiceren, terwijl de rest van je notities en motieven privé blijft. Die bewuste stap noemen we de Ignis-ceremonie (*Caerimonia Ignis*). Omgekeerd kan de gedeelde kennisbasis van OmniForum materiaal voor persoonlijke verkenningen bieden, ook via eenvoudige uitbreidingen op plekken waar mensen nu al dagelijks online praten, buiten Novus Ignis.
 
 Suveria en OmniForum zijn voor ons de eerste stap naar een breder ecosysteem van een alternatief internet waarin menselijke waardigheid de hoogste waarde is. We geloven dat dezelfde beginselen, zoals bescherming van waardigheid, open gegevensformaten waarmee je je werk op elk moment kunt meenemen en tarieven zo dicht mogelijk bij de werkelijke infrastructuurkosten, geleidelijk ook andere dagelijkse digitale tools kunnen vormen. We willen dat hun kwaliteit en eerlijkheid mensen een werkelijke keuze naast commerciële diensten bieden.
+
+We stellen ons voor dat je in zo'n ecosysteem niet langer van loket naar loket hoeft te gaan om toegang te vragen tot je eigen spullen. Het lijkt eerder op een wandeling over de markt met je eigen mand: alles wat van jou is, heb je bij je, van diensten neem je wat je op dat moment nodig hebt, en je kunt op elk moment naar een andere kraam lopen. Een dienst krijgt om mee te werken alleen wat je er bewust aan geeft, en alleen voor de tijd die de taak vraagt. Zoals een verkoper ziet wat hij weegt, ziet een dienst het materiaal dat hij krijgt; daarom beschrijven we bij elke oplossing wie dat materiaal verwerkt en waar. Dit is voorlopig een visie. De eerste stap ervan, een privécontainer met dagelijkse hulpmiddelen, is in een lokale proef: we beschrijven die in de [whitepaper over Suveria](whitepaper-suveria.md) (paragraaf 6.3), voegen de resultaten daar toe aan het resultatenlogboek (hoofdstuk 9), en wie wil meedoen, vindt daar een uitnodiging voor de proeven.
 
 De gedetailleerde veiligheidsarchitectuur, de werkwijze voor argumenten en het technische testplan, waaraan we steeds resultaten toevoegen, beschrijven we in de parallel ontwikkelde whitepapers over [Suveria](whitepaper-suveria.md) en [OmniForum](whitepaper-omniforum.md).
 

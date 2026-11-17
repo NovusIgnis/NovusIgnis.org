@@ -13,6 +13,8 @@ Burada vakfın hesabına gelen her ödemeyi ve her harcamayı tarih, tutar ve k�
 
 | Tarih | Tür | Tutar | Açıklama |
 | --- | --- | --- | --- |
+| 17.11.2026 | hesap dışında bağış | 5,00 USD | Kurucu, Tinfoil sağlayıcısındaki krediyi (alttaki satır) özel olarak ödedi ve bunu vakıf senedindeki amaçlar için bağışladı |
+| 17.11.2026 | harcama | 5,00 USD | Suveria prototipinde modellere gönderilen istekler için Tinfoil sağlayıcısında kredi; Tinfoil, prototipi birlikte denediğimiz üç sağlayıcıdan biridir. Üstteki satırdaki kurucu bağışıyla ödendi |
 | 31.10.2026 | hesap dışında bağış | 84,87 EUR | Kurucu, vakfın barındırma faturasını (alttaki satır) özel olarak ödedi ve bunu vakıf senedindeki amaçlar için bağışladı |
 | 31.10.2026 | harcama | 84,87 EUR | novusignis.org sitesinin 30.10.2027’ye kadar bir yıllık barındırılması (Infomaniak, 8499471 numaralı fatura: 69,00 EUR ve 15,87 EUR VAT). Ücretsiz pakette 10 MB vardı; istatistik için sunucu günlükleri sunmuyordu. Üstteki satırdaki kurucu bağışıyla ödendi |
 | 31.10.2026 | ödeme | 1.000,00 PLN | Kurucunun koyduğu kuruluş fonu (vakıf senedinin § 9(1) hükmü) |

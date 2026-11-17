@@ -49,7 +49,7 @@ More: [manifesto, introduction](../manifest.md#top), [section 3.1](../manifest.m
 
 The manifesto says it plainly:
 
-> The foundation is registered, and the manifesto and whitepapers are published. OmniForum has a first prototype under construction, and Suveria is at the design stage. The cost calculation in section 2.4 is a hypothesis to be tested, while autonomous management by digital intelligence (section 7.2) and further pillars (chapter 9) are a vision.
+> The foundation is registered, and the manifesto and whitepapers are published. Suveria has a local prototype in the first of four stages of trials: one person, the founder, uses it, and we add the results to the log in its whitepaper. OmniForum has a first prototype under construction. The cost calculation in section 2.4 is a hypothesis to be tested, while autonomous management by digital intelligence (section 7.2) and further pillars (chapter 9) are a vision.
 
 The whitepapers are documents that develop along with the projects: they describe the technical and organizational ways of putting these ideas into practice, the reasoning behind them and their known limitations.
 

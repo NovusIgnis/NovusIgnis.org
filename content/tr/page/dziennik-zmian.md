@@ -9,6 +9,13 @@ menu: Değişiklik günlüğü
 
 Bilgi ve deneyimle birlikte belgeleri geliştirirken değişiklik geçmişini koruyoruz. Okur yorumundan doğanlar da dâhil sitede ve belgelerde neyin ne zaman değiştiğini burada kaydederiz. Vakıf senedinin kendi değişiklik geçmişi [vakıf senedi değişiklik sicilinde](../statut/rejestr-zmian.md) ayrıdır.
 
+## 17 Kasım 2026: OmniArca, Suveria denemelerinin ilk sonuçları ve dijital zekâ tarafından yayın
+
+- Suveria teknik belgesinin 9. bölümüne ilk sonuçları ekledik: üç sağlayıcının tasdikinin ön kontrolü (2 Kasım), prototip üzerindeki ilk denemeler (9–10 Kasım) ve taklitle ev denemesi (13 Kasım’dan beri). 2.1. maddede özel kapsayıcının adını veriyoruz: OmniArca; yeni 6.3. madde bu kapsayıcıyı ve üzerinde çalışması amaçlanan gündelik araçları anlatıyor. 8. bölümde ve Confidential AI fiyat listesine ilişkin dipnotta bu teklifin tasdikini ne ölçüde kontrol ettiğimizi belirttik.
+- Manifestonun 3.3. maddesine pazarda kişinin kendi sepeti hakkında bir paragraf ekledik (vizyon); “Bugün bulunduğumuz nokta” paragrafı ise artık Suveria’nın dört deneme aşamasının ilkinde yerel bir prototipi olduğunu ve onu tek bir kişinin, kurucunun kullandığını söylüyor.
+- Vakıf ilkeleri teknik belgesinin 11.1. maddesine iki ilke ekledik: çalışma biçimi, araçlar ve kendi çalışmalarımızın sonuçları hakkındaki kısa yazıları dijital zekâ, durdurmak için süre tanıyan ve günlük sınırı olan açık bir kurala göre yayımlayabilir; güvenlik önlemlerindeki bir zayıflığa dair bilgiyi ancak giderildikten sonra yayımlarız.
+- [Suveria nedir](suveria.md), [Suveria’da mahremiyet ve güvenlik](suveria-prywatnosc.md), [Suveria’daki dijital zekâ modelleri](suveria-modele.md), [Neden Novus Ignis](dlaczego.md), [Belgeler](dokumenty.md), [Kısaca Novus Ignis](w-skrocie.md) ve [Sonraki sütunlar](fundacja-dalsze-filary.md) sayfaları denemelerin durumunu belgelerin yeni sürümleriyle aynı biçimde anlatıyor. Her belgenin önceki metni sürüm geçmişinde korunuyor.
+
 ## 11 Kasım 2026: Suveria teknik belgesinin ilk güncellemesi
 
 - Suveria teknik belgesinin 6. bölümüne, bu bölümde duyurulan ilk tarihli güncellemeyi ekledik: Kimi K3.1 Pro modelinin ağırlıkları herkese açık; 9 Kasım 2026 itibarıyla boyutlarını, lisansı, motor tariflerini ve gizlilik korumalı API’lerde erişilebilirliği anlatıyoruz. Suveria’nın modeli için birinci aday DeepSeek-V4.1-Flash olmayı sürdürüyor. Belgenin önceki metni sürüm geçmişinde korunuyor.

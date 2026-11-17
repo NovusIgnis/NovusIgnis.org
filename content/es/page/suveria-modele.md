@@ -9,7 +9,7 @@ menu: Modelos
 
 Un modelo de inteligencia digital es un programa que lee tus palabras y elabora una respuesta; el asistente de Suveria ha de funcionar con ese modelo. Esta página explica de dónde obtenemos los modelos, cómo los elegimos, qué sucede cuando cambia el modelo y qué principios públicos ha de seguir el asistente.
 
-Hoy Suveria es un proyecto. El registro de resultados del whitepaper (estado al 29 de octubre de 2026) lo dice claramente: aún no hemos ejecutado ningún modelo en Suveria ni realizado ninguna de las pruebas descritas. Lo que sigue describe intenciones y candidatos, no un servicio en funcionamiento.
+Hoy Suveria es un proyecto con un prototipo local en prueba. El registro de resultados del whitepaper (estado al 15 de noviembre de 2026) lo dice claramente: el 10 de noviembre el fundador mantuvo la primera conversación en el prototipo, en la computadora de la fundación, con un modelo en un proveedor externo, pero no hemos alquilado GPU y aún no hemos realizado la prueba más importante de la protección. Lo que sigue describe intenciones y candidatos, no un servicio en funcionamiento.
 
 Más información: [whitepaper de Suveria, capítulo 9](../whitepaper-suveria.md#s9).
 

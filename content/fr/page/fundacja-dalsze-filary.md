@@ -7,7 +7,7 @@ menu: Piliers suivants
 ---
 # Les piliers suivants
 
-Cette page décrit où la fondation veut aller au-delà des logiciels et comment elle veille à ne pas partir trop tôt. Aujourd’hui, nous travaillons uniquement dans le Pilier I : Suveria est un projet, et OmniForum a un prototype en construction. Les Piliers II et III sont une vision, pas des travaux en cours.
+Cette page décrit où la fondation veut aller au-delà des logiciels et comment elle veille à ne pas partir trop tôt. Aujourd’hui, nous travaillons uniquement dans le Pilier I : Suveria a un prototype local à la première étape d’essais, et OmniForum un prototype en construction. Les Piliers II et III sont une vision, pas des travaux en cours.
 
 ## Les trois piliers d’un coup d’œil
 

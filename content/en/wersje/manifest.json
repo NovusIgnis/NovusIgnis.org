@@ -2,6 +2,11 @@
  "dokument": "manifest.md",
  "wersje": [
   {
+   "data": "2026-11-17",
+   "poprzednia": "2026-11-08",
+   "opis": "In section 3.3 we added a paragraph about one's own basket at a market: it is a vision of an ecosystem in which a person keeps their things with them, and a service receives only what the person consciously hands it; the paragraph refers to the Suveria whitepaper. The paragraph “Where we are today” now says that Suveria has a local prototype in the first of four stages of trials and that one person, the founder, uses it. The rest of the content has not changed. Version: 17 November 2026."
+  },
+  {
    "data": "2026-11-08",
    "poprzednia": "2026-11-03",
    "opis": "We changed the spelling of the name Omniforum to OmniForum, in the same way as in the names OmniActa and OmniVox. In the English translation we also improved the wording of two sentences in the section “An internet based on human dignity”. Otherwise the content of the document has not changed. Version: 8 November 2026."

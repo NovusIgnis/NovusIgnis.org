@@ -49,7 +49,7 @@ Meer: [manifest, inleiding](../manifest.md#top), [paragraaf 3.1](../manifest.md#
 
 Het manifest zegt het duidelijk:
 
-> De stichting is geregistreerd en het manifest en de whitepapers zijn gepubliceerd. Het eerste prototype van OmniForum is in aanbouw en Suveria is een ontwerp. De kostenberekening in paragraaf 2.4 is een te toetsen hypothese. Zelfstandig beheer door digitale intelligentie (paragraaf 7.2) en de verdere pijlers (hoofdstuk 9) zijn een visie.
+> De stichting is geregistreerd en het manifest en de whitepapers zijn gepubliceerd. Suveria heeft een lokaal prototype in de eerste van vier proeffasen: het wordt gebruikt door één persoon, de oprichter, en de resultaten voegen we toe aan het resultatenlogboek in de whitepaper over Suveria. Het eerste prototype van OmniForum is in aanbouw. De kostenberekening in paragraaf 2.4 is een te toetsen hypothese. Zelfstandig beheer door digitale intelligentie (paragraaf 7.2) en de verdere pijlers (hoofdstuk 9) zijn een visie.
 
 De whitepapers zijn documenten die met de projecten meegroeien: ze beschrijven de technische en organisatorische manieren om deze ideeën te verwezenlijken, hun onderbouwing en bekende beperkingen.
 

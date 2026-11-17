@@ -9,7 +9,7 @@ menu: Modellen
 
 Een model van digitale intelligentie is een programma dat je woorden leest en een antwoord opstelt; daarop moet de assistent in Suveria werken. Deze pagina legt uit waar we modellen vandaan halen, hoe we ze kiezen, wat er gebeurt als het model verandert en welke beginselen de assistent openlijk moet volgen.
 
-Suveria is nu een ontwerp. Het resultatenlogboek in de whitepaper (stand op 29 oktober 2026) zegt het rechtstreeks: we hebben nog geen model in Suveria laten draaien en geen van de beschreven proeven uitgevoerd. Alles hieronder betreft voornemens en kandidaten, geen werkende dienst.
+Suveria is nu een ontwerp met een lokaal prototype dat op proef wordt gebruikt. Het resultatenlogboek in de whitepaper (stand op 15 november 2026) zegt het rechtstreeks: op 10 november voerde de oprichter het eerste gesprek in het prototype op een computer van de stichting, met een model bij een externe aanbieder, maar grafische kaarten hebben we niet gehuurd en de belangrijkste beschermingsproef hebben we nog niet uitgevoerd. Alles hieronder betreft voornemens en kandidaten, geen werkende dienst.
 
 Meer: [whitepaper Suveria, hoofdstuk 9](../whitepaper-suveria.md#s9).
 

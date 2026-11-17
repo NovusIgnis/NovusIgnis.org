@@ -17,7 +17,7 @@ Ein nachgeordnetes Dokument darf einem übergeordneten nicht widersprechen: Das 
 
 ## Dokumentenliste
 
-Suveria ist ein Entwurf, und für das OmniForum entsteht ein Prototyp, daher beschreiben die Whitepaper Absichten und Grenzen, keine funktionierenden Dienste; jedes sagt das im ersten Absatz. Mehr: [Manifest, Einleitung](../manifest.md#top).
+Suveria hat einen lokalen Prototyp in der ersten Versuchsetappe, und für das OmniForum entsteht ein Prototyp, daher beschreiben die Whitepaper Absichten und Grenzen, keine funktionierenden Dienste; jedes sagt das im ersten Absatz. Mehr: [Manifest, Einleitung](../manifest.md#top).
 
 | Dokument | Inhalt | Fassung | Lesezeit | Sprache |
 |---|---|---|---|---|

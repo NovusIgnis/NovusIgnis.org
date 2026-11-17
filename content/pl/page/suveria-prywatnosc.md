@@ -11,7 +11,7 @@ Ta strona jest dla osób, które chcą wiedzieć, na czym ma polegać ochrona pr
 
 Jedna zasada porządkuje całość: prywatność nie może opierać się na zaufaniu do dobrych intencji fundacji ani administratorów serwerów, tylko na zabezpieczeniach, których działanie można niezależnie sprawdzić. Manifest ujmuje to tak: „Każda obietnica bezpieczeństwa musi mieć dowód w kodzie i krzemie, a nie tylko w naszych słowach”. Podstawowym miejscem przechowywania rozmów mają być Twoje własne urządzenia, a ukrytych dostępów do prywatnych treści nie tworzymy.
 
-Suveria jest dziś projektem. Wszystko poniżej opisuje, jak ma działać; żadnej z prób, które mają to potwierdzić, jeszcze nie przeprowadziliśmy.
+Suveria jest dziś projektem. Wszystko poniżej opisuje, jak ma działać. Pierwsze próby na prototypie (9–10 listopada 2026 r.) dały 4 zaliczone i 5 częściowo, ale najważniejszej próby ochrony, w której zespół z uprawnieniami operatora szuka ukrytych danych, jeszcze nie przeprowadziliśmy.
 
 Więcej: [manifest, punkt 2.2](../manifest.md#s2-2) i [punkt 3.1](../manifest.md#s3-1).
 
@@ -86,7 +86,7 @@ Więcej: [whitepaper Suverii, rozdział 5](../whitepaper-suveria.md#s5).
 
 Najważniejsza próba: zespół z uprawnieniami operatora poza poufnym środowiskiem (brama, dyski, sieć, logi) próbuje odczytać rozmowy kont testowych, w których ukryto tajne ciągi znaków. Jeśli wyciągnie je ktokolwiek, także my, próba się nie udała.
 
-Zanim nazwiemy jakiekolwiek wydanie poufnym, udokumentujemy między innymi poprawną atestację, odmowę wysłania danych po podmianie kodu lub klucza, brak treści w logach oraz usuwanie i odzyskiwanie. Wyniki, także nieudane, trafiają do dziennika wyników. Stan na 29 października 2026 r.: nie przeprowadziliśmy jeszcze żadnej z opisanych prób.
+Zanim nazwiemy jakiekolwiek wydanie poufnym, udokumentujemy między innymi poprawną atestację, odmowę wysłania danych po podmianie kodu lub klucza, brak treści w logach oraz usuwanie i odzyskiwanie. Wyniki, także nieudane, trafiają do dziennika wyników. Stan na 15 listopada 2026 r.: pierwsze próby na prototypie, na jednym komputerze i na wymyślonych danych, dały 4 zaliczone i 5 częściowo; najważniejszej próby jeszcze nie przeprowadziliśmy.
 
 Próby chcemy prowadzić otwarcie. Jeśli zajmujesz się bezpieczeństwem, kryptografią, infrastrukturą lub aplikacjami, albo chcesz spojrzeć na projekt krytycznie, napisz na salve@novusignis.org z tematem „[Dołącz] Próby Suverii”.
 

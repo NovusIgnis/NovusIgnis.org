@@ -7,7 +7,7 @@ menu: Ulteriori pilastri
 ---
 # Ulteriori pilastri
 
-Questa pagina racconta dove vuole arrivare la fondazione oltre il software e come evita di partire troppo presto. Oggi lavoriamo esclusivamente nel Pilastro I: Suveria è un progetto e OmniForum ha un prototipo in costruzione. I Pilastri II e III sono una visione, non lavori in corso.
+Questa pagina racconta dove vuole arrivare la fondazione oltre il software e come evita di partire troppo presto. Oggi lavoriamo esclusivamente nel Pilastro I: Suveria ha un prototipo locale nella prima fase di prova e OmniForum un prototipo in costruzione. I Pilastri II e III sono una visione, non lavori in corso.
 
 ## I tre pilastri a colpo d'occhio
 

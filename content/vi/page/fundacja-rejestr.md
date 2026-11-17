@@ -13,6 +13,8 @@ menu: Sổ ghi các khoản đóng góp và chi tiêu
 
 | Ngày | Loại | Số tiền | Mô tả |
 | --- | --- | --- | --- |
+| 17.11.2026 | hiến tặng ngoài tài khoản | 5,00 USD | Người sáng lập tự trả tín dụng tại nhà cung cấp Tinfoil (hàng dưới), chuyển thành hiến tặng cho mục tiêu điều lệ |
+| 17.11.2026 | chi tiêu | 5,00 USD | Tín dụng tại nhà cung cấp Tinfoil cho các yêu cầu gửi tới mô hình trong nguyên mẫu Suveria; Tinfoil là một trong ba nhà cung cấp mà chúng tôi dùng để thử nguyên mẫu. Được trả bằng khoản hiến tặng người sáng lập ở hàng trên |
 | 31.10.2026 | hiến tặng ngoài tài khoản | 84,87 EUR | Người sáng lập tự trả hóa đơn lưu trữ web của quỹ (hàng dưới), chuyển thành hiến tặng cho mục tiêu điều lệ |
 | 31.10.2026 | chi tiêu | 84,87 EUR | Lưu trữ trang novusignis.org một năm, đến 30.10.2027 (Infomaniak, hóa đơn 8499471: 69,00 EUR và 15,87 EUR VAT). Gói miễn phí có 10 MB, không cung cấp nhật ký máy chủ cho thống kê. Được trả bằng khoản hiến tặng người sáng lập ở hàng trên |
 | 31.10.2026 | đóng góp | 1.000,00 PLN | Vốn sáng lập do người sáng lập góp (§ 9(1) điều lệ) |

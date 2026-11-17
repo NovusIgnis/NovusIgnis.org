@@ -9,6 +9,13 @@ menu: Catatan perubahan
 
 Kami mengembangkan dokumen seiring pengetahuan dan pengalaman, sambil mempertahankan riwayat perubahan. Di sini kami mencatat apa yang berubah pada situs serta dokumen dan kapan, juga ketika perubahan berasal dari masukan pembaca. Riwayat perubahan anggaran dasar itu sendiri tersedia terpisah dalam [daftar perubahan anggaran dasar](../statut/rejestr-zmian.md).
 
+## 17 November 2026: OmniArca, hasil pertama percobaan Suveria, dan penerbitan oleh kecerdasan digital
+
+- Di whitepaper Suveria, pada bab 9, kami menambahkan hasil pertama: pemeriksaan awal atas atestasi tiga penyedia (2 November), percobaan pertama pada prototipe (9–10 November), dan percobaan rumah dengan program tiruan (sejak 13 November). Pada bagian 2.1 kami menyebutkan nama kontainer pribadi, OmniArca, dan bagian baru 6.3 menjelaskan kontainer ini serta alat sehari-hari yang akan berjalan di atasnya. Pada bab 8 dan dalam catatan kaki tentang daftar harga Confidential AI, kami menandai sejauh mana kami telah memeriksa atestasi penawaran tersebut.
+- Dalam manifesto, pada bagian 3.3, kami menambahkan paragraf tentang keranjang sendiri di pasar (visi), dan paragraf "Posisi kami saat ini" kini menyatakan bahwa Suveria memiliki prototipe lokal pada tahap pertama dari empat tahap percobaan dan penggunanya satu orang, yaitu pendiri.
+- Dalam whitepaper prinsip yayasan, pada bagian 11.1, kami menambahkan dua prinsip: tulisan singkat tentang cara kerja, alat, dan hasil pekerjaan kami sendiri dapat diterbitkan oleh kecerdasan digital menurut aturan yang terbuka, dengan waktu untuk menghentikannya dan batas harian; informasi tentang kelemahan pengamanan baru kami terbitkan setelah kelemahan itu diperbaiki.
+- Halaman [Apa itu Suveria](suveria.md), [Privasi dan keamanan Suveria](suveria-prywatnosc.md), [Model kecerdasan digital di Suveria](suveria-modele.md), [Mengapa Novus Ignis](dlaczego.md), [Dokumen](dokumenty.md), [Novus Ignis secara singkat](w-skrocie.md), dan [Pilar selanjutnya](fundacja-dalsze-filary.md) menggambarkan keadaan percobaan sama seperti versi baru dokumen. Rumusan sebelumnya dari setiap dokumen tetap tersimpan dalam riwayat versinya.
+
 ## 11 November 2026: pembaruan pertama whitepaper Suveria
 
 - Di whitepaper Suveria, pada bab 6, kami menambahkan pembaruan bertanggal pertama yang telah diumumkan dalam bab tersebut: bobot model Kimi K3.1 Pro bersifat publik; kami menjelaskan ukurannya, lisensi, panduan mesin, dan ketersediaannya dalam API konfidensial per 9 November 2026. DeepSeek-V4.1-Flash tetap menjadi kandidat pertama untuk model Suveria. Rumusan sebelumnya dari dokumen ini tetap tersimpan dalam riwayat versinya.

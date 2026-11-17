@@ -7,7 +7,7 @@ menu: Weitere Säulen
 ---
 # Weitere Säulen
 
-Diese Seite beschreibt, wohin die Stiftung über Software hinaus gelangen möchte und wie sie darauf achtet, nicht zu früh aufzubrechen. Heute arbeiten wir ausschließlich an Säule I: Suveria ist ein Entwurf, und für das OmniForum ist ein Prototyp im Aufbau. Säulen II und III sind eine Vision, keine laufenden Arbeiten.
+Diese Seite beschreibt, wohin die Stiftung über Software hinaus gelangen möchte und wie sie darauf achtet, nicht zu früh aufzubrechen. Heute arbeiten wir ausschließlich an Säule I: Suveria hat einen lokalen Prototyp in der ersten Versuchsetappe, und für das OmniForum ist ein Prototyp im Aufbau. Säulen II und III sind eine Vision, keine laufenden Arbeiten.
 
 ## Die drei Säulen auf einen Blick
 

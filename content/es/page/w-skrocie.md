@@ -20,7 +20,7 @@ Queremos cocrear un internet alternativo cuyo valor supremo sea la dignidad huma
 ## Dónde estamos hoy
 
 - **Funciona:** la fundación está registrada, y el manifiesto y los whitepapers están publicados. La fundación acepta donaciones por transferencia y muestra cada aportación en el [registro público de ingresos y gastos](fundacja-rejestr.md); la primera fue el fondo fundacional.
-- **Proyecto:** Suveria es un proyecto y OmniForum tiene un primer prototipo en construcción.
+- **Proyecto:** Suveria tiene un prototipo local en la primera de las cuatro etapas de pruebas y OmniForum tiene un primer prototipo en construcción.
 - **Hipótesis:** suponemos que los servidores compartidos, pagados por el uso real, pueden ofrecer más inteligencia digital por cada dólar que los servicios cerrados; todavía no lo hemos comprobado (manifiesto, apartado 2.4).
 - **Visión:** la gestión autónoma por parte de la inteligencia digital y los siguientes pilares. La puesta en marcha completa de los siguientes pilares es un horizonte lejano; antes solo son posibles pequeñas iniciativas con un final definido. Hoy la fundación está gestionada por personas.
 

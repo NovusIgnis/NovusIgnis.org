@@ -9,7 +9,7 @@ menu: Modèles
 
 Un modèle d’intelligence numérique est un programme qui lit vos mots et compose une réponse ; l’assistant de Suveria doit fonctionner à partir d’un tel modèle. Cette page explique d’où viennent les modèles, comment nous les choisissons, ce qui se passe quand le modèle change et quels principes l’assistant doit suivre ouvertement.
 
-Suveria est aujourd’hui un projet. Le journal des résultats du livre blanc (état au 29 octobre 2026) le dit explicitement : nous n’avons encore exécuté aucun modèle dans Suveria ni réalisé aucun des essais décrits. Tout ce qui suit présente des intentions et des candidats, et non un service en fonctionnement.
+Suveria est aujourd’hui un projet doté d’un prototype local à l’essai. Le journal des résultats du livre blanc (état au 15 novembre 2026) le dit explicitement : le 10 novembre, le fondateur a mené la première conversation dans le prototype sur l’ordinateur de la fondation, avec un modèle chez un fournisseur externe, mais nous n’avons pas loué de cartes graphiques et nous n’avons pas encore réalisé l’essai le plus important de la protection. Tout ce qui suit présente des intentions et des candidats, et non un service en fonctionnement.
 
 Pour en savoir plus : [livre blanc de Suveria, chapitre 9](../whitepaper-suveria.md#s9).
 

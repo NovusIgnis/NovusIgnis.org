@@ -7,7 +7,7 @@ menu: Sonraki sütunlar
 ---
 # Sonraki sütunlar
 
-Bu sayfa, vakfın yazılımın ötesinde nereye ulaşmak istediğini ve çok erken yola çıkmamak için nasıl gözettiğini anlatıyor. Bugün yalnızca I. Sütun’da çalışıyoruz: Suveria bir tasarımdır, OmniForum’un prototipi ise yapım aşamasındadır. II. ve III. Sütunlar süren çalışmalar değil, vizyondur.
+Bu sayfa, vakfın yazılımın ötesinde nereye ulaşmak istediğini ve çok erken yola çıkmamak için nasıl gözettiğini anlatıyor. Bugün yalnızca I. Sütun’da çalışıyoruz: Suveria’nın denemelerin ilk aşamasında yerel bir prototipi var, OmniForum’un prototipi ise yapım aşamasındadır. II. ve III. Sütunlar süren çalışmalar değil, vizyondur.
 
 ## Üç sütuna tek bakış
 

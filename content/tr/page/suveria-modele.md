@@ -9,7 +9,7 @@ menu: Modeller
 
 Dijital zekâ modeli, sözlerini okuyup yanıt oluşturan programdır; Suveria’daki asistanın bunun üzerinde çalışması amaçlanıyor. Bu sayfa, modelleri nereden aldığımızı, nasıl seçtiğimizi, model değiştiğinde ne olduğunu ve asistanın hangi ilkeleri açıkça izlemesinin amaçlandığını açıklıyor.
 
-Suveria bugün bir tasarımdır. Teknik raporun sonuç günlüğü (29 Ekim 2026 itibarıyla) açıkça söylüyor: Suveria’da henüz hiçbir model çalıştırmadık, anlatılan denemelerin hiçbirini yapmadık. Aşağıdaki her şey çalışan hizmet değil, niyetler ve adaylardır.
+Suveria bugün, denemede yerel bir prototipi olan bir tasarımdır. Teknik raporun sonuç günlüğü (15 Kasım 2026 itibarıyla) açıkça söylüyor: 10 Kasım’da kurucu, vakfın bilgisayarında prototipteki ilk konuşmayı dış bir sağlayıcıdaki bir modelle yaptı, ancak ekran kartı kiralamadık ve en önemli koruma denemesini henüz yapmadık. Aşağıdaki her şey çalışan hizmet değil, niyetler ve adaylardır.
 
 Daha fazlası: [Suveria teknik raporu, 9. bölüm](../whitepaper-suveria.md#s9).
 

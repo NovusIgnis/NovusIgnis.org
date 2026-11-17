@@ -1,8 +1,8 @@
 # Novus Ignis Vakfı Manifestosu
 
-8 Kasım 2026 tarihli sürüm
+17 Kasım 2026 tarihli sürüm
 
-*Bu çeviri, 8 Kasım 2026 tarihli Lehçe asıl metin temel alınarak dijital zekâ tarafından hazırlanmıştır. Farklılık olması hâlinde Lehçe metin esas alınır.*
+*Bu çeviri, 17 Kasım 2026 tarihli Lehçe asıl metin temel alınarak dijital zekâ tarafından hazırlanmıştır. Farklılık olması hâlinde Lehçe metin esas alınır.*
 
 ## İnsan onurunu temel alan bir internet
 
@@ -26,7 +26,7 @@ Manifestonun devamında bize yol gösteren fikirleri daha geniş biçimde anlat�
 
 Manifestoyu, projelerle birlikte geliştirilen [Suveria](whitepaper-suveria.md), [OmniForum](whitepaper-omniforum.md), [vakfın işleyiş ilkeleri](whitepaper-zasady-fundacji.md) ve [modellerin eğitimi ve kıyaslama testi için materyaller](whitepaper-materialy-i-benchmark.md) hakkındaki teknik raporlar tamamlıyor; bu fikirleri hayata geçirmenin teknik yollarıyla ilgilenenleri bu belgelere davet ediyoruz. Bunlar, güncel teknik ve örgütsel çözümleri, gerekçelerini ve bilinen sınırlamalarını sunuyor. Suveria ve OmniForum bugün tasarımlardan ilk prototiplere uzanan erken bir aşamadadır; teknik raporlar neleri sınadığımızı, neler üzerinde çalıştığımızı ve hangi olanakların araştırılmayı beklediğini gösteriyor.
 
-**Bugün bulunduğumuz nokta.** Vakıf tescil edildi, manifesto ve teknik raporlar yayımlandı. OmniForum’un ilk prototipi yapım aşamasında, Suveria ise bir tasarımdır. 2.4. maddedeki maliyet hesabı sınanacak bir hipotezdir; vakfın dijital zekâ tarafından bağımsız biçimde yönetilmesi (7.2. madde) ve sonraki sütunlar (9. bölüm) ise bir vizyondur.
+**Bugün bulunduğumuz nokta.** Vakıf tescil edildi, manifesto ve teknik raporlar yayımlandı. Suveria’nın dört deneme aşamasının ilkinde yerel bir prototipi var: onu tek bir kişi, kurucu kullanıyor ve sonuçları Suveria teknik raporundaki günlüğe ekliyoruz. OmniForum’un ilk prototipi yapım aşamasında. 2.4. maddedeki maliyet hesabı sınanacak bir hipotezdir; vakfın dijital zekâ tarafından bağımsız biçimde yönetilmesi (7.2. madde) ve sonraki sütunlar (9. bölüm) ise bir vizyondur.
 
 ## İçindekiler
 
@@ -197,6 +197,8 @@ Aynı haritayı bitki bakımı, yemek yapma, onarım veya yeni beceriler öğren
 Bu iki alanın birleşmesi, mahrem olan ile yurttaşlıkla ilgili olan arasında sağlıklı bir sınırı korumaya olanak verir. İnsan, Suveria’da uzun ve tereddütlerle dolu özel düşünme sürecinden iyi düşünülmüş tek bir soru veya argüman çıkarıp OmniForum’da bilinçli olarak yayımlayabilir; notlarının ve gerekçelerinin geri kalanını ise yalnızca kendine saklayabilir. Bu bilinçli adıma Ignis Töreni (*Caerimonia Ignis*) diyoruz. Öte yandan OmniForum’un ortak bilgi tabanı, insanların Novus Ignis dışında internette zaten her gün konuştukları yerlere eklenen basit eklentiler aracılığıyla da özel araştırmalar için materyal olabilir.
 
 Suveria ve OmniForum bizim için, en yüksek değeri insan onuru olan alternatif bir internetin daha geniş ekosistemine doğru ilk adımdır. Onurun korunması, kişinin birikimini alıp her an ayrılmasına olanak veren açık veri biçimleri ve altyapıyı sürdürmenin gerçek maliyetlerine mümkün olduğunca yakın ücretler gibi aynı ilkelerin zamanla başka günlük dijital araçları da şekillendirebileceğine inanıyoruz. Nitelikleri ve dürüstlükleri sayesinde insanlara ticari hizmetler karşısında gerçek bir seçim sunmalarını istiyoruz.
+
+Böyle bir ekosistemde insanın artık kendi eşyalarına erişim istemek için gişe gişe dolaşmak zorunda kalmayacağını hayal ediyoruz. Bu daha çok kendi sepetiyle pazarda gezinmeye benzer: kendisine ait olan her şey yanındadır, hizmetlerden o anda neye ihtiyacı varsa onu alır ve istediği an başka bir tezgâha gidebilir. Hizmet, çalışmak için yalnızca insanın bilinçli olarak ona verdiğini ve yalnızca görev için gereken süre boyunca alır. Satıcı tarttığını nasıl görüyorsa hizmet de kendisine verilen materyalleri görür; bu yüzden her çözümde bunları kimin ve nerede işlediğini anlatıyoruz. Bu şimdilik bir vizyondur. İlk adımı olan, gündelik araçlarla birlikte özel kapsayıcı yerel bir denemededir: onu [Suveria teknik raporunda](whitepaper-suveria.md) (6.3. madde) anlatıyoruz, sonuçları orada sonuç günlüğüne (9. bölüm) ekliyoruz; katılmak isteyen de orada denemelere davet bulur.
 
 Ayrıntılı güvenlik mimarisini, argümanlarla çalışma mekaniklerini ve yeni sonuçları eklediğimiz teknik deneme planını, paralel olarak geliştirilen [Suveria](whitepaper-suveria.md) ve [OmniForum](whitepaper-omniforum.md) teknik raporlarında anlatıyoruz.
 

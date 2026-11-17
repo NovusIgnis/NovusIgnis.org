@@ -1,8 +1,8 @@
 # Nguyên tắc hoạt động của Quỹ Novus Ignis: duy trì, hợp tác và chuyển giao quyền lực
 
-Phiên bản ngày 8 tháng 11 năm 2026. Tài liệu này phát triển tuyên ngôn về các vấn đề tổ chức: cách chúng tôi duy trì dịch vụ, quản lý tiền chung, hợp tác và muốn chuyển giao quyền lực. Nó mô tả những nguyên tắc chúng tôi dự định thông qua thành quy chế, cùng các thay đổi điều lệ mà chúng sẽ đòi hỏi. Bản thân sách trắng không thay đổi điều lệ, thẩm quyền các cơ quan của quỹ hay nguyên tắc hạch toán.
+Phiên bản ngày 17 tháng 11 năm 2026. Tài liệu này phát triển tuyên ngôn về các vấn đề tổ chức: cách chúng tôi duy trì dịch vụ, quản lý tiền chung, hợp tác và muốn chuyển giao quyền lực. Nó mô tả những nguyên tắc chúng tôi dự định thông qua thành quy chế, cùng các thay đổi điều lệ mà chúng sẽ đòi hỏi. Bản thân sách trắng không thay đổi điều lệ, thẩm quyền các cơ quan của quỹ hay nguyên tắc hạch toán.
 
-*Bản dịch do trí tuệ số thực hiện dựa trên bản gốc tiếng Ba Lan ngày 8 tháng 11 năm 2026. Khi có khác biệt, văn bản tiếng Ba Lan có giá trị quyết định.*
+*Bản dịch do trí tuệ số thực hiện dựa trên bản gốc tiếng Ba Lan ngày 17 tháng 11 năm 2026. Khi có khác biệt, văn bản tiếng Ba Lan có giá trị quyết định.*
 
 ## 1. Điều lệ, tuyên ngôn, quy chế và tài liệu này
 
@@ -340,7 +340,7 @@ Khi nhiệm vụ dùng ngân sách chung hay năng lực tính toán quỹ phân
 
 Người tham gia tự chọn trình bày đóng góp bằng tên, bút danh cố định hay tên riêng dự án. Sau có thể nối đóng góp với hồ sơ mình. Bút danh hạn chế lộ danh tính, tự nó không bảo đảm ẩn danh.
 
-Trước bắt đầu, điều kiện nhiệm vụ định bản ghi nào sẽ công khai, cách chuẩn bị công bố. Việc bắt đầu trong bản nháp riêng. Trước khi công bố, chúng tôi dành thời gian loại bỏ dữ liệu cá nhân, bí mật kỹ thuật và thông tin về những lỗ hổng chưa được khắc phục. Phát hiện tự động giúp, nhưng con người luôn xem bản ghi. Phiên bản công bố giữ cơ sở quyết định, thông tin điều bỏ qua, nếu riêng việc nêu ấy an toàn.
+Trước bắt đầu, điều kiện nhiệm vụ định bản ghi nào sẽ công khai, cách chuẩn bị công bố. Việc bắt đầu trong bản nháp riêng. Trước khi công bố, chúng tôi dành thời gian loại bỏ dữ liệu cá nhân, bí mật kỹ thuật và thông tin về những lỗ hổng chưa được khắc phục. Phát hiện tự động giúp, nhưng con người cũng xem bản ghi. Ngoại lệ là những bản tổng hợp ngắn về cách làm việc, công cụ và kết quả công việc của chính chúng tôi, không có dữ liệu về con người và không liên quan đến tiền bạc, pháp lý hay sức khỏe: những mục như vậy có thể được trí tuệ số công bố theo một quy tắc công khai, sau một khoảng thời gian mà con người có thể dừng việc công bố, và với giới hạn mỗi ngày; chúng tôi chỉ mở rộng phạm vi quy tắc này sau một loạt lần công bố không có nhận xét và sau quyết định của ban điều hành. Thông tin về điểm yếu bảo mật chỉ được công bố sau khi đã khắc phục, và nếu người khác cũng đang dùng giải pháp đó, thì còn phải chờ thêm thời gian họ cần để cập nhật. Phiên bản công bố giữ cơ sở quyết định, thông tin điều bỏ qua, nếu riêng việc nêu ấy an toàn.
 
 Vài người có thể làm cùng nhiệm vụ: mỗi người khảo sát cách khác, tất cả giúp nhau vượt trở ngại. Mô tả chung định kết quả mong đợi, cách giao kết quả, tiêu chí nghiệm thu. Điều phối viên được trí tuệ số hỗ trợ so giải pháp, nêu cơ sở chọn, ghép phần tốt nhất, nhưng con người quyết nghiệm thu kết quả hoàn chỉnh bằng cách kiểm tra được. Đóng góp mọi người được ghi, cả kết luận từ phương án cuối không dùng.
 

@@ -20,7 +20,7 @@ Nous voulons co-créer un internet alternatif dont la valeur suprême est la dig
 ## Où nous en sommes aujourd’hui
 
 - **Fonctionne :** la fondation est enregistrée, et le manifeste et les livres blancs sont publiés. La fondation accepte les dons par virement et présente chaque versement dans le [registre public des recettes et des dépenses](fundacja-rejestr.md) ; le premier était le fonds de dotation initial.
-- **Projet :** Suveria est un projet, et OmniForum a un premier prototype en construction.
+- **Projet :** Suveria a un prototype local à la première des quatre étapes d’essais, et OmniForum a un premier prototype en construction.
 - **Hypothèse :** nous supposons que des serveurs communs payés selon l’utilisation réelle peuvent fournir plus d’intelligence numérique pour chaque dollar que des services fermés ; nous ne l’avons pas encore vérifié (manifeste, point 2.4).
 - **Vision :** la gestion autonome par l’intelligence numérique et les piliers suivants. Le lancement complet des piliers suivants est une orientation lointaine ; auparavant, seules de petites initiatives ayant une fin déterminée sont possibles. Aujourd’hui, ce sont des personnes qui dirigent la fondation.
 

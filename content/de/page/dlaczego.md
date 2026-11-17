@@ -49,7 +49,7 @@ Mehr: [Manifest, Einleitung](../manifest.md#top), [Abschnitt 3.1](../manifest.md
 
 Das Manifest sagt es ausdrücklich:
 
-> Die Stiftung ist eingetragen, Manifest und Whitepaper sind veröffentlicht. Für das OmniForum entsteht ein erster Prototyp, Suveria ist ein Entwurf. Die Kostenrechnung aus Abschnitt 2.4 ist eine zu überprüfende Hypothese, die eigenständige Verwaltung durch digitale Intelligenz (Abschnitt 7.2) und die weiteren Säulen (Kapitel 9) sind eine Vision.
+> Die Stiftung ist eingetragen, Manifest und Whitepaper sind veröffentlicht. Suveria hat einen lokalen Prototyp in der ersten von vier Versuchsetappen: Ihn nutzt eine einzige Person, der Stifter, und die Ergebnisse tragen wir in das Ergebnisprotokoll in ihrem Whitepaper ein. Für das OmniForum entsteht ein erster Prototyp. Die Kostenrechnung aus Abschnitt 2.4 ist eine zu überprüfende Hypothese, die eigenständige Verwaltung durch digitale Intelligenz (Abschnitt 7.2) und die weiteren Säulen (Kapitel 9) sind eine Vision.
 
 Die Whitepaper sind Dokumente, die mit den Projekten weiterentwickelt werden: Sie beschreiben technische und organisatorische Wege zur Umsetzung dieser Ideen, ihre Begründung und ihre bekannten Grenzen.
 

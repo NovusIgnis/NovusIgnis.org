@@ -7,7 +7,7 @@ menu: Los siguientes pilares
 ---
 # Los siguientes pilares
 
-Esta página cuenta adónde quiere llegar la fundación más allá del software y cómo se asegura de no partir demasiado pronto. Hoy trabajamos exclusivamente en el Pilar I: Suveria es un proyecto y OmniForum tiene un prototipo en construcción. Los Pilares II y III son una visión, no trabajos en curso.
+Esta página cuenta adónde quiere llegar la fundación más allá del software y cómo se asegura de no partir demasiado pronto. Hoy trabajamos exclusivamente en el Pilar I: Suveria tiene un prototipo local en la primera etapa de pruebas y OmniForum, un prototipo en construcción. Los Pilares II y III son una visión, no trabajos en curso.
 
 ## Los tres pilares de un vistazo
 

@@ -17,7 +17,7 @@ Alt düzeydeki belge üsttekine aykırı olamaz: manifesto vakıf senedinin yasa
 
 ## Belge listesi
 
-Suveria bir tasarımdır, OmniForum’un prototipi ise yapım aşamasındadır; dolayısıyla teknik raporlar çalışan hizmetleri değil, niyetleri ve sınırları anlatır; her biri bunu ilk paragrafında söyler. Daha fazlası: [manifesto, giriş](../manifest.md#top).
+Suveria’nın denemelerin ilk aşamasında yerel bir prototipi var, OmniForum’un prototipi ise yapım aşamasındadır; dolayısıyla teknik raporlar çalışan hizmetleri değil, niyetleri ve sınırları anlatır; her biri bunu ilk paragrafında söyler. Daha fazlası: [manifesto, giriş](../manifest.md#top).
 
 | Belge | İçeriği | Sürüm | Okuma süresi | Dil |
 |---|---|---|---|---|

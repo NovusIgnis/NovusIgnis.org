@@ -2,6 +2,11 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-11-17",
+   "poprzednia": "2026-11-11",
+   "opis": "Di bab 9 kami menambahkan hasil pertama: pemeriksaan awal atestasi tiga penyedia (2 November), pengujian pertama pada prototipe (9–10 November), dan uji rumah dengan tiruan (sejak 13 November). Di bagian 2.1 kami menyebutkan nama kontainer pribadi, OmniArca, dan bagian baru 6.3 menguraikan kontainer ini serta alat sehari-hari yang dimaksudkan berjalan di atasnya. Di bab 8 dan di catatan kaki tentang daftar harga Confidential AI kami menandai cakupan pemeriksaan atestasi penawaran ini. Selebihnya, isi dokumen tidak berubah. Versi: 17 November 2026."
+  },
+  {
    "data": "2026-11-11",
    "poprzednia": "2026-11-08",
    "opis": "Di bab 6 kami menambahkan pembaruan bertanggal pertama yang telah diumumkan dalam bab tersebut: bobot Kimi K3.1 Pro bersifat publik; kami menjelaskan ukurannya, lisensi, panduan mesin, dan ketersediaannya dalam API konfidensial per 9 November 2026. Selebihnya, isi dokumen tidak berubah. Versi: 11 November 2026."

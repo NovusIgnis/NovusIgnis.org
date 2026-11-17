@@ -11,7 +11,7 @@ Trang này dành cho người muốn biết bảo vệ quyền riêng tư trong 
 
 Một nguyên tắc xuyên suốt: quyền riêng tư không thể dựa vào lòng tin đối với thiện chí của quỹ hay quản trị viên máy chủ, mà phải dựa vào biện pháp có thể kiểm tra độc lập về cách hoạt động. Tuyên ngôn diễn đạt: “Mỗi lời hứa về an toàn phải có bằng chứng trong mã và silicon, chứ không chỉ trong lời nói của chúng tôi.” Thiết bị riêng của bạn cần là nơi lưu cuộc trò chuyện chính; chúng tôi không tạo lối truy cập ẩn vào nội dung riêng tư.
 
-Suveria hiện là bản thiết kế. Mọi điều dưới đây mô tả cách dự kiến hoạt động; chúng tôi chưa thực hiện thử nghiệm nào để xác nhận.
+Suveria hiện là bản thiết kế. Mọi điều dưới đây mô tả cách dự kiến hoạt động. Các thử nghiệm đầu tiên trên nguyên mẫu (9–10 tháng 11 năm 2026) cho kết quả 4 đạt và 5 đạt một phần, nhưng thử nghiệm bảo vệ quan trọng nhất, trong đó một nhóm có quyền người vận hành tìm dữ liệu được giấu, chúng tôi vẫn chưa thực hiện.
 
 Xem thêm: [tuyên ngôn, mục 2.2](../manifest.md#s2-2) và [mục 3.1](../manifest.md#s3-1).
 
@@ -86,7 +86,7 @@ Xem thêm: [sách trắng Suveria, chương 5](../whitepaper-suveria.md#s5).
 
 Thử nghiệm quan trọng nhất: nhóm có quyền bên vận hành ngoài môi trường bảo vệ tính bí mật (cổng, đĩa, mạng, nhật ký) cố đọc cuộc trò chuyện tài khoản thử nghiệm có giấu chuỗi ký tự bí mật. Nếu bất kỳ ai lấy được, kể cả chúng tôi, thử nghiệm không đạt.
 
-Trước khi gọi phiên bản nào là bảo vệ tính bí mật, chúng tôi sẽ ghi bằng chứng, trong số các nội dung khác, về chứng thực đúng, từ chối gửi sau khi mã hoặc khóa bị đổi, không có nội dung trong nhật ký, cùng xóa và khôi phục. Kết quả, cả không đạt, vào nhật ký kết quả. Tình trạng ngày 29 tháng 10 năm 2026: chưa thực hiện thử nghiệm nào được mô tả.
+Trước khi gọi phiên bản nào là bảo vệ tính bí mật, chúng tôi sẽ ghi bằng chứng, trong số các nội dung khác, về chứng thực đúng, từ chối gửi sau khi mã hoặc khóa bị đổi, không có nội dung trong nhật ký, cùng xóa và khôi phục. Kết quả, cả không đạt, vào nhật ký kết quả. Tình trạng ngày 15 tháng 11 năm 2026: các thử nghiệm đầu tiên trên nguyên mẫu, trên một máy tính và với dữ liệu hư cấu, cho kết quả 4 đạt và 5 đạt một phần; thử nghiệm quan trọng nhất vẫn chưa thực hiện.
 
 Chúng tôi muốn thử nghiệm công khai. Nếu làm an toàn, mật mã học, hạ tầng hay ứng dụng, hoặc muốn xem xét bản thiết kế một cách phê bình, hãy viết đến salve@novusignis.org với tiêu đề “[Tham gia] Thử nghiệm Suveria”.
 

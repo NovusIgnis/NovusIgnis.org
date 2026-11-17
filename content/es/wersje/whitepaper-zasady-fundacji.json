@@ -2,6 +2,11 @@
  "dokument": "whitepaper-zasady-fundacji.md",
  "wersje": [
   {
+   "data": "2026-11-17",
+   "poprzednia": "2026-11-08",
+   "opis": "En el apartado 11.1 hemos añadido dos principios. Los textos breves sobre la forma de trabajar, las herramientas y los resultados de nuestro propio trabajo puede publicarlos la inteligencia digital según una regla pública, con un plazo para que una persona pueda detener la publicación y con un límite diario. La información sobre una debilidad de seguridad la publicamos solo después de corregirla y, cuando otras personas usan la solución, también después del tiempo que necesitan para actualizarla. El resto del documento no ha cambiado. Versión: 17 de noviembre de 2026."
+  },
+  {
    "data": "2026-11-08",
    "poprzednia": "2026-10-31",
    "opis": "Hemos cambiado la grafía del nombre Omniforum a OmniForum, igual que en los nombres OmniActa y OmniVox. Por lo demás, el contenido del documento no ha cambiado. Versión: 8 de noviembre de 2026."

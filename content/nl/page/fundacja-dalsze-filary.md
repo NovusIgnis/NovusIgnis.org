@@ -7,7 +7,7 @@ menu: Verdere pijlers
 ---
 # Verdere pijlers
 
-Deze pagina vertelt waar de stichting buiten software naartoe wil en hoe ze voorkomt dat ze te vroeg begint. Nu werken we uitsluitend aan Pijler I: Suveria is een ontwerp en het prototype van OmniForum is in aanbouw. Pijlers II en III zijn een visie, geen lopend werk.
+Deze pagina vertelt waar de stichting buiten software naartoe wil en hoe ze voorkomt dat ze te vroeg begint. Nu werken we uitsluitend aan Pijler I: Suveria heeft een lokaal prototype in de eerste fase van de proeven en het prototype van OmniForum is in aanbouw. Pijlers II en III zijn een visie, geen lopend werk.
 
 ## De drie pijlers in één oogopslag
 

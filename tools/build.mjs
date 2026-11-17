@@ -356,7 +356,13 @@ function relPath(fromFile, toFile) {
   return r || path.posix.basename(toFile);
 }
 
-const MAIL = cfg.contact || 'salve@novusignis.org';
+// Adres kontaktowy fundacji: ze zmiennej środowiska NOVUS_KONTAKT (D Marcina 17.11.2026: adres poza kodem generatora).
+// Lokalnie ustawia ją Marcin w ~/.bashrc; w wgraniu na GitHubie zmienna repozytorium o tej samej nazwie.
+const MAIL = process.env.NOVUS_KONTAKT || cfg.contact || '';
+if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(MAIL)) {
+  console.error('Brak adresu kontaktowego: ustaw zmienną środowiska NOVUS_KONTAKT (adres fundacji). Budowa przerwana.');
+  process.exit(1);
+}
 const contentFile = (lang, file) => path.join(ROOT, 'content', lang, file);
 const hasContent = (lang, file) => fs.existsSync(contentFile(lang, file));
 // Numery rachunków (strona „Wesprzyj fundację”) wpisuje się w jednym miejscu: content/konta.json.

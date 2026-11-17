@@ -64,7 +64,7 @@ Więcej: [whitepaper Suverii, rozdział 8](../whitepaper-suveria.md#s8). Zobacz 
 
 ## Stan prac
 
-Whitepaper prowadzi dziennik wyników; jego ostatni stan to 29 października 2026 r., a późniejsze wyniki zapisujemy w [aktach fundacji](acta.html). 9 i 10 listopada odbyły się pierwsze próby odbiorowe prototypu, na jednym komputerze i na wymyślonych danych: 4 z 9 zaliczone, 5 częściowo. Od 10 listopada działa Suveria próbna, z której korzysta tylko fundator, wyłącznie do treści bez danych osobowych; model odpowiada u zewnętrznego dostawcy poufnego API. Kart graficznych nie wynajmowaliśmy, a pierwszy pomiar na jednej poufnej karcie z mniejszym modelem nadal jest przed nami.
+Whitepaper prowadzi dziennik wyników ([rozdział 9](../whitepaper-suveria.md#s9)); jego ostatni stan to 15 listopada 2026 r., a szczegóły każdej próby zapisujemy w [aktach fundacji](acta.html). 9 i 10 listopada odbyły się pierwsze próby odbiorowe prototypu, na jednym komputerze i na wymyślonych danych: 4 z 9 zaliczone, 5 częściowo. Od 10 listopada działa Suveria próbna, z której korzysta tylko fundator, wyłącznie do treści bez danych osobowych; model odpowiada u zewnętrznego dostawcy poufnego API. Od 13 listopada fundator próbuje też na dwóch własnych komputerach lokalnego programu z zaszyfrowanym kontenerem (OmniArca) i czterema codziennymi narzędziami, z atrapą zamiast modelu; to test użyteczności, a nie próba ochrony. Kart graficznych nie wynajmowaliśmy, a pierwszy pomiar na jednej poufnej karcie z mniejszym modelem nadal jest przed nami.
 
 Najważniejsza próba: zespół z uprawnieniami operatora próbuje odczytać rozmowy kont testowych, w których ukryto tajne ciągi znaków. Jeśli wyciągnie je ktokolwiek, także my, próba się nie udała.
 

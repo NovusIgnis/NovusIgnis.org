@@ -9,6 +9,13 @@ menu: Dziennik zmian
 
 Dokumenty rozwijamy wraz z wiedzą i doświadczeniem, zachowując historię zmian. Tu zapisujemy, co i kiedy zmieniło się na stronie i w dokumentach, także wtedy, gdy zmiana wynika z uwagi czytelnika. Historia zmian samego statutu jest osobno, w [rejestrze zmian statutu](../statut/rejestr-zmian.md).
 
+## 17 listopada 2026 r.: OmniArca, pierwsze wyniki prób Suverii i publikacja przez cyfrową inteligencję
+
+- W whitepaperze Suverii, w rozdziale 9, dopisaliśmy pierwsze wyniki: wstępne sprawdzenie atestacji trzech dostawców (2 listopada), pierwsze próby na prototypie (9–10 listopada) i próbę domu z atrapą (od 13 listopada). W punkcie 2.1 podajemy nazwę prywatnego kontenera, OmniArca, a nowy punkt 6.3 opisuje ten kontener i codzienne narzędzia, które mają na nim działać. W rozdziale 8 i w przypisie o cenniku Confidential AI zaznaczyliśmy, w jakim zakresie sprawdziliśmy atestację tej oferty.
+- W manifeście, w punkcie 3.3, dopisaliśmy akapit o własnym koszyku na targu (wizja), a akapit „Gdzie jesteśmy dziś” mówi teraz, że Suveria ma lokalny prototyp w pierwszym z czterech etapów prób i korzysta z niego jedna osoba, fundator.
+- W whitepaperze zasad fundacji, w punkcie 11.1, dopisaliśmy dwie zasady: krótkie opracowania o sposobie pracy, narzędziach i wynikach własnych prac może publikować cyfrowa inteligencja według jawnej reguły, z czasem na wstrzymanie i dziennym limitem; informację o słabości zabezpieczeń publikujemy dopiero po jej naprawie.
+- Podstrony [Czym jest Suveria](suveria.md), [Prywatność i bezpieczeństwo Suverii](suveria-prywatnosc.md), [Modele cyfrowej inteligencji w Suverii](suveria-modele.md), [Dlaczego Novus Ignis](dlaczego.md), [Dokumenty](dokumenty.md), [Novus Ignis w skrócie](w-skrocie.md) i [Dalsze filary](fundacja-dalsze-filary.md) opisują stan prób tak samo jak nowe wersje dokumentów. Poprzednie brzmienie każdego dokumentu jest zachowane w jego historii wersji.
+
 ## 11 listopada 2026 r.: pierwsza aktualizacja whitepapera Suverii
 
 - W whitepaperze Suverii, w rozdziale 6, dopisaliśmy pierwszą datowaną aktualizację, zapowiedzianą w tym rozdziale: wagi modelu Kimi K3.1 Pro są publiczne; opisujemy ich rozmiar, licencję, przepisy silników i dostępność w poufnych API na 9 listopada 2026 r. Pierwszym kandydatem na model Suverii pozostaje DeepSeek-V4.1-Flash. Poprzednie brzmienie dokumentu jest zachowane w jego historii wersji.

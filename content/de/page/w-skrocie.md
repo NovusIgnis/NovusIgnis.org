@@ -20,7 +20,7 @@ Wir wollen ein alternatives Internet mitgestalten, dessen höchster Wert die Wü
 ## Wo wir heute stehen
 
 - **Funktioniert:** Die Stiftung ist eingetragen, und Manifest und Whitepaper sind veröffentlicht. Die Stiftung nimmt Spenden per Überweisung an und zeigt jede Einzahlung im [öffentlichen Register der Einzahlungen und Ausgaben](fundacja-rejestr.md); die erste war der Gründungsfonds.
-- **Entwurf:** Suveria ist ein Entwurf, und für das OmniForum entsteht ein erster Prototyp.
+- **Entwurf:** Suveria hat einen lokalen Prototyp in der ersten von vier Versuchsetappen, und für das OmniForum entsteht ein erster Prototyp.
 - **Hypothese:** Wir nehmen an, dass gemeinsame Server, die nach tatsächlicher Nutzung bezahlt werden, pro Dollar mehr digitale Intelligenz bieten können als geschlossene Dienste; wir haben das noch nicht geprüft (Manifest, Abschnitt 2.4).
 - **Vision:** Eigenständige Verwaltung durch digitale Intelligenz und die weiteren Säulen. Die vollständige Einführung der weiteren Säulen ist ein fernes Ziel; davor sind nur kleine Initiativen mit einem festgelegten Ende möglich. Heute leiten Menschen die Stiftung.
 

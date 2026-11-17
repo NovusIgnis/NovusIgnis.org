@@ -2,6 +2,12 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-11-17",
+   "poprzednia": "2026-11-11",
+   "opis": "W rozdziale 9 dopisaliśmy pierwsze wyniki: wstępne sprawdzenie atestacji trzech dostawców (2 listopada), pierwsze próby na prototypie (9–10 listopada) i próbę domu z atrapą (od 13 listopada). W punkcie 2.1 podajemy nazwę prywatnego kontenera, OmniArca, a nowy punkt 6.3 opisuje ten kontener i codzienne narzędzia, które mają na nim działać. W rozdziale 8 i w przypisie o cenniku Confidential AI zaznaczyliśmy, w jakim zakresie sprawdziliśmy atestację tej oferty. Pozostała treść się nie zmieniła. Wersja: 17 listopada 2026 r.",
+   "skrot": "7b2174bd7dde2407837b4d659117069b493e9d93"
+  },
+  {
    "data": "2026-11-11",
    "poprzednia": "2026-11-08",
    "opis": "W rozdziale 6 dopisaliśmy pierwszą datowaną aktualizację, zapowiedzianą w tym rozdziale: wagi Kimi K3.1 Pro są publiczne; opisujemy ich rozmiar, licencję, przepisy silników i dostępność w poufnych API na 9 listopada 2026 r. Pozostała treść dokumentu się nie zmieniła. Wersja: 11 listopada 2026 r.",

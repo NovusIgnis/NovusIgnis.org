@@ -9,6 +9,13 @@ menu: Nhật ký thay đổi
 
 Chúng tôi phát triển tài liệu cùng kiến thức, kinh nghiệm, giữ lịch sử thay đổi. Ở đây ghi điều đổi trên trang, tài liệu và lúc nào, cả khi từ ý kiến người đọc. Lịch sử riêng điều lệ ở [sổ ghi thay đổi điều lệ](../statut/rejestr-zmian.md).
 
+## 17 tháng 11 năm 2026: OmniArca, kết quả đầu tiên của các thử nghiệm Suveria và việc công bố bởi trí tuệ số
+
+- Trong sách trắng Suveria, ở chương 9, chúng tôi bổ sung các kết quả đầu tiên: kiểm tra sơ bộ chứng thực của ba nhà cung cấp (ngày 2 tháng 11), các thử nghiệm đầu tiên trên nguyên mẫu (ngày 9–10 tháng 11) và thử nghiệm ngôi nhà với chương trình giả (từ ngày 13 tháng 11). Ở mục 2.1, chúng tôi nêu tên kho chứa riêng tư, OmniArca, và mục 6.3 mới mô tả kho chứa này cùng các công cụ hằng ngày sẽ chạy trên đó. Ở chương 8 và trong chú thích về bảng giá Confidential AI, chúng tôi ghi rõ đã kiểm tra chứng thực của dịch vụ này đến mức nào.
+- Trong tuyên ngôn, ở mục 3.3, chúng tôi bổ sung một đoạn về chiếc giỏ của riêng mình ở chợ (tầm nhìn), và đoạn “Chúng tôi đang ở đâu hôm nay” nay nói rằng Suveria có nguyên mẫu cục bộ ở giai đoạn đầu tiên trong bốn giai đoạn thử nghiệm và một người, người sáng lập, đang dùng nó.
+- Trong sách trắng về nguyên tắc của quỹ, ở mục 11.1, chúng tôi bổ sung hai nguyên tắc: các bài viết ngắn về cách làm việc, công cụ và kết quả công việc của chính chúng tôi có thể do trí tuệ số công bố theo một quy tắc công khai, có thời gian để tạm dừng và giới hạn mỗi ngày; thông tin về điểm yếu trong các biện pháp bảo vệ chỉ được công bố sau khi đã khắc phục.
+- Các trang [Suveria là gì](suveria.md), [Quyền riêng tư và an toàn Suveria](suveria-prywatnosc.md), [Các mô hình trí tuệ số trong Suveria](suveria-modele.md), [Vì sao Novus Ignis](dlaczego.md), [Tài liệu](dokumenty.md), [Sơ lược về Novus Ignis](w-skrocie.md) và [Các trụ cột tiếp theo](fundacja-dalsze-filary.md) mô tả tình trạng thử nghiệm giống như các phiên bản mới của tài liệu. Cách diễn đạt trước đây của mỗi tài liệu được lưu trong lịch sử phiên bản của nó.
+
 ## 11 tháng 11 năm 2026: bản cập nhật đầu tiên của sách trắng Suveria
 
 - Trong sách trắng Suveria, ở chương 6, chúng tôi bổ sung bản cập nhật có ngày đầu tiên đã báo trước trong chương này: trọng số của mô hình Kimi K3.1 Pro đã công khai; chúng tôi mô tả kích thước, giấy phép, công thức của các bộ máy và khả năng có sẵn trong API bảo vệ tính bí mật tính đến ngày 9 tháng 11 năm 2026. DeepSeek-V4.1-Flash vẫn là ứng viên thứ nhất cho mô hình của Suveria. Cách diễn đạt trước đây của tài liệu được lưu trong lịch sử phiên bản của nó.

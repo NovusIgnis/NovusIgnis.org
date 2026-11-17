@@ -13,6 +13,8 @@ Here we show every payment into the foundation's account and every expense, with
 
 | Date | Type | Amount | Description |
 | --- | --- | --- | --- |
+| 17 Nov 2026 | donation outside the account | USD 5.00 | The founder privately paid for credits with the provider Tinfoil (row below) and gave it as a donation for statutory purposes |
+| 17 Nov 2026 | expense | USD 5.00 | Credits with the provider Tinfoil for model queries in the Suveria prototype; Tinfoil is one of the three providers we are testing the prototype with. Paid with the founder's donation in the row above |
 | 31 Oct 2026 | donation outside the account | EUR 84.87 | The founder privately paid the foundation's hosting invoice (row below) and gave it as a donation for statutory purposes |
 | 31 Oct 2026 | expense | EUR 84.87 | Hosting of the novusignis.org website for one year, until 30 Oct 2027 (Infomaniak, invoice 8499471: EUR 69.00 plus EUR 15.87 VAT). The free plan had 10 MB and provided no server logs for statistics. Paid with the founder's donation in the row above |
 | 31 Oct 2026 | contribution | PLN 1,000.00 | Founding fund contributed by the founder (§ 9(1) of the statute) |

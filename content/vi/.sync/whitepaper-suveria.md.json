@@ -6,8 +6,8 @@
    "t": "# Suveria: prywatna praca z cyfrową inteligencją"
   },
   {
-   "h": "312f1e4d3ceef343f5a608ad76d9b419e46983be",
-   "t": "Wersja z 11 listopada 2026 r. Dokument rozwija zasady manifestu dotyczące Suveri"
+   "h": "25ff9e84154869da520fe61d754b5d9059186a99",
+   "t": "Wersja z 17 listopada 2026 r. Dokument rozwija zasady manifestu dotyczące Suveri"
   },
   {
    "h": "e43ebb1869789c4a772e39062de093ea9f63e516",
@@ -114,7 +114,7 @@
    "t": "### 2.1. Własne urządzenia i opcjonalne serwery"
   },
   {
-   "h": "a97bfe0391fb1ad904941c00001f37eb6bebcd50",
+   "h": "82bbc804bb162ebeb5e7edcb16f08f78571bd53a",
    "t": "Podstawowym miejscem przechowywania prywatnych rozmów, plików i pamięci mają być"
   },
   {
@@ -382,6 +382,26 @@
    "t": "Prywatna przestrzeń może służyć także pracy na rzecz wspólnych projektów. Użytko"
   },
   {
+   "h": "2c89afb2e65d5496b71aeb867df6a9e1063d3c17",
+   "t": "### 6.3. OmniArca i dodatki"
+  },
+  {
+   "h": "26d6259a9ba29cbc088ed171de853e9b5fef5c79",
+   "t": "Prywatny kontener z punktu 2.1 nosi nazwę OmniArca (*arca* to po łacinie skrzyni"
+  },
+  {
+   "h": "fca6b5efcd661056ef01b3728567f4caa8bc8ef8",
+   "t": "Na OmniArce mają działać dodatki, czyli codzienne narzędzia, które pracują na je"
+  },
+  {
+   "h": "6d23b0ebfabce1ac686999678b698cc94ba57be4",
+   "t": "Rozmowa z cyfrową inteligencją jest w tym układzie pierwszą usługą, z której Omn"
+  },
+  {
+   "h": "5ba43e25ba2adf32698f3b07b51ee0820885cd55",
+   "t": "Stan na 15 listopada 2026 r.: projekt w lokalnej próbie (rozdział 9). Prototyp m"
+  },
+  {
    "h": "5d19336c5e458cf2b8392ec3b55a4237bc314c45",
    "t": "## 7. Skala: od 30 osób do całej ludzkości"
   },
@@ -446,7 +466,7 @@
    "t": "Co z tego wynika:"
   },
   {
-   "h": "ab73ba12e2743f9c5d8066e97684ee616336eede",
+   "h": "d18eed280be8d121320dbc3ba19c6b8a436e09cd",
    "t": "- Dla przyjętego profilu ceny API z deklarowaną poufnością wynoszą ok. 0,70–1,25"
   },
   {
@@ -568,6 +588,18 @@
   {
    "h": "9696121af64a44ed72b2576bac2bbe215a83ecb4",
    "t": "**Dziennik wyników.** Stan na 29 października 2026 r.: nie przeprowadziliśmy jes"
+  },
+  {
+   "h": "a5296127ce2ad476a99038d8324d663161609853",
+   "t": "**Wstępne sprawdzenie dostawców (2 listopada 2026 r.).** To nie są próby opisane"
+  },
+  {
+   "h": "a08798eecd523ac909c6cc1a74c9906522762025",
+   "t": "**Pierwsze próby na prototypie (9–10 listopada 2026 r.).** Dziewięć prób z tego "
+  },
+  {
+   "h": "21cdea70cf5d4f1258762b6549e667f85576b390",
+   "t": "**Próba domu z atrapą (od 13 listopada 2026 r., stan na 15 listopada).** To etap"
   },
   {
    "h": "50f71b8a55c7034c5d1de2464d7a6f073408ea5a",
@@ -738,7 +770,7 @@
    "t": "[^itu]: [ITU: Facts and Figures 2025, korzystanie z internetu](https://www.itu.i"
   },
   {
-   "h": "abbb31456e25a47ab7e01cfd95027bed65acef8e",
+   "h": "abc771c4e7cfe7354449e59a3c667c24f3433603",
    "t": "[^cai]: [Confidential AI: cennik](https://confidential.ai/pricing). Cennik dosta"
   },
   {

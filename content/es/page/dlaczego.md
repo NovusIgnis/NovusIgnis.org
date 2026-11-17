@@ -49,7 +49,7 @@ Más información: [manifiesto, introducción](../manifest.md#top), [apartado 3.
 
 El manifiesto lo dice claramente:
 
-> La fundación está registrada, y el manifiesto y los whitepapers están publicados. OmniForum tiene un primer prototipo en construcción y Suveria es un proyecto. El cálculo de costos del apartado 2.4 es una hipótesis por comprobar, y la gestión autónoma por parte de la inteligencia digital (apartado 7.2) y los siguientes pilares (capítulo 9) son una visión.
+> La fundación está registrada, y el manifiesto y los whitepapers están publicados. Suveria tiene un prototipo local en la primera de las cuatro etapas de pruebas: lo usa una sola persona, el fundador, y vamos añadiendo los resultados al registro de su whitepaper. OmniForum tiene un primer prototipo en construcción. El cálculo de costos del apartado 2.4 es una hipótesis por comprobar, y la gestión autónoma por parte de la inteligencia digital (apartado 7.2) y los siguientes pilares (capítulo 9) son una visión.
 
 Los whitepapers son documentos que desarrollamos junto con los proyectos: describen las formas técnicas y organizativas de llevar estas ideas a la práctica, su justificación y las limitaciones conocidas.
 

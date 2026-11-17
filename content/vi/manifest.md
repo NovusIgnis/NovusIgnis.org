@@ -1,8 +1,8 @@
 # Tuyên ngôn của Quỹ Novus Ignis
 
-Phiên bản ngày 8 tháng 11 năm 2026
+Phiên bản ngày 17 tháng 11 năm 2026
 
-*Bản dịch do trí tuệ số thực hiện dựa trên bản gốc tiếng Ba Lan ngày 8 tháng 11 năm 2026. Khi có khác biệt, văn bản tiếng Ba Lan có giá trị quyết định.*
+*Bản dịch do trí tuệ số thực hiện dựa trên bản gốc tiếng Ba Lan ngày 17 tháng 11 năm 2026. Khi có khác biệt, văn bản tiếng Ba Lan có giá trị quyết định.*
 
 ## Một internet dựa trên phẩm giá con người
 
@@ -26,7 +26,7 @@ Trong phần tiếp theo của tuyên ngôn, chúng tôi trình bày rộng hơn
 
 Bổ sung cho tuyên ngôn là các sách trắng được phát triển cùng những dự án về [Suveria](whitepaper-suveria.md), [OmniForum](whitepaper-omniforum.md), [nguyên tắc hoạt động của quỹ](whitepaper-zasady-fundacji.md) và [tài liệu huấn luyện và bộ chuẩn đánh giá mô hình](whitepaper-materialy-i-benchmark.md); chúng tôi mời những ai quan tâm đến cách hiện thực hóa các ý tưởng này về mặt kỹ thuật đọc các tài liệu đó. Chúng trình bày những giải pháp kỹ thuật và tổ chức hiện tại, cơ sở lý giải cùng những hạn chế đã biết. Suveria và OmniForum hiện ở giai đoạn đầu, từ các bản thiết kế đến những nguyên mẫu đầu tiên; các sách trắng cho thấy chúng tôi đã kiểm tra điều gì, đang làm gì và những khả năng nào còn cần nghiên cứu.
 
-**Chúng tôi đang ở đâu hôm nay.** Quỹ đã được đăng ký, còn tuyên ngôn và các sách trắng đã được công bố. Nguyên mẫu đầu tiên của OmniForum đang được xây dựng, còn Suveria là một bản thiết kế. Phép tính chi phí ở mục 2.4 là giả thuyết cần kiểm tra, còn việc trí tuệ số tự quản lý (mục 7.2) và các trụ cột tiếp theo (chương 9) là tầm nhìn.
+**Chúng tôi đang ở đâu hôm nay.** Quỹ đã được đăng ký, còn tuyên ngôn và các sách trắng đã được công bố. Suveria có một nguyên mẫu chạy cục bộ ở giai đoạn đầu tiên trong bốn giai đoạn thử nghiệm: chỉ một người sử dụng nó, là người sáng lập, và chúng tôi bổ sung kết quả vào nhật ký trong sách trắng của Suveria. Nguyên mẫu đầu tiên của OmniForum đang được xây dựng. Phép tính chi phí ở mục 2.4 là giả thuyết cần kiểm tra, còn việc trí tuệ số tự quản lý (mục 7.2) và các trụ cột tiếp theo (chương 9) là tầm nhìn.
 
 ## Mục lục
 
@@ -197,6 +197,8 @@ Chúng tôi cũng muốn xây bản đồ ấy quanh những sở thích hằng 
 Kết nối hai không gian này cho phép giữ ranh giới lành mạnh giữa điều riêng tư thầm kín và đời sống công dân. Từ quá trình suy ngẫm riêng dài và đầy do dự trong Suveria, mỗi người có thể chắt lọc một câu hỏi hoặc lập luận đã suy xét rồi chủ động công bố trong OmniForum, đồng thời giữ phần còn lại của ghi chép và động cơ cho riêng mình. Chúng tôi gọi bước đi có ý thức này là Nghi lễ Ignis (*Caerimonia Ignis*). Ngược lại, cơ sở kiến thức chung của OmniForum có thể làm tài liệu cho tìm tòi riêng, kể cả thông qua những tiện ích bổ sung đơn giản tại những nơi mọi người vốn trò chuyện trực tuyến hằng ngày ngoài Novus Ignis.
 
 Với chúng tôi, Suveria và OmniForum là bước đầu hướng tới một hệ sinh thái rộng hơn của internet thay thế, lấy phẩm giá con người làm giá trị cao nhất. Chúng tôi tin rằng những nguyên tắc ấy, như bảo vệ phẩm giá, định dạng dữ liệu mở cho phép rời đi với thành quả của mình bất cứ lúc nào và mức phí gần chi phí duy trì hạ tầng thực tế nhất có thể, theo thời gian có thể định hình thêm các công cụ số hằng ngày. Chúng tôi muốn chất lượng và tính trung thực của chúng đem lại lựa chọn thực sự bên cạnh dịch vụ thương mại.
+
+Chúng tôi hình dung rằng trong một hệ sinh thái như vậy, con người không còn phải đi từ quầy này sang quầy khác để xin quyền truy cập vào chính đồ của mình. Điều đó giống như dạo chợ với chiếc giỏ của riêng mình hơn: mọi thứ thuộc về mình đều ở bên mình, lấy từ các dịch vụ những gì đang cần, và lúc nào cũng có thể sang một sạp hàng khác. Dịch vụ chỉ nhận để làm việc những gì con người chủ động đưa cho nó, và chỉ trong thời gian cần cho nhiệm vụ. Cũng như người bán hàng nhìn thấy thứ mình đang cân, dịch vụ nhìn thấy những tài liệu được giao cho nó; vì vậy, với mỗi giải pháp, chúng tôi mô tả ai xử lý chúng và ở đâu. Hiện đây vẫn là tầm nhìn. Bước đầu tiên của nó, một vùng chứa riêng tư với các công cụ hằng ngày, đang được thử nghiệm cục bộ: chúng tôi mô tả nó trong [sách trắng Suveria](whitepaper-suveria.md) (mục 6.3), bổ sung kết quả vào nhật ký kết quả ở đó (chương 9), và ai muốn tham gia sẽ tìm thấy ở đó lời mời tham gia thử nghiệm.
 
 Chúng tôi mô tả kiến trúc an toàn chi tiết, cơ chế làm việc với lập luận và kế hoạch thử nghiệm kỹ thuật được bổ sung kết quả mới trong các sách trắng [Suveria](whitepaper-suveria.md) và [OmniForum](whitepaper-omniforum.md) đang được phát triển song song.
 

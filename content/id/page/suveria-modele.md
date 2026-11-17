@@ -9,7 +9,7 @@ menu: Model
 
 Model kecerdasan digital adalah program yang membaca kata-kata Anda dan menyusun jawaban; asisten Suveria dimaksudkan bekerja dengan model tersebut. Halaman ini menjelaskan sumber model, cara memilihnya, apa yang terjadi saat model berganti, dan prinsip yang dimaksudkan diikuti asisten secara terbuka.
 
-Saat ini Suveria masih berupa rancangan. Catatan hasil whitepaper (status pada 29 Oktober 2026) menyatakan dengan jelas: kami belum menjalankan model apa pun di Suveria ataupun satu pun percobaan yang dijelaskan. Semua uraian berikut merupakan niat dan kandidat, bukan layanan yang berfungsi.
+Saat ini Suveria masih berupa rancangan dengan prototipe lokal yang sedang diuji coba. Catatan hasil whitepaper (status pada 15 November 2026) menyatakan dengan jelas: pada 10 November pendiri melakukan percakapan pertama dalam prototipe di komputer yayasan, dengan model pada penyedia eksternal, tetapi kami belum menyewa kartu grafis, dan percobaan perlindungan yang terpenting belum kami jalankan. Semua uraian berikut merupakan niat dan kandidat, bukan layanan yang berfungsi.
 
 Selengkapnya: [whitepaper Suveria, bab 9](../whitepaper-suveria.md#s9).
 

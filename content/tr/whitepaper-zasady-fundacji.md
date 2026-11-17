@@ -1,8 +1,8 @@
 # Novus Ignis Vakfı’nın işleyiş ilkeleri: sürdürme, iş birliği ve yetki devri
 
-8 Kasım 2026 tarihli sürüm. Bu belge, manifestoyu örgütlenme konularında geliştirir: hizmetleri nasıl sürdürdüğümüz, ortak parayı nasıl yönettiğimiz, nasıl iş birliği yaptığımız ve yetkiyi nasıl devretmek istediğimiz. Yönetmelik olarak kabul etmeyi amaçladığımız ilkeleri ve bunların gerektireceği vakıf senedi değişikliklerini anlatır. Bu teknik raporun kendisi vakıf senedini, vakıf organlarının yetkilerini veya hesap ve muhasebe kurallarını değiştirmez.
+17 Kasım 2026 tarihli sürüm. Bu belge, manifestoyu örgütlenme konularında geliştirir: hizmetleri nasıl sürdürdüğümüz, ortak parayı nasıl yönettiğimiz, nasıl iş birliği yaptığımız ve yetkiyi nasıl devretmek istediğimiz. Yönetmelik olarak kabul etmeyi amaçladığımız ilkeleri ve bunların gerektireceği vakıf senedi değişikliklerini anlatır. Bu teknik raporun kendisi vakıf senedini, vakıf organlarının yetkilerini veya hesap ve muhasebe kurallarını değiştirmez.
 
-*Bu çeviri, 8 Kasım 2026 tarihli Lehçe özgün metne dayanarak dijital zekâ tarafından yapılmıştır. Farklılık olması halinde Lehçe metin geçerlidir.*
+*Bu çeviri, 17 Kasım 2026 tarihli Lehçe özgün metne dayanarak dijital zekâ tarafından yapılmıştır. Farklılık olması halinde Lehçe metin geçerlidir.*
 
 ## 1. Vakıf senedi, manifesto, yönetmelikler ve bu belge
 
@@ -340,7 +340,7 @@ Görev ortak bütçeyi veya vakfın ayırdığı hesaplama gücünü kullanıyor
 
 Katılımcı katkısını nasıl sunacağını kendi seçer: adıyla, kalıcı takma adla veya yalnızca ilgili projeye atanmış adla. Sonra bu katkıyı kendi profiline bağlayabilir. Takma ad kimliğin açıklanmasını sınırlar, ancak tek başına anonimlik sağlamaz.
 
-Çalışmadan önce görev koşulları hangi çalışma kaydını açacağımızı ve yayıma nasıl hazırlayacağımızı belirler. Çalışma özel taslakta başlar. Yayımlamadan önce kişisel verilerin, teknik sırların ve düzeltilene kadar güvenlik açıklarına ilişkin bilgilerin kaldırılmasına zaman bırakırız. Böyle içeriği otomatik saptamak yardımcı olur, ancak kaydı her zaman insan da inceler. Yayımlanan sürüm, karar gerekçesini ve atladıklarımızın bilgisini, bunu söylemek de güvenli olduğu ölçüde korur.
+Çalışmadan önce görev koşulları hangi çalışma kaydını açacağımızı ve yayıma nasıl hazırlayacağımızı belirler. Çalışma özel taslakta başlar. Yayımlamadan önce kişisel verilerin, teknik sırların ve düzeltilene kadar güvenlik açıklarına ilişkin bilgilerin kaldırılmasına zaman bırakırız. Böyle içeriği otomatik saptamak yardımcı olur, ancak kaydı insan da inceler. Çalışma biçimi, araçlar ve kendi çalışmalarımızın sonuçları üzerine, kişilerin verilerini ve para, hukuk ya da sağlık konularını içermeyen kısa notlar bunun istisnasıdır: böyle kayıtları dijital zekâ, açık bir kurala göre, bir insanın yayını durdurabileceği bir sürenin ardından ve günlük bir sınırla yayımlayabilir; bu kuralın kapsamını ancak itirazsız geçen bir dizi yayından ve yönetim kurulu kararından sonra genişletiriz. Bir güvenlik zayıflığına ilişkin bilgiyi ancak giderildikten sonra, çözümü başka insanlar da kullanıyorsa ayrıca onların güncelleme için ihtiyaç duydukları sürenin ardından yayımlarız. Yayımlanan sürüm, karar gerekçesini ve atladıklarımızın bilgisini, bunu söylemek de güvenli olduğu ölçüde korur.
 
 Tek görevde birkaç kişi çalışabilir: her biri farklı yaklaşımı araştırır; hepsi engellerde birbirine yardımcı olur. Ortak görev açıklaması beklenen sonucu, sonuçları aktarma yolunu ve kabul ölçütlerini belirler. Dijital zekânın desteklediği koordinatör çözümleri karşılaştırır, seçimi gerekçelendirir ve en iyi öğeleri birleştirir; ancak hazır sonucun kabulüne denetlenebilir biçimde insanlar karar verir. Sonunda kullanılmayan seçeneklerden çıkarılan sonuçlar dahil bütün katılımcıların katkısını belgeleriz.
 

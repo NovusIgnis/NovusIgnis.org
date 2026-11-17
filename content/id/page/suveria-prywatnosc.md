@@ -11,7 +11,7 @@ Halaman ini ditujukan bagi orang yang ingin mengetahui bentuk perlindungan priva
 
 Satu prinsip menata keseluruhannya: privasi tidak boleh bertumpu pada kepercayaan terhadap niat baik yayasan ataupun administrator server, melainkan pada mekanisme pengamanan yang cara kerjanya dapat diperiksa secara independen. Manifesto menyatakannya demikian: "Setiap janji keamanan harus memiliki bukti dalam kode dan silikon, bukan hanya dalam kata-kata kami." Perangkat Anda sendiri dimaksudkan menjadi tempat utama penyimpanan percakapan, dan kami tidak membuat akses tersembunyi ke konten pribadi.
 
-Saat ini Suveria masih berupa rancangan. Semua uraian berikut menjelaskan cara kerja yang dituju; belum ada satu pun percobaan untuk mengonfirmasinya yang kami jalankan.
+Saat ini Suveria masih berupa rancangan. Semua uraian berikut menjelaskan cara kerja yang dituju. Percobaan pertama pada prototipe (9–10 November 2026) menghasilkan 4 lulus dan 5 lulus sebagian, tetapi percobaan perlindungan yang terpenting, ketika tim dengan kewenangan operator mencari data tersembunyi, belum kami jalankan.
 
 Selengkapnya: [manifesto, bagian 2.2](../manifest.md#s2-2) dan [bagian 3.1](../manifest.md#s3-1).
 
@@ -86,7 +86,7 @@ Selengkapnya: [whitepaper Suveria, bab 5](../whitepaper-suveria.md#s5).
 
 Percobaan terpenting: tim dengan kewenangan operator di luar lingkungan konfidensial (gerbang, disk, jaringan, log) berusaha membaca percakapan akun uji yang disisipi rangkaian karakter rahasia. Jika siapa pun berhasil mengambilnya, termasuk kami, percobaan gagal.
 
-Sebelum menyebut rilis mana pun konfidensial, kami akan mendokumentasikan antara lain atestasi yang benar, penolakan pengiriman data setelah penggantian kode atau kunci, ketiadaan konten dalam log, serta penghapusan dan pemulihan. Hasilnya, termasuk kegagalan, masuk ke catatan hasil. Status pada 29 Oktober 2026: kami belum menjalankan satu pun percobaan yang dijelaskan.
+Sebelum menyebut rilis mana pun konfidensial, kami akan mendokumentasikan antara lain atestasi yang benar, penolakan pengiriman data setelah penggantian kode atau kunci, ketiadaan konten dalam log, serta penghapusan dan pemulihan. Hasilnya, termasuk kegagalan, masuk ke catatan hasil. Status pada 15 November 2026: percobaan pertama pada prototipe, pada satu komputer dan dengan data rekaan, menghasilkan 4 lulus dan 5 lulus sebagian; percobaan terpenting belum kami jalankan.
 
 Kami ingin menjalankan percobaan secara terbuka. Jika Anda bekerja dalam keamanan, kriptografi, infrastruktur, atau aplikasi, atau ingin menelaah rancangan secara kritis, tulis ke salve@novusignis.org dengan subjek "[Bergabung] Percobaan Suveria".
 

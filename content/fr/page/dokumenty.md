@@ -17,7 +17,7 @@ Un document de niveau inférieur ne peut contredire un document de niveau supér
 
 ## Liste des documents
 
-Suveria est un projet, et OmniForum a un prototype en construction ; les livres blancs décrivent donc des intentions et des limites, et non des services en fonctionnement ; chacun le précise dès son premier paragraphe. Pour en savoir plus : [manifeste, introduction](../manifest.md#top).
+Suveria a un prototype local à la première étape d’essais, et OmniForum un prototype en construction ; les livres blancs décrivent donc des intentions et des limites, et non des services en fonctionnement ; chacun le précise dès son premier paragraphe. Pour en savoir plus : [manifeste, introduction](../manifest.md#top).
 
 | Document | Contenu | Version | Temps de lecture | Langue |
 |---|---|---|---|---|

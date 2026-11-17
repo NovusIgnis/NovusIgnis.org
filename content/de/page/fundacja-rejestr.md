@@ -13,6 +13,8 @@ Hier zeigen wir jede Einzahlung auf das Konto der Stiftung und jede Ausgabe mit 
 
 | Datum | Art | Betrag | Beschreibung |
 | --- | --- | --- | --- |
+| 17.11.2026 | Spende außerhalb des Kontos | 5,00 USD | Der Stifter hat Guthaben beim Anbieter Tinfoil (Zeile darunter) privat bezahlt und dies als Spende für satzungsgemäße Zwecke überlassen |
+| 17.11.2026 | Ausgabe | 5,00 USD | Guthaben beim Anbieter Tinfoil für Anfragen an Modelle im Prototyp von Suveria; Tinfoil ist einer der drei Anbieter, mit denen wir den Prototyp erproben. Bezahlt durch die Spende des Stifters aus der Zeile darüber |
 | 31.10.2026 | Spende außerhalb des Kontos | 84,87 EUR | Der Stifter hat die Hosting-Rechnung der Stiftung (Zeile darunter) privat bezahlt und dies als Spende für satzungsgemäße Zwecke überlassen |
 | 31.10.2026 | Ausgabe | 84,87 EUR | Hosting der Website novusignis.org für ein Jahr, bis zum 30.10.2027 (Infomaniak, Rechnung 8499471: 69,00 EUR und 15,87 EUR MwSt.). Das kostenlose Paket hatte 10 MB und stellte keine Serverprotokolle für Statistiken bereit. Bezahlt durch die Spende des Stifters aus der Zeile darüber |
 | 31.10.2026 | Einzahlung | 1.000,00 PLN | Vom Stifter eingebrachter Gründungsfonds (§ 9 Abs. 1 der Satzung) |

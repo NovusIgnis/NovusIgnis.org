@@ -17,7 +17,7 @@ Tài liệu cấp dưới không được trái cấp trên: tuyên ngôn không
 
 ## Danh sách tài liệu
 
-Suveria là bản thiết kế, OmniForum có nguyên mẫu đang xây dựng, nên sách trắng mô tả ý định và giới hạn, không phải dịch vụ đang hoạt động; mỗi sách nói rõ ngay đoạn đầu. Xem thêm: [tuyên ngôn, phần mở đầu](../manifest.md#top).
+Suveria có nguyên mẫu cục bộ ở giai đoạn thử nghiệm đầu tiên, OmniForum có nguyên mẫu đang xây dựng, nên sách trắng mô tả ý định và giới hạn, không phải dịch vụ đang hoạt động; mỗi sách nói rõ ngay đoạn đầu. Xem thêm: [tuyên ngôn, phần mở đầu](../manifest.md#top).
 
 | Tài liệu | Nội dung | Phiên bản | Thời gian đọc | Ngôn ngữ |
 |---|---|---|---|---|

@@ -2,6 +2,11 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-11-17",
+   "poprzednia": "2026-11-11",
+   "opis": "Nel capitolo 9 abbiamo aggiunto i primi risultati: la verifica preliminare dell'attestazione di tre fornitori (2 novembre), le prime prove sul prototipo (9–10 novembre) e la prova domestica con un simulacro (dal 13 novembre). Al punto 2.1 indichiamo il nome del contenitore privato, OmniArca, e il nuovo punto 6.3 descrive questo contenitore e gli strumenti quotidiani che dovranno funzionarvi. Nel capitolo 8 e nella nota sul listino di Confidential AI abbiamo indicato in quale misura abbiamo verificato l'attestazione di questa offerta. Il resto del documento non è cambiato. Versione: 17 novembre 2026."
+  },
+  {
    "data": "2026-11-11",
    "poprzednia": "2026-11-08",
    "opis": "Nel capitolo 6 abbiamo aggiunto il primo aggiornamento datato annunciato in quel capitolo: i pesi di Kimi K3.1 Pro sono pubblici; ne descriviamo la dimensione, la licenza, le ricette dei motori e la disponibilità nelle API confidenziali al 9 novembre 2026. Il resto del documento non è cambiato. Versione: 11 novembre 2026."

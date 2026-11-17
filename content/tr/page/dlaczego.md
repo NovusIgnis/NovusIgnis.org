@@ -49,7 +49,7 @@ Daha fazlası: [manifesto, giriş](../manifest.md#top), [3.1. madde](../manifest
 
 Manifesto bunu açıkça söylüyor:
 
-> Vakıf tescil edildi, manifesto ve teknik raporlar yayımlandı. OmniForum’un ilk prototipi yapım aşamasında, Suveria ise bir tasarımdır. 2.4. maddedeki maliyet hesabı sınanacak bir hipotezdir; vakfın dijital zekâ tarafından bağımsız biçimde yönetilmesi (7.2. madde) ve sonraki sütunlar (9. bölüm) ise bir vizyondur.
+> Vakıf tescil edildi, manifesto ve teknik raporlar yayımlandı. Suveria’nın dört deneme aşamasının ilkinde yerel bir prototipi var: onu tek bir kişi, kurucu kullanıyor ve sonuçları Suveria teknik raporundaki günlüğe ekliyoruz. OmniForum’un ilk prototipi yapım aşamasında. 2.4. maddedeki maliyet hesabı sınanacak bir hipotezdir; vakfın dijital zekâ tarafından bağımsız biçimde yönetilmesi (7.2. madde) ve sonraki sütunlar (9. bölüm) ise bir vizyondur.
 
 Teknik raporlar, projelerle birlikte geliştirilen belgelerdir: bu fikirleri hayata geçirmenin teknik ve örgütsel yollarını, gerekçelerini ve bilinen sınırlamalarını anlatırlar.
 

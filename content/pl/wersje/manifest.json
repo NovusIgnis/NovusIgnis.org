@@ -2,6 +2,12 @@
  "dokument": "manifest.md",
  "wersje": [
   {
+   "data": "2026-11-17",
+   "poprzednia": "2026-11-08",
+   "opis": "W punkcie 3.3 dopisaliśmy akapit o własnym koszyku na targu: to wizja ekosystemu, w którym człowiek ma swoje rzeczy u siebie, a usługa dostaje tylko to, co jej świadomie poda; akapit odsyła do whitepapera Suverii. Akapit „Gdzie jesteśmy dziś” mówi teraz, że Suveria ma lokalny prototyp w pierwszym z czterech etapów prób i korzysta z niego jedna osoba, fundator. Pozostała treść się nie zmieniła. Wersja: 17 listopada 2026 r.",
+   "skrot": "66147cbdf65d30f1d2556adac3dca35abcbe219b"
+  },
+  {
    "data": "2026-11-08",
    "poprzednia": "2026-11-03",
    "opis": "Zmieniliśmy zapis nazwy Omniforum na OmniForum, tak samo jak w nazwach OmniActa i OmniVox. Treść dokumentu poza tym się nie zmieniła. Wersja: 8 listopada 2026 r.",

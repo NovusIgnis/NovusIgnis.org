@@ -49,7 +49,7 @@ Xem thêm: [tuyên ngôn, phần mở đầu](../manifest.md#top), [mục 3.1](.
 
 Tuyên ngôn nói rõ:
 
-> Quỹ đã được đăng ký, còn tuyên ngôn và các sách trắng đã được công bố. Nguyên mẫu đầu tiên của OmniForum đang được xây dựng, còn Suveria là một bản thiết kế. Phép tính chi phí ở mục 2.4 là giả thuyết cần kiểm tra, còn việc trí tuệ số tự quản lý (mục 7.2) và các trụ cột tiếp theo (chương 9) là tầm nhìn.
+> Quỹ đã được đăng ký, còn tuyên ngôn và các sách trắng đã được công bố. Suveria có một nguyên mẫu chạy cục bộ ở giai đoạn đầu tiên trong bốn giai đoạn thử nghiệm: chỉ một người sử dụng nó, là người sáng lập, và chúng tôi bổ sung kết quả vào nhật ký trong sách trắng của Suveria. Nguyên mẫu đầu tiên của OmniForum đang được xây dựng. Phép tính chi phí ở mục 2.4 là giả thuyết cần kiểm tra, còn việc trí tuệ số tự quản lý (mục 7.2) và các trụ cột tiếp theo (chương 9) là tầm nhìn.
 
 Các sách trắng là tài liệu được phát triển cùng dự án: mô tả cách hiện thực hóa những ý tưởng này về kỹ thuật và tổ chức, cơ sở lý giải cùng hạn chế đã biết.
 

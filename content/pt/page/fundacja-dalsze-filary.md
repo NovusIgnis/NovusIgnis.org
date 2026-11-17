@@ -7,7 +7,7 @@ menu: Os demais pilares
 ---
 # Os demais pilares
 
-Esta página conta aonde a fundação quer chegar além do software e como cuida para não partir cedo demais. Hoje, atuamos exclusivamente no Pilar I: a Suveria é um projeto, e o OmniForum tem um protótipo em construção. Os Pilares II e III são uma visão, e não trabalhos em andamento.
+Esta página conta aonde a fundação quer chegar além do software e como cuida para não partir cedo demais. Hoje, atuamos exclusivamente no Pilar I: a Suveria tem um protótipo local na primeira etapa de testes, e o OmniForum, um protótipo em construção. Os Pilares II e III são uma visão, e não trabalhos em andamento.
 
 ## Visão geral dos três pilares
 
