@@ -46,6 +46,8 @@ jobs:
           node-version: '22'
 
       - name: Budowa strony
+        env:
+          NOVUS_KONTAKT: ${{ vars.NOVUS_KONTAKT }}
         run: node tools/build.mjs
 
       - name: Kontrola stron
