@@ -277,6 +277,8 @@
     "not_translated": "Ten dokument nie ma jeszcze wersji w tym języku.",
     "reading_original": "Czytasz oryginał w języku polskim.",
     "remark": {
+      "vox": "Publicznie w OmniVox",
+      "vox_title": "Wpis w OmniVox jest publiczny od razu po wysłaniu, w odróżnieniu od wiadomości e-mail. Otworzy się formularz z przygotowanym tekstem; nic nie zostanie wysłane, dopóki sam nie klikniesz.",
       "button": "Mam uwagę",
       "copy": "Kopiuj treść",
       "copied": "Skopiowano",

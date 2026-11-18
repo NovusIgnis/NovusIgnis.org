@@ -277,6 +277,8 @@
     "not_translated": "Bu belgenin henüz bu dilde bir sürümü yok.",
     "reading_original": "Lehçe özgün metni okuyorsun.",
     "remark": {
+      "vox": "OmniVox'ta herkese açık",
+      "vox_title": "OmniVox'taki bir kayıt, e-postanın aksine gönderildiği anda herkese açık olur. Hazırlanmış metinle bir form açılır; siz kendiniz gönder düğmesine tıklamadıkça hiçbir şey gönderilmez.",
       "button": "Bir yorumum var",
       "copy": "Metni kopyala",
       "copied": "Kopyalandı",

@@ -277,6 +277,8 @@
     "not_translated": "Tài liệu này chưa có bản bằng ngôn ngữ này.",
     "reading_original": "Bạn đang đọc bản gốc tiếng Ba Lan.",
     "remark": {
+      "vox": "Công khai trên OmniVox",
+      "vox_title": "Bài viết trên OmniVox được công khai ngay khi gửi, khác với e-mail. Một biểu mẫu sẽ mở ra với nội dung đã soạn sẵn; sẽ không có gì được gửi cho đến khi chính bạn nhấn gửi.",
       "button": "Tôi có ý kiến",
       "copy": "Sao chép nội dung",
       "copied": "Đã sao chép",

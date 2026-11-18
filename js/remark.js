@@ -72,6 +72,38 @@
     return m;
   }
 
+  // Druga droga obok poczty: publiczny wpis w OmniVox przez formularz bez konta (pl i en). Formularz tylko się
+  // uzupełnia z adresu; wysyła go czytelnik. Adres w tej samej domenie, nic nie jest wysyłane z tej strony.
+  const MAX_VOX = 1800;
+  const docId = document.body.getAttribute('data-doc') || '';
+  const cut = pageUrl.lastIndexOf('/' + lang + '/');
+  const voxBase = (cut >= 0 ? pageUrl.slice(0, cut + 1) : location.origin + '/') + (lang === 'pl' ? 'pl' : 'en') + '/omnivox.html';
+  function aboutFor(section) {
+    if (!docId) return '';
+    const m = section && /^s(\d+(?:-\d+)*)$/.exec(section.id);
+    return docId + (m ? ':' + m[1].replace(/-/g, '.') : '');
+  }
+  function voxUrl(quote, section, kind) {
+    let n = MAX_QUOTE, url = '';
+    for (;;) {
+      const m = compose(quote, section, n, kind);
+      const qs = [];
+      const about = aboutFor(section);
+      if (about) qs.push('about=' + encodeURIComponent(about));
+      qs.push('text=' + encodeURIComponent(m.subject + '\n\n' + m.body));
+      qs.push('s=people');
+      url = voxBase + '?' + qs.join('&');
+      if (url.length <= MAX_VOX || n <= 40) return url;
+      n -= 40;
+    }
+  }
+  function voxLink(a, extra) {
+    a.textContent = ui.vox + (extra || '');
+    if (ui.vox_title) a.title = ui.vox_title;
+    a.rel = 'noopener';
+    return a;
+  }
+
   // Podpowiedź pod tytułem dokumentu.
   if (h1 && ui.hint) {
     const hint = document.createElement('p');
@@ -94,6 +126,14 @@
     a.textContent = ui.section;
     a.setAttribute('aria-label', ui.section_label + ' ' + headingText(h));
     h.appendChild(a);
+    if (ui.vox) {
+      const v = document.createElement('a');
+      v.className = 'doc-remark-section doc-remark-section--vox';
+      v.href = voxUrl('', h);
+      voxLink(v);
+      v.setAttribute('aria-label', ui.vox + ': ' + headingText(h) + '. ' + (ui.vox_title || ''));
+      h.appendChild(v);
+    }
   });
 
   // Przycisk przy zaznaczonym fragmencie.
@@ -110,8 +150,14 @@
   copy.type = 'button';
   copy.className = 'doc-remark-pop__copy';
   copy.textContent = ui.copy;
+  const vox = ui.vox ? voxLink(document.createElement('a')) : null;
+  const voxTl = ui.vox && translated && ui.translation_button ? voxLink(document.createElement('a'), ' (' + ui.translation_button + ')') : null;
+  if (vox) vox.className = 'doc-remark-pop__send doc-remark-pop__vox';
+  if (voxTl) voxTl.className = 'doc-remark-pop__send doc-remark-pop__vox';
   pop.appendChild(send);
   if (translated && ui.translation_button) pop.appendChild(sendTl);
+  if (vox) pop.appendChild(vox);
+  if (voxTl) pop.appendChild(voxTl);
   pop.appendChild(copy);
   document.body.appendChild(pop);
   // Kliknięcie w przycisk nie może zgubić zaznaczenia.
@@ -129,6 +175,8 @@
     current = fit(text, sectionFor(range.startContainer));
     send.href = mailto(current);
     if (translated) sendTl.href = mailto(fit(text, sectionFor(range.startContainer), 'tlumaczenie'));
+    if (vox) vox.href = voxUrl(text, sectionFor(range.startContainer));
+    if (voxTl) voxTl.href = voxUrl(text, sectionFor(range.startContainer), 'tlumaczenie');
     if (text !== lastText) copy.textContent = ui.copy;
     lastText = text;
     const rect = range.getBoundingClientRect();

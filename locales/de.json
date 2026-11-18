@@ -277,6 +277,8 @@
     "not_translated": "Dieses Dokument gibt es noch nicht in dieser Sprache.",
     "reading_original": "Du liest das polnische Original.",
     "remark": {
+      "vox": "Öffentlich in OmniVox",
+      "vox_title": "Ein Beitrag in OmniVox ist sofort nach dem Absenden öffentlich, anders als eine E-Mail. Es öffnet sich ein Formular mit vorbereitetem Text; gesendet wird erst, wenn du selbst auf Senden klickst.",
       "button": "Ich habe eine Anmerkung",
       "copy": "Text kopieren",
       "copied": "Kopiert",

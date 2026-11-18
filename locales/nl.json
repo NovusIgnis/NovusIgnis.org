@@ -277,6 +277,8 @@
     "not_translated": "Dit document is nog niet beschikbaar in deze taal.",
     "reading_original": "Je leest het Poolse origineel.",
     "remark": {
+      "vox": "Openbaar in OmniVox",
+      "vox_title": "Een bijdrage in OmniVox is direct na verzending openbaar, anders dan een e-mail. Er opent een formulier met de voorbereide tekst; er wordt niets verstuurd totdat je zelf op verzenden klikt.",
       "button": "Ik heb een opmerking",
       "copy": "Kopieer tekst",
       "copied": "Gekopieerd",

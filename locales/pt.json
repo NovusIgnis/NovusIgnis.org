@@ -277,6 +277,8 @@
     "not_translated": "Este documento ainda não tem versão neste idioma.",
     "reading_original": "Você está lendo o original em polonês.",
     "remark": {
+      "vox": "Publicamente no OmniVox",
+      "vox_title": "Uma entrada no OmniVox é pública assim que é enviada, ao contrário de um e-mail. Abre-se um formulário com o texto preparado; nada é enviado até clicares em enviar.",
       "button": "Tenho uma observação",
       "copy": "Copiar texto",
       "copied": "Copiado",

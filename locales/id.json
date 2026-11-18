@@ -277,6 +277,8 @@
     "not_translated": "Dokumen ini belum memiliki versi dalam bahasa ini.",
     "reading_original": "Anda membaca naskah asli berbahasa Polandia.",
     "remark": {
+      "vox": "Secara publik di OmniVox",
+      "vox_title": "Entri di OmniVox langsung bersifat publik setelah dikirim, tidak seperti e-mail. Formulir akan terbuka dengan teks yang sudah disiapkan; tidak ada yang terkirim sampai Anda sendiri mengeklik kirim.",
       "button": "Saya punya masukan",
       "copy": "Salin isi",
       "copied": "Disalin",

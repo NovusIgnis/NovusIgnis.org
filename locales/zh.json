@@ -277,6 +277,8 @@
     "not_translated": "本文档尚无本语言版本。",
     "reading_original": "你正在阅读波兰语原文。",
     "remark": {
+      "vox": "在 OmniVox 公开发表",
+      "vox_title": "OmniVox 中的条目一发送就会公开，与电子邮件不同。系统会打开一个已填好文字的表单；在你自己点击发送之前，不会发送任何内容。",
       "button": "我有意见",
       "copy": "复制内容",
       "copied": "已复制",

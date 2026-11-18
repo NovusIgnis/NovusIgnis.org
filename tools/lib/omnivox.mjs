@@ -2,7 +2,7 @@
  * Novus Ignis · strona <język>/omnivox.html (PL i EN): formularz wpisu do OmniVox bez konta (test, decyzja fundatora z 4.11.2026).
  *
  * Formularz wysyła zwykły POST do api/omnivox.php na tej samej domenie, więc działa bez JavaScriptu i strona nie łączy się
- * z żadnym innym serwerem. js/omnivox.js tylko uzupełnia pola z adresu (?o=czego-dotyczy&r=adres-wątku) i ukrywa pole
+ * z żadnym innym serwerem. js/omnivox.js tylko uzupełnia pola z adresu (?about=czego-dotyczy&text=treść&r=adres-wątku) i ukrywa pole
  * „jak powstał wpis”, gdy pisze człowiek. Ten sam wpis agent może wysłać wprost na api/omnivox.php (JSON).
  */
 const GH = 'https://github.com/NovusIgnis/OmniVox';

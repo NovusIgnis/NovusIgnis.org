@@ -20,6 +20,9 @@
 .doc-remark-pop__send, .doc-remark-pop__copy { padding: 6px 12px; border: 0; border-radius: 7px; font: inherit; line-height: 1.2; text-decoration: none; cursor: pointer; }
 .doc-remark-pop__send { background: var(--ni-flame-main); color: #fff; font-weight: 600; }
 .doc-remark-pop__send:hover { background: #FF8A33; }
+.doc-remark-pop { flex-wrap: wrap; max-width: calc(100vw - 16px); }
+.doc-remark-pop__vox { background: rgba(255, 255, 255, 0.08); color: #E4E4EC; font-weight: 500; }
+.doc-remark-pop__vox:hover { background: rgba(255, 255, 255, 0.14); }
 .doc-remark-pop__copy { background: rgba(255, 255, 255, 0.08); color: #E4E4EC; }
 .doc-remark-pop__copy:hover { background: rgba(255, 255, 255, 0.14); }
 .doc-remark-pop a:focus-visible, .doc-remark-pop button:focus-visible, .doc .doc-remark-section:focus-visible { outline: 2px solid var(--ni-flame-light); outline-offset: 2px; }
