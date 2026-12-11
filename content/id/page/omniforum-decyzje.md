@@ -1,6 +1,6 @@
 ---
 tytul: Keputusan bersama di OmniForum
-opis: Perbedaan konsultasi dan pemungutan suara, cara memperoleh hak suara tanpa biometrik, prinsip yang selalu berlaku, dan mengapa kekuatan mengikat pemungutan suara dimaksudkan tumbuh bertahap
+opis: Perbedaan konsultasi dan pemungutan suara, cara yang direncanakan untuk memperoleh hak suara tanpa biometrik, prinsip yang selalu berlaku, dan mengapa kekuatan mengikat pemungutan suara dimaksudkan tumbuh bertahap
 grupa: omniforum
 kolejnosc: 3
 menu: Keputusan bersama
@@ -40,16 +40,16 @@ Selengkapnya: [anggaran dasar, § 8](../statut/statut-2026-09-28.md#par-8), [whi
 
 ## Cara memperoleh hak suara
 
-Kami merancang beberapa jalur menuju hak suara. Tidak ada yang memerlukan biometrik. Segala sesuatu yang diperlukan untuk memilih dimaksudkan gratis; pengesahan hak suara akan Anda simpan pada bagian gratis Suveria, ruang pribadi Anda untuk bekerja dengan kecerdasan digital, terpisah dari surat suara.
+Kami merancang beberapa jalur menuju hak suara. Tidak ada yang memerlukan biometrik. Segala sesuatu yang diperlukan untuk memilih dimaksudkan gratis; kredensial hak suara akan Anda simpan pada bagian gratis Suveria, ruang pribadi Anda untuk bekerja dengan kecerdasan digital, terpisah dari surat suara.
 
 Jalur resmi pertama dimaksudkan berupa dompet identitas digital Eropa karena memungkinkan konfirmasi hak dari jarak jauh, dari rumah, tanpa menyerahkan data terlindungi kepada yayasan. Karena itu, pada awalnya pemungutan suara yang mengikat akan dapat diikuti orang dari negara-negara Uni Eropa seiring tersedianya dompet tersebut. Bagi orang dari negara lain, percakapan dan konsultasi terbuka sejak awal, sedangkan jalur hak suara akan kami tambahkan setelah menemukan cara tanpa biometrik dan tanpa basis data terpusat.
 
 Jalur yang ingin kami teliti:
 
-- **Dokumen negara dengan cip atau dompet identitas digital**, asalkan sistem yang dipilih memungkinkan konfirmasi hak tanpa menyerahkan data terlindungi kepada yayasan. Jika jalur ini diterapkan, aplikasi pada ponsel Anda akan membaca cip paspor atau kartu identitas, memeriksa tanda tangan negara, dan membuat bukti tanpa pengetahuan pada perangkat, yaitu konfirmasi "saya ada dalam daftar yang berhak" tanpa mengungkap siapa Anda. Jika hal itu tidak dapat dipastikan, kami tidak akan mendasarkan suara yang mengikat pada jalur ini.
+- **Dokumen negara dengan cip atau dompet identitas digital**, asalkan sistem yang dipilih memungkinkan konfirmasi hak tanpa menyerahkan data terlindungi kepada yayasan. Jika jalur ini diterapkan, aplikasi pada ponsel Anda akan membaca cip paspor atau kartu identitas, memeriksa tanda tangan negara, dan membuat bukti tanpa pengetahuan pada perangkat, yaitu konfirmasi "saya ada dalam daftar orang yang berhak memilih" tanpa mengungkap siapa Anda. Jika hal itu tidak dapat dipastikan, kami tidak akan mendasarkan suara yang mengikat pada jalur ini.
 - **Pertemuan langsung** di banyak tempat pada saat yang sama, dengan aturan yang mempersulit satu orang memperoleh beberapa hak.
 
-Setiap hak suara direncanakan memiliki penanda unik agar bukti baru dari orang yang sama tidak memberinya suara kedua. Jika cara ini digunakan, kami akan menghitung penanda dari data yang tidak berubah, tetapi dengan rahasia tambahan, karena nomor seperti PESEL saja dapat ditebak dengan memeriksa semua kemungkinan. Karena itu, penanda dimaksudkan juga bergantung pada komponen rahasia yang dibagi di antara pihak independen atau pada tanda tangan cip itu sendiri; hal ini akan kami putuskan sebelum memilih teknologi.
+Setiap hak suara direncanakan memiliki penanda unik agar dokumen identitas baru dari orang yang sama tidak memberinya suara kedua. Jika cara ini digunakan, kami akan menghitung penanda dari data yang tidak berubah, tetapi dengan rahasia tambahan, karena nomor seperti PESEL saja dapat ditebak dengan memeriksa semua kemungkinan. Karena itu, penanda dimaksudkan juga bergantung pada komponen rahasia yang dibagi di antara pihak independen atau pada tanda tangan cip itu sendiri; hal ini akan kami putuskan sebelum memilih teknologi.
 
 Penggabungan jalur menyisakan risiko bahwa orang yang sama memperoleh hak tambahan. Pada awalnya, kami menerima risiko ini secara sadar agar sebanyak mungkin orang dari seluruh dunia dapat bergabung; tujuan kami tetap membangun sistem yang memberi setiap orang satu suara. Penolakan penerimaan disertai alasan dan jalur banding.
 
@@ -61,7 +61,7 @@ Inilah prinsip rancangan yang akan kami tulis dalam peraturan pemungutan suara.
 
 - Percakapan menyiapkan keputusan, tetapi tidak menggantikannya: penerbitan pemikiran, dukungan ide, dan suara tentang pengeluaran adalah langkah terpisah.
 - Pertanyaan pemungutan suara diusulkan pemohon, dan rumusannya terbuka untuk masukan selama periode yang diumumkan.
-- Sebelum pemungutan suara, kami mengumumkan pertanyaan, daftar yang berhak, tenggat, aturan perubahan suara, cara menghitung hasil dan ambang keabsahan, serta apa yang terjadi jika seri atau ada gangguan dan cara mengajukan banding.
+- Sebelum pemungutan suara, kami mengumumkan pertanyaan, daftar orang yang berhak memilih, tenggat, aturan perubahan suara, cara menghitung hasil dan ambang keabsahan, serta apa yang terjadi jika seri atau ada gangguan dan cara mengajukan banding.
 - Tidak memberikan suara bukan berarti setuju.
 - Tidak seorang pun mendapat suara lebih banyak karena setoran, kekayaan, ataupun jabatan.
 - Usulan pengeluaran memerlukan "jalur hijau" dari manifesto, yaitu rangkaian keterkaitan yang menunjukkan dasar faktual rencana dan persetujuan komunitas atas pilihan yang melandasinya. Ambang persetujuan kami tetapkan sebelumnya menurut pentingnya isu, besarnya pengeluaran, dan kemungkinan membalikkan akibatnya.
@@ -72,8 +72,8 @@ Selengkapnya: [whitepaper OmniForum, bab 8](../whitepaper-omniforum.md#s8), [bag
 ## Isu sulit: tiga langkah
 
 1. **Peta isu terbuka** di OmniForum yang dapat diikuti semua orang.
-2. **Majelis penasihat yang dipilih secara acak**: kelompok orang yang diundi dari daftar yang berhak melalui undian yang hasilnya dapat diperiksa siapa pun berdasarkan data yang diumumkan secara publik. Kelompok mendapat waktu, materi, dan kesempatan berbicara dengan penulis usulan; kelompok memberi saran, bukan memutuskan.
-3. **Pemungutan suara seluruh orang yang berhak.**
+2. **Majelis penasihat yang dipilih secara acak**: kelompok orang yang diundi dari daftar orang yang berhak memilih melalui undian yang hasilnya dapat diperiksa siapa pun berdasarkan data yang diumumkan secara publik. Kelompok mendapat waktu, materi, dan kesempatan berbicara dengan penulis usulan; kelompok memberi saran, bukan memutuskan.
+3. **Pemungutan suara seluruh orang yang berhak memilih.**
 
 Selengkapnya: [whitepaper OmniForum, bagian 8.4](../whitepaper-omniforum.md#s8-4).
 

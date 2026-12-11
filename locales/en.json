@@ -129,8 +129,8 @@
         "desc": "Issues, idea cards, argument maps, living documents and rules for shared decisions."
       },
       "fundacja": {
-        "badge": "FOUNDATION RULES",
-        "desc": "Paying for actual use, the budget, work and roles, the register of benefits and handing over the founder's powers."
+        "badge": "FOUNDATION PRINCIPLES",
+        "desc": "A bill for actual use, the budget, work and roles, the register of benefits and handing over the founder's powers."
       },
       "benchmark": {
         "badge": "RESEARCH",
@@ -159,7 +159,7 @@
     "cta_today": "Where we are today",
     "today": {
       "title": "Where we are today",
-      "works": "It works",
+      "works": "Working",
       "works_text": "The foundation is registered, and the manifesto and whitepapers are published. Every sentence in the documents has a working “I have a comment” button.",
       "project": "Design",
       "project_text": "OmniForum has a first prototype under construction, and Suveria is at the design stage.",
@@ -184,7 +184,7 @@
       "m5_text": "Read the introduction to the manifesto and mark a sentence that is unclear or that you disagree with, then click “I have a comment”.",
       "m5_model": "If you read us through a model, ask it also about our weakest points and send us what it found.",
       "h1_title": "One hour",
-      "h1_text": "Look through the whitepaper from your own field: <a href=\"#\" data-doc-link=\"suveria\">security and infrastructure (Suveria)</a>, <a href=\"#\" data-doc-link=\"fundacja\">law and finance (foundation rules)</a>, <a href=\"#\" data-doc-link=\"benchmark\">research (materials and benchmark)</a>, <a href=\"#\" data-doc-link=\"omniforum\">conversation and decisions (OmniForum)</a>.",
+      "h1_text": "Look through the whitepaper from your own field: <a href=\"#\" data-doc-link=\"suveria\">security and infrastructure (Suveria)</a>, <a href=\"#\" data-doc-link=\"fundacja\">law and finance (foundation principles)</a>, <a href=\"#\" data-doc-link=\"benchmark\">research (materials and benchmark)</a>, <a href=\"#\" data-doc-link=\"omniforum\">conversation and decisions (OmniForum)</a>.",
       "more_title": "Longer",
       "more_text": "Help build the first versions: the roles and what we need are described on the <a href=\"#\" data-page-link=\"dolacz\">Join</a> page.",
       "money_title": "Financial support",
@@ -227,7 +227,7 @@
       "manifest": "Manifesto",
       "suveria": "Suveria whitepaper",
       "omniforum": "OmniForum whitepaper",
-      "fundacja": "Foundation rules",
+      "fundacja": "Foundation operating principles",
       "benchmark": "Materials and benchmark",
       "statut": "Statute and change register"
     },

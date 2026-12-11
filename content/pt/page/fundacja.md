@@ -17,7 +17,7 @@ Saiba mais: [whitepaper de princípios da fundação, capítulo 1](../whitepaper
 
 ## O que já existe e o que ainda não existe
 
-A Novus Ignis é uma entidade sem acionistas: não distribui lucro a ninguém, e seu patrimônio serve exclusivamente aos objetivos do estatuto.
+A Novus Ignis é uma entidade sem sócios nem acionistas: não distribui lucro a ninguém, e seu patrimônio serve exclusivamente aos objetivos do estatuto.
 
 **Situação em 31 de outubro de 2026.** A primeira entrada na conta da fundação é o fundo de constituição, ou seja, o primeiro dinheiro que o fundador aportou para o início; a partir dessa data, aceitamos doações por transferência bancária ([Apoie a fundação](wesprzyj.md)) e as mostramos no [registro público de entradas e despesas](fundacja-rejestr.md). Prepararemos os regulamentos antes do primeiro pagamento antecipado.
 
@@ -43,7 +43,7 @@ Saiba mais: [whitepaper de princípios da fundação, capítulo 2](../whitepaper
 
 ## Dinheiro: três princípios simples
 
-É assim que a prestação de contas deverá funcionar quando os serviços começarem.
+É assim que deverão funcionar as cobranças e os acertos quando os serviços começarem.
 
 1. **Cobrança igual aos custos.** Cada pessoa paga pelo que realmente usa, junto com uma parte dos custos compartilhados, vê pelo que está pagando e define seu próprio limite de gastos. A fundação não obtém lucro com seus serviços.
 2. **Doações separadas e voluntárias.** Tudo que excede o custo é uma doação, apresentada separadamente na conta. Ao criar uma conta, perguntamos se você quer arredondar o valor a pagar para cima até o próximo dólar inteiro; não selecionamos essa opção por ninguém, e você pode mudá-la a qualquer momento.

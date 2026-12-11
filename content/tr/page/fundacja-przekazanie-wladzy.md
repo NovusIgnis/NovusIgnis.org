@@ -42,7 +42,7 @@ Teknik rapor altı adım öneriyor. 31 Ekim 2026 itibarıyla: bu bir öneridir; 
 1. **Yetki ve erişim listesi.** Kurucunun bugün hangi yetkilere sahip olduğunu ve kimin neye eriştiğini anlatırız.
 2. **İlkeler.** Kişilerin seçimi, görev süreleri, görevden alma ve sorumluluk ilkelerini belirleriz.
 3. **Hazır olma raporu**, yani bağımsız kişilerin vakfın yetki devrine hazır olup olmadığını değerlendirmesi. Değerlendirenler bunu rapor olarak yayımlar.
-4. **Vakıf senedi değişikliği.** Yönetim kurulu görev sürelerini, yönetici seçiminde topluluğun katılımını ve kurucunun özel yetkilerinin sona ermesini getiririz (vakıf senedi değişiklik sicilinde Z5 değişikliği).
+4. **Vakıf senedi değişikliği.** Yönetim kurulu görev sürelerini, yönetici seçiminde topluluğun katılımını ve kurucunun özel yetkilerinin aşamalı olarak sona erdirilmesini vakıf senedinde düzenleriz (vakıf senedi değişiklik sicilinde Z5 değişikliği).
 5. **Kişilerin seçimi.** Başlangıçta görev süresi belirlenmiş ilk çok kişili yönetim kurulunu, açık çağrı ve danışmadan sonra kurucu atar. Sonraki kurulları topluluk seçer.
 6. **Erişim devri.** Erişimleri devreder, devrin gerçekten tamamlandığını denetleriz.
 
@@ -58,9 +58,9 @@ Hazır olma değerlendirmesinin seçimleri erteleme yoluna dönüşmemesi için 
 
 Daha fazlası: [vakıf ilkeleri teknik raporu, 9. bölüm](../whitepaper-zasady-fundacji.md#s9).
 
-## Kurucu çalışamazsa ne olur
+## Kurucu görevini yerine getiremezse ne olur
 
-Devir tamamlanmadan önce kurucu çalışamazsa ne olacağını ve yönetim kurulunun oy birliğini gerektiren vakıf senedi değişikliklerinin kilitlenmesinden nasıl kaçınılacağını da inceliyoruz. Belgeler bu soruyu soruyor, ancak henüz yanıt vermiyor.
+Devir tamamlanmadan önce kurucu görevini yerine getiremezse ne olacağını ve yönetim kurulunun oy birliğini gerektiren vakıf senedi değişikliklerinin kilitlenmesinden nasıl kaçınılacağını da inceliyoruz. Belgeler bu soruyu soruyor, ancak henüz yanıt vermiyor.
 
 Daha fazlası: [vakıf ilkeleri teknik raporu, 9. bölüm](../whitepaper-zasady-fundacji.md#s9).
 

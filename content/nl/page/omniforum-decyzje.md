@@ -36,7 +36,7 @@ De statuten van de stichting staan stemmingen en raadplegingen over de ontwikkel
 
 Zolang een proef niet bevestigt dat elke stemmer een andere persoon is, noemen we die een raadpleging en geen stemming in de zin van de statuten.
 
-Meer: [statuten, § 8](../statut/statut-2026-09-28.md#par-8), [whitepaper OmniForum, paragraaf 8.1](../whitepaper-omniforum.md#s8-1) en [whitepaper over de werkingsprincipes van de stichting, hoofdstuk 2](../whitepaper-zasady-fundacji.md#s2).
+Meer: [statuten, § 8](../statut/statut-2026-09-28.md#par-8), [whitepaper OmniForum, paragraaf 8.1](../whitepaper-omniforum.md#s8-1) en [whitepaper over de werkingsregels van de stichting, hoofdstuk 2](../whitepaper-zasady-fundacji.md#s2).
 
 ## Hoe je stemrecht verkrijgt
 
@@ -85,13 +85,13 @@ Tot die tijd werkt de stichting in de wendbare fase: het bestuur neemt dagelijks
 
 De volledige start van verdere pijlers (open ontwerpen van duurzame voorwerpen en contact met de natuur) vereist drie voorwaarden samen: stemmingen die één effectieve stem per persoon waarborgen, middelen voor zes maanden instandhouding van Suveria en OmniForum en een besluit van de gemeenschap. De eerste voorwaarde beschouwen we pas als vervuld wanneer de routes die extra stemmen toelaten door een uniform systeem zijn vervangen en proeven dit bevestigen.
 
-Meer: [whitepaper OmniForum, paragraaf 8.5](../whitepaper-omniforum.md#s8-5), [whitepaper over de werkingsprincipes van de stichting, hoofdstuk 2](../whitepaper-zasady-fundacji.md#s2) en [manifest, paragraaf 6.3](../manifest.md#s6-3).
+Meer: [whitepaper OmniForum, paragraaf 8.5](../whitepaper-omniforum.md#s8-5), [whitepaper over de werkingsregels van de stichting, hoofdstuk 2](../whitepaper-zasady-fundacji.md#s2) en [manifest, paragraaf 6.3](../manifest.md#s6-3).
 
 ## Wat dit niet kan waarborgen
 
 - Een zero-knowledgebewijs bevestigt dat iemand tot de stemgerechtigden behoort en detecteert in protocollen als Semaphore ook hergebruik van dezelfde bevoegdheid. Het controleert echter niet of één persoon twee verschillende bevoegdheden kreeg. Geen enkele technische oplossing afzonderlijk vervangt toetsing van het hele proces.
 - We willen dat iedereen de stem tot het einde van de stemming kan veranderen. Dit moet stemmen kopen moeilijker maken, omdat degene die betaalde niet zou kunnen controleren of de stemmer niet van mening veranderde; het vereist echter een passend opgebouwd volledig protocol, niet alleen een knop. We overwegen een bekend stemschema (MACI) waarin de stem kan worden veranderd en de koper niet weet welke stem de definitieve is. Het heeft een zwakke plek: de coördinator ziet de stemmen; daarom zouden we de sleutel over onafhankelijke partijen verdelen, zodat de stichting niet zelfstandig een individuele stem kan lezen.
-- Dit alles beschermt niet tegen iemand die het apparaat, de bevoegdheid of de stemmer zelf tot het sluiten van de stemming controleert.
+- Dit alles beschermt niet tegen iemand die tot het sluiten van de stemming macht heeft over het apparaat, de bevoegdheid of de stemmer zelf.
 -  Ook dit is een beginsel van het ontwerp dat we in het stemreglement zullen vastleggen: niemand verliest het stemrecht vanwege opvattingen of kritiek op de stichting en het bestuur. Wie geen van de routes kan gebruiken, blijft volledig deelnemen aan gesprek en raadplegingen; wij zoeken verdere routes.
 
 Hoe we één stem per persoon zonder centrale identiteitsdatabase, geheimhouding en wereldwijde toegang volledig verenigen, weten we nog niet. “Dit kan lang duren en dat zeggen we duidelijk.”

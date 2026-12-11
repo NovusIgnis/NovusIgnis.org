@@ -37,9 +37,9 @@ Pour en savoir plus : [manifeste, chapitre 9](../manifest.md#s9), [livre blanc 
 
 ## Soutien financier
 
-Depuis le 31 octobre 2026, nous acceptons les dons par virement en zlotys, en euros et en dollars : les coordonnées bancaires et les règles figurent sur la page [Soutenir la fondation](wesprzyj.md). Le premier versement est le fonds de dotation initial apporté par le fondateur, visible dans le [registre des recettes et des dépenses](fundacja-rejestr.md).
+Depuis le 31 octobre 2026, nous acceptons les dons par virement en zlotys, en euros et en dollars : les coordonnées bancaires et les règles figurent sur la page [Soutenir la fondation](wesprzyj.md). Le premier versement est la dotation initiale apportée par le fondateur, visible dans le [registre des recettes et des dépenses](fundacja-rejestr.md).
 
-Toute personne qui souhaite financer l’infrastructure au démarrage ne pourra le faire que dans le cadre d’une initiative à financement affecté : avec le coût complet, un bilan public, sans influence sur les décisions ni droit à une promotion. Avant d’accepter la première, nous annoncerons les conditions de la collecte et la valeur maximale de l’initiative. Nous voulons ainsi couvrir d’abord le coût fixe de la phase pilote et des essais de protection de Suveria. Un versement ne confère ni voix ni prérogatives.
+Toute personne qui souhaite financer l’infrastructure au démarrage ne pourra le faire que dans le cadre d’une initiative à financement affecté : avec le coût complet, une reddition des comptes publique, sans influence sur les décisions ni droit à une promotion. Avant d’accepter la première, nous annoncerons les conditions de la collecte et la valeur maximale de l’initiative. Nous voulons ainsi couvrir d’abord le coût fixe de la phase pilote et des essais de protection de Suveria. Un versement ne confère ni voix ni prérogatives.
 
 Nous n’acceptons pas d’avantages conditionnés par une promotion, une recommandation ou une concession dans les décisions. Les avantages et les liens des personnes qui dirigent la fondation figureront dans un registre public des avantages, qui sert au contrôle et non aux remerciements.
 
@@ -53,7 +53,7 @@ Pour en savoir plus : [livre blanc sur les principes de la fondation, chapitre 
 - **Des invitations ouvertes.** À chaque étape, nous publierons qui nous cherchons, ce que comprend la tâche, le temps qu’elle peut demander et ce qui est déjà prêt.
 - **Des rôles pour une durée déterminée.** Chaque rôle comportant des pouvoirs de décision a un objectif, un périmètre et une date de réexamen définis. On peut réduire sa participation, transmettre le rôle à quelqu’un d’autre ou partir, et les tâches sont transmises de manière à préserver la continuité du travail.
 - **Le remboursement des frais, pas la rémunération du temps.** La fondation rembourse les frais documentés et nécessaires de la tâche. Lorsque des fonds du Pilier I ou des dons affectés seront disponibles à cette fin, elle pourra aussi couvrir le coût des outils nécessaires aux bénévoles pour travailler sur du code ouvert, dans une limite budgétaire publique ; un avis juridique confirmera le périmètre de ces frais.
-- **Sa propre façon de présenter son apport.** Sous son nom, un pseudonyme permanent ou un nom attribué au projet.
+- **Sa propre façon de présenter son apport.** Sous son nom, un pseudonyme stable ou un nom attribué au projet.
 
 Cherchons ensemble un pas qui comptera et qui trouvera sa place dans votre vie.
 

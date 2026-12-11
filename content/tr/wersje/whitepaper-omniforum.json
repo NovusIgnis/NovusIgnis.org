@@ -2,6 +2,12 @@
  "dokument": "whitepaper-omniforum.md",
  "wersje": [
   {
+   "data": "2026-12-11",
+   "poprzednia": "2026-11-08",
+   "rodzaj": "przeklad",
+   "opis": "Çeviri düzeltmesi: Çevirinin Lehçe aslına daha sadık olması için bazı cümlelerin ifadesini iyileştirdik ve kavram adlarını sitedeki diğer metinlerle uyumlu hâle getirdik. Lehçe asıl metin değişmedi (8 Kasım 2026 tarihli sürüm)."
+  },
+  {
    "data": "2026-11-08",
    "poprzednia": "2026-10-31",
    "opis": "Omniforum adının yazılışını, OmniActa ve OmniVox adlarında olduğu gibi OmniForum olarak değiştirdik. Bunun dışında belgenin içeriği değişmedi. Sürüm: 8 Kasım 2026."

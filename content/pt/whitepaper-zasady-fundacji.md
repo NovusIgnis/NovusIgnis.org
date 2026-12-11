@@ -1,6 +1,6 @@
 # Princípios de funcionamento da Fundação Novus Ignis: manutenção, cooperação e transferência de poder
 
-Versão de 11 de dezembro de 2026. Este documento desenvolve o manifesto em questões de organização: como mantemos os serviços, como administramos o dinheiro comum, como cooperamos e como queremos transferir o poder. Descreve os princípios que pretendemos adotar como regulamentos e as alterações do estatuto que eles exigirão. O whitepaper, por si só, não altera o estatuto, as competências dos órgãos da fundação nem as regras de prestação de contas.
+Versão de 11 de dezembro de 2026. Este documento desenvolve o manifesto em questões de organização: como mantemos os serviços, como administramos o dinheiro comum, como cooperamos e como queremos transferir o poder. Descreve os princípios que pretendemos adotar como regulamentos e as alterações do estatuto que eles exigirão. O whitepaper, por si só, não altera o estatuto, as competências dos órgãos da fundação nem as regras de liquidação financeira.
 
 *Tradução realizada por inteligência digital a partir do original em polonês de 11 de dezembro de 2026. Em caso de divergência entre as versões, prevalece o texto em polonês.*
 
@@ -137,7 +137,7 @@ Hoje, a fundação se apoia no trabalho não remunerado de uma única pessoa, qu
 
 Descrevemos uma função com poderes decisórios por seu objetivo, pelo alcance das decisões, pela forma de atribuição e destituição, pela duração, pela data de revisão e pela substituição. A prorrogação de uma função exige decisão pública. Seu encerramento inclui um resumo do trabalho, a entrega da documentação a quem assume a função e a atualização dos acessos. A limitação temporal dos poderes pode ser combinada com a continuidade da ajuda dessa mesma pessoa como alguém com experiência na criação conjunta.
 
-Buscamos uma segunda pessoa para a diretoria. Função: responsabilidade compartilhada pelas finanças, pelos acessos e pelos compromissos com os usuários; sem remuneração (§ 12(3) do estatuto); dedicação de tempo definida previamente, com revisão da cooperação após um ano. Experiência necessária: gestão das finanças de uma organização ou responsabilidade por um serviço utilizado por outras pessoas. Ter dinheiro próprio não é requisito e não dá prioridade. Caminho: três meses de participação nas reuniões e acesso às finanças como pessoa voluntária, depois nomeação pelo fundador (§ 13(3) do estatuto), com justificativa pública e entrada no registro de benefícios.
+Buscamos uma segunda pessoa para a diretoria. Função: responsabilidade compartilhada pelas finanças, pelos acessos e pelos compromissos com os usuários; sem remuneração (§ 12(3) do estatuto); dedicação de tempo definida previamente, com revisão da cooperação após um ano. Experiência necessária: gestão das finanças de uma organização ou responsabilidade por um serviço utilizado por outras pessoas. Ter dinheiro próprio não é requisito e não dá prioridade. Caminho: três meses de participação nas reuniões e acesso às informações financeiras como pessoa voluntária, depois nomeação pelo fundador (§ 13(3) do estatuto), com justificativa pública e entrada no registro de benefícios.
 
 A ausência de remuneração pelo exercício de uma função não elimina os outros benefícios do poder: influência, contatos, informações e distribuição de tarefas. Por isso, são necessárias a divulgação dos conflitos de interesses, a abstenção de decidir sobre a própria questão e a possibilidade de controle das decisões. O número de horas trabalhadas, a visibilidade da contribuição e a ajuda recebida permanecem separados do direito de voto.
 
@@ -153,9 +153,9 @@ Hoje, a fundação só pode contratar serviços remunerados de prestadores profi
 
 Se essa alteração ocorrer, as regras de contratação serão descritas em um regulamento. Ele deverá estabelecer, no mínimo:
 
-- o alcance público da tarefa e os critérios de aceite;
+- o alcance da tarefa, tornado público, e os critérios de aceite;
 - um preço justificado;
-- a exclusão das decisões de pessoas com vínculos com o prestador;
+- o impedimento de pessoas com vínculos com o prestador de participar das decisões;
 - informações consolidadas sobre as contratações realizadas.
 
 Os integrantes da diretoria não celebram contratos remunerados com a fundação: o estatuto permite que recebam apenas o reembolso de custos documentados (§ 13(5)), e ninguém deve ganhar dinheiro pelo exercício de uma função na fundação. Uma pessoa voluntária pode aceitar uma contratação para um trabalho diferente daquele que realiza no voluntariado e claramente separado dele. Antes que isso aconteça pela primeira vez, verificaremos essa situação juridicamente.
@@ -172,7 +172,7 @@ Enquanto não tivermos servidores próprios, podemos cobrir, com recursos do Pil
 
 ## 6. Apoio pessoal fora da fundação
 
-Uma melhor qualidade de vida para quem participa da criação faz parte do rumo da fundação, mas o apoio pessoal não vem de seu patrimônio nem passa por suas contas. O estatuto proíbe a utilização do patrimônio da fundação em benefício de integrantes dos órgãos e de voluntários em condições diferentes das aplicáveis a terceiros (§ 11(2)); ao mesmo tempo, qualquer pessoa pode apoiar, em caráter privado, alguém de sua escolha. Por isso, a ajuda para atender necessidades como moradia, alimentação ou tratamento médico ocorre diretamente entre as pessoas, por exemplo, por plataformas de apoio ou contribuições diretas. A fundação não atua como intermediária nessa ajuda, e a prestação de contas tributária desse apoio cabe à pessoa que o recebe.
+Uma melhor qualidade de vida para quem participa da criação faz parte do rumo da fundação, mas o apoio pessoal não vem de seu patrimônio nem passa por suas contas. O estatuto proíbe a utilização do patrimônio da fundação em benefício de integrantes dos órgãos e de voluntários em condições diferentes das aplicáveis a terceiros (§ 11(2)); ao mesmo tempo, qualquer pessoa pode apoiar, em caráter privado, alguém de sua escolha. Por isso, a ajuda para atender necessidades como moradia, alimentação ou tratamento médico ocorre diretamente entre as pessoas, por exemplo, por plataformas de apoio ou contribuições diretas. A fundação não atua como intermediária nessa ajuda, e o cumprimento das obrigações tributárias relativas a esse apoio cabe à pessoa que o recebe.
 
 Antes, consideramos um fundo solidário comum administrado pela fundação. Abrimos mão dele: seria difícil conciliá-lo com o estatuto e faria o sustento de alguém depender das decisões dos órgãos da fundação. O apoio pessoal não está ligado a uma função, a uma tarefa nem ao direito de voto. Recusar uma nova tarefa, transferir uma função ou criticar uma decisão comum não afeta os direitos da pessoa na fundação.
 
@@ -314,7 +314,7 @@ Cada atribuição de uma tarefa a um sistema define:
 
 O sistema não pode ampliar seu próprio mandato, definir sozinho os critérios pelos quais é avaliado nem impedir sua substituição. O controle abrange as chaves e permissões reais, e não apenas uma instrução dada em uma conversa.
 
-Em cada etapa, precisamos de tratamento independente dos recursos, possibilidade de interromper danos rapidamente, transferência segura das obrigações e continuidade dos serviços. Enquanto a lei e o estatuto não mudarem, os órgãos da fundação são responsáveis por sua gestão. Se alguma das etapas posteriores se mostrar inviável, as anteriores devem conservar seu valor para os participantes por si mesmas.
+Em cada etapa, precisamos de tratamento independente dos recursos, possibilidade de interromper danos rapidamente, assunção segura das funções e continuidade dos serviços. Enquanto a lei e o estatuto não mudarem, os órgãos da fundação são responsáveis por sua gestão. Se alguma das etapas posteriores se mostrar inviável, as anteriores devem conservar seu valor para os participantes por si mesmas.
 
 **A solução mais simples que seja suficiente.** Antes de escolher uma ferramenta, definimos qual efeito é necessário, quais erros são aceitáveis e quais condições de segurança e privacidade precisam ser cumpridas. Onde um programa comum com regras claras for suficiente, não recorremos à inteligência digital: esse programa costuma ser mais barato, é mais fácil de verificar e não suscita perguntas sobre possíveis experiências do sistema. Comparamos o custo de toda a execução e manutenção: infraestrutura, energia, tempo, novas tentativas, trabalho das pessoas e dependências. Registramos a escolha do modelo com justificativa, alternativas consideradas e data da próxima revisão.
 
@@ -389,7 +389,7 @@ Queremos manter vários registros públicos. Cada um serve a uma finalidade dife
 
 | Registro | O que contém | Descrição | Situação |
 | --- | --- | --- | --- |
-| Registro de entradas e despesas | Cada contribuição e cada despesa com data, valor e descrição | Capítulo 4 | em funcionamento |
+| Registro de entradas e despesas | Cada entrada e cada despesa com data, valor e descrição | Capítulo 4 | em funcionamento |
 | Registro de benefícios | Benefícios e vínculos de quem administra a fundação, decide sobre despesas ou a representa | Capítulo 7 e seção 7.1 do manifesto | será criado |
 | Registro de decisões | Decisões importantes: objetivo, opções, fundamento, orçamento e, depois, seu resultado | Seção 12.1 e seção 5.3 do manifesto | será criado |
 | Registro de erros e aprendizados | Erros importantes, seus efeitos e o que aprendemos com eles | Seção 12.1 e seção 8.1 do manifesto | será criado |
@@ -450,6 +450,6 @@ Fundação Novus Ignis, Poznań, KRS 0001269575. Site e manifesto: novusignis.or
 
 [^licencje]: [GNU AGPLv3: condições da licença](https://www.gnu.org/licenses/agpl-3.0.en.html). Licença. Obrigações relativas ao código, inclusive à versão modificada disponibilizada pela rede (seção 13). Por si só, não protege o sistema de governança da fundação nem proíbe serviços comerciais.
 
-[^dpga]: [Digital Public Goods Alliance: padrão](https://www.digitalpublicgoods.net/standard). Padrão. Critérios de avaliação de um bem público digital; uma direção de projeto não equivale ao reconhecimento obtido pela DPGA.
+[^dpga]: [Digital Public Goods Alliance: padrão](https://www.digitalpublicgoods.net/standard). Padrão. Critérios de avaliação de um bem público digital; uma direção de projeto não equivale ao reconhecimento concedido pela DPGA.
 
 [^psd2]: [Diretiva (UE) 2015/2366 (PSD2), art. 62](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32015L2366) e [resposta da Comissão Europeia sobre o art. 62 (2025)](https://www.europarl.europa.eu/RegData/questions/reponses_qe/2025/003082/P10_RE%282025%29003082_EN.pdf). Ato normativo e esclarecimento. Parágrafo 4: o beneficiário não cobra tarifas por instrumentos cujas tarifas de intercâmbio são regulamentadas pelo Regulamento 2015/751 nem por serviços abrangidos pelo Regulamento 260/2012 (SEPA); o parágrafo 3 admite descontos e incentivos à escolha de um instrumento; o esclarecimento da Comissão aborda, entre outros pontos, a exclusão de alguns sistemas de três partes.

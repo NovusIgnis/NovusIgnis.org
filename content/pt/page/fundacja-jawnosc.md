@@ -11,7 +11,7 @@ Esta página conta como queremos mostrar nosso trabalho: o que registramos sobre
 
 Uma fundação que pede a confiança das pessoas deve permitir que verifiquem como toma decisões, como corrige erros e como muda seus próprios princípios. Queremos que seja possível compreender quem toma as decisões, de que recursos dispõe, de onde vem sua autoridade e como avaliar suas ações.
 
-**Situação em 12 de novembro de 2026.** Quatro registros estão em funcionamento: o registro de entradas e despesas, o registro de alterações do estatuto e, nos [registros da fundação](acta.html), o registro de decisões e o registro de erros. Por enquanto, o registro somente para acréscimos abrange apenas esses registros da fundação, e o registro de benefícios ainda não existe; abaixo descrevemos o que conterão.
+**Situação em 12 de novembro de 2026.** Quatro registros estão em funcionamento: o registro de entradas e despesas, o registro de alterações do estatuto e, nos [registros da fundação](acta.html), o registro de decisões e o registro de erros. Por enquanto, o registro somente para acréscimos abrange apenas os registros da fundação (acta), e não os demais registros, e o registro de benefícios ainda não existe; abaixo descrevemos o que conterão.
 
 Saiba mais: [whitepaper de princípios da fundação, capítulo 12](../whitepaper-zasady-fundacji.md#s12) e [manifesto, seção 7.1](../manifest.md#s7-1).
 

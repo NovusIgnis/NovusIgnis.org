@@ -1,13 +1,13 @@
 ---
 tytul: Quanto costa Suveria
-opis: Per che cosa si deve pagare in Suveria, che cosa risulta da un calcolo datato e perché è una stima, non un listino
+opis: Per che cosa si dovrà pagare in Suveria, che cosa risulta da un calcolo riferito a una data precisa e perché è una stima, non un listino
 grupa: suveria
 kolejnosc: 3
 menu: Quanto costa
 ---
 # Quanto costa Suveria
 
-Questa pagina riguarda il tuo denaro: per che cosa si deve pagare in Suveria, come si compone il conto e che cosa risulta dai nostri calcoli. Suveria è oggi un progetto. Il servizio non esiste ancora, quindi non c'è nemmeno un prezzo. I numeri qui sotto provengono da un calcolo datato 29 ottobre 2026 (tranne la riga «Totale», che abbiamo sommato noi). È un calcolo sulla carta, non un listino.
+Questa pagina riguarda il tuo denaro: per che cosa si dovrà pagare in Suveria, come si compone il conto e che cosa risulta dai nostri calcoli. Suveria è oggi un progetto. Il servizio non esiste ancora, quindi non c'è nemmeno un prezzo. I numeri qui sotto provengono da un calcolo datato 29 ottobre 2026 (tranne la riga «Totale», che abbiamo sommato noi). È un calcolo sulla carta, non un listino.
 
 Per saperne di più: [whitepaper di Suveria, capitolo 8](../whitepaper-suveria.md#s8).
 

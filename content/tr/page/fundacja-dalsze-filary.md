@@ -46,7 +46,7 @@ Daha fazlası: [manifesto, 6.3. madde](../manifest.md#s6-3) ve [vakıf ilkeleri 
 
 ## Neler daha önce başlayabilir
 
-Zamanla sınırlı küçük girişimlerle deneyim kazanmak istiyoruz. Üç koşulu sağlamadan önce bunların iki sınırlı yolu olması amaçlanıyor; her denemenin açık amacı, tam bütçesi, sorumlu kişisi, bitiş tarihi ve hesabı vardır.
+Zamanla sınırlı küçük girişimlerle deneyim kazanmak istiyoruz. Üç koşulu sağlamadan önce bunların iki sınırlı yolu vardır; her denemenin açık amacı, tam bütçesi, sorumlu kişisi, bitiş tarihi ve mali dökümü vardır.
 
 **Geçici yönetim kurulu havuzu.** Bağlayıcı oylama çalışana kadar yönetim kuruluna sonraki sütunların kısa girişimlerini finanse etmesi için verilen geçici yetkidir. Havuz her ay yeni, serbest kaynakların, yani maliyetler, taahhütler ve I. Sütun güvencesi karşılandıktan sonra kalan amaç belirtilmemiş ödemelerin en fazla %5’i kadar artabilir. Kullanılmayan kısmı, para serbest kaldığı sürece ve hiçbir zaman I. Sütun pahasına olmadan sonraki aylara devredebilir. Yetki, bağlayıcı oylama başlayınca sona erer; ret dâhil her kararı gerekçesiyle yayımlarız.
 

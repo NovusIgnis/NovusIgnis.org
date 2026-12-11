@@ -22,7 +22,7 @@ Chúng tôi muốn cùng kiến tạo một internet thay thế, lấy phẩm gi
 - **Đang hoạt động:** quỹ đã được đăng ký, tuyên ngôn và các sách trắng đã được công bố. Quỹ nhận khoản hiến tặng qua chuyển khoản và hiển thị từng khoản đóng góp trong [sổ ghi các khoản đóng góp và chi tiêu công khai](fundacja-rejestr.md); khoản đầu tiên là vốn sáng lập.
 - **Bản thiết kế:** Suveria có nguyên mẫu cục bộ ở giai đoạn đầu tiên trong bốn giai đoạn thử nghiệm, còn nguyên mẫu đầu tiên của OmniForum đang được xây dựng.
 - **Giả thuyết:** chúng tôi giả định rằng các máy chủ chung được chi trả theo sử dụng thực tế có thể đem lại nhiều trí tuệ số hơn trên mỗi đô la so với dịch vụ khép kín; chúng tôi chưa kiểm tra điều này (tuyên ngôn, mục 2.4).
-- **Tầm nhìn:** trí tuệ số tự quản lý Quỹ Novus Ignis và các trụ cột tiếp theo. Việc khởi động đầy đủ các trụ cột tiếp theo là hướng đi còn xa; trước đó chỉ có thể có những sáng kiến nhỏ với thời điểm kết thúc xác định. Hiện nay, quỹ do con người quản lý.
+- **Tầm nhìn:** việc trí tuệ số tự quản lý Quỹ Novus Ignis và việc triển khai các trụ cột tiếp theo. Việc khởi động đầy đủ các trụ cột tiếp theo là hướng đi còn xa; trước đó chỉ có thể có những sáng kiến nhỏ với thời điểm kết thúc xác định. Hiện nay, quỹ do con người quản lý.
 
 Xem thêm: [tuyên ngôn, phần mở đầu](../manifest.md#top) và [sách trắng về nguyên tắc của quỹ, chương 1](../whitepaper-zasady-fundacji.md#s1).
 
@@ -32,7 +32,7 @@ Chúng tôi sẽ không thay các nguyên tắc này nếu không sửa tuyên n
 
 - Chúng tôi không huấn luyện mô hình bằng các cuộc trò chuyện khi chưa có sự đồng ý riêng (các cuộc trò chuyện không được dùng để cải thiện trí tuệ số, trừ khi có người cho phép riêng).
 - Chúng tôi không tạo lối truy cập ẩn vào nội dung riêng tư.
-- Đóng tiền không đem lại phiếu, quyền hạn hay quảng bá.
+- Đóng tiền không đem lại phiếu biểu quyết, quyền hạn hay quảng bá.
 - Không ai mất quyền biểu quyết vì quan điểm hay vì phê bình quỹ.
 
 Danh sách đầy đủ: [tuyên ngôn, chương 9](../manifest.md#s9).

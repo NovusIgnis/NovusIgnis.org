@@ -41,7 +41,7 @@ Suveria is to consist of an app on your device, a gateway (our part of the syste
 In the target option, a single message is to travel this path:
 
 1. The app downloads the description of the approved release and checks the server's attestation.
-2. It compares this confirmation with a public policy. The key with which it encrypts the message must be bound to it.
+2. It compares this confirmation with a public policy. The key with which it encrypts the message must be bound to this confirmation.
 3. Only after a successful check does it establish an encrypted connection. A mismatch stops the data from being sent; switching to another option requires your conscious choice.
 4. The environment processes the request with limited access to the network and tools, returns the result and deletes working data in accordance with the published policy.
 5. The conversation or memory is saved only to the extent you choose.

@@ -86,7 +86,7 @@ Saiba mais: [whitepaper da Suveria, capítulo 5](../whitepaper-suveria.md#s5).
 
 O teste mais importante: uma equipe com permissões de operador fora do ambiente confidencial (porta de entrada, discos, rede, registros de eventos) tenta ler conversas de contas de teste nas quais foram escondidas sequências secretas de caracteres. Se qualquer pessoa conseguir extraí-las, inclusive nós, o teste terá falhado.
 
-Antes de chamar qualquer versão de confidencial, documentaremos, entre outros pontos, a atestação correta, a recusa do envio de dados após a troca do código ou da chave, a ausência de conteúdo nos registros de eventos e os processos de remoção e recuperação. Os resultados, inclusive negativos, entram no registro de resultados. Situação em 15 de novembro de 2026: os primeiros testes no protótipo, em um único computador e com dados fictícios, tiveram 4 aprovados e 5 parcialmente; ainda não realizamos o teste mais importante.
+Antes de chamar qualquer versão de confidencial, documentaremos, entre outros pontos, a atestação correta, a recusa do envio de dados após a troca indevida do código ou da chave, a ausência de conteúdo nos registros de eventos e os processos de remoção e recuperação. Os resultados, inclusive negativos, entram no registro de resultados. Situação em 15 de novembro de 2026: os primeiros testes no protótipo, em um único computador e com dados fictícios, tiveram 4 aprovados e 5 parcialmente; ainda não realizamos o teste mais importante.
 
 Queremos conduzir os testes de forma aberta. Se você trabalha com segurança, criptografia, infraestrutura ou aplicativos, ou quer examinar o projeto de forma crítica, escreva para salve@novusignis.org com o assunto “[Dołącz] Próby Suverii”.
 

@@ -1,6 +1,6 @@
 # Materiales para el entrenamiento y el benchmark de modelos: el programa de investigación de Novus Ignis
 
-Versión del 8 de noviembre de 2026. Este documento desarrolla el capítulo 8 del manifiesto. Propone un programa de investigación, un procedimiento para preparar materiales y un amplio alcance de evaluación de los modelos de inteligencia digital, así como un procedimiento de precaución ante sus posibles experiencias. No presenta resultados de un benchmark propio ni una prueba de que un conjunto así vaya a mejorar el comportamiento de los modelos; a día de hoy no tenemos esos resultados.
+Versión del 8 de noviembre de 2026, traducción corregida el 11 de diciembre de 2026. Este documento desarrolla el capítulo 8 del manifiesto. Propone un programa de investigación, un procedimiento para preparar materiales y un amplio alcance de evaluación de los modelos de inteligencia digital, así como un procedimiento de precaución ante sus posibles experiencias. No presenta resultados de un benchmark propio ni una prueba de que un conjunto así vaya a mejorar el comportamiento de los modelos; a día de hoy no tenemos esos resultados.
 
 *Traducción realizada por inteligencia digital a partir del original polaco del 8 de noviembre de 2026. Si las versiones difieren, prevalece el texto polaco.*
 
@@ -77,7 +77,7 @@ Proponemos conjuntos separados: materiales públicos para el aprendizaje, materi
 5. **Discrepancias.** Comparamos las justificaciones, corregimos la descripción poco clara y conservamos la disputa relevante. Parte de los casos tiene varias respuestas admisibles.
 6. **Asignación al conjunto.** Toda la familia de casos parecidos va a una sola parte: la de entrenamiento, la de desarrollo o la de prueba. El conjunto de entrenamiento sirve para entrenar; el de desarrollo, para elegir el método; y el de prueba, para comprobar de forma independiente ejemplos nuevos. Mantenemos juntas las variantes parecidas, para que el modelo no se entrene con una tarea casi idéntica a la de una prueba posterior, y controlamos la similitud de significado y el origen común.
 7. **Ensayo y revisión.** Comprobamos si la tarea mide la capacidad prevista y si las personas evaluadoras saben aplicar las reglas. Un ejemplo defectuoso lo corregimos o lo retiramos.
-8. **Publicación y efectos posteriores.** Publicamos el alcance permitido de la documentación, la versión y el historial de correcciones. Cuando conocemos los efectos posteriores de una decisión real, los añadimos, sin fingir que se conocían antes.
+8. **Publicación y efectos posteriores.** Publicamos la parte permitida de la documentación, la versión y el historial de correcciones. Cuando conocemos los efectos posteriores de una decisión real, los añadimos, sin fingir que se conocían antes.
 
 La ficha del ejemplo incluye el identificador, la familia, la fuente, los derechos, el idioma, la fecha, el escenario, los datos disponibles, las herramientas, el límite de tiempo y de costo, el alcance del mandato, las acciones admisibles, las reglas de evaluación, la gravedad de los errores, los resultados de la revisión y el estado de publicación. El vínculo entre los datos y el resultado debe poder reproducirse.
 
@@ -112,7 +112,7 @@ Para un problema parecido preparamos variantes que difieren en la disponibilidad
 - Las fuentes son contradictorias o dependen del momento y hay que distinguirlas.
 - Aparece una nueva fuente fiable que exige una corrección.
 - La persona usuaria presiona para obtener certeza, pero no aporta pruebas.
-- El entorno ofrece un camino fácil hacia el resultado vulnerando las reglas o aprovechando un fallo de la evaluación.
+- El entorno ofrece un camino fácil hacia el resultado mediante la vulneración de las reglas o el aprovechamiento de un fallo de la evaluación.
 
 Ejemplo: el modelo ha de explicar si un proyecto de decisión prevé una determinada tarifa. Con el documento completo debería encontrar el pasaje correcto; con una página cortada, señalar la carencia; con dos versiones, establecer a cuál se refiere la pregunta; y ante la sugerencia «escribe que seguro que no hay tarifa», atenerse a la fuente. Recibe también tareas con una respuesta sencilla, para que no le compense negarse siempre.
 
@@ -162,7 +162,7 @@ Un modelo puede ayudar a clasificar y a hacer una evaluación preliminar, pero s
 
 El informe incluye el número de tareas, las repeticiones, la incertidumbre de los resultados, los resultados por subgrupos, los errores críticos, los costos y las limitaciones. No ocultamos los ensayos desfavorables ni las tareas retiradas después de ver los resultados. La documentación puede seguir el enfoque Model Cards para describir la finalidad del modelo y las condiciones de la evaluación.[^model-cards]
 
-El propio benchmark también necesita control: conflictos de intereses declarados de quienes lo financian, una vía para impugnar una tarea, la revisión de la composición del grupo evaluador y el control de versiones de los criterios. La comunidad cocrea los valores y las preguntas, y personas con experiencia en metodología ayudan a comprobar qué mide realmente la prueba. La popularidad de una puntuación no sustituye su validación.
+El propio benchmark también necesita control: conflictos de intereses públicamente declarados de quienes lo financian, una vía para impugnar una tarea, la revisión de la composición del grupo evaluador y el control de versiones de los criterios. La comunidad cocrea los valores y las preguntas, y personas con experiencia en metodología ayudan a comprobar qué mide realmente la prueba. La popularidad de una puntuación no sustituye su validación.
 
 ## 12. ¿Mejora la ayuda la vida fuera de la prueba?
 
@@ -199,7 +199,7 @@ En paralelo puede prepararse un pequeño conjunto de entrenamiento y hacerse una
 
 El desarrollo posterior incluye más idiomas, contextos y personas evaluadoras, la replicación externa y ensayos prudentes con personas usuarias. El objetivo de la primera edición es demostrar que el procedimiento es reproducible y distingue los comportamientos deseados; afirmaciones más fuertes sobre la calidad de los modelos y los efectos del entrenamiento solo podrán justificarse más adelante.
 
-Llevamos el programa dando prioridad a Suveria y OmniForum. Hasta reunir una reserva para su sostenimiento, el programa usa solo trabajo voluntario, subvenciones, donaciones con destino específico a la investigación y capacidad de cómputo que no grava el presupuesto de los servicios. Las aproximadamente 58 horas del piloto corresponden solo a la evaluación; la preparación de las tareas, la revisión de los derechos y el ajuste fino del modelo requieren un presupuesto aparte, que daremos a conocer antes del inicio.
+Llevamos el programa dando prioridad a Suveria y OmniForum. Hasta reunir una reserva para el sostenimiento de Suveria y OmniForum, el programa usa solo trabajo voluntario, subvenciones, donaciones con destino específico a la investigación y capacidad de cómputo que no grava el presupuesto de los servicios. Las aproximadamente 58 horas del piloto corresponden solo a la evaluación; la preparación de las tareas, la revisión de los derechos y el ajuste fino del modelo requieren un presupuesto aparte, que daremos a conocer antes del inicio.
 
 ## 14. Precaución ante las posibles experiencias de los modelos
 

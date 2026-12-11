@@ -52,7 +52,7 @@ Pour en savoir plus : [livre blanc d’OmniForum, chapitre 5](../whitepaper-omn
 Il est facile d’écarter les visions audacieuses comme détachées de la réalité, et les plans prudents comme dépourvus de but. La fiche d’idée relie les deux : elle montre où nous voulons arriver et quel est le prochain pas. Elle indique le statut de l’idée (fonctionne, projet, hypothèse ou vision) et répond à huit questions :
 
 1. **Qu’est-ce que c’est ?** La définition et le résultat attendu.
-2. **Dans quel but ?** Les besoins auxquels elle répond et la journée ordinaire d’une personne qui l’utilise.
+2. **Dans quel but ?** Les besoins de qui elle satisfait et la journée ordinaire d’une personne qui l’utilise.
 3. **Pourquoi ?** Le problème dans le monde actuel, décrit par des faits et des sources.
 4. **Comment et avec quoi ?** Le mécanisme, les ressources existantes et le prochain pas.
 5. **Qu’est-ce qui devrait changer ?** Les conditions techniques, juridiques, économiques et les convictions.

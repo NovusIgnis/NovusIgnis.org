@@ -62,7 +62,7 @@ Perdere tutte le copie della chiave può significare perdere definitivamente i d
 
 Per saperne di più: [whitepaper di Suveria, punto 2.2](../whitepaper-suveria.md#s2-2).
 
-## Ciò che non si vede ma rivela informazioni: il ritmo della trasmissione
+## Ciò che non si vede e ciò che lo tradisce: il ritmo della trasmissione
 
 La risposta ti arriva in pacchetti, cioè porzioni di dati. La cifratura ne nasconde il contenuto, ma non la lunghezza o il ritmo. È un canale laterale: le informazioni trapelano non dal contenuto, ma dal modo in cui viene trasmesso. Studi del 2024–2025 hanno mostrato che chi osserva la rete può ricostruirne l'argomento e, talvolta, il contenuto della conversazione. Per questo, in modalità confidenziale, vogliamo inviare la risposta in porzioni di dimensione costante e a ritmo costante; questo comporta un certo costo in termini di latenza e larghezza di banda.
 

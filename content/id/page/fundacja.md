@@ -19,7 +19,7 @@ Selengkapnya: [whitepaper prinsip yayasan, bab 1](../whitepaper-zasady-fundacji.
 
 Novus Ignis adalah badan tanpa pemegang saham: tidak membagikan laba kepada siapa pun, dan asetnya hanya digunakan untuk tujuan dalam anggaran dasar.
 
-**Status pada 31 Oktober 2026.** Setoran pertama ke rekening yayasan adalah dana pendirian, yaitu uang pertama yang disumbangkan pendiri untuk memulai; sejak tanggal itu kami menerima donasi melalui transfer bank ([Dukung yayasan](wesprzyj.md)) dan menampilkannya dalam [daftar setoran dan pengeluaran yang terbuka](fundacja-rejestr.md). Peraturan akan kami siapkan sebelum pembayaran di muka pertama.
+**Status pada 31 Oktober 2026.** Setoran pertama ke rekening yayasan adalah dana pendirian, yaitu uang pertama yang disetorkan pendiri untuk memulai; sejak tanggal itu kami menerima donasi melalui transfer bank ([Dukung yayasan](wesprzyj.md)) dan menampilkannya dalam [daftar setoran dan pengeluaran yang terbuka](fundacja-rejestr.md). Peraturan akan kami siapkan sebelum pembayaran di muka pertama.
 
 | Apa | Status |
 | --- | --- |
@@ -37,13 +37,13 @@ Selengkapnya: [whitepaper prinsip yayasan, bab 1](../whitepaper-zasady-fundacji.
 
 Sebelum pemungutan suara komunitas yang mengikat diluncurkan, kami beroperasi dalam fase tangkas: keputusan sehari-hari, termasuk pengeluaran, diambil pengurus dalam batas hukum dan anggaran dasar.
 
-Tujuan kami adalah agar keputusan yang diserahkan kepada komunitas diambil melalui pemungutan suaranya dan bersifat mengikat. Hingga saat itu, pengurus atas pilihannya sendiri meminta pendapat komunitas melalui konsultasi dan menerbitkan alasan setiap keputusan penting, termasuk penolakan. Konsultasi bukan pemungutan suara: di dalamnya kami tidak memeriksa apakah setiap orang hanya memberikan satu suara, sehingga konsultasi menunjukkan pendapat peserta tetapi tidak secara formal mengikat yayasan. Setiap keputusan pengurus dapat digugat, dan pengurus menjawab secara terbuka.
+Tujuan kami adalah agar keputusan yang diserahkan kepada komunitas diambil melalui pemungutan suaranya dan bersifat mengikat. Hingga saat itu, pengurus atas pilihannya sendiri meminta pendapat komunitas melalui konsultasi dan menerbitkan alasan setiap keputusan penting, termasuk penolakan. Konsultasi bukan pemungutan suara: di dalamnya kami tidak memeriksa apakah setiap orang hanya memberikan satu suara, sehingga konsultasi menunjukkan pendapat peserta tetapi tidak secara formal mengikat yayasan. Atas setiap keputusan pengurus dapat diajukan keberatan, dan pengurus menjawab secara terbuka.
 
 Selengkapnya: [whitepaper prinsip yayasan, bab 2](../whitepaper-zasady-fundacji.md#s2).
 
 ## Uang: tiga aturan sederhana
 
-Beginilah penagihan dimaksudkan berjalan ketika layanan diluncurkan.
+Beginilah pengelolaan pembayaran dan saldo dimaksudkan berjalan ketika layanan diluncurkan.
 
 1. **Tarif setara biaya.** Setiap orang membayar apa yang benar-benar digunakan beserta bagian biaya bersama, mengetahui apa yang dibayar, dan menetapkan batas pengeluarannya sendiri. Yayasan tidak memperoleh laba dari layanannya.
 2. **Donasi terpisah dan sukarela.** Segala sesuatu yang melebihi biaya merupakan donasi yang ditampilkan terpisah pada tagihan. Saat pembuatan akun, kami menanyakan apakah Anda ingin membulatkan tagihan ke atas menjadi dolar bulat; kami tidak memilihkan opsi ini bagi siapa pun dan Anda dapat mengubahnya kapan saja.

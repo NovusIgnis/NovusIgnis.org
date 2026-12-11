@@ -39,7 +39,7 @@ Dari prinsip-prinsip ini tumbuh dua arah kerja.
 
 **Suveria** dimaksudkan menjadi ruang digital pribadi bagi manusia: tempat untuk bekerja dengan bantuan kecerdasan digital yang bersifat opsional, mengembangkan ide, mengajukan pertanyaan pribadi, dan menyusun rencana. Privasinya dimaksudkan bertumpu pada mekanisme pengamanan yang cara kerjanya dapat diperiksa secara independen, alih-alih kepercayaan kepada yayasan atau pengelola layanan. Saat ini Suveria masih berupa rancangan. Lihat: [Apa itu Suveria](suveria.md).
 
-**OmniForum** dimaksudkan menjadi ruang publik bersama tempat setiap orang dapat menyampaikan pendapat dan didengar. Dengan bantuan kecerdasan digital, selalu di bawah kendali dan dengan persetujuan penulis, pernyataan yang rumit dimaksudkan dapat diuraikan menjadi pemikiran tunggal agar dua orang dengan pandangan yang tampak bertentangan dapat melihat apa yang menyatukan mereka dan di mana penalarannya berpisah. Prototipe pertama OmniForum sedang dibangun. Lihat: [Apa itu OmniForum](omniforum.md).
+**OmniForum** dimaksudkan menjadi ruang publik bersama tempat setiap orang dapat menyampaikan pendapat dan didengar. Dengan bantuan kecerdasan digital, selalu di bawah kendali dan dengan persetujuan penulis, pernyataan yang rumit dimaksudkan dapat diuraikan menjadi pemikiran-pemikiran terpisah agar dua orang dengan pandangan yang tampak bertentangan dapat melihat apa yang menyatukan mereka dan di mana penalarannya berpisah. Prototipe pertama OmniForum sedang dibangun. Lihat: [Apa itu OmniForum](omniforum.md).
 
 Kedua ruang ini dimaksudkan saling melengkapi sebagai bengkel pribadi dan mimbar publik. Setiap orang menentukan sendiri pemikiran mana yang disimpan untuk dirinya dan mana yang dibawa ke dalam kerja bersama.
 

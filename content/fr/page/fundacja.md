@@ -19,7 +19,7 @@ Pour en savoir plus : [livre blanc sur les principes de la fondation, chapitre 
 
 Novus Ignis est une entité sans actionnaires : elle ne distribue de bénéfices à personne, et son patrimoine sert exclusivement les buts inscrits dans les statuts.
 
-**État au 31 octobre 2026.** Le premier versement sur le compte de la fondation est le fonds de dotation initial, c’est-à-dire les premiers fonds apportés par le fondateur pour le démarrage ; depuis ce jour, nous acceptons les dons par virement ([Soutenir la fondation](wesprzyj.md)) et les présentons dans le [registre public des recettes et des dépenses](fundacja-rejestr.md). Nous préparerons les règlements avant le premier prépaiement.
+**État au 31 octobre 2026.** Le premier versement sur le compte de la fondation est la dotation initiale, c’est-à-dire les premiers fonds apportés par le fondateur pour le démarrage ; depuis ce jour, nous acceptons les dons par virement ([Soutenir la fondation](wesprzyj.md)) et les présentons dans le [registre public des recettes et des dépenses](fundacja-rejestr.md). Nous préparerons les règlements avant le premier prépaiement.
 
 | Élément | État |
 | --- | --- |

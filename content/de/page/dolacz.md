@@ -9,7 +9,7 @@ menu: Mitmachen
 
 Diese Seite erklärt, wie du der Stiftung Novus Ignis heute helfen kannst. Die Stiftung ist bereits tätig, Manifest und Whitepaper sind veröffentlicht, und zu jedem Dokument kann man eine Anmerkung schicken. Es gibt noch keine Dienste für Menschen, und die Schutzmechanismen von Suveria haben wir bisher nur selbst geprüft, in den ersten Versuchen mit dem Prototyp: Suveria, der private Arbeitsraum mit digitaler Intelligenz, ist ein Entwurf, und für das OmniForum, den gemeinsamen Raum für Gespräch, Verständnis und Entscheidungen, entsteht ein erster Prototyp.
 
-Die Arbeit in der Stiftung beruht auf Ehrenamt. Niemand erhält eine Vergütung für die Ausübung einer Funktion, feste Stellen wird es nicht geben, und die Stiftung erstattet dokumentierte, notwendige Kosten der Aufgaben, etwa eine Fahrkarte zu einem Arbeitstreffen. Helfen soll ins alltägliche Leben passen: Du wählst eine Aufgabe, bringst so viel ein, wie du kannst, und kehrst zu deinen eigenen Angelegenheiten zurück.
+Die Arbeit in der Stiftung beruht auf Ehrenamt. Niemand erhält eine Vergütung für die Ausübung einer Funktion, Anstellungen wird es nicht geben, und die Stiftung erstattet dokumentierte, notwendige Kosten der Aufgaben, etwa eine Fahrkarte zu einem Arbeitstreffen. Helfen soll ins alltägliche Leben passen: Du wählst eine Aufgabe, bringst so viel ein, wie du kannst, und kehrst zu deinen eigenen Angelegenheiten zurück.
 
 Mehr: [Manifest, Abschnitt 6.2](../manifest.md#s6-2) und [Whitepaper zu den Arbeitsgrundsätzen der Stiftung, Kapitel 5](../whitepaper-zasady-fundacji.md#s5).
 
@@ -53,7 +53,7 @@ Mehr: [Whitepaper zu den Arbeitsgrundsätzen der Stiftung, Kapitel 1](../whitepa
 - **Offene Einladungen.** Bei jeder Etappe werden wir veröffentlichen, wen wir suchen, worum es bei der Aufgabe geht, wie viel Zeit sie beanspruchen kann und was bereits fertig ist.
 - **Rollen für einen bestimmten Zeitraum.** Jede Rolle mit Entscheidungsbefugnissen hat einen beschriebenen Zweck, Umfang und Überprüfungstermin. Man kann die Mitwirkung reduzieren, die Rolle jemand anderem übergeben oder gehen, und Aufgaben werden so übergeben, dass die Arbeit nicht zum Stillstand kommt.
 - **Kostenerstattung, keine Bezahlung für Zeit.** Die Stiftung erstattet dokumentierte, notwendige Kosten einer Aufgabe. Wenn dafür Mittel der Säule I oder zweckgebundene Spenden verfügbar sind, kann sie auch die Kosten der Werkzeuge decken, die Ehrenamtliche für die Arbeit an offenem Code brauchen, innerhalb eines öffentlichen Budgetlimits; den Umfang solcher Kosten wird ein Rechtsgutachten bestätigen.
-- **Eine eigene Art, den Beitrag darzustellen.** Unter dem Namen, einem festen Pseudonym oder einem dem Projekt zugeordneten Namen.
+- **Eine eigene Art, den Beitrag darzustellen.** Unter deinem Namen, einem festen Pseudonym oder einem dem Projekt zugeordneten Namen.
 
 Lass uns gemeinsam einen Schritt finden, der etwas bewirkt und in dein Leben passt.
 

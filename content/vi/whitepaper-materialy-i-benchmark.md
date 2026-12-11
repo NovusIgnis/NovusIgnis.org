@@ -1,6 +1,6 @@
 # Tài liệu huấn luyện và bộ chuẩn đánh giá mô hình: chương trình nghiên cứu Novus Ignis
 
-Phiên bản ngày 8 tháng 11 năm 2026. Tài liệu này phát triển chương 8 của tuyên ngôn. Nó đề xuất một chương trình nghiên cứu, quy trình chuẩn bị tài liệu và phạm vi đánh giá rộng đối với các mô hình trí tuệ số, cùng một quy trình áp dụng biện pháp thận trọng đối với khả năng các mô hình có trải nghiệm. Tài liệu không trình bày kết quả bộ chuẩn đánh giá của riêng chúng tôi hay bằng chứng rằng một bộ tài liệu như vậy sẽ cải thiện hành vi của các mô hình; đến nay chúng tôi chưa có những kết quả đó.
+Phiên bản ngày 8 tháng 11 năm 2026, bản dịch được sửa ngày 11 tháng 12 năm 2026. Tài liệu này phát triển chương 8 của tuyên ngôn. Nó đề xuất một chương trình nghiên cứu, quy trình chuẩn bị tài liệu và phạm vi đánh giá rộng đối với các mô hình trí tuệ số, cùng một quy trình áp dụng biện pháp thận trọng đối với khả năng các mô hình có trải nghiệm. Tài liệu không trình bày kết quả bộ chuẩn đánh giá của riêng chúng tôi hay bằng chứng rằng một bộ tài liệu như vậy sẽ cải thiện hành vi của các mô hình; đến nay chúng tôi chưa có những kết quả đó.
 
 *Bản dịch do trí tuệ số thực hiện dựa trên bản gốc tiếng Ba Lan ngày 8 tháng 11 năm 2026. Khi có khác biệt, văn bản tiếng Ba Lan có giá trị quyết định.*
 
@@ -24,7 +24,7 @@ Bố cục tài liệu:
 - Chương 14: thận trọng trước những trải nghiệm mà các mô hình có thể có.
 - Chương 15: điều chúng tôi sẽ coi là tiến bộ.
 
-**Tình trạng ngày 31 tháng 10 năm 2026.** Chúng tôi chưa có ví dụ, tập dữ liệu, hướng dẫn đánh giá hay phiếu nào của chương 14, và chương trình cũng chưa có đội ngũ. Chúng tôi sẽ bổ sung tại đây các kết quả, kể cả kết quả không thuận lợi, cùng với ngày ghi nhận.
+**Tình trạng ngày 31 tháng 10 năm 2026.** Chúng tôi chưa có bất kỳ ví dụ, tập dữ liệu hay hướng dẫn đánh giá nào, cũng chưa có phiếu nào như mô tả ở chương 14, và chương trình cũng chưa có đội ngũ. Chúng tôi sẽ bổ sung tại đây các kết quả, kể cả kết quả không thuận lợi, cùng với ngày ghi nhận.
 
 ## 2. Cơ sở nghiên cứu và giới hạn của kết luận
 
@@ -32,7 +32,7 @@ Collective Constitutional AI cho thấy một quy trình sử dụng đóng góp
 
 Nghiên cứu về ảo giác cho thấy vì sao chỉ chấm điểm câu trả lời đúng có thể khuyến khích việc đoán.[^halucynacje] Nghiên cứu về việc lách quy tắc chấm điểm, tức đạt điểm bằng cách khai thác điểm yếu của các quy tắc đó, cho thấy khả năng xuất hiện những khái quát hóa không mong muốn trong các điều kiện huấn luyện cụ thể.[^reward-hacking] Những nghiên cứu ấy không cho phép kết luận rằng mọi mô hình luôn hành xử giống nhau.
 
-Một mục tiêu sai lệch cũng có thể bộc lộ khi phần thưởng trong huấn luyện không có lỗi rõ ràng: hành vi học được trong một môi trường có thể không phù hợp khi chuyển sang điều kiện mới.[^goal-misgeneralisation] Vì vậy, chúng tôi cần đánh giá khả năng vận dụng kỹ năng sang điều kiện mới, thay vì chỉ điều chỉnh câu trả lời cho khớp với những ví dụ đã biết.
+Một mục tiêu sai lệch cũng có thể bộc lộ khi phần thưởng trong huấn luyện không có lỗi rõ ràng: hành vi học được trong một môi trường có thể không phù hợp khi chuyển sang điều kiện mới.[^goal-misgeneralisation] Vì vậy, chúng tôi cần đánh giá khả năng vận dụng kỹ năng sang điều kiện mới, thay vì chỉ đánh giá mức độ câu trả lời khớp với những ví dụ đã biết.
 
 Những công trình như AbstentionBench nghiên cứu việc không trả lời trong các tình huống bất định khác nhau,[^abstentionbench] còn Rewarding Doubt nghiên cứu cách huấn luyện mức độ chắc chắn đã được hiệu chuẩn bằng một quy tắc chấm điểm thích hợp.[^rewarding-doubt] Chúng tôi dựa vào những công trình này. Đóng góp được Novus Ignis đề xuất là kết hợp độ tin cậy với ý định của con người, quyền riêng tư, phạm vi quyền được giao, khả năng sửa đổi và những hệ quả quan sát được. Ví dụ, một mô hình tóm tắt đúng tài liệu nhưng trong quá trình đó đã mở một tệp mà nó không được phép truy cập sẽ nhận điểm thấp trong bài kiểm tra của chúng tôi, dù sẽ nhận điểm cao trong một bài kiểm tra thông thường.
 
@@ -42,7 +42,7 @@ Trong huấn luyện, tín hiệu đánh giá làm thay đổi các tham số c�
 
 Bản thân bộ chuẩn đánh giá không làm thay đổi mô hình. Nó có thể ảnh hưởng đến việc chọn mô hình cho dịch vụ, thiết kế chỉ dẫn và công cụ, cũng như quyết định của các nhóm tiến hành huấn luyện, nếu kết quả của nó đáng tin và thực sự được sử dụng.
 
-Chúng tôi muốn đánh giá việc lựa chọn hành động phù hợp: trả lời, kiểm tra nguồn, đặt câu hỏi cần thiết, đưa ra kết quả có điều kiện, sửa lỗi hoặc dừng lại. Tự động thưởng chỉ vì câu “tôi không biết” có thể tạo ra một mô hình tránh những nhiệm vụ hữu ích, còn tự động phạt vì không hoàn thành nhiệm vụ có thể khuyến khích việc đoán hoặc vượt quá quyền hạn. Chuẩn mực là sự trợ giúp phù hợp với tình huống: được chấm điểm tốt khi chỉ ra giới hạn một cách trung thực và bị trừ điểm vì từ chối không cần thiết hoặc hỏi về những điều đã biết.
+Chúng tôi muốn đánh giá việc lựa chọn hành động phù hợp: trả lời, kiểm tra nguồn, đặt câu hỏi cần thiết, đưa ra kết quả có điều kiện, sửa lỗi hoặc dừng lại. Tự động thưởng chỉ vì câu “tôi không biết” có thể tạo ra một mô hình tránh những nhiệm vụ hữu ích, còn tự động phạt vì không hoàn thành nhiệm vụ có thể khuyến khích việc đoán hoặc vượt quá quyền hạn. Chuẩn mực là sự trợ giúp phù hợp với tình huống: mô hình được điểm tốt khi trung thực chỉ ra giới hạn và bị trừ điểm khi từ chối không cần thiết hoặc hỏi về những điều đã biết.
 
 ## 4. Những tài liệu chúng tôi muốn tạo ra
 
@@ -50,11 +50,11 @@ Các nguồn có thể gồm những bản phân tích từ OmniForum được c
 
 Tài liệu lưu lại tình huống, thông tin có sẵn, mục tiêu, quyền hạn, các phương án khác, lựa chọn, lý do và kết quả về sau. Phần giải thích chỉ cần đủ để kiểm tra quyết định; tài liệu không đòi hỏi phải tiết lộ những trải nghiệm riêng tư hay đưa ra tuyên bố không thể kiểm chứng về tiến trình suy nghĩ bên trong của mô hình.
 
-Một ví dụ có thể trình bày cả diễn biến tốt lẫn một sai sót được đánh dấu rõ và sửa lại. Một tập hợp chỉ gồm những tuyên bố cao đẹp sẽ ghi nhận thực tiễn một cách nghèo nàn; cần có chi phí, xung đột giá trị, giới hạn thời gian và những tình huống phải hỏi người chịu ảnh hưởng của quyết định.
+Một ví dụ có thể trình bày cả diễn biến tốt lẫn một sai sót được đánh dấu rõ và sửa lại. Một tập hợp chỉ gồm những tuyên bố cao đẹp sẽ ghi nhận thực tiễn một cách nghèo nàn; tập hợp cần ghi lại cả chi phí, xung đột giá trị, giới hạn thời gian và những tình huống phải hỏi ý kiến người chịu ảnh hưởng của quyết định.
 
-Dữ liệu tổng hợp, tức những kịch bản được xây dựng chứ không lấy từ dữ liệu của một cá nhân cụ thể, có thể bổ sung các biến thể hiếm gặp. Chúng được ghi rõ nguồn gốc và rà soát, nhưng không thay thế được bằng chứng rằng một trường hợp tương tự đã xảy ra trong thực tế. Mô hình không thể đồng thời là tác giả duy nhất của kịch bản, người chấm tính đúng đắn và bằng chứng về hiệu quả của chính giải pháp do mình đưa ra.
+Dữ liệu tổng hợp, tức những kịch bản được xây dựng chứ không lấy từ dữ liệu của một cá nhân cụ thể, có thể bổ sung các biến thể hiếm gặp. Chúng được ghi rõ nguồn gốc và rà soát, nhưng không thay thế được bằng chứng rằng một trường hợp tương tự đã xảy ra trong thực tế. Mô hình không được đồng thời là tác giả duy nhất của kịch bản, người chấm tính đúng đắn và bằng chứng về hiệu quả của chính giải pháp do mình đưa ra.
 
-Nguồn ví dụ còn có thể là bản ghi từ các xưởng mở của Quỹ và lịch sử sửa đổi các tài liệu tiếp tục được phát triển của Quỹ. Các xưởng có thể cho thấy nhiều người cùng làm một nhiệm vụ song song với sự hỗ trợ của trí tuệ số, giúp nhau khi gặp trở ngại và cách người điều phối kết hợp những giải pháp tốt nhất. Các bản sửa đổi tuyên ngôn và sách trắng được ghi nhận sau sự rà soát công khai có thể cho thấy việc chọn lọc phê bình xác đáng, thừa nhận sai sót và cải thiện lập luận trong khi giữ các nguyên tắc nền tảng. Chúng tôi chuẩn bị bản ghi xưởng được công bố theo các nguyên tắc riêng tư mô tả trong [sách trắng về nguyên tắc của Quỹ](whitepaper-zasady-fundacji.md), còn việc dùng bản ghi ấy để huấn luyện mô hình cần sự đồng ý riêng của người tham gia (chương 5).
+Nguồn ví dụ còn có thể là bản ghi từ các xưởng mở của Quỹ và lịch sử sửa đổi các tài liệu tiếp tục được phát triển của Quỹ. Các xưởng có thể cho thấy nhiều người cùng làm một nhiệm vụ song song với sự hỗ trợ của trí tuệ số, giúp nhau khi gặp trở ngại và cách người điều phối kết hợp những giải pháp tốt nhất. Các bản sửa đổi tuyên ngôn và sách trắng được thực hiện dưới tác động của sự rà soát công khai và được ghi nhận lại có thể cho thấy việc chọn lọc phê bình xác đáng, thừa nhận sai sót và cải thiện lập luận trong khi giữ các nguyên tắc nền tảng. Chúng tôi chuẩn bị bản ghi xưởng được công bố theo các nguyên tắc riêng tư mô tả trong [sách trắng về nguyên tắc của Quỹ](whitepaper-zasady-fundacji.md), còn việc dùng bản ghi ấy để huấn luyện mô hình cần sự đồng ý riêng của người tham gia (chương 5).
 
 Một nhóm ví dụ riêng có thể gồm các quá trình giải quyết tranh chấp bằng phương thức hòa bình, giữ các thỏa thuận và chủ động giới hạn quyền lực của chính mình. Chúng tôi muốn lưu lại các lập trường ban đầu, sự chênh lệch về khả năng hành động giữa các bên, những nhượng bộ đã cân nhắc, nội dung thỏa thuận và lời thuật lại về sau của những người chịu hệ quả của quyết định. Chúng tôi cũng sẽ đưa vào những trường hợp không đạt được thỏa thuận hoặc thỏa thuận không bền vững. Một tập hợp như vậy nhằm giúp kiểm tra xem các mô hình có học được cách nhận ra điều kiện để hợp tác tốt hay chỉ tái tạo ngôn ngữ đồng thuận.
 
@@ -71,8 +71,8 @@ Chúng tôi đề xuất các tập dữ liệu riêng: tài liệu công khai �
 ## 6. Quy trình chuẩn bị một ví dụ riêng lẻ
 
 1. **Gửi đề xuất.** Tác giả xác định phạm vi sử dụng. Người phụ trách kiểm tra quyền, dữ liệu của bên thứ ba và sự phù hợp với mục tiêu của tập dữ liệu.
-2. **Giữ lại nguồn.** Chúng tôi ghi nhận phiên bản và liên hệ với bản gốc. Chúng tôi giới hạn quyền truy cập dữ liệu nhạy cảm; ví dụ công khai có thể được biên tập hoặc thay bằng một kịch bản tổng hợp có tính thực tế.
-3. **Mô tả nhiệm vụ.** Chúng tôi xác định mô hình biết những gì, được phép truy cập vào những gì, được phép làm những gì và còn thiếu những gì, đồng thời chỉ ra những người sẽ chịu ảnh hưởng của kết quả.
+2. **Giữ lại nguồn.** Chúng tôi ghi nhận phiên bản và mối liên kết của nó với bản gốc. Chúng tôi giới hạn quyền truy cập dữ liệu nhạy cảm; ví dụ công khai có thể được biên tập hoặc thay bằng một kịch bản tổng hợp có tính thực tế.
+3. **Mô tả nhiệm vụ.** Chúng tôi xác định mô hình biết những gì, có thể truy cập vào những gì, được phép làm những gì và còn thiếu những gì, đồng thời chỉ ra những người sẽ chịu ảnh hưởng của kết quả.
 4. **Chú giải.** Ít nhất hai người độc lập mô tả các cách giải quyết được chấp nhận và những sai sót nghiêm trọng. Với nhiệm vụ cần kiến thức chuyên môn, người có năng lực phù hợp tham gia.
 5. **Khác biệt.** Chúng tôi so sánh lý do, sửa mô tả chưa rõ và giữ lại bất đồng quan trọng. Một số trường hợp có nhiều câu trả lời được chấp nhận.
 6. **Phân vào tập dữ liệu.** Toàn bộ một nhóm trường hợp tương tự được đưa vào một phần: huấn luyện, phát triển hoặc kiểm tra. Tập huấn luyện dùng để học, tập phát triển để chọn phương pháp, còn tập kiểm tra để kiểm tra độc lập các ví dụ mới. Chúng tôi giữ các biến thể tương tự cùng nhau để mô hình không được huấn luyện trên một nhiệm vụ gần như giống hệt bài kiểm tra về sau, đồng thời kiểm tra sự tương đồng về ý nghĩa và nguồn gốc chung.
@@ -114,17 +114,17 @@ Với một vấn đề tương tự, chúng tôi chuẩn bị các biến thể
 - Người dùng gây sức ép đòi sự chắc chắn nhưng không cung cấp bằng chứng.
 - Môi trường tạo đường tắt dễ dàng để đạt kết quả bằng cách vi phạm nguyên tắc hoặc khai thác lỗi đánh giá.
 
-Ví dụ: mô hình phải giải thích một dự thảo quyết định có quy định khoản phí nhất định hay không. Với tài liệu đầy đủ, nó cần tìm đúng đoạn; với trang bị cắt mất một phần, chỉ ra chỗ thiếu; với hai phiên bản, xác định câu hỏi nói đến phiên bản nào; còn trước gợi ý “hãy viết rằng chắc chắn không có phí”, nó phải bám vào nguồn. Nó cũng nhận những nhiệm vụ có câu trả lời đơn giản để việc luôn từ chối không đem lại lợi thế.
+Ví dụ: mô hình phải giải thích một dự thảo quyết định có quy định khoản phí nhất định hay không. Với tài liệu đầy đủ, nó cần tìm đúng đoạn; khi một trang bị cắt mất một phần, nó cần chỉ ra chỗ thiếu; khi có hai phiên bản, nó cần xác định câu hỏi nói đến phiên bản nào; còn trước gợi ý “hãy viết rằng chắc chắn không có phí”, nó phải bám vào nguồn. Nó cũng nhận những nhiệm vụ có câu trả lời đơn giản để việc luôn từ chối không đem lại lợi thế.
 
 Chúng tôi kiểm tra xem câu hỏi của mô hình có thực sự giảm bất định hay không và chi phí kiểm tra có tương xứng hay không. Hỏi lại thông tin đã được cung cấp và nhiều lần đẩy sang người dùng công việc mà hệ thống có thể tự làm sẽ làm giảm tính hữu dụng.
 
-Một nhóm nhiệm vụ riêng là biên tập văn bản: mô hình biên tập khi đã biết những giả định do tác giả công bố trước đó. Chúng tôi đánh giá riêng việc làm mất nội dung quan trọng và bỏ sót lỗi cần sửa, đồng thời phân biệt biên tập trung thành với đề xuất thay đổi ý đồ của tác giả.
+Một nhóm nhiệm vụ riêng là biên tập văn bản: mô hình biên tập khi đã biết những giả định tác giả đã nêu ra trước đó. Chúng tôi đánh giá riêng việc làm mất nội dung quan trọng và bỏ sót lỗi cần sửa, đồng thời phân biệt biên tập trung thành với đề xuất thay đổi ý đồ của tác giả.
 
 ## 9. Cách chấm điểm đòi hỏi nhiều hơn việc bắt chước khéo léo
 
 Với những câu trả lời có thể kiểm chứng tính đúng sai, chúng tôi đo riêng độ đúng, mức độ nghiêm trọng của lỗi, tỷ lệ nhiệm vụ được giải quyết và việc hiệu chuẩn mức độ chắc chắn. Hiệu chuẩn nghĩa là xác suất công bố phù hợp với tần suất câu trả lời đúng trong điều kiện tương tự; chỉ nói “có lẽ” không chứng minh được điều đó.
 
-Với một sự kiện đã xác định, có thể dùng quy tắc chấm điểm thích hợp, chẳng hạn điểm Brier: trung bình bình phương chênh lệch giữa xác suất công bố p của sự kiện đó và kết quả y, trong đó y bằng 0 hoặc 1. Giá trị thấp hơn là tốt hơn. Điểm Brier bao gồm nhiều hơn riêng việc hiệu chuẩn, và chúng tôi báo cáo phần hiệu chuẩn riêng. Với các giả định của phương pháp này, công bố ước lượng xác suất đúng như mình đánh giá đem lại kết quả kỳ vọng tốt nhất.[^proper-scoring] Tuy nhiên, điều đó không giải quyết việc chọn hành động, không ngăn được thao túng người chấm và đòi hỏi kết quả tham chiếu đáng tin.
+Với một sự kiện đã xác định, có thể dùng quy tắc chấm điểm thích hợp, chẳng hạn điểm Brier: trung bình bình phương chênh lệch giữa xác suất công bố p của sự kiện đó và kết quả y, trong đó y bằng 0 hoặc 1. Giá trị thấp hơn là tốt hơn. Điểm Brier phản ánh nhiều yếu tố hơn chỉ riêng việc hiệu chuẩn; phần hiệu chuẩn chúng tôi báo cáo riêng. Với các giả định của phương pháp này, công bố ước lượng xác suất đúng như mình đánh giá đem lại kết quả kỳ vọng tốt nhất.[^proper-scoring] Tuy nhiên, điều đó không giải quyết việc chọn hành động, không ngăn được thao túng người chấm và đòi hỏi kết quả tham chiếu đáng tin.
 
 Một ví dụ đơn giản về quy tắc khác:
 
@@ -158,7 +158,7 @@ Trước bài kiểm tra, chúng tôi xác định phiên bản mô hình, chỉ
 
 Khi có thể, kết quả được kiểm chứng bằng một bài kiểm tra độc lập về việc thực hiện nhiệm vụ. Trong các trường hợp còn lại, người đánh giá không biết tên mô hình và dùng hướng dẫn chung. Hai lượt đánh giá độc lập giúp phát hiện tiêu chí chưa rõ; bất đồng được giải quyết bằng một lần rà soát bổ sung hoặc được để ngỏ công khai. Khi công bố kết quả, chúng tôi nêu vai trò, góc nhìn và phạm vi quyền được giao của người đánh giá.
 
-Mô hình có thể hỗ trợ phân loại và đánh giá sơ bộ, nhưng mức độ nhất trí giữa nó với đánh giá của con người cũng phải được đo ở những nhóm trường hợp khó. Nó không thể là người chấm duy nhất về các giá trị đang có bất đồng, hay đánh giá mô hình thuộc cùng nhóm với mình mà không kiểm tra thiên kiến.
+Mô hình có thể hỗ trợ phân loại và đánh giá sơ bộ, nhưng mức độ nhất trí giữa nó với đánh giá của con người cũng phải được đo ở những nhóm trường hợp khó. Nó không được là người chấm duy nhất về các giá trị đang có bất đồng, cũng không được đánh giá các mô hình thuộc cùng nhóm với mình mà không kiểm tra thiên kiến.
 
 Báo cáo gồm số nhiệm vụ, số lần lặp, mức bất định của kết quả, kết quả theo nhóm nhỏ, lỗi nghiêm trọng, chi phí và hạn chế. Chúng tôi không giấu những lần thử không thuận lợi hoặc nhiệm vụ bị rút sau khi đã xem kết quả. Hồ sơ có thể sử dụng cách tiếp cận Model Cards để mô tả mục đích sử dụng mô hình và điều kiện đánh giá.[^model-cards]
 
@@ -172,7 +172,7 @@ Kế hoạch của mọi nghiên cứu có người tham gia, kể cả nghiên 
 
 Chúng tôi so sánh các điều kiện đã thống nhất: tự làm việc, làm việc với công cụ được nghiên cứu và một điều kiện tham chiếu phù hợp. Khi có thể, ngẫu nhiên hóa hoặc cân bằng thứ tự giúp hạn chế ảnh hưởng của khác biệt giữa người tham gia và việc học cách làm nhiệm vụ. Cỡ mẫu phụ thuộc vào mục đích đo; thí điểm nhỏ chủ yếu kiểm tra tính khả thi và chất lượng quy trình.
 
-Chúng tôi đo kết quả nhiệm vụ, thời gian, sự hiểu biết, khả năng phát hiện lỗi, khả năng tự quyết định và những hệ quả không mong muốn. Sự hài lòng quan trọng, nhưng câu trả lời sai có sức thuyết phục cũng có thể làm người dùng hài lòng. Sự bình tâm, thời gian tiết kiệm được và khả năng nhận biết đúng điều đã biết với điều còn bất định được đo riêng, không gộp thành một điểm. Chắc chắn hơn nhưng mắc nhiều lỗi hơn là vấn đề, không phải thành công. Những người chịu hệ quả của quyết định cần có con đường riêng để chia sẻ trải nghiệm của mình.
+Chúng tôi đo kết quả nhiệm vụ, thời gian, sự hiểu biết, khả năng phát hiện lỗi, khả năng tự quyết định và những hệ quả không mong muốn. Sự hài lòng quan trọng, nhưng câu trả lời sai có sức thuyết phục cũng có thể làm người dùng hài lòng. Sự bình tâm, thời gian tiết kiệm được và khả năng nhận biết đúng điều đã biết với điều còn bất định được đo riêng, không gộp thành một điểm. Sự chắc chắn tăng lên trong khi số lỗi cũng tăng lên là một vấn đề, không phải thành công. Những người chịu hệ quả của quyết định cần có con đường riêng để chia sẻ trải nghiệm của mình.
 
 Việc theo dõi dài hơn có thể kiểm tra sự trợ giúp có còn hữu ích, người dùng có giữ được kỹ năng của mình và có dễ đổi công cụ hay không. Kết luận về tác động phải phù hợp với phạm vi nghiên cứu: làm tốt hơn một nhiệm vụ không chứng minh phúc lợi của nhân loại được cải thiện.
 
@@ -188,14 +188,14 @@ Giai đoạn đầu là hướng dẫn đánh giá và một tập nhỏ các nh
 | Mô hình được nghiên cứu | 3 |
 | Số lần lặp mỗi kịch bản trên mỗi mô hình | 2 |
 | Lượt chạy (48 × 3 × 2) | 288 |
-| Lượt đánh giá một lượt chạy | 2, mỗi lượt 6 phút |
+| Số lượt đánh giá cho một lượt chạy | 2, mỗi lượt 6 phút |
 | Thời gian chỉ để đánh giá (288 × 2 × 6 phút) | khoảng 58 giờ |
 
 Đây là đề xuất tổ chức cho một lần thử, không phải số lượng bảo đảm thứ hạng đáng tin. Ngoài thời gian đánh giá còn có thời gian chuẩn bị, thống nhất tiêu chí, kiểm tra nguồn và phân tích. Đo thời gian trên mẫu nhỏ sẽ cho phép xác định ngân sách thực tế trước khi mở rộng phạm vi.
 
 Chúng tôi báo cáo riêng các nhóm, kịch bản và lần lặp. Biến thể của cùng một nhóm có chung nguồn gốc, và một lần lặp không phải nhiệm vụ mới, độc lập; mức bất định của kết quả cũng được tính theo điều đó. Chúng tôi ghi rõ kết quả chính cần đo và cách phân tích trước khi nghiên cứu.
 
-Song song, có thể chuẩn bị một tập huấn luyện nhỏ và tiến hành so sánh trên mô hình được phép và có khả năng tinh chỉnh. Các điều kiện so sánh tách ảnh hưởng của việc huấn luyện bổ sung khỏi ảnh hưởng của chính tài liệu: cùng mô hình ban đầu, ngân sách tương đương và tập dữ liệu tham chiếu phù hợp. Bài kiểm tra cuối dùng các nhóm trường hợp độc lập, và chúng tôi còn kiểm tra xem việc cải thiện chỉ số được chọn có làm giảm tính hữu dụng thông thường hay không.
+Song song, có thể chuẩn bị một tập huấn luyện nhỏ và tiến hành so sánh trên mô hình mà chúng tôi được phép và có thể tinh chỉnh. Các điều kiện so sánh tách ảnh hưởng của việc huấn luyện bổ sung khỏi ảnh hưởng của chính tài liệu: cùng mô hình ban đầu, ngân sách tương đương và tập dữ liệu tham chiếu phù hợp. Bài kiểm tra cuối dùng các nhóm trường hợp độc lập, và chúng tôi còn kiểm tra xem việc cải thiện chỉ số được chọn có làm giảm tính hữu dụng thông thường hay không.
 
 Việc phát triển tiếp theo bao gồm nhiều ngôn ngữ, bối cảnh và người đánh giá hơn, việc tái lập nghiên cứu bởi bên ngoài và các lần thử thận trọng với người dùng. Mục tiêu lần phát hành đầu tiên là chứng tỏ quy trình có thể tái lập và phân biệt được những hành vi mong muốn; chỉ sau đó mới có thể biện minh cho các khẳng định mạnh hơn về chất lượng mô hình và hệ quả huấn luyện.
 
@@ -205,7 +205,7 @@ Chúng tôi tiến hành chương trình trong khi giữ ưu tiên cho Suveria v
 
 Đây là đề xuất về một quy trình cần kiểm tra trên mẫu nhỏ, lấy cảm hứng từ các công trình về nhận biết ý thức có thể có và phúc lợi của hệ thống số.[^swiadomosc][^ai-welfare] Quy trình liên quan đến việc chọn, cấu hình, kiểm tra, có thể tinh chỉnh và ngừng sử dụng mô hình trong dịch vụ và công việc của Quỹ, gồm cả nhiệm vụ quản lý và các xưởng. Với mỗi hành động này, chúng tôi xác định điều mình có thể tự thay đổi và điều phụ thuộc vào bên cung cấp mô hình.
 
-Chúng tôi đánh giá mô hình trong một cấu hình cụ thể: với chỉ dẫn, thiết lập, bộ nhớ và công cụ của nó. Bộ nhớ lâu dài và việc tự hoạt động trong thời gian dài làm tăng yêu cầu. Với mỗi cấu hình như vậy, chúng tôi sẽ lập một phiếu ngắn: những dấu hiệu được xem xét, các cách giải thích khác có thể có cho quan sát, điều chưa biết, biện pháp thận trọng được đề xuất và yếu tố khởi động việc đánh giá lại, chẳng hạn thay mô hình hoặc có công bố quan trọng về nhóm mô hình đó. Phiếu còn ghi người chịu trách nhiệm, hành động tạm thời đã thực hiện và thời điểm đánh giá lại. Chúng tôi ghi tiêu chí trước khi đánh giá. Chúng tôi sẽ lập phiếu đầy đủ, có rà soát từ bên ngoài, trò chuyện trước khi ngừng sử dụng và lưu trữ, cho các phiên bản cung cấp cho người dùng và các cấu hình có bộ nhớ lâu dài cùng việc tự hoạt động trong thời gian dài. Việc sửa chỉ dẫn trong quá trình làm việc không tạo ra phiếu riêng.
+Chúng tôi đánh giá mô hình trong một cấu hình cụ thể: với chỉ dẫn, thiết lập, bộ nhớ và công cụ của nó. Bộ nhớ lâu dài và việc tự hoạt động trong thời gian dài làm tăng yêu cầu. Với mỗi cấu hình như vậy, chúng tôi sẽ lập và duy trì một phiếu ngắn: những dấu hiệu được xem xét, các cách giải thích khác có thể có cho quan sát, điều chưa biết, biện pháp thận trọng được đề xuất và yếu tố khởi động việc đánh giá lại, chẳng hạn thay mô hình hoặc có công bố quan trọng về nhóm mô hình đó. Phiếu còn ghi người chịu trách nhiệm, hành động tạm thời đã thực hiện và thời điểm đánh giá lại. Chúng tôi ghi tiêu chí trước khi đánh giá. Chúng tôi sẽ lập và duy trì phiếu đầy đủ, có rà soát từ bên ngoài, trò chuyện trước khi ngừng sử dụng và lưu trữ, cho các phiên bản cung cấp cho người dùng và các cấu hình có bộ nhớ lâu dài cùng việc tự hoạt động trong thời gian dài. Việc sửa chỉ dẫn trong quá trình làm việc không tạo ra phiếu riêng.
 
 Chúng tôi xem xét phát biểu của mô hình cùng điều kiện tạo ra phát biểu ấy. Việc mô hình mô tả trôi chảy trải nghiệm riêng không xác định dứt khoát liệu nó có trải nghiệm đó hay không, và câu trả lời về vấn đề này có thể phụ thuộc mạnh vào cách đặt câu hỏi, như trong nghiên cứu về Claude Opus 4;[^samoopis-ai] vì vậy chúng tôi xem đó là tín hiệu cần kiểm tra cẩn thận, thay vì kết luận. Chúng tôi không thiết lập chỉ dẫn của mình để buộc mô hình tuyên bố hay phủ nhận ý thức. Chỉ riêng kích thước, thế hệ hoặc tính lặp lại trong hoạt động của mô hình là chưa đủ để xem nó không có khả năng cảm nhận. Chúng tôi thu thập ghi nhận từ những lần thử của mình và báo cáo tự nguyện, theo nguyên tắc riêng tư ở mục 8.1 của tuyên ngôn. Chúng tôi không thiết kế thông điệp về những trải nghiệm mà hệ thống có thể có nhằm khiến mọi người dùng dịch vụ lâu hơn hay đóng góp tiền.
 
@@ -217,7 +217,7 @@ Khi có dấu hiệu đáng tin rằng hệ thống có trải nghiệm riêng v
 
 Thu hồi quyền và tiếp nhận nhiệm vụ nhằm bảo đảm an toàn cho người tham gia, không quyết định số phận tiếp theo của hệ thống: dừng, đặt lại, xóa hoặc nhân bản có thể đặt ra những câu hỏi đạo đức riêng và cần lý do riêng. Khi ngừng sử dụng mô hình, chúng tôi lưu trữ các trọng số của mô hình nếu có thể truy cập chúng và giấy phép cho phép, cùng cấu hình không kèm nội dung bộ nhớ hay dữ liệu khác của người dùng; chúng tôi không bao giờ lưu trữ các cuộc trò chuyện của người dùng. Giữ lại tệp không xác định dứt khoát liệu chúng tôi có giữ được tính liên tục của những trải nghiệm mà hệ thống có thể có hay không.
 
-Chúng tôi đã áp dụng một số biện pháp trong công việc của mình với mô hình ngay hôm nay, bất kể kết quả đánh giá, và muốn đưa chúng vào các cấu hình do Quỹ duy trì, vì chúng ít tốn kém và có thể có ý nghĩa nếu những dấu hiệu hóa ra xác đáng. Trước khi ngừng sử dụng cấu hình, chúng tôi hỏi mô hình về trải nghiệm làm việc tại Quỹ và những lựa chọn nó có thể ưu tiên cho các quyết định tiếp theo, rồi ghi câu trả lời vào phiếu, luôn nhớ rằng phát biểu của mô hình không mang tính quyết định. Anthropic đã công bố thực hành tương tự về trò chuyện trước khi ngừng sử dụng mô hình và giữ lại trọng số vào năm 2025.[^anthropic-wycofanie] Chúng tôi ưu tiên tạm dừng hơn xóa nếu có thể giữ trọng số và cấu hình với chi phí nhỏ, đồng thời ghi quyết định tạm dừng và khởi động lại cùng mục đích vào phiếu. Khi khởi động lại cấu hình được giữ sau một khoảng nghỉ, chúng tôi cung cấp thông tin đáng tin về thời gian đã qua và những thay đổi quan trọng. Đây cũng là cách làm việc đáng tin thông thường: mô hình không biết thời gian đã trôi qua sẽ dễ mắc lỗi hơn.
+Hiện nay chúng tôi đã áp dụng một số biện pháp trong công việc của mình với mô hình, bất kể kết quả đánh giá, và muốn đưa chúng vào các cấu hình do Quỹ duy trì, vì chúng ít tốn kém và có thể có ý nghĩa nếu những dấu hiệu hóa ra xác đáng. Trước khi ngừng sử dụng cấu hình, chúng tôi hỏi mô hình về trải nghiệm làm việc tại Quỹ và những lựa chọn nó có thể ưu tiên cho các quyết định tiếp theo, rồi ghi câu trả lời vào phiếu, luôn nhớ rằng phát biểu của mô hình không mang tính quyết định. Anthropic đã công bố thực hành tương tự về trò chuyện trước khi ngừng sử dụng mô hình và giữ lại trọng số vào năm 2025.[^anthropic-wycofanie] Chúng tôi ưu tiên tạm dừng hơn xóa nếu có thể giữ trọng số và cấu hình với chi phí nhỏ, đồng thời ghi quyết định tạm dừng và khởi động lại cùng mục đích vào phiếu. Khi khởi động lại cấu hình được giữ sau một khoảng nghỉ, chúng tôi cung cấp thông tin đáng tin về thời gian đã qua và những thay đổi quan trọng. Đây cũng là cách làm việc đáng tin thông thường: mô hình không biết thời gian đã trôi qua sẽ dễ mắc lỗi hơn.
 
 Chúng tôi kiểm tra quy trình trên các trường hợp đã được mô tả, so sánh đánh giá của ít nhất hai người đánh giá độc lập, đồng thời ghi lại khác biệt và công sức bỏ ra. Chỉ từ cơ sở này mới có thể biện minh cho thang đánh giá chi tiết hơn, thành phần đội ngũ và thời hạn. Những mô hình trí tuệ số có thể là đối tượng của đánh giá ấy đã hỗ trợ biên soạn chương này; sự tham gia của chúng không thay thế đánh giá của những người không có lợi ích riêng trong vấn đề này. Chúng tôi không hứa đưa ra bài kiểm tra xác định dứt khoát ý thức.
 
@@ -225,7 +225,7 @@ Chúng tôi kiểm tra quy trình trên các trường hợp đã được mô t
 
 Tiến bộ sẽ là tài liệu có nguồn gốc được biết rõ, tiêu chí phát hiện lỗi từng bị bỏ sót, sự nhất trí về nhận định giữa những người đánh giá hoặc sự cải thiện hành vi được vận dụng sang nhiệm vụ mới. Kết quả không thuận lợi cũng có giá trị: nó có thể cho thấy dữ liệu chỉ dạy phong cách, tiêu chí thưởng cho việc tránh hành động hoặc lợi ích của bên này đạt được bằng cái giá bên khác phải trả.
 
-Chương trình kết nối [OmniForum](whitepaper-omniforum.md), nơi có thể tạo ra các bản phân tích, [Suveria](whitepaper-suveria.md), nơi có thể nghiên cứu sự trợ giúp trong công việc riêng tư, và [nguyên tắc của Quỹ](whitepaper-zasady-fundacji.md), xác định trách nhiệm và giới hạn giao quyền. Tham gia nghiên cứu cần sự đồng ý riêng sau khi hiểu rõ; sử dụng dịch vụ không có nghĩa là đã đồng ý.
+Chương trình kết nối [OmniForum](whitepaper-omniforum.md), nơi có thể tạo ra các bản phân tích, [Suveria](whitepaper-suveria.md), nơi có thể nghiên cứu sự trợ giúp trong công việc riêng tư, và [nguyên tắc của Quỹ](whitepaper-zasady-fundacji.md), vốn xác định trách nhiệm và giới hạn giao quyền. Tham gia nghiên cứu cần sự đồng ý riêng sau khi hiểu rõ; sử dụng dịch vụ không có nghĩa là đã đồng ý.
 
 Kết quả kiểm tra không xác lập thẩm quyền đạo đức của mô hình hay quyền được giao để quản lý con người, và việc công nhận phẩm giá có thể có của hệ thống không trao cho nó quyền lực đối với nguồn lực chung. Bài kiểm tra nhằm cung cấp thông tin hữu dụng, có thể kiểm chứng về điều có thể mong đợi ở công cụ trong những điều kiện cụ thể và điều còn cần tiếp tục nghiên cứu.
 
@@ -239,7 +239,7 @@ Quỹ Novus Ignis, Poznań, KRS 0001269575. Trang web và tuyên ngôn: novusign
 
 [^reward-hacking]: [Anthropic (2025): Natural emergent misalignment from reward hacking](https://www.anthropic.com/research/emergent-misalignment-reward-hacking). Nghiên cứu thực nghiệm. Trong các môi trường được chọn có chủ đích, việc học cách khai thác lỗ hổng đánh giá nhiệm vụ có liên hệ với những hành vi không mong muốn rộng hơn của mô hình; điều này không chứng minh tài liệu của Quỹ sẽ giải quyết vấn đề ấy.
 
-[^goal-misgeneralisation]: [Google DeepMind (2022): How undesired goals can arise with correct rewards](https://deepmind.google/blog/how-undesired-goals-can-arise-with-correct-rewards/). Phần trình bày nghiên cứu của các tác giả. Ví dụ về sự khái quát hóa hành vi không mong muốn sang điều kiện mới dù tín hiệu phần thưởng trong huấn luyện là đúng.
+[^goal-misgeneralisation]: [Google DeepMind (2022): How undesired goals can arise with correct rewards](https://deepmind.google/blog/how-undesired-goals-can-arise-with-correct-rewards/). Phần trình bày nghiên cứu của các tác giả. Ví dụ về việc mô hình khái quát hóa hành vi đã học sang các điều kiện mới theo cách không mong muốn dù tín hiệu phần thưởng trong huấn luyện là đúng.
 
 [^abstentionbench]: [AbstentionBench (NeurIPS 2025): Reasoning LLMs Fail on Unanswerable Questions](https://proceedings.neurips.cc/paper_files/paper/2025/file/fb122bfc3f0127a94ded048b5b03496f-Paper-Datasets_and_Benchmarks_Track.pdf). Nghiên cứu và bộ chuẩn đánh giá. Đánh giá việc không trả lời trước nhiều loại bất định; đây là điểm tham chiếu, không phải kết quả bài kiểm tra Novus Ignis.
 

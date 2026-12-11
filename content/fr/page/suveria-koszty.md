@@ -72,7 +72,7 @@ Pour en savoir plus : [livre blanc sur les principes de la fondation, point 3.1
 - **Remboursement.** Le solde non utilisé doit pouvoir être récupéré à tout moment, à terme en cliquant sur un seul bouton ; le délai de remboursement, ses éventuels coûts, le versement minimal et les autres détails seront fixés par le règlement. Après la fermeture du compte ou du service, le solde est automatiquement restitué par le même moyen. Un solde non réclamé ne vient pas alimenter le budget de la fondation.
 - **Arrondi.** Lors de la création du compte, nous demandons si vous souhaitez arrondir chaque facture au dollar entier supérieur ou à un équivalent proche dans la monnaie locale ; la différence rejoint le budget commun sous forme de don. Nous demandons au lieu de cocher la case à votre place, et vous pouvez changer de décision à tout moment avec un seul réglage.
 
-La facture présente séparément le tarif du service et le montant du don. Le délai de remboursement, le versement minimal et les autres détails seront fixés par le règlement, préparé avant l’acceptation du premier prépaiement.
+La facture présente séparément le montant facturé pour le service et le montant du don. Le délai de remboursement, le versement minimal et les autres détails seront fixés par le règlement, préparé avant l’acceptation du premier prépaiement.
 
 Pour en savoir plus : [livre blanc sur les principes de la fondation, point 3.2](../whitepaper-zasady-fundacji.md#s3-2) et [point 3.3](../whitepaper-zasady-fundacji.md#s3-3) ; [livre blanc de Suveria, point 8.3](../whitepaper-suveria.md#s8-3).
 

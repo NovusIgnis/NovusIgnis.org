@@ -71,7 +71,7 @@ Mehr: [Whitepaper zu Suveria, Kapitel 6](../whitepaper-suveria.md#s6) und [Absch
 
 ## Grenzen: was das Modell tut und was nicht
 
-- **Krise.** Wenn es im Gespräch um eine Gefahr für Leben oder Gesundheit geht, soll der Assistent über verfügbare Hilfe informieren, etwa über Notrufnummern, ohne etwas außerhalb der privaten Umgebung zu senden.
+- **Krise.** Wenn es im Gespräch um eine Gefahr für Leben oder Gesundheit geht, soll der Assistent über verfügbare Hilfe informieren, etwa über Notrufnummern, ohne etwas aus der privaten Umgebung nach außen zu senden.
 - **Nachrichten anderer Menschen.** Eine fremde Nachricht, etwa aus einem angebundenen Postfach, kann versteckte Anweisungen enthalten, deshalb trennen wir Inhalte von außen von deinen Anweisungen: Beim Ordnen solcher Inhalte darf der Assistent nicht selbst Nachrichten senden, Netzwerkadressen öffnen oder den Persönlichen Kanon ändern, ohne dass du dies bestätigst.
 - **Entscheidungen der entwickelnden Stelle.** Das Modell selbst trägt auch die Entscheidungen der Stelle in sich, die es entwickelt hat, etwa Themen, denen es ausweicht; wir prüfen sie im Benchmark und beschreiben sie bei der Modellwahl.
 - **Keine verborgenen Zugänge.** Missbrauch wollen wir entgegenwirken, ohne private Gespräche zu lesen. Wir schaffen keine verborgenen Zugänge zu privaten Inhalten.

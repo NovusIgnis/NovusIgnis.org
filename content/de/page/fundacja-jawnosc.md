@@ -9,7 +9,7 @@ menu: Transparenz
 
 Diese Seite beschreibt, wie wir unsere Arbeit sichtbar machen wollen: was wir bei Entscheidungen, Zuwendungen und Fehlern festhalten, wie wir diese Aufzeichnungen vor unbemerkten Änderungen schützen und was davon heute bereits funktioniert. Um das Geld selbst geht es auf der Seite [Das Geld der Stiftung](fundacja-pieniadze.md).
 
-Eine Stiftung, die Menschen um Vertrauen bittet, sollte überprüfen lassen, wie sie Entscheidungen trifft, Fehler behebt und ihre eigenen Regeln ändert. Wir wollen, dass sich nachvollziehen lässt, wer entscheidet, über welche Mittel diese Person verfügt, worauf ihre Befugnis beruht und wie sich ihr Handeln beurteilen lässt.
+Eine Stiftung, die Menschen um Vertrauen bittet, sollte es ermöglichen zu überprüfen, wie sie Entscheidungen trifft, Fehler behebt und ihre eigenen Regeln ändert. Wir wollen, dass sich nachvollziehen lässt, wer entscheidet, über welche Mittel diese Person verfügt, worauf ihre Befugnis beruht und wie sich ihr Handeln beurteilen lässt.
 
 **Stand am 12. November 2026.** Vier Register funktionieren: das Register der Einzahlungen und Ausgaben, das Register der Satzungsänderungen und, in den [Akten der Stiftung](acta.html), das Entscheidungsprotokoll und das Register der Fehler. Das Register nur zum Anfügen umfasst vorerst nur die Akten, und das Register der Vorteile gibt es noch nicht; im Folgenden beschreiben wir, was sie enthalten werden.
 
@@ -32,7 +32,7 @@ Mehr: [Whitepaper zu den Arbeitsgrundsätzen der Stiftung, Kapitel 4](../whitepa
 
 ## Das Register der Vorteile in einfachen Worten
 
-Das Register wird Personen erfassen, die die Stiftung leiten, über Ausgaben und Aufträge entscheiden oder sie vertreten, und zwar nur im Rahmen dieser Rollen. Private Einkünfte und Beziehungen ohne Bezug zur Rolle bleiben privat. Wir erfassen Leistungen, die im Zusammenhang mit der Rolle empfangen werden: etwa einen von einem Unternehmen bezahlten Flug oder eine Unterkunft für eine Konferenz, Geschenke sowie Unterstützung über Plattformen zur persönlichen Förderung und direkte Einzahlungen. Unterstützung von Privatpersonen zeigen wir zusammengefasst, die von Unternehmen und Institutionen namentlich. Eine zusammengefasste Beschreibung entbindet nicht von der Prüfung eines Interessenkonflikts, also einer Situation, in der jemand über ein Anliegen einer Person oder eines Unternehmens entscheidet, von denen die entscheidende Person selbst etwas erhalten hat: Bewirbt sich eine fördernde Person um einen Auftrag der Stiftung, legen wir diese Verbindung offen.
+Das Register wird Personen erfassen, die die Stiftung leiten, über Ausgaben und Aufträge entscheiden oder sie vertreten, und zwar nur im Rahmen dieser Rollen. Private Einkünfte und Beziehungen ohne Bezug zur Rolle bleiben privat. Wir erfassen Leistungen, die im Zusammenhang mit der Rolle empfangen werden: etwa einen Flug oder eine Unterkunft für eine Konferenz, die ein Unternehmen bezahlt hat, Geschenke sowie Unterstützung über Plattformen zur persönlichen Förderung und direkte Einzahlungen. Unterstützung von Privatpersonen zeigen wir zusammengefasst, die von Unternehmen und Institutionen namentlich. Eine zusammengefasste Beschreibung entbindet nicht von der Prüfung eines Interessenkonflikts, also einer Situation, in der jemand über ein Anliegen einer Person oder eines Unternehmens entscheidet, von denen die entscheidende Person selbst etwas erhalten hat: Bewirbt sich eine fördernde Person um einen Auftrag der Stiftung, legen wir diese Verbindung offen.
 
 Was gilt für Geschenke?
 
@@ -82,7 +82,7 @@ Mehr: [Whitepaper zu den Arbeitsgrundsätzen der Stiftung, Abschnitt 12.3](../wh
 
 ## Wie wir Dokumente ändern
 
-Das Manifest und die Whitepaper sind lebendige Dokumente. Die aktuelle Fassung stellt den gegenwärtigen Standpunkt der Stiftung dar; die Geschichte früherer Fassungen und der Gründe für Korrekturen bleibt zugänglich. Wir wollen sie im OmniForum öffentlich prüfen lassen, dem gemeinsamen Raum für Gespräch, Verständnis und Entscheidungen, den wir aufbauen, indem wir Thesen in Moleküle zerlegen, also in einzelne Aussagen und Argumente, die sich prüfen lassen.
+Das Manifest und die Whitepaper sind lebendige Dokumente. Die aktuelle Fassung stellt den gegenwärtigen Standpunkt der Stiftung dar; die Geschichte früherer Fassungen und der Gründe für Korrekturen bleibt zugänglich. Wir wollen sie im OmniForum öffentlich prüfen lassen, dem gemeinsamen Raum für Gespräch, Verständnis und Entscheidungen, den wir aufbauen; dabei wollen wir Thesen in Moleküle zerlegen, also in einzelne Aussagen und Argumente, die sich prüfen lassen.
 
 Organisationsregeln entwickeln wir offen weiter: Zusammen mit einem Änderungsvorschlag zeigen wir seinen Umfang, seine Begründung und seine Folgen für die Teilnehmenden. Die Satzung ändern wir nur dann, wenn die Änderung für den nächsten Schritt nötig ist. Wir erwägen auch, die Bedingungen zur Finanzierung weiterer Säulen in der Satzung festzuhalten (Vorschlag Z6 im [Register der Satzungsänderungen](../statut/rejestr-zmian.md), zur Entscheidung durch den Stifter), damit sie nicht allein vom guten Willen des Vorstands abhängen.
 

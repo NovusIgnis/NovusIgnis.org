@@ -1,13 +1,13 @@
 ---
 tytul: Wat kost Suveria
-opis: Waarvoor je in Suveria moet betalen, wat een gedateerde berekening oplevert en waarom dit een schatting is en geen prijslijst
+opis: Waarvoor je in Suveria zult betalen, wat een berekening met peildatum oplevert en waarom dit een schatting is en geen prijslijst
 grupa: suveria
 kolejnosc: 3
 menu: Hoeveel het kost
 ---
 # Wat kost Suveria
 
-Deze pagina gaat over je geld: waarvoor je in Suveria moet betalen, hoe de rekening wordt opgebouwd en wat onze berekeningen opleveren. Suveria is nu een ontwerp. De dienst bestaat nog niet, dus er is ook nog geen prijs. De cijfers hieronder komen uit een berekening van 29 oktober 2026 (behalve de rij “Totaal”, die we zelf hebben opgeteld). Het is een berekening op papier, geen prijslijst.
+Deze pagina gaat over je geld: waarvoor je in Suveria zult betalen, hoe de rekening wordt opgebouwd en wat onze berekeningen opleveren. Suveria is nu een ontwerp. De dienst bestaat nog niet, dus er is ook nog geen prijs. De cijfers hieronder komen uit een berekening van 29 oktober 2026 (behalve de rij “Totaal”, die we zelf hebben opgeteld). Het is een berekening op papier, geen prijslijst.
 
 Meer: [whitepaper Suveria, hoofdstuk 8](../whitepaper-suveria.md#s8).
 
@@ -22,7 +22,7 @@ De rekening heeft twee delen:
 
 We willen gezamenlijke kosten verdelen volgens een openbare regel die in de pilot wordt gekozen: evenredig aan het gebruik of gelijk over actieve accounts. De geschatte kosten van een taak moeten altijd te controleren zijn; je aandeel in de gezamenlijke kosten maken we vóór de afrekencyclus bekend en het blijft altijd binnen je limiet. Elke prijswijziging zullen we bekendmaken met de reden en de gevolgen voor gebruikers.
 
-Meer: [whitepaper over de werkingsprincipes van de stichting, hoofdstuk 3](../whitepaper-zasady-fundacji.md#s3) en [paragraaf 3.1](../whitepaper-zasady-fundacji.md#s3-1); [manifest, paragraaf 6.1](../manifest.md#s6-1).
+Meer: [whitepaper over de werkingsregels van de stichting, hoofdstuk 3](../whitepaper-zasady-fundacji.md#s3) en [paragraaf 3.1](../whitepaper-zasady-fundacji.md#s3-1); [manifest, paragraaf 6.1](../manifest.md#s6-1).
 
 ## Wat de berekening oplevert
 
@@ -37,7 +37,7 @@ De eerste softwareversie zal waarschijnlijk een vertrouwelijke API gebruiken (al
 
 Het is een schatting op papier: werk van mensen, beveiligingsbeoordelingen, betalingen en een reserve voor storingen zijn niet inbegrepen; of machines van deze omvang volstaan, toetsen we in de pilot. We willen de vaste kosten apart tonen en dekken uit het ondersteuningsbudget voor de pilot, bijvoorbeeld uit donaties voor Suveria. We gaan er niet van uit dat we zulke middelen al hebben.
 
-Meer: [whitepaper Suveria, hoofdstuk 7](../whitepaper-suveria.md#s7) en [paragraaf 8.1](../whitepaper-suveria.md#s8-1); [whitepaper over de werkingsprincipes van de stichting, paragraaf 3.1](../whitepaper-zasady-fundacji.md#s3-1).
+Meer: [whitepaper Suveria, hoofdstuk 7](../whitepaper-suveria.md#s7) en [paragraaf 8.1](../whitepaper-suveria.md#s8-1); [whitepaper over de werkingsregels van de stichting, paragraaf 3.1](../whitepaper-zasady-fundacji.md#s3-1).
 
 ## Van 30 personen tot de hele mensheid
 
@@ -63,18 +63,18 @@ Meer: [whitepaper Suveria, hoofdstuk 7](../whitepaper-suveria.md#s7).
 
 We zullen de dienstprijzen in dollars vermelden, omdat rekenkracht in die valuta wordt gekocht. We willen ook betalingen in andere valuta ontvangen tegen de koers die op de rekening staat. De stichting voert haar boekhouding in zloty's.
 
-Meer: [whitepaper over de werkingsprincipes van de stichting, paragraaf 3.1](../whitepaper-zasady-fundacji.md#s3-1).
+Meer: [whitepaper over de werkingsregels van de stichting, paragraaf 3.1](../whitepaper-zasady-fundacji.md#s3-1).
 
 ## Vooruitbetaling, terugbetaling, afronding
 
 - **Vooruitbetaling.** Je voert één bedrag in en precies dat bedrag komt op je saldo, ongeacht de betaalwijze. Vooruitbetalingen moeten op een afzonderlijke bankrekening staan; vóór de dienst is geleverd, dekken we er geen kosten van de stichting mee.
 - **Limiet.** Bij een storting bepaal je hoeveel je maximaal wilt besteden. De limiet moet als grens werken, niet als waarschuwing achteraf. Dit is een vereiste om te bouwen en te toetsen, geen werkende functie.
-- **Terugbetaling.** Ongebruikt saldo moet op elk moment kunnen worden teruggevraagd, op termijn met één knop; het reglement zal de terugbetalingstermijn, eventuele kosten, de minimale storting en andere details bepalen. Na opzegging van het account of sluiting van de dienst wordt het saldo automatisch via dezelfde route teruggestort. Niet-opgevraagd saldo gaat niet naar het budget van de stichting.
+- **Terugbetaling.** Ongebruikt saldo moet op elk moment terug te krijgen zijn, op termijn met één knop; het reglement zal de terugbetalingstermijn, eventuele kosten, de minimale storting en andere details bepalen. Na opzegging van het account of sluiting van de dienst wordt het saldo automatisch via dezelfde route teruggestort. Niet-opgevraagd saldo gaat niet naar het budget van de stichting.
 - **Afronding.** Bij het aanmaken van een account vragen we of je elke rekening naar boven wilt afronden op een hele dollar of een vergelijkbaar bedrag in lokale valuta; het verschil gaat als donatie naar het gezamenlijke budget. We vragen het in plaats van de optie voor iemand te selecteren en de keuze kan op elk moment met één instelling worden veranderd.
 
 De rekening toont de vergoeding voor de dienst en het donatiebedrag afzonderlijk. De terugbetalingstermijn, minimale storting en overige details worden bepaald door het reglement dat vóór de eerste vooruitbetaling wordt opgesteld.
 
-Meer: [whitepaper over de werkingsprincipes van de stichting, paragraaf 3.2](../whitepaper-zasady-fundacji.md#s3-2) en [paragraaf 3.3](../whitepaper-zasady-fundacji.md#s3-3); [whitepaper Suveria, paragraaf 8.3](../whitepaper-suveria.md#s8-3).
+Meer: [whitepaper over de werkingsregels van de stichting, paragraaf 3.2](../whitepaper-zasady-fundacji.md#s3-2) en [paragraaf 3.3](../whitepaper-zasady-fundacji.md#s3-3); [whitepaper Suveria, paragraaf 8.3](../whitepaper-suveria.md#s8-3).
 
 ## Hoe dit zich tot abonnementen verhoudt
 
@@ -98,4 +98,4 @@ Meer: [whitepaper Suveria, paragraaf 8.1](../whitepaper-suveria.md#s8-1) en [par
 
 ## Lees en vertel wat je ervan vindt
 
-De volledige berekening met een tabel van varianten en prijsbronnen staat in de [whitepaper over Suveria](../whitepaper-suveria.md#s8) en de regels voor de rekening, vooruitbetalingen en terugbetalingen in de [whitepaper over de werkingsprincipes van de stichting](../whitepaper-zasady-fundacji.md#s3). Als er volgens jou iets niet klopt in de cijfers of aannames, markeer dan dat fragment in het document en gebruik de knop “Ik heb een opmerking” of schrijf naar salve@novusignis.org.
+De volledige berekening met een tabel van varianten en prijsbronnen staat in de [whitepaper over Suveria](../whitepaper-suveria.md#s8) en de regels voor de rekening, vooruitbetalingen en terugbetalingen in de [whitepaper over de werkingsregels van de stichting](../whitepaper-zasady-fundacji.md#s3). Als er volgens jou iets niet klopt in de cijfers of aannames, markeer dan dat fragment in het document en gebruik de knop “Ik heb een opmerking” of schrijf naar salve@novusignis.org.

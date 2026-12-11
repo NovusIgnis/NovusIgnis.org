@@ -24,12 +24,12 @@ Je kunt de stichting steunen met een donatie per overschrijving in zloty's, euro
 
 ## Wat er met een donatie gebeurt
 
-- Een donatie zonder aangegeven doel gaat naar de vrij besteedbare middelen, altijd met voorrang voor Pijler I, Suveria en OmniForum.
+- Een donatie zonder aangegeven doel gaat naar de vrij besteedbare middelen, altijd met voorrang voor Pijler I, dat wil zeggen Suveria en OmniForum.
 - Een donatie geeft geen stemmen, bestuursbevoegdheden, toegang tot gebruikersgegevens of recht op promotie in onze diensten en communicatie.
 - We vermelden donoren in het register alleen bij naam als ze dat zelf willen; andere stortingen beschrijven we algemeen, bijvoorbeeld “donatie van een particulier”. We publiceren de omschrijvingen van overschrijvingen niet letterlijk, omdat ze vaak persoonsgegevens bevatten.  Als je wilt dat we je naam of bedrijfsnaam vermelden, schrijf ons dan.
-- We aanvaarden geen voordelen op voorwaarde van promotie, aanbevelingen of concessies bij besluiten.
+- We aanvaarden geen bijdragen op voorwaarde van promotie, aanbevelingen of concessies bij besluiten.
 
-Meer: [whitepaper over de werkingsprincipes van de stichting, hoofdstuk 4](../whitepaper-zasady-fundacji.md#s4) en [paragraaf 8.3](../whitepaper-zasady-fundacji.md#s8-3).
+Meer: [whitepaper over de werkingsregels van de stichting, hoofdstuk 4](../whitepaper-zasady-fundacji.md#s4) en [paragraaf 8.3](../whitepaper-zasady-fundacji.md#s8-3).
 
 ## Een specifiek doel steunen
 

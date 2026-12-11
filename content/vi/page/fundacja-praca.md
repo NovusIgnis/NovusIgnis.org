@@ -24,7 +24,7 @@ Hình mẫu là người hiểu một vấn đề, nhận nhiệm vụ một th�
 - thời gian, ngày rà soát;
 - người thay thế.
 
-Gia hạn cần quyết định công khai; kết thúc gồm tổng kết công việc, giao tài liệu, cập nhật truy cập. Có thể giảm tham gia, bàn giao hoặc rời đi; nếu thiếu người cho dịch vụ, chúng tôi giảm phạm vi hoặc khả dụng. Quyền lực đem cả lợi ích ngoài tiền, nên người giữ vai trò cần công bố xung đột lợi ích, rút khỏi việc riêng; giờ làm không được cho thêm phiếu.
+Gia hạn cần quyết định công khai; kết thúc gồm tổng kết công việc, giao tài liệu, cập nhật truy cập. Có thể giảm tham gia, bàn giao hoặc rời đi; nếu thiếu người cho dịch vụ, chúng tôi giảm phạm vi hoặc khả dụng. Quyền lực đem cả lợi ích ngoài tiền, nên người giữ vai trò cần công bố xung đột lợi ích, không tham gia quyết định việc liên quan đến chính mình; giờ làm không được cho thêm phiếu.
 
 Xem thêm: [sách trắng về nguyên tắc của quỹ, mục 5.1](../whitepaper-zasady-fundacji.md#s5-1).
 
@@ -60,13 +60,13 @@ Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 6](../whitepa
 
 Chúng tôi chia công việc quỹ thành nhiệm vụ: việc xác định với mục tiêu, kết quả mô tả rõ, như dịch tài liệu hay phân tích chi phí. Nhiệm vụ dùng ngân sách chung hoặc năng lực tính toán quỹ cần có xưởng mở, tức trang nhiệm vụ công khai cho thấy tiền chung tạo gì: phạm vi, hạn mức tài nguyên, tiến độ, kết quả. Bản ghi công việc là lịch sử: trò chuyện làm việc, phiên bản, quyết định; điều kiện thống nhất trước nhiệm vụ xác định phần sẽ công bố.
 
-Tham gia nhiệm vụ qua lời mời mở: mỗi giai đoạn, chúng tôi công bố tìm ai, việc gì, có thể mất bao lâu, điều gì đã sẵn. Đăng ký là thông điệp thường đến salve@novusignis.org, không biểu mẫu thu dữ liệu trên máy chủ. Hiện cách đăng ký này hoạt động; xưởng mở, danh sách vai trò và thử nghiệm là bản thiết kế.
+Tham gia nhiệm vụ qua lời mời mở: mỗi giai đoạn, chúng tôi công bố tìm ai, việc gì, có thể mất bao lâu, điều gì đã sẵn. Đăng ký là thông điệp thường đến salve@novusignis.org, không qua biểu mẫu thu dữ liệu trên máy chủ của chúng tôi. Hiện cách đăng ký này hoạt động; xưởng mở, danh sách vai trò và thử nghiệm là bản thiết kế.
 
 **Xưởng mở (bản thiết kế).** Đóng góp cần trình bày dưới tên thật, bút danh cố định hoặc tên chỉ gắn dự án. Bút danh hạn chế lộ danh tính nhưng tự nó không bảo đảm ẩn danh. Công việc cần bắt đầu trong bản nháp riêng; trước công bố bản ghi cần thời gian loại dữ liệu cá nhân, bí mật kỹ thuật và lỗ hổng chưa sửa; tự động hóa hỗ trợ, con người luôn rà soát thêm. Nghiệm thu kết quả cần do người quyết định; đóng góp mọi người cần được ghi tài liệu. Cũng có thể làm trong xưởng riêng, thiết bị riêng, chỉ giao kết quả với tài liệu cần nghiệm thu, không giao trò chuyện làm việc.
 
 **Thử trước triển khai (bản thiết kế).** Trước triển khai đầy đủ, cần thử nhỏ hoặc mô hình mẫu với câu hỏi, hạn mức tài nguyên, ngày rà soát, cách đánh giá, điều kiện dừng. Sau thử cần ghi bài học; triển khai đầy đủ cần quyết định riêng, ngân sách, kế hoạch nghiệm thu, duy trì.
 
-**Hàng hóa công cộng.** Mã và tài liệu riêng được cung cấp để người khác sử dụng, phát triển. Tuyên ngôn theo CC BY 4.0 (dùng, sửa văn bản có ghi nguồn); với mã dịch vụ, chúng tôi cân nhắc AGPLv3 (giấy phép yêu cầu người cung cấp bản chương trình đã sửa qua mạng cũng phải cung cấp mã); giấy phép tài nguyên khác còn cần xác định. Hàng hóa công cộng cũng cần duy trì: người phụ trách, rà soát an toàn, cách báo lỗi.
+**Hàng hóa công cộng.** Mã và tài liệu do chúng tôi tạo ra được cung cấp để người khác sử dụng, phát triển. Tuyên ngôn theo CC BY 4.0 (dùng, sửa văn bản có ghi nguồn); với mã dịch vụ, chúng tôi cân nhắc AGPLv3 (giấy phép yêu cầu người cung cấp bản chương trình đã sửa qua mạng cũng phải cung cấp mã); giấy phép tài nguyên khác còn cần xác định. Hàng hóa công cộng cũng cần duy trì: người phụ trách, rà soát an toàn, cách báo lỗi.
 
 Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 11](../whitepaper-zasady-fundacji.md#s11).
 

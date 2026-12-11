@@ -19,7 +19,7 @@ Bu sayfada manifestonun kişisel bölümünden parçaları derledik. Yazarları 
 
 ## Onuru gözetmek olarak sevgi
 
-> Yalnızca bir hedefe nasıl ulaşacağımızı değil, ona ulaşmaya çalışmaya değip değmeyeceğini ve bunun bedelini başkalarının nasıl ödeyeceğini de sorabiliyoruz. Dolayısıyla böyle bir dünyanın ilkeleri sorusuna yanıtım, onurun varlığından, onu korumaya yönelik bilinçli seçimden ve bu seçimin sonuçlarından doğan bir etiktir. Bu biçimde anladığım etiğe kısaca sevgi diyorum: her birimizin onurunu gözetmek ve bunu kendi davranışlarımıza, ortak yaşamımızın ilkelerine yansıtmaya çalışmak. Zekâyı ne için kullandığımızı ve ortak dünyamızı nasıl düzenlediğimizi düşünmeye tam da bu özenle başlamamızı isterim.
+> Yalnızca bir hedefe nasıl ulaşacağımızı değil, ona ulaşmaya çalışmaya değip değmeyeceğini ve bunun için başkalarının ne bedel ödeyeceğini de sorabiliyoruz. Dolayısıyla böyle bir dünyanın ilkeleri sorusuna yanıtım, onurun varlığından, onu korumaya yönelik bilinçli seçimden ve bu seçimin sonuçlarından doğan bir etiktir. Bu biçimde anladığım etiğe kısaca sevgi diyorum: her birimizin onurunu gözetmek ve bunu kendi davranışlarımıza, ortak yaşamımızın ilkelerine yansıtmaya çalışmak. Zekâyı ne için kullandığımızı ve ortak dünyamızı nasıl düzenlediğimizi düşünmeye tam da bu özenle başlamamızı isterim.
 
 ## Kendi tutarsızlığım üzerine
 

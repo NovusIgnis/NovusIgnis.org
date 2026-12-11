@@ -29,7 +29,7 @@ La riserva è denaro accantonato per mantenere Suveria e OmniForum se venissero 
 
 Attribuiamo ogni importo a una sola categoria, per non contare nulla due volte. Nella riserva conteggiamo soltanto il denaro effettivamente ricevuto e che non appartiene ad altri; le promesse di versamento non contano.
 
-Le persone con minori possibilità economiche devono poter usare i servizi secondo principi di solidarietà, indicando sempre la fonte: versamenti destinati a questo scopo, finanziamenti per il calcolo oppure accessi pagati da uno sponsor. Quando qualcuno vuole donare alla fondazione hardware o potenza di calcolo, calcoliamo il costo completo dell'uso, non soltanto il prezzo d'acquisto.
+Le persone con minori possibilità economiche devono poter usare i servizi secondo principi di solidarietà, sempre con una fonte indicata: versamenti destinati a questo scopo, finanziamenti per il calcolo oppure accessi pagati da uno sponsor. Quando qualcuno vuole donare alla fondazione hardware o potenza di calcolo, calcoliamo il costo completo dell'uso, non soltanto il prezzo d'acquisto.
 
 Per saperne di più: [whitepaper sui principi di funzionamento della fondazione, capitolo 4](../whitepaper-zasady-fundacji.md#s4) e [manifesto, punto 6.3](../manifest.md#s6-3).
 

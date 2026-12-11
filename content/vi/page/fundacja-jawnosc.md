@@ -11,7 +11,7 @@ Trang này kể cách muốn thể hiện công việc: ghi gì về quyết đ�
 
 Quỹ xin lòng tin cần cho phép kiểm tra cách quyết định, sửa sai và đổi nguyên tắc riêng. Chúng tôi muốn có thể hiểu ai quyết định, nắm nguồn lực nào, quyền hạn từ đâu và đánh giá hành động ra sao.
 
-**Tình trạng ngày 12 tháng 11 năm 2026.** Bốn sổ đang hoạt động: sổ ghi các khoản đóng góp và chi tiêu, sổ ghi thay đổi điều lệ, và trong [hồ sơ của quỹ](acta.html), nhật ký quyết định và sổ sai lầm. Sổ chỉ được thêm mục hiện chỉ bao gồm hồ sơ, còn sổ ghi nhận lợi ích chưa có; dưới đây mô tả nội dung sẽ có.
+**Tình trạng ngày 12 tháng 11 năm 2026.** Bốn sổ đang hoạt động: sổ ghi các khoản đóng góp và chi tiêu, sổ ghi thay đổi điều lệ, và trong [hồ sơ của quỹ](acta.html), nhật ký quyết định và sổ lỗi. Sổ chỉ cho phép ghi thêm hiện chỉ bao gồm hồ sơ, còn sổ ghi nhận lợi ích chưa có; dưới đây mô tả nội dung sẽ có.
 
 Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 12](../whitepaper-zasady-fundacji.md#s12) và [tuyên ngôn, mục 7.1](../manifest.md#s7-1).
 
@@ -22,17 +22,17 @@ Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 12](../whitep
 | Sổ ghi các khoản đóng góp và chi tiêu | Mỗi đóng góp, chi tiêu với ngày, số tiền, mô tả | [đang hoạt động](fundacja-rejestr.md) |
 | Sổ ghi nhận lợi ích | Lợi ích, mối liên hệ của người quản lý, quyết định chi tiêu hay đại diện quỹ | sẽ được tạo |
 | Nhật ký quyết định | Quyết định quan trọng: mục tiêu, phương án, cơ sở, ngân sách, sau đó kết quả | [đang hoạt động trong hồ sơ](acta.html) |
-| Sổ sai lầm và bài học | Sai lầm quan trọng, hệ quả và điều học được | [đang hoạt động trong hồ sơ](acta.html) |
+| Sổ lỗi và bài học | Sai lầm quan trọng, hệ quả và điều học được | [đang hoạt động trong hồ sơ](acta.html) |
 | Sổ ghi thay đổi điều lệ | Phiên bản điều lệ, thay đổi dự kiến kèm lý giải | đang hoạt động |
-| Sổ chỉ được thêm mục | Dấu vân tay số (mã kiểm tra ngắn) của sổ khác cho thấy mỗi thay đổi âm thầm | [đang hoạt động cho hồ sơ](https://github.com/NovusIgnis/OmniActa/blob/main/chain.jsonl) |
+| Sổ chỉ cho phép ghi thêm | Dấu vân tay số (mã kiểm tra ngắn) của sổ khác cho thấy mỗi thay đổi âm thầm | [đang hoạt động cho hồ sơ](https://github.com/NovusIgnis/OmniActa/blob/main/chain.jsonl) |
 
-Các loại chi phí, điều kiện hợp đồng lớn, quyết định và lý giải cần công khai. Đồng thời bảo vệ dữ liệu cá nhân và truy cập: sổ đóng góp, chi tiêu không công bố nội dung chuyển khoản; chúng tôi tự chuẩn bị mô tả mục, sửa mục sai công khai.
+Các loại chi phí, điều kiện hợp đồng lớn, quyết định và lý giải cần công khai. Đồng thời bảo vệ dữ liệu cá nhân và dữ liệu truy cập: sổ đóng góp, chi tiêu không công bố nội dung chuyển khoản; chúng tôi tự chuẩn bị mô tả mục, sửa mục sai công khai.
 
 Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 4](../whitepaper-zasady-fundacji.md#s4) và [chương 12](../whitepaper-zasady-fundacji.md#s12).
 
 ## Sổ ghi nhận lợi ích bằng lời đơn giản
 
-Sổ sẽ bao gồm người quản lý quỹ, quyết định chi tiêu và mua sắm hay đại diện quỹ, chỉ trong phạm vi vai trò ấy. Thu nhập và quan hệ riêng không liên quan vai trò vẫn riêng tư. Chúng tôi ghi lợi ích nhận liên quan vai trò: như vé bay, chỗ nghỉ hội nghị do công ty trả, quà, hỗ trợ qua nền tảng bảo trợ và chuyển trực tiếp. Hỗ trợ cá nhân được trình bày tổng hợp, từ công ty và tổ chức được nêu tên. Mô tả tổng hợp không miễn đánh giá xung đột lợi ích, tức tình huống ai quyết định việc liên quan người hay công ty từng cho mình thứ gì: nếu người bảo trợ xin hợp đồng quỹ, chúng tôi công bố liên hệ.
+Sổ sẽ bao gồm người quản lý quỹ, quyết định chi tiêu và mua sắm hay đại diện quỹ, chỉ trong phạm vi vai trò ấy. Thu nhập và quan hệ riêng không liên quan vai trò vẫn riêng tư. Chúng tôi ghi lợi ích nhận liên quan vai trò: như vé bay, chỗ nghỉ hội nghị do công ty trả, quà, hỗ trợ qua nền tảng bảo trợ và chuyển trực tiếp. Hỗ trợ từ cá nhân được trình bày tổng hợp, từ công ty và tổ chức được nêu tên. Mô tả tổng hợp không miễn đánh giá xung đột lợi ích, tức tình huống ai quyết định việc liên quan người hay công ty từng cho mình thứ gì: nếu người bảo trợ xin hợp đồng quỹ, chúng tôi công bố liên hệ.
 
 Quà tặng thế nào?
 
@@ -86,7 +86,7 @@ Tuyên ngôn và sách trắng là tài liệu sống. Phiên bản hiện hành
 
 Quy tắc tổ chức được phát triển công khai: cùng đề xuất đổi, cho thấy phạm vi, lý giải và hệ quả cho người tham gia. Chỉ sửa điều lệ khi cần cho bước tiếp theo. Chúng tôi cũng cân nhắc ghi điều kiện tài trợ các trụ cột tiếp theo vào điều lệ (đề xuất Z6 ở [sổ ghi thay đổi điều lệ](../statut/rejestr-zmian.md), chờ người sáng lập quyết định), để không chỉ phụ thuộc thiện chí ban điều hành.
 
-Hiện lịch sử thay đổi ở hai nơi: [sổ ghi thay đổi điều lệ](../statut/rejestr-zmian.md), cả phiên bản chưa có hiệu lực, và [nhật ký thay đổi trang](dziennik-zmian.md), ghi thay đổi trang, tài liệu, cả sau ý kiến người đọc.
+Hiện lịch sử thay đổi ở hai nơi: [sổ ghi thay đổi điều lệ](../statut/rejestr-zmian.md), cả phiên bản chưa từng có hiệu lực, và [nhật ký thay đổi trang](dziennik-zmian.md), ghi thay đổi trang, tài liệu, cả sau ý kiến người đọc.
 
 Xem thêm: [sách trắng về nguyên tắc của quỹ, mục 12.4](../whitepaper-zasady-fundacji.md#s12-4) và [tuyên ngôn, chương 9](../manifest.md#s9).
 

@@ -53,7 +53,7 @@ Saiba mais: [whitepaper da Suveria, capítulo 6](../whitepaper-suveria.md#s6) e 
 
 Publicaremos integralmente os princípios segundo os quais o assistente responde, junto com cada versão. Na Suveria, você deverá sempre poder ler a instrução completa do seu assistente, ou seja, os princípios escritos que orientam suas respostas, e a descrição da forma de trabalho: como divide uma tarefa em etapas, usa a memória e verifica as respostas.
 
-A infraestrutura compartilhada deverá oferecer apenas modelos e configurações que passem pelos testes públicos do benchmark. Acima desse mínimo, você escolhe o estilo de trabalho, de uma organização tranquila dos pensamentos a uma conversa exigente em que o assistente aponta lacunas no raciocínio.
+A infraestrutura compartilhada deverá oferecer apenas modelos e configurações que sejam aprovados nos testes públicos do benchmark. Acima desse mínimo, você escolhe o estilo de trabalho, de uma organização tranquila dos pensamentos a uma conversa exigente em que o assistente aponta lacunas no raciocínio.
 
 Queremos manter uma biblioteca aberta de instruções verificadas, que os participantes aperfeiçoam no OmniForum (o espaço compartilhado de conversa e decisões) e verificam no benchmark. Essa biblioteca ainda não existe.
 

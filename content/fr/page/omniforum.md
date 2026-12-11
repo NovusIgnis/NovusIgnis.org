@@ -62,7 +62,7 @@ Pour en savoir plus : [livre blanc d’OmniForum, chapitre 8](../whitepaper-omn
 
 ## La vie privée et les paroles d’autrui
 
-Chaque pensée peut se trouver dans l’un de trois lieux : dans l’espace privé de Suveria, dans un groupe choisi par la personne elle-même ou publiquement dans OmniForum ; la transmettre ailleurs exige toujours une confirmation explicite. Un compte n’est pas nécessaire pour lire, et l’on peut publier sous un pseudonyme permanent.
+Chaque pensée peut se trouver dans l’un de trois lieux : dans l’espace privé de Suveria, dans un groupe choisi par la personne elle-même ou publiquement dans OmniForum ; la transmettre ailleurs exige toujours une confirmation explicite. Un compte n’est pas nécessaire pour lire, et l’on peut publier sous un pseudonyme stable.
 
 Les personnes ont droit au respect de leur vie privée même lorsque quelqu’un d’autre les cite. Si quelqu’un attribue des propos à une personne sans source publique, par exemple à partir d’une conversation privée, on peut le signaler ; jusqu’à clarification, ces propos ne sont pas visibles publiquement. Des propos disposant d’une source publique restent accessibles, mais leur auteur peut y ajouter une rectification ou sa position actuelle ; le droit de changer d’avis n’efface pas l’histoire, mais permet de la compléter.
 

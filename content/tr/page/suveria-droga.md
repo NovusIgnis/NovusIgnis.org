@@ -96,7 +96,7 @@ Bugün bu, programımızın soruları gönderdiği, ABD’de ve El Salvador’da
 
 - {sprawdzone} Kaydedilmiş konuşma anahtar olmadan okunamaz: kopya ikinci bir yetkili cihazda açılır, anahtar olmadan ise okuma reddedilir. 9 ve 10 Kasım’daki kabul denemelerinde sınandı.
 - {otwarte} Silinen kayıt görünümden hemen kaybolur; ancak depolama işletmecisindeki ve eski yedeklerdeki şifreli kopyaları kalabilir. Bunlar anahtar olmadan okunamaz, anahtarla okunabilir.
-- {otwarte} Kapsayıcının kopyaları cihazın anahtarını içerir; yani kopyası olan, konuşmaları okur. Ajan bilgisayarındaki kopyaları yalnızca kilit ve yönetici erişimi, bilgisayarın dışındaki kopyayı ise yalnızca kurucunun bildiği bir parola korur. Kopyalarda sonradan silinen kayıtlar da kalır.
+- {otwarte} Kapsayıcının kopyaları cihazın anahtarını içerir; yani kopyası olan, konuşmaları okur. Ajan bilgisayarındaki kopyaları yalnızca kilit ve yönetici erişimi, bilgisayarın dışındaki kopyanın tek koruması ise kurucunun bildiği bir paroladır. Kopyalarda sonradan silinen kayıtlar da kalır.
 - {na-slowo} Kopyaları, yalnızca dosyaları taşıyan ve sağlama toplamlarını hesaplayan programlar yapar. Kopyaları kimsenin açmadığını söze güvenerek kabul etmek gerekiyor.
 
 ## 8. Bütün bunlar neye dayanıyor

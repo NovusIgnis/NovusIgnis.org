@@ -7,7 +7,7 @@ menu: Uang
 ---
 # Uang yayasan
 
-Halaman ini menyangkut uang yayasan: sumbernya yang mungkin, penggunaannya yang diizinkan, dan apa yang akan Anda lihat. Uang Anda sebagai pengguna dibahas pada halaman [Berapa biaya Suveria](suveria-koszty.md). Status pada 31 Oktober 2026: setoran pertama adalah dana pendirian, yaitu uang pertama yang disumbangkan pendiri untuk memulai, yang terlihat dalam [daftar setoran dan pengeluaran](fundacja-rejestr.md). Sejak tanggal itu kami juga menerima donasi melalui transfer bank ([Dukung yayasan](wesprzyj.md)). Semua uraian berikut merupakan prinsip yang ingin kami tetapkan sebagai peraturan.
+Halaman ini menyangkut uang yayasan: sumbernya yang mungkin, penggunaannya yang diizinkan, dan apa yang akan Anda lihat. Uang Anda sebagai pengguna dibahas pada halaman [Berapa biaya Suveria](suveria-koszty.md). Status pada 31 Oktober 2026: setoran pertama adalah dana pendirian, yaitu uang pertama yang disetorkan pendiri untuk memulai, yang terlihat dalam [daftar setoran dan pengeluaran](fundacja-rejestr.md). Sejak tanggal itu kami juga menerima donasi melalui transfer bank ([Dukung yayasan](wesprzyj.md)). Semua uraian berikut merupakan prinsip yang ingin kami tetapkan sebagai peraturan.
 
 Sebelum menerima pembayaran di muka pertama, kami akan memiliki ketentuan layanan yang diperiksa dari sisi hukum konsumen, pendapat hukum tentang biaya pembayaran dan pembayaran di muka, rekening terpisah untuk pembayaran di muka, serta aturan pengembalian saldo.
 

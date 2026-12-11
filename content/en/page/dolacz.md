@@ -9,7 +9,7 @@ menu: Join us
 
 This page explains how you can help the Novus Ignis Foundation today. The foundation is already operating, the manifesto and whitepapers are published, and you can send a remark on every document. There are no services for people yet, and so far we have tested Suveria's safeguards only ourselves, in the first trials of the prototype: Suveria, a private space for working with digital intelligence, is at the design stage, and OmniForum, a shared space for conversation, understanding and decisions, has a first prototype under construction.
 
-Work at the foundation is based on volunteering. No one is paid for holding a position, there will be no salaried jobs, and the foundation reimburses documented, necessary costs of tasks, for example a ticket to a working meeting. Helping should fit into everyday life: you choose a task, contribute as much as you can, and return to your own affairs.
+Work at the foundation is based on volunteering. No one is paid for holding a position, there will be no paid staff positions, and the foundation reimburses documented, necessary costs of tasks, for example a ticket to a working meeting. Helping should fit into everyday life: you choose a task, contribute as much as you can, and return to your own affairs.
 
 More: [manifesto, section 6.2](../manifest.md#s6-2) and [Foundation Principles whitepaper, chapter 5](../whitepaper-zasady-fundacji.md#s5).
 
@@ -39,7 +39,7 @@ More: [manifesto, chapter 9](../manifest.md#s9), [Suveria whitepaper, chapter 9]
 
 Since 31 October 2026, we have accepted donations by bank transfer in zlotys, euros and dollars: transfer details and rules are on the [Support the foundation](wesprzyj.md) page. The first payment is the founding fund from the founder, shown in the [register of contributions and expenses](fundacja-rejestr.md).
 
-Anyone who wants to fund infrastructure at the start will be able to do so only as an earmarked initiative: covering the full cost, with public accounting, with no influence on decisions and no right to promotion. Before we accept the first one, we will announce the terms of the fundraiser and the maximum value of the initiative. In this way we want first to cover the fixed cost of the pilot and of the Suveria protection trial. A contribution does not grant votes or privileges.
+Anyone who wants to fund infrastructure at the start will be able to do so only as an earmarked initiative: with its full cost covered, with public accounting, with no influence on decisions and no right to promotion. Before we accept the first one, we will announce the terms of the fundraiser and the maximum value of the initiative. In this way we want first to cover the fixed cost of the pilot and of the Suveria protection trial. A contribution does not grant votes or privileges.
 
 We do not accept any benefit that is conditional on promotion, a recommendation or a concession in decisions. The benefits and connections of the people who manage the foundation will be entered in a public register of benefits, which serves oversight, not gratitude.
 
@@ -53,7 +53,7 @@ More: [Foundation Principles whitepaper, chapter 1](../whitepaper-zasady-fundacj
 - **Open invitations.** At every stage we will publish who we are looking for, what the task involves, how much time it may take and what is already in place.
 - **Fixed-term roles.** Every role with decision-making powers has a described purpose, scope and review date. You can reduce your involvement, hand the role over to someone else or leave, and tasks are handed over so that the work does not stop.
 - **Reimbursement of costs, not payment for time.** The foundation reimburses documented, necessary costs of a task. When Pillar I funds or earmarked donations are available for this, it may also cover the cost of tools volunteers need to work on open source code, within a public budget limit; the scope of such costs will be confirmed by a legal opinion.
-- **Your own way of presenting your contribution.** Under your name, a permanent pseudonym or a name assigned to the project.
+- **Your own way of presenting your contribution.** Under your name, a consistent pseudonym or a name assigned to the project.
 
 Let's look together for a step that will matter and will fit into your life.
 

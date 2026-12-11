@@ -9,7 +9,7 @@ menu: Quyền riêng tư và an toàn
 
 Trang này dành cho người muốn biết bảo vệ quyền riêng tư trong Suveria được dự kiến như thế nào trước khi giao cuộc trò chuyện cho nó. Trang đi sâu hơn [Suveria là gì](suveria.md), mỗi phần đều dẫn tới sách trắng.
 
-Một nguyên tắc xuyên suốt: quyền riêng tư không thể dựa vào lòng tin đối với thiện chí của quỹ hay quản trị viên máy chủ, mà phải dựa vào biện pháp có thể kiểm tra độc lập về cách hoạt động. Tuyên ngôn diễn đạt: “Mỗi lời hứa về an toàn phải có bằng chứng trong mã và silicon, chứ không chỉ trong lời nói của chúng tôi.” Thiết bị riêng của bạn cần là nơi lưu cuộc trò chuyện chính; chúng tôi không tạo lối truy cập ẩn vào nội dung riêng tư.
+Một nguyên tắc xuyên suốt: quyền riêng tư không thể dựa vào lòng tin đối với thiện chí của quỹ hay quản trị viên máy chủ, mà phải dựa vào biện pháp có thể kiểm tra độc lập về cách hoạt động. Tuyên ngôn diễn đạt: “Mỗi lời hứa về an toàn phải có bằng chứng trong mã và silicon, chứ không chỉ trong lời nói của chúng tôi.” Thiết bị riêng của bạn cần là nơi lưu trữ chính của các cuộc trò chuyện; chúng tôi không tạo lối truy cập ẩn vào nội dung riêng tư.
 
 Suveria hiện là bản thiết kế. Mọi điều dưới đây mô tả cách dự kiến hoạt động. Các thử nghiệm đầu tiên trên nguyên mẫu (9–10 tháng 11 năm 2026) cho kết quả 4 đạt và 5 đạt một phần, nhưng thử nghiệm bảo vệ quan trọng nhất, trong đó một nhóm có quyền người vận hành tìm dữ liệu được giấu, chúng tôi vẫn chưa thực hiện.
 
@@ -48,7 +48,7 @@ Trong phương án đích, một thông điệp được dự kiến đi theo đ
 
 Chứng thực giúp xác định điều đã khởi chạy, nhưng tự nó không chứng minh mã an toàn; cần rà soát mã và khả năng kiểm tra độc lập. Trước thí điểm, chúng tôi sẽ cho thấy trong ứng dụng điểm kết thúc mã hóa do thiết bị bạn kiểm soát và cổng có thấy nội dung hay không.
 
-Chúng tôi đặc biệt thận trọng khi bạn kết nối nguồn có thông điệp của người khác, như hộp thư. Thông điệp người khác có thể chứa lệnh ẩn cố khiến mô hình tiết lộ ký ức riêng. Vì thế, trợ lý không được tự gửi thông điệp, mở địa chỉ mạng hay sửa Bộ Nguyên tắc Cá nhân (tập hợp nguyên tắc và giá trị của bạn) khi chưa có xác nhận con người.
+Chúng tôi đặc biệt thận trọng khi bạn kết nối nguồn có thông điệp của người khác, như hộp thư. Thông điệp người khác có thể chứa lệnh ẩn cố khiến mô hình tiết lộ ký ức riêng. Vì thế, trợ lý không được tự gửi thông điệp, mở địa chỉ mạng hay sửa Bộ Nguyên tắc Cá nhân (tập hợp nguyên tắc và giá trị của bạn) khi chưa có con người xác nhận.
 
 Khi khởi động dịch vụ, chúng tôi sẽ công bố danh mục mọi loại dữ liệu hoạt động dịch vụ được thu, cùng mục đích và thời gian lưu. Chúng tôi không thu dữ liệu ngoài danh mục.
 

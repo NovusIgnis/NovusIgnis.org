@@ -29,7 +29,7 @@ Novus Ignis là tổ chức không có cổ đông: không trả lợi nhuận c
 | Suveria | bản thiết kế |
 | OmniForum | nguyên mẫu đang xây dựng |
 | Quy chế | sẽ được tạo |
-| Các sổ khác: đóng góp và chi tiêu, lợi ích, quyết định, sai lầm và sổ chỉ được thêm mục (không thể âm thầm thay đổi hay xóa mục) | sẽ được tạo |
+| Các sổ khác: đóng góp và chi tiêu, lợi ích, quyết định, sai lầm và sổ chỉ cho phép ghi thêm (không thể âm thầm thay đổi hay xóa mục) | sẽ được tạo |
 
 Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 1](../whitepaper-zasady-fundacji.md#s1) và [chương 12](../whitepaper-zasady-fundacji.md#s12).
 
@@ -53,7 +53,7 @@ Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 2](../whitepa
 
 - **tiền thuộc về người dùng:** tiền trả trước chưa dùng và số dư người tham gia;
 - **tiền được giao cho mục đích cụ thể:** các khoản hiến tặng có mục đích chỉ định, chỉ được chi cho mục đích ấy;
-- **cam kết đã nhận:** tiền đã dành cho chi tiêu dự kiến;
+- **cam kết đã đưa ra:** tiền đã dành cho chi tiêu dự kiến;
 - **phần bảo đảm duy trì dịch vụ:** dự phòng mà nếu thiếu, Suveria và OmniForum sẽ ngừng hoạt động;
 - **tiền tự do phân bổ:** phần còn lại sau khi trừ các khoản khác, mà chúng tôi còn phải quyết định.
 
@@ -65,7 +65,7 @@ Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 3](../whitepa
 
 Quỹ dựa vào công việc của những người muốn phát triển hướng đi này và khả năng mỗi người giảm tham gia hoặc bàn giao vai trò. Sẽ không có vị trí hưởng lương theo hợp đồng lao động trong quỹ.
 
-Quỹ hoàn trả chi phí đã bỏ ra cho nhiệm vụ của quỹ, nhưng không trả công theo thời gian. Hiện chúng tôi chỉ có thể trả phí thuê dịch vụ từ công ty bên ngoài, chẳng hạn văn phòng kế toán. Chỉ nếu một phần công việc không thể làm bằng tình nguyện, khi ấy chúng tôi mới sửa điều lệ để thuê làm việc cụ thể.
+Quỹ hoàn trả chi phí đã bỏ ra cho nhiệm vụ của quỹ, nhưng không trả công cho thời gian đã bỏ ra. Hiện chúng tôi chỉ có thể trả phí thuê dịch vụ từ công ty bên ngoài, chẳng hạn văn phòng kế toán. Chỉ nếu một phần công việc không thể làm bằng tình nguyện, khi ấy chúng tôi mới sửa điều lệ để thuê làm việc cụ thể.
 
 Trang [Tham gia](dolacz.md) mô tả cách tham gia và những vai trò.
 

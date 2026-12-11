@@ -43,7 +43,7 @@ Bên kết luận, chúng tôi muốn thể hiện riêng ba điều:
 
 Thước đo này không thay thế thước đo kia: mọi người đồng thuận dựa vào một lời kể chưa kiểm tra vẫn là kết luận yếu. Chúng tôi còn phải xây dựng thang đánh giá; không thêm bất định giả cho sự kiện đã xác định chắc.
 
-Tuyên ngôn chia suy ngẫm chung thành sự kiện (điều kiểm tra được), giá trị (nhu cầu và niềm tin điều đúng) và giả thuyết, tức ý tưởng táo bạo với điều kiện đánh dấu “điều gì phải trở nên khả thi để việc này hoạt động”. Nguồn quyết định sự kiện, không phải số phiếu; trong giá trị, mỗi người là điểm tham chiếu bình đẳng. Mỗi ý trong OmniForum cần được đánh dấu như vậy.
+Tuyên ngôn chia suy ngẫm chung thành sự kiện (điều kiểm tra được), giá trị (nhu cầu và niềm tin điều đúng) và giả thuyết, tức ý tưởng táo bạo với điều kiện đánh dấu “điều gì phải trở nên khả thi để việc này hoạt động”. Việc xác minh các dữ kiện phải dựa vào nguồn tư liệu chứ không dựa vào số phiếu; trong giá trị, mỗi người là điểm tham chiếu bình đẳng. Mỗi ý trong OmniForum cần được đánh dấu như vậy.
 
 Xem thêm: [sách trắng OmniForum, chương 5](../whitepaper-omniforum.md#s5) và [tuyên ngôn, mục 5.1](../manifest.md#s5-1).
 
@@ -68,7 +68,7 @@ Xem thêm: [sách trắng OmniForum, mục 5.2](../whitepaper-omniforum.md#s5-2)
 
 Khi trò chuyện dẫn tới thống nhất chung điều đáng làm, có thể lập sáng kiến, tức đề xuất hành động cụ thể. Nó giữ liên kết đến ý và nguồn nền tảng, có mục tiêu, hành động và cách kiểm tra hệ quả rõ ràng.
 
-Trước khi đến quyết định về tiền chung, cần điều tuyên ngôn gọi là đường xanh: chuỗi liên kết cho thấy cơ sở sự kiện và cộng đồng đồng ý với giá trị nền tảng. Tiếp đó là quyết định riêng: mục tiêu, làm tiếp, dự toán và thực hiện; đồng ý mục tiêu không quyết định chi phí hay thời hạn. Trước biểu quyết có hiệu lực ràng buộc, ban điều hành quyết định sau tham vấn. Khi kết thúc, chúng tôi công bố chi phí thực tế, kết quả và bài học, cả khi thử nghiệm không đạt.
+Trước khi đến quyết định về tiền chung, cần điều tuyên ngôn gọi là đường xanh: chuỗi liên kết cho thấy cơ sở sự kiện và cộng đồng đồng ý với giá trị nền tảng. Tiếp đó là quyết định riêng: mục tiêu, làm tiếp, dự toán và thực hiện; đồng ý mục tiêu không quyết định chi phí hay thời hạn. Cho đến khi có biểu quyết có hiệu lực ràng buộc, ban điều hành quyết định sau tham vấn. Khi kết thúc, chúng tôi công bố chi phí thực tế, kết quả và bài học, cả khi thử nghiệm không đạt.
 
 Xem thêm: [sách trắng OmniForum, mục 5.3](../whitepaper-omniforum.md#s5-3) và [tuyên ngôn, mục 5.3](../manifest.md#s5-3).
 

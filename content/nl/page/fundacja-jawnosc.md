@@ -9,11 +9,11 @@ menu: Openheid
 
 Deze pagina vertelt hoe we ons werk willen laten zien: wat we vastleggen bij besluiten, giften en fouten, hoe we die vermeldingen tegen ongemerkte wijziging beschermen en wat daarvan nu al werkt. Over het geld zelf gaat de pagina [Het geld van de stichting](fundacja-pieniadze.md).
 
-Een stichting die mensen om vertrouwen vraagt, moet laten controleren hoe ze besluiten neemt, fouten herstelt en haar eigen regels verandert. We willen dat begrijpelijk is wie besluiten neemt, over welke middelen die beschikt, waarop de bevoegdheid berust en hoe het handelen kan worden beoordeeld.
+Een stichting die mensen om vertrouwen vraagt, moet mensen laten nagaan hoe ze besluiten neemt, fouten herstelt en haar eigen regels verandert. We willen dat begrijpelijk is wie besluiten neemt, over welke middelen die beschikt, waarop de bevoegdheid berust en hoe het handelen kan worden beoordeeld.
 
 **Stand op 12 november 2026.** Er werken vier registers: het register van bijdragen en uitgaven, het register van statutenwijzigingen en, in de [archieven van de stichting](acta.html), het besluitenlogboek en het register van fouten. Het register waaraan alleen kan worden toegevoegd, omvat voorlopig alleen de archieven, en het voordelenregister bestaat nog niet; hieronder beschrijven we wat erin zal staan.
 
-Meer: [whitepaper over de werkingsprincipes van de stichting, hoofdstuk 12](../whitepaper-zasady-fundacji.md#s12) en [manifest, paragraaf 7.1](../manifest.md#s7-1).
+Meer: [whitepaper over de werkingsregels van de stichting, hoofdstuk 12](../whitepaper-zasady-fundacji.md#s12) en [manifest, paragraaf 7.1](../manifest.md#s7-1).
 
 ## Zes registers
 
@@ -28,7 +28,7 @@ Meer: [whitepaper over de werkingsprincipes van de stichting, hoofdstuk 12](../w
 
 Kostencategorieën, voorwaarden van grotere overeenkomsten, besluiten en hun onderbouwing moeten openbaar zijn. Daarbij beschermen we persoonsgegevens en toegangsgegevens: in het register van bijdragen en uitgaven publiceren we de omschrijvingen van overschrijvingen niet, schrijven we zelf de beschrijving van elke vermelding en verbeteren we onjuiste vermeldingen openbaar.
 
-Meer: [whitepaper over de werkingsprincipes van de stichting, hoofdstuk 4](../whitepaper-zasady-fundacji.md#s4) en [hoofdstuk 12](../whitepaper-zasady-fundacji.md#s12).
+Meer: [whitepaper over de werkingsregels van de stichting, hoofdstuk 4](../whitepaper-zasady-fundacji.md#s4) en [hoofdstuk 12](../whitepaper-zasady-fundacji.md#s12).
 
 ## Het voordelenregister in eenvoudige woorden
 
@@ -44,7 +44,7 @@ We aanvaarden geen voordelen op voorwaarde van promotie, aanbevelingen, bevoorre
 
 Het register dient voor controle, niet voor promotie: vermeldingen hebben dezelfde zakelijke vorm, zonder logo's en reclamelinks, en een vermelding betekent op zichzelf geen aanbeveling of partnerschap. Bezwaren worden beoordeeld door mensen zonder band met de gever of ontvanger.
 
-Meer: [whitepaper over de werkingsprincipes van de stichting, hoofdstuk 7](../whitepaper-zasady-fundacji.md#s7) en [manifest, paragraaf 7.1](../manifest.md#s7-1).
+Meer: [whitepaper over de werkingsregels van de stichting, hoofdstuk 7](../whitepaper-zasady-fundacji.md#s7) en [manifest, paragraaf 7.1](../manifest.md#s7-1).
 
 ## Elk besluit met onderbouwing
 
@@ -58,7 +58,7 @@ Bij elk belangrijk besluit willen we in het besluitenlogboek vastleggen:
 
 Na uitvoering voegen we het resultaat, ervaringen van betrokken mensen en correcties toe. Elke uitgave moet aan het besluit dat ertoe leidde kunnen worden gekoppeld.
 
-Meer: [whitepaper over de werkingsprincipes van de stichting, paragraaf 12.1](../whitepaper-zasady-fundacji.md#s12-1).
+Meer: [whitepaper over de werkingsregels van de stichting, paragraaf 12.1](../whitepaper-zasady-fundacji.md#s12-1).
 
 ## Een geschiedenis die niet ongemerkt kan worden veranderd
 
@@ -66,19 +66,19 @@ Vermeldingen zijn alleen betrouwbaar als ze niet ongemerkt achteraf kunnen worde
 
 Eerst komen daarin vingerafdrukken van softwareversies, waarmee kan worden gecontroleerd of het gedownloade programma precies het gepubliceerde is. We nemen er geen privé-inhoud of identificatoren in op waaruit gegevens over mensen kunnen worden afgeleid.
 
-Meer: [whitepaper over de werkingsprincipes van de stichting, paragraaf 12.2](../whitepaper-zasady-fundacji.md#s12-2).
+Meer: [whitepaper over de werkingsregels van de stichting, paragraaf 12.2](../whitepaper-zasady-fundacji.md#s12-2).
 
 ## We zullen fouten vastleggen
 
 We verbinden ons ertoe een openbaar register van wezenlijke fouten en lessen bij te houden. We zullen beschrijven wat er gebeurde, wat de gevolgen waren, wat we over de oorzaken weten en wat nog moet worden opgehelderd, evenals de herstelwijze, verantwoordelijkheid voor vervolgstappen en het moment waarop de doeltreffendheid wordt getoetst. We bewaren afwijkende standpunten en verslagen van mensen die door het probleem zijn geraakt, met de mogelijkheid onze beoordeling te betwisten. Een fout toegeven moet de weg openen naar herstel en leren.
 
-Meer: [manifest, paragraaf 8.1](../manifest.md#s8-1) en [whitepaper over de werkingsprincipes van de stichting, paragraaf 12.1](../whitepaper-zasady-fundacji.md#s12-1).
+Meer: [manifest, paragraaf 8.1](../manifest.md#s8-1) en [whitepaper over de werkingsregels van de stichting, paragraaf 12.1](../whitepaper-zasady-fundacji.md#s12-1).
 
 ## Geschillen en bezwaren
 
 Op termijn moet een geschil over een besluit worden beoordeeld door een persoon of orgaan dat onafhankelijk is van degene die het besluit nam en uitvoert. Zolang de stichting alleen een bestuur heeft, publiceren we elk bezwaar met een openbaar antwoord van het bestuur; als het bestuur meerdere leden heeft, neemt het betrokken lid geen deel aan de beoordeling. Tegen de uitspraak is beroep mogelijk. Privacybescherming kan de details van de openbare vermelding beperken, maar heft de verantwoordelijkheid niet op.
 
-Meer: [whitepaper over de werkingsprincipes van de stichting, paragraaf 12.3](../whitepaper-zasady-fundacji.md#s12-3).
+Meer: [whitepaper over de werkingsregels van de stichting, paragraaf 12.3](../whitepaper-zasady-fundacji.md#s12-3).
 
 ## Hoe we documenten veranderen
 
@@ -88,8 +88,8 @@ We ontwikkelen organisatieregels openlijk: bij een wijzigingsvoorstel tonen we d
 
 Nu tonen we de wijzigingsgeschiedenis op twee plaatsen: in het [register van statutenwijzigingen](../statut/rejestr-zmian.md), ook met versies die niet van kracht werden, en in het [wijzigingslogboek van de website](dziennik-zmian.md), waarin we wijzigingen van de website en documenten vastleggen, ook na opmerkingen van lezers.
 
-Meer: [whitepaper over de werkingsprincipes van de stichting, paragraaf 12.4](../whitepaper-zasady-fundacji.md#s12-4) en [manifest, hoofdstuk 9](../manifest.md#s9).
+Meer: [whitepaper over de werkingsregels van de stichting, paragraaf 12.4](../whitepaper-zasady-fundacji.md#s12-4) en [manifest, hoofdstuk 9](../manifest.md#s9).
 
 ## Lees en vertel wat je ervan vindt
 
-De volledige beschrijving van de openheidsregels staat in de [whitepaper over de werkingsprincipes van de stichting, hoofdstuk 12](../whitepaper-zasady-fundacji.md#s12) en de toezeggingen aan mensen in het [manifest, paragraaf 7.1](../manifest.md#s7-1) en [paragraaf 8.1](../manifest.md#s8-1). Als iets je aan het denken zet of onjuist lijkt, markeer dan dat fragment in het document en gebruik de knop “Ik heb een opmerking” of schrijf naar salve@novusignis.org.
+De volledige beschrijving van de openheidsregels staat in de [whitepaper over de werkingsregels van de stichting, hoofdstuk 12](../whitepaper-zasady-fundacji.md#s12) en de toezeggingen aan mensen in het [manifest, paragraaf 7.1](../manifest.md#s7-1) en [paragraaf 8.1](../manifest.md#s8-1). Als iets je aan het denken zet of onjuist lijkt, markeer dan dat fragment in het document en gebruik de knop “Ik heb een opmerking” of schrijf naar salve@novusignis.org.

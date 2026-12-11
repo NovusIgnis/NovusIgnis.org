@@ -92,7 +92,7 @@ Wir aktualisieren die Rechnung bei jeder wesentlichen Preisänderung und nach je
 - ob die Qualität der verfügbaren Modelle für die Aufgaben ausreicht, für die Menschen zu Suveria kommen werden;
 - wie das tatsächliche Nutzungsprofil aussieht.
 
-Die Infrastruktur wollen wir schrittweise entwickeln: zuerst eine vertrauliche API und eine private Umgebung auf vertraulichen Maschinen, dann die Miete eigener vertraulicher Maschinen, danach der Kauf von Hardware für ein externes Rechenzentrum und in ferner Zukunft, falls es Vorteile zeigt, ein eigenes Gebäude. Jeden Schritt begründen Messdaten und eine Entscheidungsvorlage mit den vollständigen Kosten, Risiken und Rückzugsbedingungen. Den Kauf eines Servers berechnen wir heute nur als Schätzung, nicht als Angebot.
+Die Infrastruktur wollen wir schrittweise entwickeln: zuerst eine vertrauliche API und eine private Umgebung auf vertraulichen Maschinen, dann die Miete eigener vertraulicher Maschinen, danach der Kauf von Hardware für ein externes Rechenzentrum und in ferner Zukunft, falls es sich als überlegen erweist, ein eigenes Gebäude. Jeden Schritt begründen Messdaten und eine Entscheidungsvorlage mit den vollständigen Kosten, Risiken und Rückzugsbedingungen. Den Kauf eines Servers berechnen wir heute nur als Schätzung, nicht als Angebot.
 
 Mehr: [Whitepaper zu Suveria, Abschnitt 8.1](../whitepaper-suveria.md#s8-1) und [Abschnitt 8.2](../whitepaper-suveria.md#s8-2).
 

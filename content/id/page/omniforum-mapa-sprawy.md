@@ -7,7 +7,7 @@ menu: Peta isu
 ---
 # Peta isu dan kartu ide
 
-Pada halaman [Cara percakapan bekerja](omniforum-rozmowa.md), kami menjelaskan cara pernyataan menjadi pemikiran tunggal. Halaman ini menunjukkan apa yang hendak dibangun dari banyak pemikiran tersebut: peta isu dan kartu ide.
+Pada halaman [Cara percakapan bekerja](omniforum-rozmowa.md), kami menjelaskan cara pernyataan diuraikan menjadi pemikiran-pemikiran terpisah. Halaman ini menunjukkan apa yang hendak dibangun dari banyak pemikiran tersebut: peta isu dan kartu ide.
 
 Peta isu adalah kumpulan argumen, pengalaman, dan pertanyaan terbuka yang tertata di sekitar satu pertanyaan. Kartu ide merupakan uraian ide: ke mana arahnya dan apa langkah terdekatnya.
 

@@ -61,7 +61,7 @@ Selengkapnya: [whitepaper Suveria, bab 4](../whitepaper-suveria.md#s4) dan [bagi
 
 ## Asisten, Kanon Pribadi, dan Teleskop Pemikiran
 
-Ingatan percakapan terdahulu dimaksudkan bekerja dengan persetujuan Anda dan dapat disunting secara terbuka: setiap entri dapat dihapus atau diperbaiki serta dilihat asalnya. Asisten membedakan dengan jelas sarannya sendiri dari pendirian yang secara sadar diterima seseorang sebagai pendiriannya.
+Ingatan percakapan terdahulu dimaksudkan bekerja dengan persetujuan Anda dan dapat Anda sunting secara transparan: setiap entri dapat dihapus atau diperbaiki serta dilihat asalnya. Asisten membedakan dengan jelas sarannya sendiri dari pendirian yang secara sadar diterima seseorang sebagai pendiriannya.
 
 Kanon Pribadi adalah kumpulan prinsip dan nilai yang Anda tulis dan terima sebagai milik sendiri. Teleskop Pemikiran dimaksudkan memungkinkan Anda melihat catatan perenungan dari berbagai waktu dan perubahannya, serta membandingkan situasi yang Anda tunjuk dengan Kanon. Ide ini tumbuh dari jendela Overton, yaitu rentang ide yang dianggap dapat diterima masyarakat pada suatu waktu. Bagi satu orang, ini adalah rentang pemikiran yang pada suatu waktu dianggap dapat diterima untuk dirinya; Teleskop dimaksudkan menjadi jendela seperti itu bagi satu orang dan hanya bagi orang tersebut.
 

@@ -36,12 +36,12 @@ Mehr: [Whitepaper zu Suveria, Kapitel 2](../whitepaper-suveria.md#s2) und [Absch
 
 ## Wie eine Nachricht das System durchläuft
 
-Suveria soll aus einer Anwendung auf deinem Gerät, einem Gateway (unserem Teil des Systems, der Anfragen abrechnet und das Ausgabenlimit überwacht), einer vertraulichen Umgebung mit dem Modell, der Speicherung verschlüsselter Kopien und einer optionalen Zwischenstation bestehen, die deine Adresse verbirgt.
+Suveria soll aus einer Anwendung auf deinem Gerät, einem Gateway (unserem Teil des Systems, der Anfragen abrechnet und das Ausgabenlimit durchsetzt), einer vertraulichen Umgebung mit dem Modell, der Speicherung verschlüsselter Kopien und einer optionalen Zwischenstation bestehen, die deine Adresse verbirgt.
 
 In der angestrebten Variante soll eine Nachricht diesen Weg nehmen:
 
 1. Die Anwendung lädt die Beschreibung der freigegebenen Fassung herunter und prüft die Attestierung des Servers.
-2. Sie vergleicht diesen Nachweis mit einer öffentlichen Richtlinie. Der Schlüssel, mit dem sie die Nachricht verschlüsselt, muss daran gebunden sein.
+2. Sie vergleicht diesen Nachweis mit einer öffentlichen Richtlinie. Der Schlüssel, mit dem sie die Nachricht verschlüsselt, muss an diesen Nachweis gebunden sein.
 3. Erst nach erfolgreicher Prüfung stellt sie eine verschlüsselte Verbindung her. Eine Abweichung stoppt das Senden der Daten; der Wechsel zu einer anderen Variante erfordert deine bewusste Entscheidung.
 4. Die Umgebung verarbeitet die Anfrage mit beschränktem Zugang zu Netzwerk und Werkzeugen, gibt das Ergebnis zurück und löscht die Arbeitsdaten gemäß der veröffentlichten Richtlinie.
 5. Das Gespräch oder das Gedächtnis wird nur in dem Umfang gespeichert, den du wählst.

@@ -2,6 +2,12 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-12-11",
+   "poprzednia": "2026-11-17",
+   "rodzaj": "przeklad",
+   "opis": "Correção da tradução: melhorámos a redação de várias frases para que a tradução siga mais fielmente o original polaco e uniformizámos os nomes dos conceitos com os outros textos do site. O original polaco não mudou (versão de 17 de novembro de 2026)."
+  },
+  {
    "data": "2026-11-17",
    "poprzednia": "2026-11-11",
    "opis": "No capítulo 9, acrescentamos os primeiros resultados: a verificação preliminar da atestação de três fornecedores (2 de novembro), os primeiros testes no protótipo (9–10 de novembro) e o teste da casa com um simulacro (desde 13 de novembro). Na seção 2.1, indicamos o nome do contêiner privado, OmniArca, e a nova seção 6.3 descreve esse contêiner e as ferramentas do dia a dia que deverão funcionar nele. No capítulo 8 e na nota sobre a tabela de preços da Confidential AI, indicamos em que escopo verificamos a atestação dessa oferta. O restante do documento não mudou. Versão: 17 de novembro de 2026."

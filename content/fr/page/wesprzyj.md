@@ -33,6 +33,6 @@ Pour en savoir plus : [livre blanc sur les principes de la fondation, chapitre 
 
 ## Soutenir un but précis
 
-Toute personne qui souhaite financer l’infrastructure au démarrage ne peut le faire que dans le cadre d’une initiative à financement affecté : avec le coût complet, un bilan public, sans influence sur les décisions ni droit à une promotion. Avant d’accepter la première, nous annoncerons les conditions de la collecte et la valeur maximale de l’initiative. Nous ne dépensons l’argent confié pour un but déterminé que dans ce but. Si vous envisagez un tel soutien, [écrivez-nous](mailto:salve@novusignis.org?subject=%5BDo%C5%82%C4%85cz%5D%20Wsparcie) avant de faire un versement.
+Toute personne qui souhaite financer l’infrastructure au démarrage ne peut le faire que dans le cadre d’une initiative à financement affecté : avec le coût complet, une reddition des comptes publique, sans influence sur les décisions ni droit à une promotion. Avant d’accepter la première, nous annoncerons les conditions de la collecte et la valeur maximale de l’initiative. Nous ne dépensons l’argent confié pour un but déterminé que dans ce but. Si vous envisagez un tel soutien, [écrivez-nous](mailto:salve@novusignis.org?subject=%5BDo%C5%82%C4%85cz%5D%20Wsparcie) avant de faire un versement.
 
 Nous expliquerons ici si et comment un don peut être déduit des impôts lorsque nous l’aurons vérifié.

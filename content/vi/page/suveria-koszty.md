@@ -28,7 +28,7 @@ Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 3](../whitepa
 
 Chúng tôi giả định người dùng mẫu: 20 câu hỏi mỗi ngày, mỗi câu trả lời khoảng 600 token (token là mẩu văn bản, gần bằng từ ngắn), hằng ngày trong 30 ngày. Đây là mô hình tải để thử nghiệm, không phải dự báo. Giá từ bảng giá công khai, chưa thuế.
 
-Phiên bản đầu nhiều khả năng dùng API bảo vệ tính bí mật (nếu thu đủ tiền, có thể chạy ngay trên máy chủ riêng thuê): mô hình trí tuệ số chạy ở nhà cung cấp bên ngoài, tuyên bố không đọc nội dung trò chuyện; chúng tôi sẽ kiểm tra tuyên bố ấy. Thêm vào là môi trường riêng tư: một hoặc hai máy bảo vệ tính bí mật với cổng, ký ức và tệp người dùng. Chi phí này cố định nên tỷ trọng lớn nhất khi nhóm nhỏ.
+Phiên bản đầu nhiều khả năng dùng API bảo vệ tính bí mật (nếu thu đủ tiền, có thể chạy ngay trên máy chủ riêng thuê): mô hình trí tuệ số chạy trên hạ tầng của nhà cung cấp bên ngoài. Nhà cung cấp này tuyên bố không đọc nội dung trò chuyện; chúng tôi sẽ kiểm tra tuyên bố ấy. Thêm vào là môi trường riêng tư: một hoặc hai máy bảo vệ tính bí mật với cổng, ký ức và tệp người dùng. Chi phí này cố định nên tỷ trọng lớn nhất khi nhóm nhỏ.
 
 | Mỗi người mỗi tháng, nếu Suveria được dùng bởi (phép tính ngày 29.10.2026) | 30 người | 100 người | 1000 người |
 | --- | --- | --- | --- |

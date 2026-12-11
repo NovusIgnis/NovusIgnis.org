@@ -36,7 +36,7 @@ More: [Foundation Principles whitepaper, section 5.2](../whitepaper-zasady-funda
 
 ## When and how we could pay for work
 
-There will be no salaried jobs at the foundation, because that is part of its idea: the work is done by volunteers and, when necessary, by contractors carrying out specific commissions.
+There will be no paid staff positions at the foundation, because that is part of its idea: the work is done by volunteers and, when necessary, by contractors carrying out specific commissions.
 
 Only if it turns out that some of the work cannot be done through volunteering will we change the statute so that the foundation can commission specific paid work from people and companies outside the board. We will treat as such a signal, for example, a situation in which for two consecutive weeks no one takes on the on-call duty for a service or its availability falls below the announced threshold. The draft wording and justification of this change (Z2) are described in the statute change register; today it is an intention, not law in force.
 
@@ -62,7 +62,7 @@ We divide the foundation's work into tasks: specified work with a described goal
 
 You join tasks through open invitations: at every stage we publish who we are looking for, what the task involves, how much time it may take and what is already in place. An application is an ordinary message to salve@novusignis.org, without any form collecting data on our server. This application is what works today; open workshops, the list of roles and trials are at the design stage.
 
-**Open workshops (design).** Your contribution is to be presented under your name, a permanent pseudonym or a name assigned only to the given project. A pseudonym limits the disclosure of identity, but does not on its own ensure anonymity. Work is to begin in a private draft; before the record is published there is to be time for removing personal data, technical secrets and unfixed vulnerabilities; automation helps, but a person always reviews the record as well. Acceptance of the result is to be decided by people, and the contribution of all participants is to be documented. You can also work in a private workshop, on your own hardware, and hand over only the result with the documentation needed to accept it, without the working conversations.
+**Open workshops (design).** Your contribution is to be presented under your name, a consistent pseudonym or a name assigned only to the given project. A pseudonym limits the disclosure of identity, but does not on its own ensure anonymity. Work is to begin in a private draft; before the record is published there is to be time for removing personal data, technical secrets and unfixed vulnerabilities; automation helps, but a person always reviews the record as well. Acceptance of the result is to be decided by people, and the contribution of all participants is to be documented. You can also work in a private workshop, on your own hardware, and hand over only the result with the documentation needed to accept it, without the working conversations.
 
 **Trials before implementation (design).** Before we implement something in full, it is to go through a small trial or a mock-up with a defined question, resource limit, review date, method of assessment and conditions for stopping. After a trial we are to record what we have learned, and full implementation is to require a separate decision, a budget and a plan for acceptance and maintenance.
 

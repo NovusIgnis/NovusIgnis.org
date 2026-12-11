@@ -1,6 +1,6 @@
 ---
 tytul: Cara percakapan bekerja di OmniForum
-opis: Langkah demi langkah, cara pernyataan menjadi pemikiran tunggal, apa yang dikonfirmasi penulis, peran kecerdasan digital, dan cara mengetahui siapa mengatakan apa
+opis: Langkah demi langkah, cara pernyataan diuraikan menjadi pemikiran-pemikiran terpisah, apa yang dikonfirmasi penulis, peran kecerdasan digital, dan cara mengetahui siapa mengatakan apa
 grupa: omniforum
 kolejnosc: 2
 menu: Cara percakapan bekerja
@@ -77,7 +77,7 @@ Selengkapnya: [whitepaper OmniForum, bab 2](../whitepaper-omniforum.md#s2).
 
 Langkah pertama percobaan adalah satu perjalanan lengkap satu pemikiran: seseorang memasukkan teks sendiri, kecerdasan digital mengusulkan penguraian, penulis memperbaiki bagian yang salah dipahami, menyimpan hasil beserta sumbernya, lalu kembali kepadanya dalam percakapan berikutnya.
 
-Kami memeriksa apakah ada yang hilang dalam perjalanan: rumusan asli, maknanya, versi-versi selanjutnya, dan siapa yang memiliki akses ke apa. Kami juga mencari kesalahan interpretasi yang tidak ditandai model sendiri dan membandingkan hasil dengan teks saja serta ringkasan biasa. Sebelum percobaan, kami menerbitkan hasil yang akan dianggap memadai, dan hasil percobaan kami tambahkan ke catatan juga ketika percobaan gagal.
+Kami memeriksa apakah ada yang hilang dalam perjalanan: rumusan asli, maknanya, versi-versi selanjutnya, dan siapa yang memiliki akses ke apa. Kami juga mencari kesalahan interpretasi yang tidak ditandai model sendiri dan membandingkan hasil dengan teks saja serta ringkasan biasa. Sebelum percobaan, kami mengumumkan hasil seperti apa yang akan kami anggap memadai, dan hasil percobaan kami tambahkan ke catatan juga ketika percobaan gagal.
 
 Selengkapnya: [whitepaper OmniForum, bab 9](../whitepaper-omniforum.md#s9).
 

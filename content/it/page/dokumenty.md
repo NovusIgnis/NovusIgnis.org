@@ -22,7 +22,7 @@ Suveria ha un prototipo locale nella prima fase di prova e OmniForum un prototip
 | Documento | Che cosa contiene | Versione | Tempo di lettura | Lingua |
 |---|---|---|---|---|
 | [Manifesto](../manifest.md) | Che cosa vogliamo fare e perché: dignità, privacy, comprensione comune, mantenimento dei servizi e trasferimento del potere. | 31.10.2026 | circa 60 minuti | polacco e inglese |
-| [Suveria: lavoro privato con l'intelligenza digitale](../whitepaper-suveria.md) | Che cosa proteggiamo e da che cosa, il percorso dal dispositivo al modello, un calcolo dei costi datato e le prove di accettazione. | 31.10.2026 | circa 50 minuti | polacco e inglese |
+| [Suveria: lavoro privato con l'intelligenza digitale](../whitepaper-suveria.md) | Che cosa proteggiamo e da che cosa, il percorso dal dispositivo al modello, un calcolo dei costi riferito a una data precisa e le prove di accettazione. | 31.10.2026 | circa 50 minuti | polacco e inglese |
 | [OmniForum: comprensione condivisa, conversazione e decisioni](../whitepaper-omniforum.md) | Questioni, scheda dell'idea, mappa degli argomenti, documenti vivi e regole delle decisioni comuni. | 31.10.2026 | circa 50 minuti | polacco e inglese |
 | [Principi di funzionamento della fondazione](../whitepaper-zasady-fundacji.md) | Il conto per l'uso effettivo, il budget, il lavoro e i ruoli, il registro dei benefici e il trasferimento dei poteri del fondatore. | 31.10.2026 | circa 50 minuti | polacco e inglese |
 | [Materiali per l'addestramento e benchmark dei modelli](../whitepaper-materialy-i-benchmark.md) | Come verificare se l'intelligenza digitale aiuta davvero le persone; un programma di ricerca, per ora senza risultati. | 31.10.2026 | circa 25 minuti | polacco e inglese |

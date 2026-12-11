@@ -26,7 +26,7 @@ Per saperne di più: [whitepaper sui principi di funzionamento della fondazione,
 | Registro delle modifiche dello statuto | Versioni dello statuto e modifiche previste con motivazione | attivo |
 | Registro a sola aggiunta | Impronte (brevi somme di controllo) degli altri registri che rendono visibile ogni modifica silenziosa | [attivo per gli atti](https://github.com/NovusIgnis/OmniActa/blob/main/chain.jsonl) |
 
-Devono essere pubbliche le categorie dei costi, le condizioni dei contratti più importanti, le decisioni e le loro motivazioni. Proteggiamo al contempo i dati personali e di accesso: nel registro delle entrate e delle spese non pubblichiamo le causali dei bonifici, prepariamo noi la descrizione di ogni voce e correggiamo pubblicamente le voci errate.
+Devono essere pubbliche le categorie dei costi, le condizioni dei contratti di maggiore entità, le decisioni e le loro motivazioni. Proteggiamo al contempo i dati personali e di accesso: nel registro delle entrate e delle spese non pubblichiamo le causali dei bonifici, prepariamo noi la descrizione di ogni voce e correggiamo pubblicamente le voci errate.
 
 Per saperne di più: [whitepaper sui principi di funzionamento della fondazione, capitolo 4](../whitepaper-zasady-fundacji.md#s4) e [capitolo 12](../whitepaper-zasady-fundacji.md#s12).
 

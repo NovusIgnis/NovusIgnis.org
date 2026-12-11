@@ -34,4 +34,4 @@ We vermelden de datum van de overschrijving of betaling.  Als iemand een uitgave
 -  Kosten van vóór het openen van de rekening van de stichting heeft de oprichter zelf betaald; het zijn dus geen stortingen of uitgaven van de stichting. Kosten voor zaken die de stichting gebruikt, zoals domeinen, tonen we in het register als “vóór de oprichting van de stichting”.
 -  Voorlopig verzorgt de oprichter de boekhouding kosteloos; daarom bevat het register geen uitgaven voor een boekhoudkantoor.
 
-Hoe we geld willen verdelen naar wie het toebehoort en waarvoor het is bestemd, vertelt de pagina [Het geld van de stichting](fundacja-pieniadze.md). Hoe je een donatie doet, staat op de pagina [Steun de stichting](wesprzyj.md). Meer: [whitepaper over de werkingsprincipes van de stichting, hoofdstuk 4](../whitepaper-zasady-fundacji.md#s4).
+Hoe we geld willen verdelen naar wie het toebehoort en waarvoor het is bestemd, vertelt de pagina [Het geld van de stichting](fundacja-pieniadze.md). Hoe je een donatie doet, staat op de pagina [Steun de stichting](wesprzyj.md). Meer: [whitepaper over de werkingsregels van de stichting, hoofdstuk 4](../whitepaper-zasady-fundacji.md#s4).

@@ -2,6 +2,12 @@
  "dokument": "whitepaper-materialy-i-benchmark.md",
  "wersje": [
   {
+   "data": "2026-12-11",
+   "poprzednia": "2026-11-08",
+   "rodzaj": "przeklad",
+   "opis": "译文修订：我们改进了若干句子的表述，使译文更忠实于波兰语原文，并使术语名称与网站上的其他文本保持一致。波兰语原文没有改变（2026 年 11 月 8 日版本）。"
+  },
+  {
    "data": "2026-11-08",
    "poprzednia": "2026-10-31",
    "opis": "我们将名称 Omniforum 的写法改为 OmniForum，与 OmniActa 和 OmniVox 的写法一致。除此之外，文件内容没有变化。版本：2026 年 11 月 8 日。"

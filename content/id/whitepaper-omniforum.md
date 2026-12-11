@@ -1,6 +1,6 @@
 # OmniForum: pemahaman bersama, percakapan, dan keputusan
 
-Versi 8 November 2026. Dokumen ini mengembangkan prinsip-prinsip manifesto tentang OmniForum: bagaimana kami ingin membantu orang saling memahami, meninggalkan hasil kerja yang bertahan setelah percakapan, dan mengambil keputusan bersama. Dokumen ini menjelaskan arah pengembangan prototipe. Setiap kemampuan yang diuraikan memerlukan uji penerimaan tersendiri, dan uraian pengalaman yang dituju tidak berarti pengalaman itu tersedia saat ini. Hasil uji kami tambahkan dalam bab 9.
+Versi 8 November 2026, terjemahan diperbaiki pada 11 Desember 2026. Dokumen ini mengembangkan prinsip-prinsip manifesto tentang OmniForum: bagaimana kami ingin membantu orang saling memahami, meninggalkan hasil kerja yang bertahan setelah percakapan, dan mengambil keputusan bersama. Dokumen ini menjelaskan arah pengembangan prototipe. Setiap kemampuan yang diuraikan memerlukan uji penerimaan tersendiri, dan uraian pengalaman yang dituju tidak berarti pengalaman itu tersedia saat ini. Hasil uji kami tambahkan dalam bab 9.
 
 *Terjemahan ini dibuat oleh kecerdasan digital berdasarkan naskah asli berbahasa Polandia tertanggal 8 November 2026. Jika terdapat perbedaan, naskah berbahasa Polandia yang berlaku.*
 
@@ -233,11 +233,11 @@ Pernyataan asli, kutipan, komentar, dan hasil pengolahan yang disiapkan model da
 
 Orang memiliki hak privasi juga ketika dikutip orang lain. Jika seseorang mengatribusikan pernyataan kepada orang lain tanpa sumber publik, misalnya dari percakapan pribadi, orang yang disebut sebagai penulis dapat melaporkannya. Ketiadaan sumber publik dapat dilaporkan siapa pun tanpa mengungkap identitasnya. Hingga jelas, pernyataan seperti itu tidak terlihat secara publik. Jika ternyata dibuat-buat atau berasal dari percakapan pribadi tanpa persetujuan orang tersebut, kami membatasi aksesnya. Konfirmasi bahwa pelapor benar-benar orang yang bersangkutan baru kami perlukan ketika ia ingin memperbaiki kata-kata yang diatribusikan kepadanya agar tidak ada yang dapat memperbaiki kata-kata orang lain.
 
-Keadaannya berbeda untuk pernyataan dengan sumber publik, misalnya artikel atau rekaman dari bertahun-tahun lalu. Sumber asli tetap ada karena orang bertanggung jawab atas kata-kata publiknya dan kata-kata itu dapat dibahas. Namun, penulis dapat menambahkan koreksi atau pandangannya saat ini, dan pembaca akan melihat kedua versi berdampingan: apa yang dikatakan seseorang dahulu dan apa yang dipikirkan sekarang. Atas permintaan pembaca, pengaya dari bab 4 juga dapat menunjukkan pandangan terkini itu di samping kutipan dalam artikel di luar OmniForum. Hak untuk berubah pikiran tidak menghapus riwayat, tetapi memungkinkan pelengkapannya.
+Keadaannya berbeda untuk pernyataan dengan sumber publik, misalnya artikel atau rekaman dari bertahun-tahun lalu. Pernyataan asli tetap ada karena orang bertanggung jawab atas kata-kata publiknya dan kata-kata itu dapat dibahas. Namun, penulis dapat menambahkan koreksi atau pandangannya saat ini, dan pembaca akan melihat kedua versi berdampingan: apa yang dikatakan seseorang dahulu dan apa yang dipikirkan sekarang. Atas permintaan pembaca, pengaya dari bab 4 juga dapat menunjukkan pandangan terkini itu di samping kutipan dalam artikel di luar OmniForum. Hak untuk berubah pikiran tidak menghapus riwayat, tetapi memungkinkan pelengkapannya.
 
 Model dapat secara terbuka menilai isu secara berbeda dari pandangan bersama. Saat itu, model menunjukkan dasar perbedaan dan memeriksa apakah argumen seperti itu sudah ada pada peta. Jika belum, model mengusulkan entri yang ditandai sebagai usulan model untuk diperiksa; publikasinya maupun pernyataan serupa dari model lain bukan bukti ataupun persetujuan komunitas.
 
-Ketika seseorang menarik materinya, kami menghapus atau membatasi aksesnya dalam sistem yang kami kendalikan dan menandai hasil pengolahan yang bertumpu padanya. Namun, kami tidak menjanjikan hilangnya materi di semua tempat: salinan publik, kumpulan data yang tersebar luas, dan model yang sudah dilatih memerlukan pembahasan terpisah. Aturan hukum dan teknis kami tetapkan sebelum mulai mengumpulkan materi. Nama samaran ataupun hash kriptografis sendiri tidak membuat data anonim.[^rodo-2026]
+Ketika seseorang menarik materinya, kami menghapusnya atau membatasi aksesnya dalam sistem yang kami kendalikan dan menandai hasil pengolahan yang bertumpu padanya. Namun, kami tidak menjanjikan hilangnya materi di semua tempat: salinan publik, kumpulan data yang tersebar luas, dan model yang sudah dilatih memerlukan pembahasan terpisah. Aturan hukum dan teknis kami tetapkan sebelum mulai mengumpulkan materi. Nama samaran ataupun hash kriptografis sendiri tidak membuat data anonim.[^rodo-2026]
 
 ### 7.1. Buku catatan pribadi di Suveria dan publikasi sadar
 
@@ -245,7 +245,7 @@ Materi pribadi kami simpan menurut [whitepaper Suveria](whitepaper-suveria.md): 
 
 ### 7.2. Pemindahan hasil kerja dan OmniAPI
 
-OmniForum ingin kami kembangkan sebagai barang publik digital: dengan kode sumber, dokumentasi, dan format data terbuka, dengan mengacu pada standar Digital Public Goods Alliance.[^dpga] Melalui OmniAPI, program lain dapat membaca dan bertukar materi terpilih, tetapi hanya dengan persetujuan pemiliknya. Dokumentasi antarmuka yang terbuka untuk umum tidak membuka akses ke data pribadi.
+OmniForum ingin kami kembangkan sebagai barang publik digital: dengan kode sumber, dokumentasi, dan format data terbuka, dengan mengacu pada standar Digital Public Goods Alliance.[^dpga] Melalui OmniAPI, program lain dapat membaca dan bertukar materi terpilih, tetapi hanya dengan persetujuan pemiliknya. Dokumentasi antarmuka yang terbuka untuk umum tidak membuka akses ke data yang bersifat privat.
 
 Setiap orang dapat membawa hasil kerjanya ke alat lain. Paket pemindahan memuat pernyataan asli beserta versinya, bagian terpilih, molekul, atom beserta label dan relasinya, kepengarangan, sumber, informasi interpretasi mana yang dikonfirmasi penulis, serta ketentuan penggunaan. Berkat pengenal dan riwayat perubahan, unsur yang sama dapat dikenali setelah impor, sedangkan alat lain semestinya menampilkan pernyataan asli di samping molekul yang dipisahkan darinya, sumbernya, dan status konfirmasi. Ketentuan penggunaan yang dicatat menyatakan apa yang diperbolehkan, tetapi tidak memaksa penerima eksternal mematuhinya. Ekspor pribadi, publikasi, pembagian untuk penelitian, dan pembagian untuk pelatihan model merupakan empat keputusan terpisah.
 
@@ -319,7 +319,7 @@ Segala yang diperlukan untuk memilih gratis. Bagian gratis Suveria cukup untuk m
 
 Dalam persoalan sulit, kami mengusulkan tiga langkah. Mula-mula peta isu terbuka di OmniForum yang dapat diikuti setiap orang. Kemudian majelis penasihat yang dipilih secara acak: kelompok orang hasil undian yang mendapat waktu, materi, dan kesempatan berbicara dengan penulis usulan. Terakhir, semua orang yang berhak memilih memberikan suara. Kami mengundi dari daftar orang yang berhak dengan keacakan terbuka yang dapat diperiksa setiap orang. Seandainya majelis sendiri dimaksudkan mengambil keputusan mengikat, diperlukan kewenangan terpisah yang terbatas untuk itu.
 
-Sampel acak juga dapat kami gunakan untuk jajak pendapat penasihat. Sukarelawan yang mendaftar sendiri tidak membentuk sampel representatif, sedangkan pengundian dari daftar menunjukkan pendapat komunitas ini, bukan seluruh umat manusia. Kami juga memperhitungkan siapa yang menolak berpartisipasi.
+Sampel acak juga dapat kami gunakan untuk jajak pendapat yang bersifat konsultatif. Sukarelawan yang mendaftar sendiri tidak membentuk sampel representatif, sedangkan pengundian dari daftar menunjukkan pendapat komunitas ini, bukan seluruh umat manusia. Kami juga memperhitungkan siapa yang menolak berpartisipasi.
 
 ### 8.5. Sejak kapan pemungutan suara mengikat
 

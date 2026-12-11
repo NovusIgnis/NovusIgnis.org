@@ -56,7 +56,7 @@ Trò chuyện có tổ chức chuẩn bị cho quyết định, nhưng không th
 
 Chúng tôi đang thiết kế nhiều con đường đến quyền biểu quyết, không con đường nào đòi hỏi sinh trắc học. Không ai có thêm phiếu vì đóng tiền, tài sản hay chức vụ; không bỏ phiếu không phải đồng ý; không ai mất quyền biểu quyết vì quan điểm hay vì phê bình quỹ.
 
-Đây là một trong những phần khó nhất của bản thiết kế. Khó đồng thời bảo đảm một phiếu mỗi người (không có cơ sở danh tính tập trung), bí mật lựa chọn và khả năng tiếp cận cho mọi người trên thế giới; chúng tôi chưa biết cách dung hòa đầy đủ. Biểu quyết sẽ dần có hiệu lực ràng buộc, bắt đầu từ thử nghiệm không gây hệ quả tài chính; để kết quả ràng buộc quỹ về mặt chính thức, cần sửa điều lệ.
+Đây là một trong những phần khó nhất của bản thiết kế. Khó đồng thời bảo đảm một phiếu mỗi người (không có cơ sở dữ liệu danh tính tập trung), bí mật lựa chọn và khả năng tiếp cận cho mọi người trên thế giới; chúng tôi chưa biết cách dung hòa đầy đủ. Biểu quyết sẽ dần có hiệu lực ràng buộc, bắt đầu từ thử nghiệm không gây hệ quả tài chính; để kết quả ràng buộc quỹ về mặt chính thức, cần sửa điều lệ.
 
 Xem thêm: [sách trắng OmniForum, chương 8](../whitepaper-omniforum.md#s8).
 

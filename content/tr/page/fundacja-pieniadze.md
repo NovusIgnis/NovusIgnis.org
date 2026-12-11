@@ -37,7 +37,7 @@ Daha fazlası: [vakıf ilkeleri teknik raporu, 4. bölüm](../whitepaper-zasady-
 
 Vakıf hizmetlerinden kazanç elde etmez. Ortak maliyetlerin adil hesaplanan payıyla birlikte gerçekten kullandığın kadar ödersin, ne için ödeme yaptığını görürsün ve kendi harcama sınırını kendin belirlersin.
 
-Neden böyle? Vakıf senedinin § 10(4) hükmü bunu söyler: ücretli kamu yararı faaliyetlerinden gelen ödemeler yalnızca bunların maliyetlerini karşılar. Aynı sonuç “ustawa o działalności pożytku publicznego” adlı yasadan da doğar: maliyetlerden yüksek ücret, bu faaliyeti vakfın yürütmediği ticari faaliyete dönüştürürdü. Ücretlendirmeyi başlatmadan önce bunu hukuki ve vergisel görüşle denetleyeceğiz.
+Neden böyle? Vakıf senedinin § 10(4) hükmü bunu söyler: ücretli kamu yararı faaliyetlerinden gelen ödemeler yalnızca bunların maliyetlerini karşılar. Aynı sonuç Polonya’nın Kamu Yararı Faaliyetleri ve Gönüllülük Kanunu’ndan (ustawa o działalności pożytku publicznego i o wolontariacie) da doğar: maliyetlerden yüksek ücret, bu faaliyeti vakfın yürütmediği ticari faaliyete dönüştürürdü. Ücretlendirmeyi başlatmadan önce bunu hukuki ve vergisel görüşle denetleyeceğiz.
 
 Tasarruflar ücretleri düşürür; gelişimi, güvenlik incelemelerini ve rezervi bağışlarla finanse ederiz. Ön ödemeleri ayrı banka hesabında tutacak; hizmet verilmeden önce vakfın maliyetlerini bunlardan karşılamayacağız. Hesaplama gücünü o para birimiyle aldığımız için fiyatları dolarla veririz; muhasebeyi zloti cinsinden tutarız.
 
@@ -66,7 +66,7 @@ Güvenlik, sürdürme ve hukuki hizmetlerin de gerçek değeri olduğundan, mali
 | Gelen ödemeler ve harcamalar sicili | Her ödeme ve harcama; tarih, tutar ve açıklama | çalışıyor |
 | Menfaat sicili | Vakfı yöneten veya harcamalara karar veren kişilerin menfaat ve bağlantıları | oluşturulacak |
 | Karar günlüğü | Önemli kararlar: amaç, seçenekler, dayanak, bütçe ve sonuç | oluşturulacak |
-| Hatalar ve çıkarımlar sicili | Önemli hatalar, sonuçları ve çıkarımlar | oluşturulacak |
+| Hatalar ve çıkarılan sonuçlar sicili | Önemli hatalar, sonuçları ve çıkarımlar | oluşturulacak |
 | Vakıf senedi değişiklik sicili | Vakıf senedi sürümleri ve gerekçeli planlanan değişiklikler | çalışıyor |
 | Yalnızca ekleme yapılabilen sicil | Diğer sicillerin sessiz değişikliği saptamaya olanak veren özet değerleri | oluşturulacak |
 

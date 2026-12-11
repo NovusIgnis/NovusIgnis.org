@@ -75,7 +75,7 @@ Pour en savoir plus : [manifeste, point 2.5](../manifest.md#s2-5).
 
 ## Ce qui en découle pour Suveria et OmniForum
 
-Ces principes donnent naissance à deux directions complémentaires : Suveria doit être un espace privé pour penser, créer et planifier avec l’aide de l’intelligence numérique, et OmniForum un espace commun pour présenter ses raisons et découvrir d’autres perspectives. Suveria est aujourd’hui un projet, et OmniForum a un premier prototype en construction. Chaque personne doit choisir elle-même ce qu’elle garde pour elle et ce qu’elle partage avec les autres. Voir : [Qu’est-ce que Suveria](suveria.md) et [Qu’est-ce qu’OmniForum](omniforum.md).
+Ces principes donnent naissance à deux directions complémentaires : Suveria doit être un espace privé pour penser, créer et planifier avec l’aide de l’intelligence numérique, et OmniForum un espace commun pour présenter ses raisons et découvrir d’autres perspectives. Suveria est aujourd’hui un projet, et OmniForum a un premier prototype en construction. Chaque personne doit pouvoir choisir elle-même ce qu’elle garde pour elle et ce qu’elle partage avec les autres. Voir : [Qu’est-ce que Suveria](suveria.md) et [Qu’est-ce qu’OmniForum](omniforum.md).
 
 Pour en savoir plus : [manifeste, « Où nous en sommes aujourd’hui »](../manifest.md#top).
 

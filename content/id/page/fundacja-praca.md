@@ -11,7 +11,7 @@ Halaman ini menguraikan prinsip bekerja dalam Yayasan Novus Ignis: bentuk peran,
 
 Saat ini semua pekerjaan di yayasan, termasuk pengembangan perangkat lunak, dilakukan secara sukarela. Itulah ketentuan anggaran dasar: anggota pengurus tidak menerima imbalan karena memegang jabatan, dan layanan berbayar hanya dapat ditugaskan kepada penyedia jasa profesional eksternal, misalnya kantor akuntansi.
 
-Kerja sukarela dimaksudkan menjadi cara mempraktikkan sejak sekarang, sesuai tenaga dan keadaan hidup sendiri, kebebasan mencurahkan waktu bagi hal yang dianggap berharga. Pendiri menulis dalam manifesto: "Saya ingin ada ruang di yayasan untuk kontribusi kecil, istirahat, dan perubahan jalan yang dipilih." Anda memilih tugas, menyumbangkan sebanyak yang mampu, lalu kembali pada urusan sendiri. Pada awalnya, kami ingin menguji apakah semua kebutuhan kami dapat dihasilkan dengan cara ini; kami tetap mengganti biaya dan tidak mengharapkan pengorbanan di luar kemampuan.
+Kerja sukarela dimaksudkan menjadi cara mempraktikkan sejak sekarang, sesuai tenaga dan keadaan hidup sendiri, kebebasan mencurahkan waktu bagi hal yang dianggap berharga. Pendiri menulis dalam manifesto: "Saya ingin ada ruang di yayasan untuk kontribusi kecil, istirahat, dan perubahan jalan yang dipilih." Anda memilih tugas, menyumbangkan sebanyak yang mampu, lalu kembali pada urusan sendiri. Pada awalnya, kami ingin menguji apakah semua yang kami perlukan dapat dihasilkan dengan cara ini; kami tetap mengganti biaya dan tidak mengharapkan pengorbanan di luar kemampuan.
 
 Selengkapnya: [anggaran dasar, § 12](../statut/statut-2026-09-28.md#par-12), [manifesto, bagian 1.1](../manifest.md#s1-1) dan [bagian 6.2](../manifest.md#s6-2), [whitepaper prinsip yayasan, bab 5](../whitepaper-zasady-fundacji.md#s5) dan [bagian 5.3](../whitepaper-zasady-fundacji.md#s5-3).
 
@@ -24,7 +24,7 @@ Acuan kami adalah orang yang memahami suatu isu, mengambil tugas untuk sementara
 - lama peran dan tanggal tinjauan;
 - pengganti.
 
-Perpanjangan peran memerlukan keputusan terbuka, sedangkan pengakhirannya mencakup ringkasan pekerjaan, penyerahan dokumentasi, dan pembaruan akses. Anda dapat mengurangi keterlibatan, menyerahkan peran, atau pergi; jika orang yang tersedia untuk suatu layanan tidak cukup, kami mengurangi cakupan atau ketersediaannya. Kekuasaan juga membawa manfaat selain uang, sehingga orang dalam peran dimaksudkan mengungkap konflik kepentingan dan tidak memutuskan isunya sendiri, sedangkan jam kerja tidak dimaksudkan memberi suara tambahan.
+Perpanjangan peran memerlukan keputusan terbuka, sedangkan pengakhirannya mencakup ringkasan pekerjaan, penyerahan dokumentasi, dan pembaruan akses. Anda dapat mengurangi keterlibatan, menyerahkan peran, atau pergi; jika orang yang tersedia untuk suatu layanan tidak cukup, kami mengurangi cakupan atau ketersediaannya. Kekuasaan juga membawa manfaat selain uang, sehingga orang dalam peran dimaksudkan mengungkap konflik kepentingan dan tidak ikut memutuskan perkara yang menyangkut dirinya sendiri, sedangkan jam kerja tidak dimaksudkan memberi suara tambahan.
 
 Selengkapnya: [whitepaper prinsip yayasan, bagian 5.1](../whitepaper-zasady-fundacji.md#s5-1).
 
@@ -40,13 +40,13 @@ Tidak akan ada pekerjaan dengan status karyawan di yayasan karena ini bagian ide
 
 Hanya jika ternyata sebagian pekerjaan tidak dapat dilaksanakan secara sukarela, kami akan mengubah anggaran dasar agar yayasan dapat menugaskan pekerjaan tertentu dengan bayaran kepada orang dan perusahaan di luar pengurus. Salah satu sinyalnya, misalnya, ketika selama dua minggu berturut-turut tidak ada yang mengambil giliran menjaga layanan atau ketersediaannya turun di bawah ambang yang diumumkan. Draf rumusan dan alasan perubahan ini (Z2) dijelaskan dalam daftar perubahan anggaran dasar; saat ini merupakan niat, bukan hukum yang berlaku.
 
-Penugasan adalah pekerjaan tertentu dengan hasil untuk diterima, bukan pekerjaan terus-menerus di bawah arahan yang diperlakukan hukum sebagai hubungan kerja. Jika kelak kami membeli perangkat keras sendiri, kami akan menugaskan penjagaannya kepada perusahaan sebagai layanan. Jika dibuat, peraturan akan menjelaskan aturan penugasan, sedangkan anggota pengurus tidak membuat kontrak berbayar dengan yayasan.
+Penugasan adalah pekerjaan tertentu dengan hasil untuk diterima, bukan pekerjaan terus-menerus di bawah arahan yang diperlakukan hukum sebagai hubungan kerja. Jika kelak kami membeli perangkat keras sendiri, kami akan menggunakan jasa perusahaan untuk menyediakan dukungan teknis siaga bagi perangkat itu. Jika dibuat, peraturan akan menjelaskan aturan penugasan, sedangkan anggota pengurus tidak membuat kontrak berbayar dengan yayasan.
 
 Selengkapnya: [whitepaper prinsip yayasan, bagian 5.3](../whitepaper-zasady-fundacji.md#s5-3) dan [daftar perubahan anggaran dasar, Z2](../statut/rejestr-zmian.md).
 
 ## Alat untuk relawan
 
-Sebelum memiliki server sendiri, kami dapat menanggung biaya alat yang diperlukan relawan untuk membuat dan menguji kode sumber terbuka Suveria (ruang pribadi untuk bekerja dengan kecerdasan digital) dan OmniForum (ruang bersama untuk percakapan, pemahaman, dan keputusan), misalnya akses ke model kecerdasan digital. Syaratnya: dana Pilar I, yaitu tahap pertama pekerjaan yayasan berupa kedua layanan tersebut, atau donasi bertujuan khusus. Dukungan semacam ini memiliki batas anggaran terbuka dan bukan imbalan; cakupannya akan kami konfirmasi melalui pendapat hukum.
+Sebelum memiliki server sendiri, kami dapat menanggung biaya alat yang diperlukan relawan untuk membuat dan menguji kode sumber terbuka Suveria (ruang pribadi untuk bekerja dengan kecerdasan digital) dan OmniForum (ruang bersama untuk percakapan, pemahaman, dan keputusan), misalnya akses ke model kecerdasan digital. Syaratnya: dana Pilar I, yaitu tahap pertama pekerjaan yayasan berupa kedua layanan tersebut, atau donasi bertujuan khusus. Dukungan semacam ini memiliki batas anggaran yang diumumkan secara terbuka dan bukan imbalan; cakupannya akan kami konfirmasi melalui pendapat hukum.
 
 Selengkapnya: [whitepaper prinsip yayasan, bagian 5.4](../whitepaper-zasady-fundacji.md#s5-4).
 

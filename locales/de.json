@@ -38,7 +38,7 @@
   },
   "act3": {
     "text1": "Bevor Bildschirme uns bannten, war die Welt greifbar.",
-    "text2": "Frühes Netz: Wir konnten selbst gestalten.",
+    "text2": "Frühes Internet: Triumph menschlichen Tuns.",
     "text3": "Dann Rollos zu, um ins Monitorlicht zu starren.",
     "text4": "Dann machen Plattformen mit unserer Zeit Geld.",
     "text5": "Fastfood mit Suchtfaktor. Billigdopamin",
@@ -75,7 +75,7 @@
       "title": "Suveria und OmniForum",
       "r1_h": "Ein privater Raum",
       "r2_h": "Gemeinsames Verständnis",
-      "r3_h": "Dienste nahe an den Kosten"
+      "r3_h": "Dienste zu Preisen nahe an den Kosten"
     },
     "col2": {
       "badge": "SÄULE II · RICHTUNG",
@@ -130,7 +130,7 @@
       },
       "fundacja": {
         "badge": "GRUNDSÄTZE DER STIFTUNG",
-        "desc": "Abrechnung nach tatsächlicher Nutzung, Budget, Arbeit und Rollen, das Register der Vorteile und die Übergabe der Befugnisse des Stifters."
+        "desc": "Rechnung für die tatsächliche Nutzung, Budget, Arbeit und Rollen, das Register der Vorteile und die Übergabe der Befugnisse des Stifters."
       },
       "benchmark": {
         "badge": "FORSCHUNG",
@@ -198,7 +198,7 @@
       "wait_title": "Sag uns, dass du es ausprobieren möchtest",
       "wait_text": "Trag dich in die Warteliste ein. Wir schreiben dir, wenn die ersten Versuche mit Suveria und OmniForum beginnen.",
       "wait_btn": "In die Warteliste eintragen",
-      "wait_note": "Es genügt, eine Nachricht mit vorbereitetem Betreff zu senden. Deine Adresse verwenden wir nur für diese eine Nachricht, und auf deine Bitte löschen wir sie sofort. <a href=\"twoje-dane.html\">Deine Daten</a>",
+      "wait_note": "Es genügt, eine Nachricht mit vorbereitetem Betreff zu senden. Deine Adresse verwenden wir nur für diese eine Nachricht, und auf deine Bitte löschen wir die Adresse sofort. <a href=\"twoje-dane.html\">Deine Daten</a>",
       "read_title": "Mehr lesen",
       "read_text": "Beginne mit einer kurzen Einführung oder greif zu Manifest und Whitepapern. Du kannst sie auch deinem Modell zu lesen geben und es nach unseren schwächsten Stellen fragen.",
       "read_btn": "Novus Ignis in Kürze",

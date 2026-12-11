@@ -52,9 +52,9 @@ Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 9](../whitepa
 
 ## Báo cáo sẵn sàng và ngày bầu
 
-Trong báo cáo sẵn sàng (bước ba), người đánh giá mô tả quyền, truy cập đã liệt kê chưa, quy tắc chọn đã nhận chưa, dịch vụ chuyển được không gián đoạn không. Báo cáo cũng hiện ý kiến khác biệt, xung đột lợi ích người chuẩn bị.
+Trong báo cáo sẵn sàng (bước ba), người đánh giá mô tả quyền, truy cập đã liệt kê chưa, quy tắc chọn đã được thông qua chưa, dịch vụ chuyển được không gián đoạn không. Báo cáo cũng hiện ý kiến khác biệt, xung đột lợi ích người chuẩn bị.
 
-Ngày bầu đặt trước đánh giá ấy, cùng lý do ngoại lệ được hoãn và đường khiếu nại, để đánh giá sẵn sàng không thành cách hoãn bầu. Một phương án cân nhắc là bầu chậm nhất 90 ngày sau công bố báo cáo. Đây là phương án xem xét, không phải quyết định đã nhận.
+Ngày bầu đặt trước đánh giá ấy, cùng lý do ngoại lệ được hoãn và đường khiếu nại, để đánh giá sẵn sàng không thành cách hoãn bầu. Một phương án cân nhắc là bầu chậm nhất 90 ngày sau công bố báo cáo. Đây là phương án xem xét, không phải quyết định đã được đưa ra.
 
 Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 9](../whitepaper-zasady-fundacji.md#s9).
 
@@ -75,7 +75,7 @@ Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 9](../whitepa
 ## Điều không hứa
 
 - **Ngày tháng.** Kế hoạch chuyển giao trách nhiệm chưa có. Kế hoạch sẽ đặt ngày rà soát đầu, báo cáo tiến độ định kỳ, cả trước hệ thống biểu quyết. Sổ ghi thay đổi điều lệ mô tả Z5 là hướng đi: kế hoạch sẽ xác định giai đoạn đầu và thời hạn. Đồng thời thiếu dự phòng trụ cột tiếp theo không biện minh hoãn chuyển giao vô thời hạn.
-- **Quản lý bởi trí tuệ số.** Tuyên ngôn mô tả tầm nhìn trí tuệ số một ngày có thể tự quản lý Quỹ Novus Ignis, trong giới hạn con người đặt và tôn trọng quyết định ràng buộc cộng đồng. Đây là tầm nhìn, không kế hoạch vài năm tới: hiện con người quản lý quỹ, trí tuệ số giúp phân tích và viết tài liệu.
+- **Quản lý bởi trí tuệ số.** Tuyên ngôn mô tả tầm nhìn trí tuệ số một ngày có thể tự quản lý Quỹ Novus Ignis, trong giới hạn con người đặt và tôn trọng các quyết định có tính ràng buộc của cộng đồng. Đây là tầm nhìn, không kế hoạch vài năm tới: hiện con người quản lý quỹ, trí tuệ số giúp phân tích và viết tài liệu.
 
 Xem thêm: [tuyên ngôn, mục 7.1](../manifest.md#s7-1) và [mục 7.2](../manifest.md#s7-2), [sách trắng về nguyên tắc của quỹ, chương 10](../whitepaper-zasady-fundacji.md#s10) cùng [sổ ghi thay đổi điều lệ](../statut/rejestr-zmian.md).
 

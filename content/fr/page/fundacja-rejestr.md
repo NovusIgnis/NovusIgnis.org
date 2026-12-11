@@ -24,7 +24,7 @@ Nous présentons ici chaque versement sur le compte de la fondation et chaque d�
 | 31.10.2026 | versement | 1 000,00 PLN | Fonds de dotation initial apporté par le fondateur (§ 9, alinéa 1 des statuts) |
 | 03.08.2026 | avant la création de la fondation | 22,64 EUR | Domaines novusignis.org et suveria.org pour un an, jusqu’au 2.08.2027 (Infomaniak, facture 8092617 : 18,40 EUR et 4,24 EUR de TVA). Le fondateur a payé personnellement la veille de l’acte constituant la fondation ; il ne s’agit donc pas d’une dépense de la fondation. Nous la montrons parce que la fondation utilise ces domaines |
 
-Les dates correspondent au jour du virement ou du paiement. Lorsqu’une personne paie directement une dépense de la fondation au lieu de verser de l’argent sur son compte, nous le présentons sur deux lignes : comme don et comme dépense.
+Les dates correspondent au jour du virement ou du paiement. Lorsqu’une personne paie directement une dépense de la fondation au lieu de verser de l’argent sur le compte de la fondation, nous le présentons sur deux lignes : comme don et comme dépense.
 
 ## Comment lire ce registre
 

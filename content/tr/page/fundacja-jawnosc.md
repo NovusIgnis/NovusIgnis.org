@@ -22,7 +22,7 @@ Daha fazlası: [vakıf ilkeleri teknik raporu, 12. bölüm](../whitepaper-zasady
 | Gelen ödemeler ve harcamalar sicili | Her ödeme ve harcama; tarih, tutar ve açıklama | [çalışıyor](fundacja-rejestr.md) |
 | Menfaat sicili | Vakfı yöneten, harcamalara karar veren veya temsil eden kişilerin menfaat ve bağlantıları | oluşturulacak |
 | Karar günlüğü | Önemli kararlar: amaç, seçenekler, dayanak, bütçe ve sonrasında sonuç | [kayıtlarda çalışıyor](acta.html) |
-| Hatalar ve çıkarımlar sicili | Önemli hatalar, sonuçları ve bunlardan öğrendiklerimiz | [kayıtlarda çalışıyor](acta.html) |
+| Hatalar ve çıkarılan sonuçlar sicili | Önemli hatalar, sonuçları ve bunlardan öğrendiklerimiz | [kayıtlarda çalışıyor](acta.html) |
 | Vakıf senedi değişiklik sicili | Vakıf senedi sürümleri ve gerekçeli planlanan değişiklikler | çalışıyor |
 | Yalnızca ekleme yapılabilen sicil | Diğer sicillerin her sessiz değişikliği gösteren izleri (kısa sağlama toplamları) | [kayıtlar için çalışıyor](https://github.com/NovusIgnis/OmniActa/blob/main/chain.jsonl) |
 

@@ -53,7 +53,7 @@ Más información: [whitepaper de los principios de la fundación, capítulo 1](
 - **Invitaciones abiertas.** En cada etapa publicaremos a quién buscamos, en qué consiste la tarea, cuánto tiempo puede llevar y qué está ya preparado.
 - **Funciones por un tiempo definido.** Cada función con facultades de decisión tiene descritos su objetivo, su alcance y la fecha de revisión. Puedes reducir tu participación, dejar la función a otra persona o retirarte, y las tareas se transfieren de forma que el trabajo no se detenga.
 - **Reembolso de gastos, no pago por el tiempo.** La fundación reembolsa los gastos documentados y necesarios de la tarea. Cuando haya fondos del Pilar I o donaciones con destino específico para ello, también podrá cubrir el costo de las herramientas que las personas voluntarias necesitan para trabajar en código abierto, dentro de un límite presupuestario público; un dictamen jurídico confirmará el alcance de esos gastos.
-- **Tu propia forma de presentar tu aportación.** Con tu nombre, un seudónimo permanente o un nombre asignado al proyecto.
+- **Tu propia forma de presentar tu aportación.** Con tu nombre, un seudónimo estable o un nombre asignado al proyecto.
 
 Busquemos juntos un paso que tenga sentido y que quepa en tu vida.
 

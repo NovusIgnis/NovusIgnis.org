@@ -94,7 +94,7 @@ Mehr: [Whitepaper zum OmniForum, Abschnitt 8.5](../whitepaper-omniforum.md#s8-5)
 - Nichts davon schützt vor jemandem, der das Gerät, die Berechtigung oder die abstimmende Person selbst bis zum Ende der Abstimmung kontrolliert.
 -  Auch das ist eine Regel des Projekts, die wir in der Abstimmungsordnung festhalten werden: Niemand verliert das Stimmrecht wegen eigener Ansichten oder wegen Kritik an der Stiftung und am Vorstand. Wer keinen der Wege nutzen kann, nimmt weiterhin vollständig am Gespräch und an Konsultationen teil, und wir suchen nach weiteren Wegen.
 
-Wie sich eine Stimme pro Person ohne zentrale Identitätsdatenbank, Geheimhaltung und Zugang für die ganze Welt vollständig vereinbaren lassen, wissen wir noch nicht. „Das kann lange dauern, und wir sagen das offen.“
+Wie sich eine Stimme pro Person ohne zentrale Identitätsdatenbank mit dem Wahlgeheimnis und dem Zugang für die ganze Welt vollständig vereinbaren lässt, wissen wir noch nicht. „Das kann lange dauern, und wir sagen das offen.“
 
 Mehr: [Whitepaper zum OmniForum, Abschnitt 8.2](../whitepaper-omniforum.md#s8-2), [Abschnitt 8.6](../whitepaper-omniforum.md#s8-6), [Abschnitt 8.7](../whitepaper-omniforum.md#s8-7) und [Manifest, Abschnitt 5.2](../manifest.md#s5-2).
 

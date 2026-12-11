@@ -9,7 +9,7 @@ menu: Registro de entradas e despesas
 
 Aqui mostramos cada entrada na conta da fundação e cada despesa, com data, valor e breve descrição. Nas despesas, acrescentamos em que o dinheiro foi gasto e por que era necessário. Mantemos o registro tão atualizado quanto possível.
 
-## Entradas
+## Lançamentos
 
 | Data | Tipo | Valor | Descrição |
 | --- | --- | --- | --- |
@@ -29,8 +29,8 @@ As datas correspondem ao dia da transferência ou do pagamento. Quando alguém p
 ## Como ler este registro
 
 - Identificamos os doadores pelo nome apenas quando desejam isso; descrevemos as demais entradas de forma geral, por exemplo, “doação de pessoa física”.
-- Não publicamos literalmente as descrições das transferências, pois frequentemente contêm dados pessoais; preparamos nós mesmos a descrição de cada entrada.
-- O registro permite a qualquer pessoa acompanhar as finanças da fundação, mas não substitui os livros contábeis nem as demonstrações financeiras. Corrigimos publicamente uma entrada errada.
+- Não publicamos literalmente as descrições das transferências, pois frequentemente contêm dados pessoais; preparamos nós mesmos a descrição de cada lançamento.
+- O registro permite a qualquer pessoa acompanhar as finanças da fundação, mas não substitui os livros contábeis nem as demonstrações financeiras. Corrigimos publicamente um lançamento errado.
 - O fundador pagou com recursos próprios os custos anteriores à abertura da conta da fundação, portanto não são entradas nem despesas da fundação. Os que a fundação utiliza, como os domínios, aparecem no registro como “antes da criação da fundação”.
 - Por enquanto, o fundador cuida gratuitamente da contabilidade, por isso o registro não contém despesas com escritório de contabilidade.
 

@@ -42,11 +42,11 @@ Xem thêm: [điều lệ, § 8](../statut/statut-2026-09-28.md#par-8), [sách tr
 
 Chúng tôi thiết kế nhiều đường đến quyền biểu quyết. Không đường nào cần sinh trắc học. Mọi thứ cần để biểu quyết đều cần miễn phí; bạn sẽ giữ chứng nhận quyền biểu quyết ở phần miễn phí của Suveria, không gian làm việc riêng tư với trí tuệ số, tách khỏi lá phiếu.
 
-Con đường chính thức đầu tiên được dự kiến là ví định danh số châu Âu, vì cho phép xác nhận quyền từ xa, tại nhà, không giao dữ liệu được bảo vệ cho quỹ. Ban đầu, vì thế, người ở các nước Liên minh châu Âu sẽ có thể bỏ phiếu có hiệu lực ràng buộc khi các nước cung cấp ví. Với người nước khác, trò chuyện và tham vấn mở ngay từ đầu; chúng tôi sẽ bổ sung đường đến lá phiếu khi tìm được cách không sinh trắc học và không cơ sở tập trung.
+Con đường chính thức đầu tiên được dự kiến là ví định danh số châu Âu, vì cho phép xác nhận quyền từ xa, tại nhà, không giao dữ liệu được bảo vệ cho quỹ. Ban đầu, vì thế, người từ các nước Liên minh châu Âu sẽ có thể bỏ phiếu có hiệu lực ràng buộc khi các nước cung cấp ví. Với người nước khác, trò chuyện và tham vấn mở ngay từ đầu; chúng tôi sẽ bổ sung đường đến lá phiếu khi tìm được cách không dùng sinh trắc học và không cần cơ sở dữ liệu tập trung.
 
 Các đường muốn nghiên cứu:
 
-- **Giấy tờ nhà nước có chip hoặc ví định danh số**, nếu hệ thống chọn cho phép xác nhận quyền mà không giao dữ liệu được bảo vệ cho quỹ. Theo dự kiến, ứng dụng trên điện thoại sẽ đọc chip hộ chiếu hoặc căn cước, kiểm tra chữ ký nhà nước, tạo bằng chứng không tiết lộ tri thức trên thiết bị, tức xác nhận “tôi nằm trong danh sách đủ điều kiện” mà không tiết lộ bạn là ai. Nếu không bảo đảm được, chúng tôi sẽ không dùng đường này làm cơ sở cho phiếu có hiệu lực ràng buộc.
+- **Giấy tờ nhà nước có chip hoặc ví định danh số**, nếu hệ thống chọn cho phép xác nhận quyền mà không giao dữ liệu được bảo vệ cho quỹ. Theo dự kiến, ứng dụng trên điện thoại sẽ đọc chip hộ chiếu hoặc căn cước, kiểm tra chữ ký nhà nước, tạo bằng chứng không tiết lộ tri thức trên thiết bị, tức xác nhận “tôi nằm trong danh sách người có quyền bỏ phiếu” mà không tiết lộ bạn là ai. Nếu không bảo đảm được, chúng tôi sẽ không dùng đường này làm cơ sở cho phiếu có hiệu lực ràng buộc.
 - **Gặp mặt trực tiếp** tại nhiều nơi đồng thời, với quy tắc khiến một người khó thu nhiều quyền.
 
 Mỗi quyền cần có dấu định danh duy nhất để giấy tờ mới của cùng một người không đem lại phiếu thứ hai. Theo phương án này, dấu sẽ được tính từ dữ liệu không đổi, nhưng có bí mật bổ sung, vì riêng số như PESEL có thể đoán bằng kiểm tra mọi khả năng. Vì thế, dấu cũng cần phụ thuộc thành phần bí mật được chia cho các bên độc lập hoặc chữ ký chính chip; chúng tôi sẽ quyết định trước khi chọn công nghệ.
@@ -60,8 +60,8 @@ Xem thêm: [sách trắng OmniForum, mục 8.3](../whitepaper-omniforum.md#s8-3)
 Đây là nguyên tắc bản thiết kế sẽ được ghi vào quy chế biểu quyết.
 
 - Trò chuyện chuẩn bị quyết định nhưng không thay thế: đăng ý, ủng hộ ý tưởng và bỏ phiếu chi tiêu là các bước riêng.
-- Người đề xuất đưa câu hỏi biểu quyết; cách diễn đạt mở cho góp ý trong thời gian công bố.
-- Trước biểu quyết, chúng tôi công bố câu hỏi, danh sách đủ điều kiện, thời hạn, quy tắc đổi phiếu, cách tính kết quả và ngưỡng hợp lệ, cùng điều xảy ra khi hòa hay sự cố và cách khiếu nại.
+- Người đề xuất đưa câu hỏi biểu quyết; cách diễn đạt mở cho góp ý trong khoảng thời gian đã công bố.
+- Trước biểu quyết, chúng tôi công bố câu hỏi, danh sách người có quyền bỏ phiếu, thời hạn, quy tắc đổi phiếu, cách tính kết quả và ngưỡng hợp lệ, cùng điều xảy ra khi hòa hay sự cố và cách khiếu nại.
 - Không bỏ phiếu không phải đồng ý.
 - Không ai có thêm phiếu vì đóng tiền, tài sản hay chức vụ.
 - Đề xuất chi tiêu cần “đường xanh” từ tuyên ngôn, tức chuỗi liên kết cho thấy cơ sở sự kiện của kế hoạch và cộng đồng đồng ý với lựa chọn nền tảng. Ngưỡng đồng ý đặt trước theo tầm quan trọng, quy mô chi tiêu và tính đảo ngược hệ quả.
@@ -72,8 +72,8 @@ Xem thêm: [sách trắng OmniForum, chương 8](../whitepaper-omniforum.md#s8),
 ## Vấn đề khó: ba bước
 
 1. **Bản đồ vấn đề mở** trong OmniForum, ai cũng có thể tham gia.
-2. **Hội nghị tư vấn được chọn ngẫu nhiên**: nhóm được rút từ sổ người đủ điều kiện qua phép rút mà mỗi người tự kiểm tra kết quả bằng dữ liệu công bố. Nhóm có thời gian, tài liệu và cơ hội trao đổi với tác giả đề xuất; tư vấn, không quyết định.
-3. **Biểu quyết của mọi người đủ điều kiện.**
+2. **Hội đồng tư vấn được chọn ngẫu nhiên**: nhóm được rút từ sổ người có quyền bỏ phiếu qua phép rút mà mỗi người tự kiểm tra kết quả bằng dữ liệu công bố. Nhóm có thời gian, tài liệu và cơ hội trao đổi với tác giả đề xuất; tư vấn, không quyết định.
+3. **Biểu quyết của tất cả những người có quyền bỏ phiếu.**
 
 Xem thêm: [sách trắng OmniForum, mục 8.4](../whitepaper-omniforum.md#s8-4).
 
@@ -90,11 +90,11 @@ Xem thêm: [sách trắng OmniForum, mục 8.5](../whitepaper-omniforum.md#s8-5)
 ## Những điều không được bảo đảm
 
 - Bằng chứng không tiết lộ tri thức xác nhận thuộc nhóm đủ điều kiện; trong giao thức như Semaphore, cũng phát hiện dùng lại cùng quyền. Tuy vậy không kiểm tra một người có nhận hai quyền khác nhau không. Không giải pháp kỹ thuật đơn lẻ nào thay thế kiểm tra toàn bộ quá trình.
-- Chúng tôi muốn mỗi người có thể đổi phiếu đến hết biểu quyết. Điều này cần làm khó mua phiếu vì người trả tiền sẽ không thể kiểm tra người bỏ phiếu có đổi ý không; tuy vậy đòi toàn bộ giao thức được xây phù hợp, không chỉ nút. Chúng tôi cân nhắc sơ đồ biểu quyết đã biết (MACI), cho phép đổi phiếu mà người mua không biết phiếu cuối. Điểm yếu: người điều phối thấy phiếu, nên theo phương án này khóa sẽ được chia giữa các bên độc lập để riêng quỹ không đọc phiếu cá nhân.
+- Chúng tôi muốn mỗi người có thể đổi phiếu đến hết biểu quyết. Điều này cần làm khó mua phiếu vì người trả tiền sẽ không thể kiểm tra người bỏ phiếu có đổi ý không; tuy vậy đòi toàn bộ giao thức được xây phù hợp, không chỉ nút. Chúng tôi cân nhắc sơ đồ biểu quyết đã biết (MACI), cho phép đổi phiếu mà người mua không biết phiếu cuối. Điểm yếu: người điều phối thấy phiếu, nên theo phương án này khóa sẽ được chia giữa các bên độc lập để riêng quỹ không thể đọc phiếu cá nhân.
 - Không điều nào bảo vệ khỏi người kiểm soát thiết bị, quyền hoặc chính người bỏ phiếu đến khi biểu quyết đóng.
 -  Đây cũng là nguyên tắc bản thiết kế sẽ ghi trong quy chế biểu quyết: không ai mất quyền biểu quyết vì quan điểm hay phê bình quỹ, ban điều hành. Người không dùng được đường nào vẫn tham gia đầy đủ trò chuyện và tham vấn; chúng tôi tiếp tục tìm đường.
 
-Chúng tôi chưa biết dung hòa đầy đủ một người một phiếu không cơ sở danh tính tập trung, bí mật và khả năng tiếp cận toàn cầu thế nào. “Việc này có thể mất nhiều thời gian, và chúng tôi nói rõ như vậy.”
+Chúng tôi chưa biết dung hòa đầy đủ một người một phiếu không cơ sở dữ liệu danh tính tập trung, bí mật và khả năng tiếp cận toàn cầu thế nào. “Việc này có thể mất nhiều thời gian, và chúng tôi nói rõ như vậy.”
 
 Xem thêm: [sách trắng OmniForum, mục 8.2](../whitepaper-omniforum.md#s8-2), [mục 8.6](../whitepaper-omniforum.md#s8-6), [mục 8.7](../whitepaper-omniforum.md#s8-7) và [tuyên ngôn, mục 5.2](../manifest.md#s5-2).
 

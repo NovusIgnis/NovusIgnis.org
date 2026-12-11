@@ -32,7 +32,7 @@ Selengkapnya: [whitepaper prinsip yayasan, bab 4](../whitepaper-zasady-fundacji.
 
 ## Daftar manfaat dalam bahasa sederhana
 
-Daftar akan mencakup orang yang mengelola yayasan, memutuskan pengeluaran dan pengadaan, atau mewakilinya, hanya dalam lingkup peran tersebut. Pendapatan pribadi dan hubungan yang tidak terkait peran tetap pribadi. Kami mencatat manfaat yang diterima sehubungan dengan peran: misalnya penerbangan atau penginapan konferensi yang dibayar perusahaan, hadiah, serta dukungan melalui platform patronase dan setoran langsung. Dukungan perorangan ditampilkan secara agregat, sedangkan dukungan perusahaan dan lembaga disebutkan namanya. Uraian agregat tidak membebaskan penilaian konflik kepentingan, yaitu keadaan ketika seseorang memutuskan isu orang atau perusahaan yang telah memberinya sesuatu: jika patron mengajukan diri untuk memperoleh pesanan yayasan, hubungan itu kami ungkapkan.
+Daftar akan mencakup orang yang mengelola yayasan, memutuskan pengeluaran dan pengadaan, atau mewakilinya, hanya dalam lingkup peran tersebut. Pendapatan pribadi dan hubungan yang tidak terkait peran tetap pribadi. Kami mencatat manfaat yang diterima sehubungan dengan peran: misalnya penerbangan atau penginapan konferensi yang dibayar perusahaan, hadiah, serta dukungan melalui platform patronase dan setoran langsung. Dukungan perorangan ditampilkan secara agregat, sedangkan dukungan perusahaan dan lembaga disebutkan namanya. Uraian agregat tidak membebaskan dari kewajiban menilai konflik kepentingan, yaitu keadaan ketika seseorang memutuskan isu orang atau perusahaan yang telah memberinya sesuatu: jika patron mengajukan diri untuk memperoleh pesanan yayasan, hubungan itu kami ungkapkan.
 
 Bagaimana dengan hadiah?
 
@@ -64,7 +64,7 @@ Selengkapnya: [whitepaper prinsip yayasan, bagian 12.1](../whitepaper-zasady-fun
 
 Catatan hanya dapat diandalkan jika tidak dapat diam-diam diperbaiki secara retrospektif. Karena itu, kami ingin mengelola riwayat catatan penting dalam daftar publik yang hanya dapat ditambahi, yaitu entri baru ditambahkan pada akhir, sedangkan entri lama tidak boleh diubah atau dihapus. Setiap entri baru akan memuat sidik entri sebelumnya (nilai pemeriksaan singkat: cukup mengubah satu huruf dalam berkas dan sidiknya berbeda), sehingga perubahan atau penghapusan entri lama terlihat. Keadaan daftar yang berturut-turut direncanakan dikonfirmasi dengan tanda tangan saksi independen: orang atau lembaga di luar yayasan.
 
-Yang pertama masuk adalah sidik rilis perangkat lunak untuk memeriksa bahwa program yang diunduh persis sama dengan yang kami terbitkan. Kami tidak akan memasukkan konten pribadi ataupun pengenal yang dapat digunakan untuk menebak data manusia.
+Yang pertama masuk adalah sidik rilis perangkat lunak untuk memeriksa bahwa program yang diunduh persis sama dengan yang kami terbitkan. Kami tidak akan memasukkan konten pribadi ataupun pengenal yang dapat digunakan untuk menebak informasi tentang seseorang.
 
 Selengkapnya: [whitepaper prinsip yayasan, bagian 12.2](../whitepaper-zasady-fundacji.md#s12-2).
 
@@ -86,7 +86,7 @@ Manifesto dan whitepaper adalah dokumen hidup. Versi terkini menyajikan pendiria
 
 Aturan organisasi kami kembangkan secara terbuka: bersama usulan perubahan, kami menunjukkan cakupan, alasan, dan akibatnya bagi peserta. Anggaran dasar hanya kami ubah ketika diperlukan untuk langkah berikutnya. Kami juga mempertimbangkan pencantuman syarat pendanaan pilar selanjutnya dalam anggaran dasar (usulan Z6 dalam [daftar perubahan anggaran dasar](../statut/rejestr-zmian.md), untuk diputuskan pendiri) agar tidak bergantung pada niat baik pengurus saja.
 
-Saat ini riwayat perubahan kami tampilkan di dua tempat: [daftar perubahan anggaran dasar](../statut/rejestr-zmian.md), termasuk versi yang tidak berlaku, serta [catatan perubahan situs](dziennik-zmian.md), tempat kami mencatat perubahan situs dan dokumen, juga setelah masukan pembaca.
+Saat ini riwayat perubahan kami tampilkan di dua tempat: [daftar perubahan anggaran dasar](../statut/rejestr-zmian.md), termasuk versi yang tidak pernah berlaku, serta [catatan perubahan situs](dziennik-zmian.md), tempat kami mencatat perubahan situs dan dokumen, juga setelah masukan pembaca.
 
 Selengkapnya: [whitepaper prinsip yayasan, bagian 12.4](../whitepaper-zasady-fundacji.md#s12-4) dan [manifesto, bab 9](../manifest.md#s9).
 

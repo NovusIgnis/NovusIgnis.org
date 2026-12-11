@@ -42,7 +42,7 @@ O whitepaper propõe seis etapas. Situação em 31 de outubro de 2026: é uma pr
 1. **Inventário dos poderes e acessos.** Descrevemos quais poderes o fundador tem hoje e quem tem acesso a quê.
 2. **Princípios.** Definimos os princípios de escolha das pessoas, duração dos mandatos, destituição e responsabilidade.
 3. **Relatório de prontidão**, ou seja, uma avaliação por pessoas independentes sobre se a fundação está pronta para transferir o poder. Quem avalia publica essa avaliação como relatório.
-4. **Alteração do estatuto.** Introduzimos mandatos com duração definida para a diretoria, participação da comunidade na escolha de quem administra e encerramento dos poderes especiais do fundador (alteração Z5 no registro de alterações do estatuto).
+4. **Alteração do estatuto.** Introduzimos mandatos com duração definida para a diretoria, participação da comunidade na escolha de quem administra e extinção gradual dos poderes especiais do fundador (alteração Z5 no registro de alterações do estatuto).
 5. **Escolha das pessoas.** No início, o fundador nomeia a primeira diretoria com várias pessoas e mandato com duração definida, após seleção pública e consulta. As diretorias seguintes são eleitas pela comunidade.
 6. **Transferência dos acessos.** Transferimos os acessos e verificamos se a transferência realmente foi concluída.
 

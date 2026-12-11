@@ -9,7 +9,7 @@ menu: Recorrido de un mensaje
 
 Este mapa muestra por qué lugares pasa hoy un mensaje en la Suveria de prueba: desde el dispositivo en el que lo escribes, pasando por el modelo que responde, hasta que se guarda la respuesta. En cada lugar indicamos qué puede hacer que la conversación deje de ser privada y en qué estado está cada una de esas cuestiones.
 
-La Suveria de prueba es un prototipo: una página de conversación local con memoria cifrada. Desde el 10 de noviembre de 2026 funciona en la computadora de los agentes de la fundación y solo es accesible desde la red doméstica. La usa una sola persona, el fundador, y solo para contenidos sin datos personales y sin asuntos confidenciales. Es una prueba de usabilidad, no un servicio ni una versión confidencial; hoy nadie más que el fundador puede usarla. El recorrido previsto lo describen la página [Privacidad y seguridad](suveria-prywatnosc.md) y el [whitepaper de Suveria, capítulo 3](../whitepaper-suveria.md#s3). El registro de resultados del whitepaper tiene fecha del 29 de octubre; las pruebas posteriores las describimos en los [registros de la fundación](acta.html).
+La Suveria de prueba es un prototipo: una página de conversación local con memoria cifrada. Desde el 10 de noviembre de 2026 funciona en la computadora de los agentes de la fundación y solo es accesible desde la red doméstica. La usa una sola persona, el fundador, y solo para contenidos sin datos personales y sin asuntos confidenciales. Es una prueba de usabilidad, no un servicio ni una versión confidencial; hoy nadie más que el fundador puede usarla. El recorrido previsto lo describen la página [Privacidad y seguridad](suveria-prywatnosc.md) y el [whitepaper de Suveria, capítulo 3](../whitepaper-suveria.md#s3). El registro de resultados del whitepaper refleja el estado al 29 de octubre; las pruebas posteriores las describimos en el [archivo de la fundación](acta.html).
 
 Cada cuestión del mapa tiene uno de estos tres estados:
 
@@ -92,7 +92,7 @@ Hoy se trata de un proveedor externo con servidores en Estados Unidos y El Salva
 
 ## 7. Respuesta y almacenamiento
 
-{szyfrowana} La respuesta vuelve por el mismo camino. Una vez guardada, va al contenedor cifrado, y la sincronización solo transfiere datos cifrados.
+{szyfrowana} La respuesta vuelve por el mismo camino. Si se guarda, queda en el contenedor cifrado, y la sincronización solo transfiere datos cifrados.
 
 - {sprawdzone} Una conversación guardada no se puede leer sin la clave: una copia se abre en un segundo dispositivo autorizado y, sin la clave, la lectura se rechaza. Comprobado en las pruebas de aceptación del 9 y el 10 de noviembre.
 - {otwarte} Una entrada eliminada desaparece de la vista de inmediato, pero sus copias cifradas en el operador del almacenamiento y en copias de seguridad antiguas pueden quedar. Sin la clave son ilegibles; con la clave, se pueden leer.
@@ -115,4 +115,4 @@ Hoy el contenido de la conversación es legible en cuatro lugares: en tu disposi
 
 Hoy hay que confiar en la fundación, en que no lee las conversaciones guardadas; en el proveedor, en que no guarda el contenido; y en el fabricante del procesador. La Suveria de prueba no protege frente a nadie que se haga con la computadora de los agentes, con los privilegios de administrador o con una copia del contenedor, y no oculta cuándo ni cuánto se conversa. Nadie independiente ha comprobado aún el código. Por eso sirve únicamente para contenidos sin datos personales y sin asuntos confidenciales.
 
-Solo cambiamos el estado de una cuestión después de comprobarla, y anotamos los resultados de las pruebas, también de las fallidas, en los [registros de la fundación](acta.html). Si ves en este mapa una brecha que no hayamos mencionado, selecciona el fragmento y usa el botón «Tengo un comentario» o escribe a salve@novusignis.org.
+Solo cambiamos el estado de una cuestión después de comprobarla, y anotamos los resultados de las pruebas, también de las fallidas, en el [archivo de la fundación](acta.html). Si ves en este mapa una brecha que no hayamos mencionado, selecciona el fragmento y usa el botón «Tengo un comentario» o escribe a salve@novusignis.org.

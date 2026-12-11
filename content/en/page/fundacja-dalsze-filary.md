@@ -46,9 +46,9 @@ More: [manifesto, section 6.3](../manifest.md#s6-3) and [Foundation Principles w
 
 ## What can start earlier
 
-We want to gain experience through small, time-limited initiatives. Before we meet the three conditions, they have two limited paths, and every trial has a public goal, a full budget, a responsible person, an end date and an account of its results.
+We want to gain experience through small, time-limited initiatives. Before we meet the three conditions, they have two limited paths, and every trial has a public goal, a full budget, a responsible person, an end date and a final accounting.
 
-**The transitional board pool.** This is a temporary authorization for the board to fund short initiatives of the further pillars until a binding vote is working. Each month the pool can grow by at most 5% of new, free funds, that is, contributions without a specified purpose that remain after covering costs, commitments and the Pillar I safeguard. The unused part can carry over to the following months as long as that money remains free, and never at the expense of Pillar I. The authorization expires as soon as a binding vote is launched, and we publish every decision, including a refusal, with a justification.
+**The transitional board pool.** This is a temporary authorization for the board to fund short initiatives of the further pillars until binding voting is working. Each month the pool can grow by at most 5% of new, free funds, that is, contributions without a specified purpose that remain after covering costs, commitments and the Pillar I safeguard. The unused part can carry over to the following months as long as that money remains free, and never at the expense of Pillar I. The authorization expires as soon as binding voting is launched, and we publish every decision, including a refusal, with a justification.
 
 **Earmarked initiative.** Donors and sponsors can fund a separate budget for a small initiative consistent with the foundation's goals. It can start when its full cost is already covered by money paid in, it has people secured to carry it out, and the Pillar I safeguard remains untouched. For material and field activities we also count servicing, storage, insurance and liability for participants.
 

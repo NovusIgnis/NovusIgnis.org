@@ -28,7 +28,7 @@ Xem thêm: [tuyên ngôn, mục 6.3](../manifest.md#s6-3), [chương 9](../manif
 
 Đó là mầm khởi đầu trong điều lệ của Trụ cột II, III.
 
-Thay đổi điều lệ Z1 dự kiến mở rộng mục tiêu. Phiên bản trước đã bãi bỏ nêu, trong số nội dung khác, kỹ thuật chu trình khép kín, nông nghiệp bền vững, tự chủ lương thực và quản lý không gian theo ủy thác; chúng tôi muốn trở lại nội dung ấy khi cần cho bước tiếp theo. Trước đó không thể hoạt động ngoài mục tiêu hiện hành.
+Thay đổi điều lệ Z1 dự kiến mở rộng mục tiêu. Phiên bản điều lệ trước, nay đã bị bãi bỏ, từng nêu, trong số nội dung khác, kỹ thuật chu trình khép kín, nông nghiệp bền vững, tự chủ lương thực và quản lý không gian theo ủy thác; chúng tôi muốn trở lại nội dung ấy khi cần cho bước tiếp theo. Trước đó không thể hoạt động ngoài mục tiêu hiện hành.
 
 Xem thêm: [điều lệ, § 5](../statut/statut-2026-09-28.md#par-5) và [sổ ghi thay đổi điều lệ, Z1](../statut/rejestr-zmian.md).
 

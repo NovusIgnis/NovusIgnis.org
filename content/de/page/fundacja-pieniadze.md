@@ -29,7 +29,7 @@ Die Reserve ist zurückgelegtes Geld, das Suveria und OmniForum aufrechterhalten
 
 Jeden Betrag ordnen wir nur einer Kategorie zu, damit nichts doppelt gezählt wird. Zur Reserve zählen wir nur Geld, das tatsächlich eingegangen ist und niemand anderem gehört; Zahlungszusagen zählen nicht.
 
-Menschen mit geringeren finanziellen Möglichkeiten sollen die Dienste nach solidarischen Regeln nutzen können, stets mit benannter Quelle: aus zweckgebundenen Einzahlungen, aus Förderungen für Rechenleistung oder aus gesponserten Zugängen. Wenn jemand der Stiftung Hardware oder Rechenleistung überlassen möchte, berechnen wir die vollständigen Nutzungskosten, nicht nur den Kaufpreis.
+Menschen mit geringeren finanziellen Möglichkeiten sollen die Dienste nach solidarischen Regeln nutzen können, stets mit benannter Quelle: aus Einzahlungen, die für diesen Zweck bestimmt sind, aus Förderungen für Rechenleistung oder aus gesponserten Zugängen. Wenn jemand der Stiftung Hardware oder Rechenleistung überlassen möchte, berechnen wir die vollständigen Nutzungskosten, nicht nur den Kaufpreis.
 
 Mehr: [Whitepaper zu den Arbeitsgrundsätzen der Stiftung, Kapitel 4](../whitepaper-zasady-fundacji.md#s4) und [Manifest, Abschnitt 6.3](../manifest.md#s6-3).
 

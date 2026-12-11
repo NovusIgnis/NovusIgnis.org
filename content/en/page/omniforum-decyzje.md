@@ -83,7 +83,7 @@ Voting will gain binding force gradually: first trials without financial consequ
 
 Until then the foundation operates in the agile phase: the board makes ongoing decisions, chooses to ask the community for its opinion on important matters and publishes a justification for every important decision. The results of votes and consultations are formally advisory. For a result to formally bind the foundation, a change to the statute is needed, described in the [statute change register](../statut/rejestr-zmian.md) as Z4.
 
-Fully launching the further pillars (open designs for durable objects and contact with nature) requires three conditions together: voting that ensures one effective vote for the same person, funds for six months of maintaining Suveria and OmniForum, and a decision by the community. We will consider the first condition fulfilled only when the paths that allow additional votes are replaced by a uniform system and trials confirm this.
+Fully launching the further pillars (open designs for durable objects and contact with nature) requires three conditions together: voting that ensures only one effective vote per person, funds for six months of maintaining Suveria and OmniForum, and a decision by the community. We will consider the first condition fulfilled only when the paths that allow additional votes are replaced by a uniform system and trials confirm this.
 
 More: [OmniForum whitepaper, section 8.5](../whitepaper-omniforum.md#s8-5), [Foundation Principles whitepaper, chapter 2](../whitepaper-zasady-fundacji.md#s2) and [manifesto, section 6.3](../manifest.md#s6-3).
 

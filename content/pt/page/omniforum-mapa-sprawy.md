@@ -49,7 +49,7 @@ Saiba mais: [whitepaper do OmniForum, capítulo 5](../whitepaper-omniforum.md#s5
 
 ## Ficha da ideia
 
-É fácil descartar visões ousadas como distantes da realidade e planos cautelosos como desprovidos de propósito. A ficha da ideia une as duas coisas: mostra aonde queremos chegar e qual é o próximo passo. Informa o status da ideia (em funcionamento, em projeto, hipótese ou visão) e responde a oito perguntas:
+É fácil descartar visões ousadas como distantes da realidade e planos cautelosos como desprovidos de propósito. A ficha da ideia une as duas coisas: mostra aonde queremos chegar e qual é o próximo passo. Informa o status da ideia (funciona, projeto, hipótese ou visão) e responde a oito perguntas:
 
 1. **O que é?** Definição e resultado esperado.
 2. **Para quê?** De quem são as necessidades que atende e como é um dia comum de quem a usa.
@@ -72,7 +72,7 @@ Antes de chegar a uma decisão sobre dinheiro compartilhado, precisa do que o ma
 
 Saiba mais: [whitepaper do OmniForum, seção 5.3](../whitepaper-omniforum.md#s5-3) e [manifesto, seção 5.3](../manifest.md#s5-3).
 
-## O que mostramos mais acima e o que não mostramos
+## O que mostramos mais acima e o que não
 
 A ordem em que mostramos os conteúdos tem regras públicas e pode ser alterada. Queremos testar algumas ordens lado a lado:
 

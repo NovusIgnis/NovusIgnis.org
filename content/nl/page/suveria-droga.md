@@ -1,6 +1,6 @@
 ---
 tytul: De route van één bericht
-opis: Kaart van de route van een bericht in de proefversie van Suveria, van je apparaat tot het opgeslagen antwoord: waar het gesprek niet meer privé kan zijn, wat we hebben gecontroleerd, wat op goed vertrouwen moet worden aangenomen en wat we nog niet hebben opgelost
+opis: Kaart van de route van een bericht in de proefversie van Suveria, van je apparaat tot het opgeslagen antwoord: waar het gesprek zijn privékarakter kan verliezen, wat we hebben gecontroleerd, wat op goed vertrouwen moet worden aangenomen en wat we nog niet hebben opgelost
 grupa: suveria
 kolejnosc: 2.5
 menu: Route van een bericht
@@ -59,7 +59,7 @@ De agentencomputer is een laptop van de stichting. Er werken ook agents op: prog
 
 {jawna} De toegangspoort is ons programma op dezelfde computer. Ze staat tussen de gesprekspagina en de aanbieder van het model: ze controleert de aanbieder, versleutelt het bericht voor hem en berekent de kosten. Daarom ziet ze de inhoud.
 
-- {sprawdzone} Vóór elke vraag verzoekt de toegangspoort de server van de aanbieder om een vers bewijs (attestatie): een door de processor van de server ondertekende verklaring van welk programma daar precies draait. Ze vergelijkt het met waarden die we zelf hebben vastgepind, en als een van de controles niet klopt, gaat de vraag niet weg. De volgorde “eerst het bewijs, dan de vraag” hebben we live gecontroleerd in de [eerste test van de route](acta.html#z-2026-11-02-pierwszy-test-drogi) op 2 november, met het programma waaruit later de toegangspoort is ontstaan. De weigering van de toegangspoort hebben we gecontroleerd in de acceptatieproeven: een opgenomen bewijs dat op zes manieren was beschadigd, leidde elke keer tot een weigering, en de vraag ging niet weg.
+- {sprawdzone} Vóór elke vraag verzoekt de toegangspoort de server van de aanbieder om een vers bewijs (attestatie): een door de processor van de server ondertekende verklaring van welk programma daar precies draait. Ze vergelijkt het met waarden die we zelf hebben vastgepind, en als een van de controles niet klopt, wordt de vraag niet verzonden. De volgorde “eerst het bewijs, dan de vraag” hebben we live gecontroleerd in de [eerste test van de route](acta.html#z-2026-11-02-pierwszy-test-drogi) op 2 november, met het programma waaruit later de toegangspoort is ontstaan. De weigering van de toegangspoort hebben we gecontroleerd in de acceptatieproeven: een opgenomen bewijs dat op zes manieren was beschadigd, leidde elke keer tot een weigering, en de vraag werd niet verzonden.
 - {otwarte} Bij elke vraag controleert de toegangspoort niet of de processor van de server nog alle beveiligingsupdates heeft en of de fabrikant geen certificaten heeft ingetrokken. Dat controleren we afzonderlijk, van tijd tot tijd (station 6).
 - {sprawdzone} In het bewijs zijn deze specifieke verbinding en een eenmalige code vastgelegd die we bij elke controle meegeven. Een oud bewijs of dat van een ander kan dus niet worden ondergeschoven. Gecontroleerd op 2 november met ons eigen programma, zonder hulpmiddelen van de aanbieder.
 - {sprawdzone} In de logboeken van onze programma's staat geen inhoud van gesprekken. Gecontroleerd in de acceptatieproef van 10 november, met verzonnen gegevens.
@@ -71,7 +71,7 @@ De agentencomputer is een laptop van de stichting. Er werken ook agents op: prog
 {szyfrowana} Tussen de toegangspoort en de aanbieder is de inhoud versleuteld tot in de vertrouwelijke omgeving. Wel is te zien wanneer en hoeveel we praten.
 
 - {sprawdzone} De versleuteling eindigt pas binnen de vertrouwelijke omgeving van de aanbieder, en niet eerder op zijn servers: de verbinding is vastgelegd in het gecontroleerde bewijs.
-- {otwarte} De internetaanbieder, de aanbieder van het model en iedereen die het netwerk observeert, zien gegevens over het gesprek, maar niet de inhoud ervan: het netwerkadres, het tijdstip, het aantal en de grootte van de vragen. De aanbieder van het model kan die opslaan. In de beoogde opzet moet een tussenpersoon het adres verbergen ([whitepaper, hoofdstuk 3](../whitepaper-suveria.md#s3)); vandaag is die er niet.
+- {otwarte} De internetaanbieder, de aanbieder van het model en iedereen die het netwerk observeert, zien gegevens over het gesprek, maar niet de inhoud ervan: het netwerkadres, het tijdstip, het aantal en de grootte van de vragen. De aanbieder van het model kan die gegevens opslaan. In de beoogde opzet moet een tussenpersoon het adres verbergen ([whitepaper, hoofdstuk 3](../whitepaper-suveria.md#s3)); vandaag is die er niet.
 - {otwarte} Versleuteling verbergt de lengte van vraag en antwoord niet, en daaruit valt soms het onderwerp af te leiden. Het antwoord komt in zijn geheel, niet woord voor woord, dus van buiten is niet te zien hoe het model “schrijft”. Het gelijktrekken van lengtes is een plan, niet de huidige stand.
 
 ## 6. De aanbieder van het model: vertrouwelijke omgeving
@@ -95,7 +95,7 @@ Vandaag is dat een externe aanbieder met servers in de VS en in El Salvador, naa
 {szyfrowana} Het antwoord komt langs dezelfde route terug. Opgeslagen komt het in de versleutelde container terecht, en de synchronisatie verplaatst alleen versleutelde gegevens.
 
 - {sprawdzone} Een opgeslagen gesprek is zonder sleutel niet te lezen: een kopie gaat open op een tweede bevoegd apparaat, en zonder sleutel wordt het lezen geweigerd. Gecontroleerd in de acceptatieproeven van 9 en 10 november.
-- {otwarte} Een verwijderd item verdwijnt meteen uit beeld, maar versleutelde kopieën ervan bij de beheerder van de opslag en in oude back-ups kunnen blijven bestaan. Zonder sleutel zijn ze onleesbaar, met de sleutel wel.
+- {otwarte} Een verwijderd item verdwijnt meteen uit beeld, maar versleutelde kopieën ervan bij de operator van de opslag en in oude back-ups kunnen blijven bestaan. Zonder sleutel zijn ze onleesbaar, met de sleutel wel leesbaar.
 - {otwarte} Kopieën van de container bevatten de sleutel van het apparaat, dus wie een kopie heeft, leest de gesprekken. Kopieën op de agentencomputer worden alleen beschermd door de vergrendeling en de beheerderstoegang, en de kopie daarbuiten alleen door een wachtwoord dat de oprichter kent. In de kopieën blijven ook items staan die later zijn verwijderd.
 - {na-slowo} De kopieën worden gemaakt door programma's die alleen bestanden verplaatsen en controlesommen berekenen. Dat niemand de kopieën opent, moet op goed vertrouwen worden aangenomen.
 
@@ -107,7 +107,7 @@ Vandaag is dat een externe aanbieder met servers in de VS en in El Salvador, naa
 - {na-slowo} Op de agentencomputer nemen we op goed vertrouwen aan: de software van de fabrikant van de laptop en van de processor die onder het besturingssysteem draait, en het systeem Fedora met zijn updates.
 - {otwarte} De code van de proefversie van Suveria is geschreven en wederzijds nagelezen door twee modellen van digitale intelligentie. Nog geen enkel mens heeft hem beoordeeld, en er is nog geen audit geweest.
 - {otwarte} De repository van Suveria is nog niet openbaar, dus niemand buiten de stichting kan controleren welke code op de agentencomputer draait. In de beoogde opzet moet iedereen het programma zelf kunnen bouwen en het resultaat kunnen vergelijken met wat er draait ([whitepaper, hoofdstuk 3](../whitepaper-suveria.md#s3)).
-- {otwarte} De belangrijkste proef heeft nog niet plaatsgevonden: mensen met beheerdersrechten zoeken in het systeem naar geheime tekenreeksen die in testgesprekken zijn verborgen. Als wie dan ook ze vindt, ook wij, werkt de bescherming niet ([whitepaper, hoofdstuk 9](../whitepaper-suveria.md#s9)).
+- {otwarte} De belangrijkste proef heeft nog niet plaatsgevonden: mensen met operatorrechten zoeken in het systeem naar geheime tekenreeksen die in testgesprekken zijn verborgen. Als wie dan ook ze vindt, ook wij, werkt de bescherming niet ([whitepaper, hoofdstuk 9](../whitepaper-suveria.md#s9)).
 
 ## Wat hieruit volgt
 

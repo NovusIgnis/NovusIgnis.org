@@ -61,7 +61,7 @@ Daha fazlası: [OmniForum teknik raporu, 3. bölüm](../whitepaper-omniforum.md#
 
 ## Suveria’dan gelen düşünce
 
-Düşünce, kendi atölyende olgunlaştırdığın, dijital zekâyla çalışmak için özel alan Suveria’dan da gelebilir. O zaman Ignis atölyesi olmadan doğrudan yayımlarsın. Yayımlama anı aynı Ignis Töreni’dir; sonra her düşüncede olduğu gibi Formatio başlar.
+Düşünce, onu kendi atölyende olgunlaştırdığın, dijital zekâyla çalışmak için özel alan Suveria’dan da gelebilir. O zaman Ignis atölyesi olmadan doğrudan yayımlarsın. Yayımlama anı aynı Ignis Töreni’dir; sonra her düşüncede olduğu gibi Formatio başlar.
 
 Daha fazlası: [OmniForum teknik raporu, 3. bölüm](../whitepaper-omniforum.md#s3).
 

@@ -33,7 +33,7 @@ Mehr: [Manifest, Abschnitt 2.1](../manifest.md#s2-1).
 
 In der Technologie soll das bedeuten:
 
-- Der wichtigste Speicherort für private Materialien sollen die eigenen Geräte der nutzenden Person sein.
+- Der vorrangige Speicherort für private Materialien sollen die eigenen Geräte der nutzenden Person sein.
 - Gespräche, Notizen und Pläne sollen in verschlüsselten Containern bleiben: Datensammlungen, die nur ein Schlüssel öffnet, also ein geheimer Code, den ausschließlich die nutzende Person kennt.
 - Das Speichern auf ausgewählten Servern, etwa für Sicherungskopien, soll eine bewusste Entscheidung sein. Die Daten sollen vor dem Senden auf dem Gerät verschlüsselt werden, und der Anbieter soll sie in einer Form speichern, die er selbst nicht lesen kann.
 

@@ -25,7 +25,7 @@ Suveria’da şunların mümkün olmasını istiyoruz:
 - kendi onayınla önceki konuşmaların belleğinden yararlanmak ve kendi ilke ve değerlerinin derlemesi olan Kişisel Kanon’u oluşturmak;
 - her birinin neye karşı koruduğunu bilerek, kendi cihazındaki modelden sunucudaki gizlilik korumalı ortama kadar çalışma biçimini seçmek;
 - kendi belirlediğin harcama sınırıyla gerçek kullanım için ödeme yapmak;
-- düşünceyi özel olarak olgunlaştırıp sonra konuşma ve kararlar için kamusal alan olan OmniForum’daki ortak konuşmaya bilinçli olarak katmak.
+- düşünceyi kimseyle paylaşmadan olgunlaştırıp sonra konuşma ve kararlar için kamusal alan olan OmniForum’daki ortak konuşmaya bilinçli olarak katmak.
 
 Daha ilk günden, insanın kendini evinde hissetmesinin sakinliğini sağlaması amaçlanıyor. Kendi notlarını ve konuşma arşivlerini başka dijital zekâ hizmetlerinden taşımayı da mümkün kılmak istiyoruz. Suveria’yı kullanmak, konuşmaların modelleri eğitmek için kullanılmasına onay değildir.
 
@@ -76,7 +76,7 @@ Daha fazlası: [Suveria teknik raporu, 9. bölüm](../whitepaper-suveria.md#s9) 
 
 Manifesto bunu açıkça söylüyor:
 
-> Suveria bugün dijital zekâyla özel olarak çalışmak için elimizdeki en iyi yoldur, kendi başına bir amaç değildir. Modeller kişinin kendi cihazına sığarsa veya daha iyi bir koruma yolu ortaya çıkarsa bu yolun bir bölümü gereksiz hâle gelecek; bunu iyi haber sayacağız.
+> Suveria bugün dijital zekâyla mahremiyet içinde çalışmak için elimizdeki en iyi yoldur, kendi başına bir amaç değildir. Modeller kişinin kendi cihazına sığarsa veya daha iyi bir koruma yolu ortaya çıkarsa bu yolun bir bölümü gereksiz hâle gelecek; bunu iyi haber sayacağız.
 
 Daha fazlası: [manifesto, 3.1. madde](../manifest.md#s3-1).
 

@@ -92,7 +92,7 @@ Today this is an external provider with servers in the USA and in El Salvador, t
 
 ## 7. The answer and its storage
 
-{szyfrowana} The answer comes back along the same path. Once stored, it goes into the encrypted container, and synchronization transfers only encrypted data.
+{szyfrowana} The answer comes back along the same path. If saved, it is stored in the encrypted container, and synchronization transfers only encrypted data.
 
 - {sprawdzone} A stored conversation cannot be read without the key: a copy opens on a second authorized device, and without the key reading is refused. Checked in the acceptance trials on 9 and 10 November.
 - {otwarte} A deleted entry disappears from view at once, but its encrypted copies may remain with the storage operator and in old backups. Without the key they cannot be read; with the key they can.

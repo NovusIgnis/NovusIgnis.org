@@ -26,7 +26,7 @@ Un environnement confidentiel est une zone du serveur isolée au niveau matérie
 | Administrateur du fournisseur | sans objet : traitement sur l’appareil | doit protéger : isolation matérielle | déclaration du fournisseur, à vérifier |
 | Observateur du réseau | sans objet sans réseau ; le trafic des intégrations doit être évalué | protection partielle : contenu chiffré, métadonnées nécessitant des mesures distinctes | protection partielle, si la clé de connexion est liée à l’attestation |
 | Personne ayant un accès physique au serveur | sans objet ; l’accès à l’appareil est ce qui compte | ne protège pas : dans le centre de données d’un tiers, le fournisseur a accès ; sur notre propre matériel, contrôle physique visible | ne protège pas : le fournisseur a accès |
-| Fondation | sans objet : la fondation ne participe pas au traitement | doit protéger : l’isolation s’applique aussi à nous, vous détenez les clés du stockage | doit protéger le contenu : la passerelle, c’est-à-dire notre composant qui facture les requêtes, n’accède pas au contenu ; nous montrerons où le chiffrement prend fin avant la phase pilote |
+| Fondation | sans objet : la fondation ne participe pas au traitement | doit protéger : l’isolation s’applique aussi à nous, vous détenez les clés du stockage | doit protéger le contenu : la passerelle, c’est-à-dire notre composant qui facture les requêtes, n’accède pas au contenu ; avant la phase pilote, nous montrerons où le chiffrement prend fin |
 
 Légende : « doit protéger » désigne la protection prévue, « protection partielle » protège le contenu mais pas tout ce qui l’entoure, « ne protège pas » indique explicitement une limite, et « déclaration du fournisseur, à vérifier » signifie que nous ne confirmons pas la protection avant de l’avoir vérifiée nous-mêmes. L’administrateur du fournisseur est la personne qui gère les serveurs sur lesquels fonctionne le modèle ; l’observateur du réseau voit le trafic entre votre appareil et le serveur, mais le contenu est chiffré pendant le transit ; une personne ayant un accès physique peut ouvrir le boîtier du serveur ; la fondation, c’est nous en tant qu’opérateur du service.
 
@@ -41,7 +41,7 @@ Suveria doit se composer d’une application sur votre appareil, d’une passere
 Dans la variante cible, un message doit suivre ce chemin :
 
 1. L’application télécharge la description de la version approuvée et vérifie l’attestation du serveur.
-2. Elle compare cette certification à une politique publique. La clé avec laquelle elle chiffre le message doit y être liée.
+2. Elle compare cette certification à une politique publique. La clé avec laquelle elle chiffre le message doit être liée à cette certification.
 3. Ce n’est qu’après une vérification réussie qu’elle établit une connexion chiffrée. Une divergence bloque l’envoi des données ; passer à une autre variante exige votre choix conscient.
 4. L’environnement traite la requête avec un accès limité au réseau et aux outils, renvoie le résultat et supprime les données de travail conformément à la politique publiée.
 5. La conversation ou la mémoire n’est enregistrée que dans les limites que vous choisissez.

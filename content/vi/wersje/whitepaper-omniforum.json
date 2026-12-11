@@ -2,6 +2,12 @@
  "dokument": "whitepaper-omniforum.md",
  "wersje": [
   {
+   "data": "2026-12-11",
+   "poprzednia": "2026-11-08",
+   "rodzaj": "przeklad",
+   "opis": "Sửa bản dịch: chúng tôi đã cải thiện cách diễn đạt của một số câu để bản dịch bám sát bản gốc tiếng Ba Lan hơn, và thống nhất tên các khái niệm với những văn bản khác trên trang. Bản gốc tiếng Ba Lan không thay đổi (phiên bản ngày 8 tháng 11 năm 2026)."
+  },
+  {
    "data": "2026-11-08",
    "poprzednia": "2026-10-31",
    "opis": "Chúng tôi đã đổi cách viết tên Omniforum thành OmniForum, giống như trong các tên OmniActa và OmniVox. Ngoài ra, nội dung tài liệu không thay đổi. Phiên bản: ngày 8 tháng 11 năm 2026."

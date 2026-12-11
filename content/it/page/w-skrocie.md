@@ -11,7 +11,7 @@ Se hai solo un momento, questa pagina basta per sapere chi siamo e che cosa puoi
 
 ## Chi siamo
 
-La Fondazione Novus Ignis di Poznań (KRS 0001269575), fondata da Marcin Wołowski, è un ente senza azionisti: qui nessuno si divide gli utili, e per i servizi vogliamo chiedere solo quanto costa mantenerli. Per saperne di più: [whitepaper sui principi di funzionamento della fondazione, capitolo 1](../whitepaper-zasady-fundacji.md#s1) e [manifesto, punto 1.1](../manifest.md#s1-1).
+La Fondazione Novus Ignis di Poznań (KRS 0001269575), fondata da Marcin Wołowski, è un ente senza soci né azionisti: qui nessuno si divide gli utili, e per i servizi vogliamo chiedere solo quanto costa mantenerli. Per saperne di più: [whitepaper sui principi di funzionamento della fondazione, capitolo 1](../whitepaper-zasady-fundacji.md#s1) e [manifesto, punto 1.1](../manifest.md#s1-1).
 
 ## Che cosa vogliamo fare
 

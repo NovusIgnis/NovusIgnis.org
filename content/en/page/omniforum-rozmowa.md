@@ -21,7 +21,7 @@ In a single sentence we convey many assumptions, values and expectations, and in
 
 Take the sentence “It's worth planting trees on our street if we choose drought-resistant species.” It contains two thoughts connected by a condition: “it's worth planting trees on our street” and “we choose drought-resistant species.” Each thought is made up of concepts: “tree,” “our street,” “species,” “drought.” The whitepaper calls concepts atoms and thoughts built from atoms molecules. A molecule can be supported with an argument or challenged; an atom by itself is neither true nor false. The word “drought” on its own claims nothing; only “drought is a problem where we live” can be supported or challenged.
 
-The sentence must not be reduced to an unconditional “it's worth planting trees on our street,” because the condition is part of the meaning. If digital intelligence adds that the author considers drought a problem in the area, this is marked as the model's inference, not the author's words. We break things down only as deep as necessary: where the meaning depends on a single concept or where it may become the subject of a dispute.
+The sentence must not be reduced to an unconditional “it's worth planting trees on our street,” because the condition is part of the meaning. If digital intelligence adds that the author considers drought a problem in the area, this will be marked as the model's inference, not the author's words. We break things down only as deep as necessary: where the meaning depends on a single concept or where it may become the subject of a dispute.
 
 More: [OmniForum whitepaper, chapter 2](../whitepaper-omniforum.md#s2), [chapter 3](../whitepaper-omniforum.md#s3) and [the glossary in section 1.3](../whitepaper-omniforum.md#s1-3).
 

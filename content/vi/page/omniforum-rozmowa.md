@@ -30,14 +30,14 @@ Xem thêm: [sách trắng OmniForum, chương 2](../whitepaper-omniforum.md#s2),
 Đường đi của ý hình thành trong OmniForum được dự kiến như sau:
 
 1. **Bạn viết.** Bắt đầu bằng văn bản thường hoặc đoạn trích và xác định mục tiêu: hiểu, tách lập luận, tự trả lời hoặc so sánh lập trường.
-2. **Trí tuệ số đề xuất cách tách.** Với mỗi ý, nó cho thấy đoạn đã suy ra và chỉ chỗ có thể lệch ý định hoặc văn bản có nhiều cách đọc.
+2. **Trí tuệ số đề xuất cách tách.** Với mỗi ý, nó cho thấy ý đó được suy ra từ đoạn nào và chỉ chỗ có thể lệch ý định hoặc văn bản có nhiều cách đọc.
 3. **Bạn kiểm tra và sửa.** Không phải xem mọi thứ lần lượt; bạn sửa chỗ được chỉ. Chỉ có thể nhận toàn bộ một lần khi thấy rõ đang nhận gì và có thể trở lại chi tiết.
 4. **Bạn xác nhận.** Bạn nhận rằng cách diễn giải truyền đạt điều muốn nói. Bước 1–4 chuẩn bị ý trong xưởng Ignis (sách trắng gọi giai đoạn này là Ignis). Tuyên ngôn gọi chính việc công bố là Nghi lễ Ignis.
 5. **Bạn công bố.**
 6. **Cộng đồng cân nhắc ý.** Người khác thêm lập luận, nguồn và điều phản đối. Đây là giai đoạn cùng định hình ý, sách trắng gọi là Formatio.
 7. **Điều thống nhất chung (Consensus) hoặc bất đồng được mô tả trung thực.** Điều thống nhất ghi phiên bản, phạm vi, người xác nhận và ý kiến khác biệt; chúng tôi không tính im lặng là đồng ý. Khi không đồng thuận, bất đồng được mô tả trung thực cũng là kết quả.
 
-Chúng tôi cũng cân nhắc nghi lễ thứ hai, tự nguyện: lúc gọi tên giới hạn điều hiện có thể lý giải và bắt đầu tìm câu trả lời mới. Hiện đây là ý tưởng chưa có tên hay hình thức xác định.
+Chúng tôi cũng cân nhắc nghi lễ thứ hai, tự nguyện: lúc gọi tên giới hạn điều hiện có thể lý giải và bắt đầu tìm câu trả lời cho một câu hỏi mới. Hiện đây là ý tưởng chưa có tên hay hình thức xác định.
 
 Xem thêm: [sách trắng OmniForum, chương 3](../whitepaper-omniforum.md#s3).
 
@@ -77,7 +77,7 @@ Xem thêm: [sách trắng OmniForum, chương 2](../whitepaper-omniforum.md#s2).
 
 Bước đầu thử nghiệm là đường đi đầy đủ của một ý: người nhập văn bản riêng, trí tuệ số đề xuất cách tách, tác giả sửa chỗ hiểu sai, lưu kết quả với nguồn rồi trở lại trong trò chuyện sau.
 
-Chúng tôi kiểm tra có mất gì trên đường không: lời gốc, ý nghĩa, phiên bản nối tiếp và ai truy cập gì. Cũng tìm lỗi diễn giải mô hình không tự đánh dấu, so sánh kết quả với riêng văn bản và tóm tắt thông thường. Trước thử nghiệm, chúng tôi công bố kết quả nào là đủ; thêm kết quả vào nhật ký cả khi thử nghiệm không đạt.
+Chúng tôi kiểm tra có mất gì trên đường không: lời gốc, ý nghĩa, phiên bản nối tiếp và ai có quyền truy cập gì. Cũng tìm lỗi diễn giải mô hình không tự đánh dấu, so sánh kết quả với riêng văn bản và tóm tắt thông thường. Trước thử nghiệm, chúng tôi công bố kết quả nào là đủ; thêm kết quả vào nhật ký cả khi thử nghiệm không đạt.
 
 Xem thêm: [sách trắng OmniForum, chương 9](../whitepaper-omniforum.md#s9).
 

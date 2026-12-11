@@ -46,13 +46,13 @@ Pour en savoir plus : [manifeste, point 6.3](../manifest.md#s6-3) et [livre bla
 
 ## Ce qui peut démarrer plus tôt
 
-Nous voulons acquérir de l’expérience par de petites initiatives limitées dans le temps. Avant que les trois conditions soient remplies, elles disposent de deux voies restreintes, et chaque essai comporte un but public, un budget complet, une personne responsable, une date de fin et un bilan.
+Nous voulons acquérir de l’expérience par de petites initiatives limitées dans le temps. Avant que les trois conditions soient remplies, elles disposent de deux voies restreintes, et chaque essai comporte un but public, un budget complet, une personne responsable, une date de fin et une reddition des comptes.
 
 **L’enveloppe transitoire du conseil d’administration.** C’est une autorisation temporaire donnée au conseil de financer de courtes initiatives des piliers suivants tant que le vote contraignant ne fonctionne pas. Chaque mois, l’enveloppe peut augmenter au maximum de 5 % des nouveaux fonds libres, c’est-à-dire des versements sans affectation précise qui restent après couverture des coûts, des engagements et de la provision du Pilier I. La partie non utilisée peut être reportée sur les mois suivants tant que ces fonds restent libres, jamais au détriment du Pilier I. L’autorisation expire au lancement du vote contraignant, et nous publions chaque décision, y compris les refus, avec sa justification.
 
 **Une initiative à financement affecté.** Les donateurs et les sponsors peuvent alimenter le budget séparé d’une petite initiative conforme aux buts de la fondation. Elle peut démarrer lorsque son coût complet est couvert par des fonds déjà versés, qu’elle dispose des personnes nécessaires à sa réalisation et que la provision du Pilier I reste intacte. Pour les activités matérielles et de terrain, nous comptons aussi l’entretien, le stockage, l’assurance et la responsabilité envers les participants.
 
-État au 31 octobre 2026 : le seul versement est le fonds de dotation initial, aucune initiative de ce type n’a donc encore démarré. La page [L’argent de la fondation](fundacja-pieniadze.md) décrit les règles complètes des deux voies.
+État au 31 octobre 2026 : le seul versement est la dotation initiale, aucune initiative de ce type n’a donc encore démarré. La page [L’argent de la fondation](fundacja-pieniadze.md) décrit les règles complètes des deux voies.
 
 Pour en savoir plus : [livre blanc sur les principes de la fondation, point 8.2](../whitepaper-zasady-fundacji.md#s8-2) et [point 8.3](../whitepaper-zasady-fundacji.md#s8-3), ainsi que [manifeste, point 6.3](../manifest.md#s6-3).
 

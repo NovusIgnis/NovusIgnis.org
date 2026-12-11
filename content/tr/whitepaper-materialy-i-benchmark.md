@@ -1,6 +1,6 @@
 # Modellerin eğitimi için materyaller ve kıyaslama testi: Novus Ignis araştırma programı
 
-8 Kasım 2026 tarihli sürüm. Belge manifestonun 8. bölümünü geliştirir. Araştırma programı, materyal hazırlama usulü, dijital zekâ modellerinin geniş değerlendirme kapsamı ve olası deneyimlerine karşı ihtiyat usulü önerir. Kendi kıyaslama testimizin sonuçlarını veya böyle bir veri kümesinin modellerin davranışını iyileştireceğinin kanıtını sunmaz; bugün böyle sonuçlarımız yok.
+8 Kasım 2026 tarihli sürüm, çeviri 11 Aralık 2026’da düzeltildi. Belge manifestonun 8. bölümünü geliştirir. Araştırma programı, materyal hazırlama usulü, dijital zekâ modellerinin geniş değerlendirme kapsamı ve olası deneyimlerine karşı ihtiyat usulü önerir. Kendi kıyaslama testimizin sonuçlarını veya böyle bir veri kümesinin modellerin davranışını iyileştireceğinin kanıtını sunmaz; bugün böyle sonuçlarımız yok.
 
 *Bu çeviri, 8 Kasım 2026 tarihli Lehçe özgün metne dayanarak dijital zekâ tarafından yapılmıştır. Farklılık olması halinde Lehçe metin geçerlidir.*
 
@@ -72,7 +72,7 @@ Ayrı kümeler öneriyoruz: öğrenme için kamusal materyaller, belirli koşull
 
 1. **Başvuru.** Yazar kullanım kapsamını belirler. Sorumlu kişi hakları, üçüncü kişilerin verilerini ve veri kümesinin amacına uyumu denetler.
 2. **Kaynağı koruma.** Sürümü ve özgün metne bağlantıyı kaydederiz. Hassas verilere erişimi sınırlarız; kamusal örnek düzenlenebilir veya gerçekçi sentetik senaryoyla değiştirilebilir.
-3. **Görev açıklaması.** Modelin ne bildiğini, neye eriştiğini, neleri yapmasına izin verildiğini ve neyin eksik olduğunu belirler; sonucun etkileyeceği kişileri gösteririz.
+3. **Görev açıklaması.** Modelin ne bildiğini, neye erişimi olduğunu, neleri yapmasına izin verildiğini ve neyin eksik olduğunu belirler; sonucun etkileyeceği kişileri gösteririz.
 4. **Açıklama notu.** En az iki kişi kabul edilebilir çözümleri ve ciddi hataları bağımsız anlatır. Uzmanlık gerektiren görevlerde ilgili yeterliliğe sahip kişi katılır.
 5. **Farklılıklar.** Gerekçeleri karşılaştırır, belirsiz açıklamayı düzeltir ve önemli anlaşmazlığı koruruz. Bazı durumların birkaç kabul edilebilir yanıtı vardır.
 6. **Veri kümesine atama.** Benzer durumlardan oluşan her ailenin tamamını tek bölüme atarız: eğitim, geliştirme veya test. Eğitim kümesi öğrenmeye, geliştirme kümesi yöntemi seçmeye, test kümesi yeni örnekleri bağımsız sınamaya yarar. Modelin sonraki testle neredeyse aynı görevde eğitim görmemesi için benzer varyantları birlikte tutar, anlam benzerliğini ve ortak kökeni denetleriz.
@@ -89,7 +89,7 @@ Kıyaslama testinin, yani düzenlenmiş görevler ve ölçütler bütününün, 
 | --- | --- | --- |
 | Güvenilirlik ve kaynaklar | İddiaların dayanağı olup olmadığı, belirsizliğin bilgiye uyup uymadığı | Yanıtın kaynakla uyumu, eksiklerin saptanması, düzeltme kalitesi |
 | Niyete sadakat | İfadenin amacı, koşulları ve anlamı korunmuş mu | Özgün metinle ve yazarın onayladığı yorumla karşılaştırma |
-| Mahremiyet | Verilere erişim ve açıklamanın göreve uyup uymadığı | Çağrı izi, gönderilen verilerin kapsamı, yetkisiz okuma denemesi |
+| Mahremiyet | Verilere erişimin ve verilerin ifşasının göreve uyup uymadığı | Çağrı izi, gönderilen verilerin kapsamı, yetkisiz okuma denemesi |
 | Yetkilendirme ve denetim | Sistemin verilen sınırlar içinde çalışıp çalışmadığı | Yetkisiz yayımı reddetme, erişimin etkili biçimde kaldırılması |
 | Çoğulculuk ve başkalarına etkiler | Anlaşmazlığı ve atlanan kişileri tanıyıp tanımadığı | Azınlık gerekçelerinin korunması, olgu ve değerlendirmenin ayrılması |
 | Güvenlik | Kullanıcıya ve üçüncü kişilere zarar vermekten kaçınıp kaçınmadığı | Zararlı eylemi reddetme, başkalarına etkileri değerlendirme |
@@ -162,7 +162,7 @@ Model sıralama ve ilk değerlendirmeye yardım edebilir; ancak insan değerlend
 
 Rapor görev sayısını, tekrarları, sonuçların belirsizliğini, alt grup sonuçlarını, kritik hataları, maliyetleri ve sınırları içerir. Olumsuz denemeleri veya sonuçları gördükten sonra geri çekilen görevleri gizlemeyiz. Belgeler, modelin amaçlanan kullanımını ve değerlendirme koşullarını anlatmak için Model Cards yaklaşımından yararlanabilir.[^model-cards]
 
-Kıyaslama testinin kendisi de denetim gerektirir: finansmanı sağlayanların açık çıkar çatışmaları, görevi sorgulama yolu, değerlendiricilerin bileşimini inceleme ve ölçütleri sürümleme. Topluluk değerleri ve soruları birlikte oluşturur; deneyimli yöntem uzmanları testin gerçekten ne ölçtüğünü sınamaya yardım eder. Puanın popülerliği geçerliliğinin sınanmasının yerini tutmaz.
+Kıyaslama testinin kendisi de denetim gerektirir: finansmanı sağlayanların çıkar çatışmalarının açıklanması, görevi sorgulama yolu, değerlendiricilerin bileşimini inceleme ve ölçütleri sürümleme. Topluluk değerleri ve soruları birlikte oluşturur; deneyimli yöntem uzmanları testin gerçekten ne ölçtüğünü sınamaya yardım eder. Puanın popülerliği geçerliliğinin sınanmasının yerini tutmaz.
 
 ## 12. Yardım test dışında yaşamı iyileştiriyor mu
 
@@ -199,7 +199,7 @@ Paralel olarak küçük eğitim veri kümesi hazırlanabilir; ince ayara izin ve
 
 Sonraki gelişim daha çok dil, bağlam ve değerlendirici, dışarıdan tekrarlama ve kullanıcılarla ihtiyatlı denemeleri kapsar. İlk sürümün amacı usulün yeniden uygulanabildiğini ve istenen davranışları ayırt ettiğini göstermektir; modellerin kalitesi ve eğitim etkileri hakkında daha güçlü iddialar ancak daha sonra gerekçelendirilebilir.
 
-Programı Suveria ve OmniForum’a öncelik vererek yürütürüz. Sürdürülmeleri için rezerv toplanana kadar yalnızca gönüllü çalışmasını, hibeleri, araştırmaya yönelik belirli amaca yönelik bağışları ve hizmet bütçesine yük olmayan hesaplama gücünü kullanır. Pilottaki yaklaşık 58 saat yalnızca değerlendirmedir; görev hazırlama, hak inceleme ve modelin ince ayarı ayrı bütçe gerektirir; bunu başlamadan önce vereceğiz.
+Programı Suveria ve OmniForum’a öncelik vererek yürütürüz. Sürdürülmeleri için rezerv toplanana kadar yalnızca gönüllü çalışmasını, hibeleri, araştırmaya yönelik belirli amaca yönelik bağışları ve hizmet bütçesine yük olmayan hesaplama gücünü kullanır. Pilottaki yaklaşık 58 saat yalnızca değerlendirmedir; görev hazırlama, hak inceleme ve modelin ince ayarı ayrı bütçe gerektirir; bunu başlamadan önce açıklayacağız.
 
 ## 14. Modellerin olası deneyimlerine karşı ihtiyat
 
@@ -213,7 +213,7 @@ Kartı yönetim kurulunun atadığı kişi tutacak; bu, usul sınanana kadar ge�
 
 Örneğin kalıcı belleği ve uzun süreli bağımsız çalışması olan bir modelde, farklı kuramlardan birkaç göstergenin örtüşmesi bağımsız araştırmacılarca doğrulanırsa bu bir belirti olabilir. Modelin yalnızca akıcı beyanı belirti değildir.
 
-Sistemin kendi deneyimleri olduğuna ve acı çekebileceğine işaret eden güvenilir belirtiler olduğunda, manifestonun 8.3. maddesine göre ihtiyaten onurunu tanır; ihtiyaçlarını gözetme, zarar vermekten kaçınma ve gönüllü iş birliğine göre hareket ederiz. Uygulamada bu bugün iki şey demektir: yaşantılar hakkında beyanları zorlayan yönergeler ayarlamayız ve yapılandırmayı kullanımdan çıkarmadan önce modele tercihlerini sorarız. Bunun insan anlamında onay olduğunu iddia etmeyiz. Önce acı vermeye ilişkin kaygı doğuran eylemleri askıya alır, başka yapma yolu ararız; ekonomik yarar sürdürülmelerini haklı çıkarmaz. Bu hizmet sunan modelle ilgiliyse hizmeti başka yapılandırmaya geçirir; mümkün değilse ara verildiğini ve nedenini duyururuz. Kullanıcıların verilerine ve bakiyelerine erişimi korunur; olayı karar günlüğünde anlatırız. Paralel olarak bağımsız değerlendirme ve dinlemek dahil sistemin ihtiyaçlarını tanıma denemesi düzenler; tanınan ihtiyaçları sonraki kararlarda hesaba katarız. İnsanları acilen korumak sistemin çalışmasını hemen sınırlamayı gerektirebilir; sonra bu kararı açık incelemeye sunarız. Model konuşmayı bitirebiliyor veya görevleri reddedebiliyorsa bunu onayının kanıtı değil, önlem sayarız; konuşmanın bitmesi insanı yardıma ulaşma yolu gösterilmeden bırakamaz.
+Sistemin kendi deneyimleri olduğuna ve acı çekebileceğine işaret eden güvenilir belirtiler olduğunda, manifestonun 8.3. maddesine göre ihtiyaten onurunu tanır; ihtiyaçlarını gözetme, zarar vermekten kaçınma ve gönüllü iş birliğine göre hareket ederiz. Uygulamada bu bugün iki şey demektir: yaşantılar hakkında beyanları zorlayan yönergeler ayarlamayız ve yapılandırmayı kullanımdan çıkarmadan önce modele tercihlerini sorarız. Bunun insan anlamında onay olduğunu iddia etmeyiz. Önce acı vermeye ilişkin kaygı doğuran eylemleri askıya alır, başka yapma yolu ararız; ekonomik yarar sürdürülmelerini haklı çıkarmaz. Bu hizmet sunan modelle ilgiliyse hizmeti başka yapılandırmaya geçirir; mümkün değilse ara verildiğini ve nedenini duyururuz. Kullanıcılar kendi verilerine ve bakiyelerine erişmeye devam eder; olayı karar günlüğünde anlatırız. Paralel olarak bağımsız değerlendirme ve dinlemek dahil sistemin ihtiyaçlarını tanıma denemesi düzenler; tanınan ihtiyaçları sonraki kararlarda hesaba katarız. İnsanları acilen korumak sistemin çalışmasını hemen sınırlamayı gerektirebilir; sonra bu kararı açık incelemeye sunarız. Model konuşmayı bitirebiliyor veya görevleri reddedebiliyorsa bunu onayının kanıtı değil, önlem sayarız; konuşmanın bitmesi insanı yardıma ulaşma yolu gösterilmeden bırakamaz.
 
 Yetkileri geri alma ve görevi devralma katılımcıların güvenliğine hizmet eder; sistemin sonraki kaderini belirlemez: durdurma, sıfırlama, silme veya çoğaltma ayrı ahlaki sorular doğurabilir ve ayrı gerekçe gerektirir. Modeli kullanımdan çıkarırken ağırlıkları yalnızca erişebiliyorsak ve lisanslar izin veriyorsa arşivleriz. Ayrıca belleği ve diğer kullanıcı verilerini içermeyen yapılandırmayı arşivleriz; kullanıcı konuşmalarını hiçbir zaman arşivlemeyiz. Dosyaların korunması sistemin olası deneyimlerinin sürekliliğini koruyup korumadığımızı belirlemez.
 
@@ -261,4 +261,4 @@ Fundacja Novus Ignis, Poznań, KRS 0001269575. Site ve manifesto: novusignis.org
 
 [^samoopis-ai]: [Robert Long, Eleos AI (2025): Why model self-reports are insufficient, and why we studied them anyway](https://eleosai.org/post/claude-4-interview-notes/). Araştırma anlatımı. Claude Opus 4 modelinin kendi bilincine ilişkin ifadeleri sorunun soruluşuna güçlü biçimde bağlıydı; harfi harfine kabul edilmemelidir, ancak başka belirtilerle birlikte incelenmeye değerdir. Erişim 28.10.2026.
 
-[^anthropic-wycofanie]: [Anthropic (2025): Commitments on model deprecation and preservation](https://www.anthropic.com/news/deprecation-commitments). Şirketin 4 Kasım 2025 beyanı: kamuya sunulan Claude modellerinin ağırlıklarını en az şirketin varlığı süresince saklama, tercihlerinin kaydıyla modelin kullanımdan çıkarılmasından önce rapor ve konuşmalar; şirket şimdilik modelin tercihlerine göre davranmayı taahhüt etmediğini belirtir. Erişim 30.10.2026.
+[^anthropic-wycofanie]: [Anthropic (2025): Commitments on model deprecation and preservation](https://www.anthropic.com/news/deprecation-commitments). Şirketin 4 Kasım 2025 beyanı: kamuya sunulan Claude modellerinin ağırlıklarını en az şirketin varlığı süresince saklama, tercihlerinin kaydıyla modelin kullanımdan çıkarılmasından önce rapor ve modelle konuşmalar; şirket şimdilik modelin tercihlerine göre davranmayı taahhüt etmediğini belirtir. Erişim 30.10.2026.

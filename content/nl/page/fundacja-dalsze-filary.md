@@ -42,7 +42,7 @@ We beginnen de ontwikkeling met Pijler I en zullen de eerste middelen uit het ge
 
 Onbetaalde toezeggingen, saldi die gebruikers toebehoren en doelgebonden geld vormen geen reserve; een stemmock-up vervult de eerste voorwaarde niet. Als de stemming niet meer werkt of de reserve onder zes maanden daalt, stoppen we nieuwe verplichtingen voor de verdere pijlers en herstellen we eerst de voorwaarden.
 
-Meer: [manifest, paragraaf 6.3](../manifest.md#s6-3) en [whitepaper over de werkingsprincipes van de stichting, paragraaf 8.1](../whitepaper-zasady-fundacji.md#s8-1).
+Meer: [manifest, paragraaf 6.3](../manifest.md#s6-3) en [whitepaper over de werkingsregels van de stichting, paragraaf 8.1](../whitepaper-zasady-fundacji.md#s8-1).
 
 ## Wat eerder kan starten
 
@@ -50,11 +50,11 @@ We willen ervaring opdoen met kleine initiatieven met een beperkte looptijd. Voo
 
 **Het tijdelijke bestuursbudget.** Dit is een tijdelijke machtiging voor het bestuur om korte initiatieven van verdere pijlers te financieren zolang er geen bindende stemmingen zijn. Het budget mag maandelijks hoogstens groeien met 5% van nieuwe, vrij besteedbare middelen: stortingen zonder aangegeven doel die na dekking van kosten, verplichtingen en de waarborg voor Pijler I overblijven. Het ongebruikte deel mag naar volgende maanden worden overgedragen zolang het geld vrij beschikbaar blijft, en nooit ten koste van Pijler I. De machtiging vervalt bij de start van bindende stemmingen en we publiceren elk besluit, ook een afwijzing, met onderbouwing.
 
-**Een doelgebonden initiatief.** Donoren en sponsors kunnen een apart budget financieren voor een klein initiatief dat bij de doelen van de stichting past. Het kan starten als de volledige kosten al door gestort geld zijn gedekt, er mensen zijn om het uit te voeren en de waarborg voor Pijler I onaangetast blijft. Bij materiële activiteiten en activiteiten op locatie rekenen we ook onderhoud, opslag, verzekering en verantwoordelijkheid voor deelnemers mee.
+**Een doelgebonden initiatief.** Donoren en sponsors kunnen een apart budget financieren voor een klein initiatief dat bij de doelen van de stichting past. Het kan starten als de volledige kosten al door gestort geld zijn gedekt, de uitvoerders al vaststaan en de waarborg voor Pijler I onaangetast blijft. Bij materiële activiteiten en activiteiten op locatie rekenen we ook onderhoud, opslag, verzekering en verantwoordelijkheid voor deelnemers mee.
 
 Stand op 31 oktober 2026: de enige storting is het oprichtingskapitaal, dus nog geen dergelijk initiatief is gestart. De volledige regels voor beide routes staan op de pagina [Het geld van de stichting](fundacja-pieniadze.md).
 
-Meer: [whitepaper over de werkingsprincipes van de stichting, paragraaf 8.2](../whitepaper-zasady-fundacji.md#s8-2) en [paragraaf 8.3](../whitepaper-zasady-fundacji.md#s8-3) en [manifest, paragraaf 6.3](../manifest.md#s6-3).
+Meer: [whitepaper over de werkingsregels van de stichting, paragraaf 8.2](../whitepaper-zasady-fundacji.md#s8-2) en [paragraaf 8.3](../whitepaper-zasady-fundacji.md#s8-3) en [manifest, paragraaf 6.3](../manifest.md#s6-3).
 
 ## Waaraan we vasthouden
 
@@ -67,4 +67,4 @@ Meer: [manifest, hoofdstuk 9](../manifest.md#s9) en [paragraaf 6.3](../manifest.
 
 ## Lees en vertel wat je ervan vindt
 
-Meer in het [manifest, hoofdstuk 9](../manifest.md#s9) en [paragraaf 6.3](../manifest.md#s6-3), in de [whitepaper over de werkingsprincipes van de stichting, hoofdstuk 8](../whitepaper-zasady-fundacji.md#s8) en in de [statuten, § 5](../statut/statut-2026-09-28.md#par-5). Als iets je aan het denken zet of onjuist lijkt, markeer dan dat fragment in het document en gebruik de knop “Ik heb een opmerking” of schrijf naar salve@novusignis.org.
+Meer in het [manifest, hoofdstuk 9](../manifest.md#s9) en [paragraaf 6.3](../manifest.md#s6-3), in de [whitepaper over de werkingsregels van de stichting, hoofdstuk 8](../whitepaper-zasady-fundacji.md#s8) en in de [statuten, § 5](../statut/statut-2026-09-28.md#par-5). Als iets je aan het denken zet of onjuist lijkt, markeer dan dat fragment in het document en gebruik de knop “Ik heb een opmerking” of schrijf naar salve@novusignis.org.

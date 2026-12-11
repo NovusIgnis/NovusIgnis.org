@@ -13,7 +13,7 @@ menu: Tất cả tài liệu
 
 Cam kết của chúng tôi có nhiều cấp. Điều lệ là tài liệu nền tảng, luật nội bộ của quỹ: ràng buộc quỹ về mặt chính thức; ban điều hành nộp thay đổi để ghi vào Krajowy Rejestr Sądowy. Tuyên ngôn là cam kết với con người: nói chúng tôi muốn làm gì và vì sao. Quy chế do ban điều hành thông qua mô tả quy trình chi tiết; chúng tôi dự kiến chuẩn bị trước khoản trả trước đầu tiên. Sách trắng cho thấy cách dự kiến vận hành và giới hạn những gì có thể bảo đảm hôm nay.
 
-Tài liệu cấp dưới không được trái cấp trên: tuyên ngôn không hứa điều bị điều lệ cấm, quy chế không được trái cả hai. Nếu muốn đi xa hơn điều lệ hiện tại cho phép, chúng tôi viết rõ là ý định. Sổ ghi thay đổi điều lệ cho thấy trước đây thế nào, muốn đổi gì và để làm gì. Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 1](../whitepaper-zasady-fundacji.md#s1) và [điều lệ: các phiên bản và sổ ghi thay đổi](../statut/rejestr-zmian.md#top).
+Tài liệu cấp dưới không được trái cấp trên: tuyên ngôn không hứa điều bị điều lệ cấm, quy chế không được trái với bất kỳ văn bản nào trong hai văn bản ấy. Nếu muốn đi xa hơn điều lệ hiện tại cho phép, chúng tôi viết rõ là ý định. Sổ ghi thay đổi điều lệ cho thấy trước đây thế nào, muốn đổi gì và để làm gì. Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 1](../whitepaper-zasady-fundacji.md#s1) và [điều lệ: các phiên bản và sổ ghi thay đổi](../statut/rejestr-zmian.md#top).
 
 ## Danh sách tài liệu
 
@@ -24,7 +24,7 @@ Suveria có nguyên mẫu cục bộ ở giai đoạn thử nghiệm đầu tiê
 | [Tuyên ngôn](../manifest.md) | Điều chúng tôi muốn làm và vì sao: phẩm giá, quyền riêng tư, thấu hiểu chung, duy trì dịch vụ và chuyển giao quyền lực. | 31.10.2026 | khoảng 60 phút | tiếng Ba Lan và tiếng Anh |
 | [Suveria: làm việc riêng tư với trí tuệ số](../whitepaper-suveria.md) | Bảo vệ điều gì, khỏi điều gì, đường từ thiết bị đến mô hình, phép tính chi phí có ngày tháng và thử nghiệm nghiệm thu. | 31.10.2026 | khoảng 50 phút | tiếng Ba Lan và tiếng Anh |
 | [OmniForum: cùng thấu hiểu, trò chuyện và quyết định](../whitepaper-omniforum.md) | Vấn đề, phiếu ý tưởng, bản đồ lập luận, tài liệu sống và nguyên tắc quyết định chung. | 31.10.2026 | khoảng 50 phút | tiếng Ba Lan và tiếng Anh |
-| [Nguyên tắc hoạt động của quỹ](../whitepaper-zasady-fundacji.md) | Tính phí sử dụng thực tế, ngân sách, công việc và vai trò, sổ ghi nhận lợi ích và chuyển giao quyền hạn người sáng lập. | 31.10.2026 | khoảng 50 phút | tiếng Ba Lan và tiếng Anh |
+| [Nguyên tắc hoạt động của quỹ](../whitepaper-zasady-fundacji.md) | Hóa đơn sử dụng thực tế, ngân sách, công việc và vai trò, sổ ghi nhận lợi ích và chuyển giao quyền hạn người sáng lập. | 31.10.2026 | khoảng 50 phút | tiếng Ba Lan và tiếng Anh |
 | [Tài liệu huấn luyện và bộ chuẩn đánh giá mô hình](../whitepaper-materialy-i-benchmark.md) | Cách kiểm tra trí tuệ số có thực sự giúp con người; chương trình nghiên cứu hiện chưa có kết quả. | 31.10.2026 | khoảng 25 phút | tiếng Ba Lan và tiếng Anh |
 | [Điều lệ: các phiên bản và sổ ghi thay đổi](../statut/rejestr-zmian.md) | Mọi phiên bản điều lệ, thay đổi đã làm và dự kiến, kèm cơ sở lý giải. | các mục đến 30.10.2026 | khoảng 10 phút | tiếng Ba Lan và tiếng Anh |
 | [Điều lệ, văn bản hợp nhất ngày 28.09.2026](../statut/statut-2026-09-28.md) (phiên bản hiện hành với mọi sửa đổi tại một nơi) | Luật đang có hiệu lực của quỹ: mục tiêu, tài sản, ban điều hành và nguyên tắc sửa điều lệ. | 28.09.2026, có hiệu lực | khoảng 5 phút | tiếng Ba Lan và tiếng Anh |

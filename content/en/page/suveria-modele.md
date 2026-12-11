@@ -51,11 +51,11 @@ More: [Suveria whitepaper, chapter 6](../whitepaper-suveria.md#s6) and [chapter 
 
 ## The assistant's principles are to be public
 
-We will publish in full the principles according to which the assistant responds, together with every release. In Suveria you are always to be able to read the full main instruction of your assistant, that is, the written principles according to which it responds, along with a description of its way of working: how it breaks a task down into steps, uses memory and checks its answers.
+We will publish in full the principles according to which the assistant responds, together with every release. In Suveria you are always to be able to read the full instruction of your assistant, that is, the written principles according to which it responds, along with a description of its way of working: how it breaks a task down into steps, uses memory and checks its answers.
 
 The shared infrastructure is to make available only models and settings that pass the public trials of the benchmark. Above this minimum, it is you who choose the style of work, from calmly organizing your thoughts to a demanding conversation in which the assistant points out gaps in your reasoning.
 
-We want to maintain an open library of proven instructions, which participants improve in OmniForum (the shared space for conversation and decisions) and check in the benchmark. This library does not exist yet.
+We want to maintain an open library of tested instructions, which participants improve in OmniForum (the shared space for conversation and decisions) and check in the benchmark. This library does not exist yet.
 
 More: [Suveria whitepaper, chapter 4](../whitepaper-suveria.md#s4) and [section 4.1](../whitepaper-suveria.md#s4-1).
 
@@ -80,4 +80,4 @@ More: [Suveria whitepaper, chapter 4](../whitepaper-suveria.md#s4), [chapter 3](
 
 ## Read it and tell us what you think
 
-You will find the figures, footnotes and the list of open issues to be resolved in the [Suveria whitepaper](../whitepaper-suveria.md), and the way models are evaluated in the [whitepaper on materials for training and benchmarking models](../whitepaper-materialy-i-benchmark.md). If something puzzles you or seems wrong, highlight that passage and use the “I have a comment” button, or write to salve@novusignis.org.
+You will find the figures, footnotes and the list of open issues to be resolved in the [Suveria whitepaper](../whitepaper-suveria.md), and the way models are evaluated in the [whitepaper on training materials and a model benchmark](../whitepaper-materialy-i-benchmark.md). If something puzzles you or seems wrong, highlight that passage and use the “I have a comment” button, or write to salve@novusignis.org.

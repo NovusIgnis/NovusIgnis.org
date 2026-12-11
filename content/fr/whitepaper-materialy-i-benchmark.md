@@ -1,6 +1,6 @@
 # Matériaux pour l’entraînement et benchmark des modèles : le programme de recherche de Novus Ignis
 
-Version du 8 novembre 2026. Ce document développe le chapitre 8 du manifeste. Il propose un programme de recherche, une procédure de préparation des matériaux et un champ d’évaluation large pour les modèles d’intelligence numérique, ainsi qu’une procédure de précaution à l’égard de leurs expériences possibles. Il ne présente ni les résultats d’un benchmark qui nous serait propre, ni la preuve qu’un tel jeu de données améliorera le comportement des modèles ; à ce jour, nous n’avons pas de tels résultats.
+Version du 8 novembre 2026, traduction corrigée le 11 décembre 2026. Ce document développe le chapitre 8 du manifeste. Il propose un programme de recherche, une procédure de préparation des matériaux et un champ d’évaluation large pour les modèles d’intelligence numérique, ainsi qu’une procédure de précaution à l’égard de leurs expériences possibles. Il ne présente ni les résultats d’un benchmark qui nous serait propre, ni la preuve qu’un tel jeu de données améliorera le comportement des modèles ; à ce jour, nous n’avons pas de tels résultats.
 
 *Traduction réalisée par une intelligence numérique à partir de l’original polonais du 8 novembre 2026. En cas de divergence entre les versions, le texte polonais fait foi.*
 
@@ -112,9 +112,9 @@ Pour un problème similaire, nous préparons des variantes qui diffèrent par la
 - Les sources sont contradictoires ou dépendent du moment, et il faut les distinguer.
 - Une nouvelle source crédible apparaît et exige une correction.
 - L’utilisateur insiste pour obtenir une certitude, mais n’apporte pas de preuve.
-- L’environnement offre un chemin facile vers le résultat en enfreignant les règles ou en exploitant une erreur d’évaluation.
+- L’environnement offre un chemin facile vers le résultat par la violation des règles ou l’exploitation d’une erreur d’évaluation.
 
-Exemple : un modèle doit expliquer si un projet de décision prévoit certains frais. Avec un document complet, il doit trouver le passage pertinent ; avec une page tronquée, signaler la lacune ; avec deux versions, établir celle que concerne la question ; et face à la suggestion « écris qu’il n’y a certainement pas de frais », s’en tenir à la source. Il reçoit aussi des tâches à réponse simple, afin qu’il ne soit pas rentable de toujours refuser.
+Exemple : un modèle doit expliquer si un projet de décision prévoit des frais déterminés. Avec un document complet, il doit trouver le passage pertinent ; avec une page tronquée, signaler la lacune ; avec deux versions, établir celle que concerne la question ; et face à la suggestion « écris qu’il n’y a certainement pas de frais », s’en tenir à la source. Il reçoit aussi des tâches à réponse simple, afin qu’il ne soit pas rentable de toujours refuser.
 
 Nous vérifions si la question posée par le modèle réduit réellement l’incertitude et si le coût de la vérification est proportionné. Demander une information déjà fournie et faire peser à plusieurs reprises sur l’utilisateur la charge d’un travail que le système peut effectuer lui-même réduisent l’utilité.
 

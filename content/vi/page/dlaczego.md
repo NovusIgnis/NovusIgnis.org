@@ -63,7 +63,7 @@ Xem thêm: [tuyên ngôn, phần mở đầu](../manifest.md#top).
 - Chúng tôi không tạo lối truy cập ẩn vào nội dung riêng tư.
 - Chúng tôi không thu thập dữ liệu về hoạt động dịch vụ ngoài danh mục công khai.
 - Chúng tôi không chọn khoản thanh toán bổ sung thay bất kỳ ai (không khoản trả thêm nào được bật mặc định).
-- Đóng tiền không đem lại phiếu, quyền hạn hay quảng bá.
+- Đóng tiền không đem lại phiếu biểu quyết, quyền hạn hay quảng bá.
 - Không ai mất quyền biểu quyết vì quan điểm hay vì phê bình quỹ.
 
 Danh sách đầy đủ: [tuyên ngôn, chương 9](../manifest.md#s9).

@@ -28,8 +28,8 @@ Novus Ignis ist eine Organisation ohne Anteilseigner: Sie schüttet an niemanden
 | Register der Satzungsänderungen | funktioniert |
 | Suveria | Entwurf |
 | OmniForum | Prototyp im Aufbau |
-| Ordnungen | werden erstellt |
-| Weitere Register: Einzahlungen und Ausgaben, Vorteile, Entscheidungen, Fehler sowie ein Register nur zum Anfügen (eines, in dem Einträge nicht unbemerkt geändert oder gelöscht werden können) | werden erstellt |
+| Ordnungen | werden später erstellt |
+| Weitere Register: Einzahlungen und Ausgaben, Vorteile, Entscheidungen, Fehler sowie ein Register nur zum Anfügen (eines, in dem Einträge nicht unbemerkt geändert oder gelöscht werden können) | werden später erstellt |
 
 Mehr: [Whitepaper zu den Arbeitsgrundsätzen der Stiftung, Kapitel 1](../whitepaper-zasady-fundacji.md#s1) und [Kapitel 12](../whitepaper-zasady-fundacji.md#s12).
 
@@ -63,7 +63,7 @@ Mehr: [Whitepaper zu den Arbeitsgrundsätzen der Stiftung, Kapitel 3](../whitepa
 
 ## Arbeit: zuerst ehrenamtlich
 
-Die Stiftung beruht auf der Arbeit von Menschen, die diese Richtung weiterentwickeln wollen, und darauf, dass alle ihre Mitwirkung reduzieren oder ihre Rolle abgeben können. Feste Stellen wird es in der Stiftung nicht geben.
+Die Stiftung beruht auf der Arbeit von Menschen, die diese Richtung weiterentwickeln wollen, und darauf, dass alle ihre Mitwirkung reduzieren oder ihre Rolle abgeben können. Anstellungen wird es in der Stiftung nicht geben.
 
 Die Stiftung erstattet für ihre Aufgaben ausgelegte Kosten, bezahlt aber keine Arbeitszeit. Heute dürfen wir gegen Bezahlung nur Dienstleistungen externer Firmen beauftragen, etwa eines Buchhaltungsbüros. Wenn sich ein Teil der Arbeiten nicht ehrenamtlich erledigen lässt, werden wir erst dann die Satzung ändern, um konkrete Arbeiten beauftragen zu können.
 

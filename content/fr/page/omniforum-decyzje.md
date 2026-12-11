@@ -1,6 +1,6 @@
 ---
 tytul: Les décisions communes dans OmniForum
-opis: Ce qui distingue une consultation d’un vote, comment obtenir le droit de vote sans biométrie, quels principes s’appliquent toujours et pourquoi la force contraignante des votes doit croître progressivement
+opis: Ce qui distingue une consultation d’un vote, comment le droit de vote doit pouvoir s’obtenir sans biométrie, quels principes s’appliquent toujours et pourquoi la force contraignante des votes doit croître progressivement
 grupa: omniforum
 kolejnosc: 3
 menu: Décisions communes

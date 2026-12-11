@@ -75,7 +75,7 @@
       "title": "Suveria và OmniForum",
       "r1_h": "Không gian riêng tư",
       "r2_h": "Cùng thấu hiểu",
-      "r3_h": "Dịch vụ gần mức chi phí"
+      "r3_h": "Dịch vụ với giá gần mức chi phí"
     },
     "col2": {
       "badge": "TRỤ CỘT II · HƯỚNG ĐI",
@@ -130,7 +130,7 @@
       },
       "fundacja": {
         "badge": "NGUYÊN TẮC CỦA QUỸ",
-        "desc": "Tính phí sử dụng thực tế, ngân sách, công việc và vai trò, sổ ghi nhận lợi ích và chuyển giao quyền hạn người sáng lập."
+        "desc": "Hóa đơn sử dụng thực tế, ngân sách, công việc và vai trò, sổ ghi nhận lợi ích và chuyển giao quyền hạn người sáng lập."
       },
       "benchmark": {
         "badge": "NGHIÊN CỨU",
@@ -138,7 +138,7 @@
       },
       "statut": {
         "badge": "ĐIỀU LỆ",
-        "desc": "Luật của Quỹ, mọi phiên bản điều lệ và sổ ghi thay đổi có lý do."
+        "desc": "Luật của Quỹ, mọi phiên bản điều lệ và sổ ghi thay đổi điều lệ kèm lý do."
       }
     },
     "join_badge": "THAM GIA",
@@ -172,7 +172,7 @@
     "spaces": {
       "title": "Trụ cột đầu: hai không gian",
       "suveria_title": "Suveria",
-      "suveria_text": "Suveria được dự kiến là không gian riêng tư trên internet, nơi con người trò chuyện với trí tuệ số, làm việc trên tài liệu của mình và trở lại những suy nghĩ trước đó, như ở nhà riêng sau cánh cửa đóng kín. Hiện Suveria là con đường tốt nhất của chúng tôi đến công việc riêng tư với trí tuệ số, thay vì mục đích tự thân.",
+      "suveria_text": "Suveria được dự kiến là không gian riêng tư trên internet, nơi con người trò chuyện với trí tuệ số, làm việc trên tài liệu của mình và trở lại những suy nghĩ trước đó, như ở nhà riêng sau cánh cửa đóng kín. Hiện Suveria là con đường tốt nhất của chúng tôi để làm việc với trí tuệ số một cách riêng tư, thay vì mục đích tự thân.",
       "suveria_link": "Suveria là gì →",
       "omniforum_title": "OmniForum",
       "omniforum_text": "OmniForum được dự kiến là nơi bất kỳ ai cũng có thể phát biểu về bất kỳ chủ đề nào và được lắng nghe. Câu hỏi đơn giản “ý bạn là thế này, tôi hiểu bạn đúng chứ?” thay đổi sắc thái cuộc trò chuyện ở cả hai phía. Toàn bộ phần kỹ thuật của OmniForum nhằm hỗ trợ chính phản xạ ấy.",

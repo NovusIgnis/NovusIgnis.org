@@ -17,7 +17,7 @@ Per saperne di più: [whitepaper sui principi di funzionamento della fondazione,
 
 ## Che cosa c'è già e che cosa ancora manca
 
-Novus Ignis è un ente senza azionisti: non distribuisce utili a nessuno e il patrimonio serve esclusivamente agli scopi dello statuto.
+Novus Ignis è un ente senza soci né azionisti: non distribuisce utili a nessuno e il patrimonio serve esclusivamente agli scopi dello statuto.
 
 **Stato al 31 ottobre 2026.** Il primo versamento sul conto della fondazione è il fondo di dotazione iniziale, cioè i primi fondi apportati dal fondatore per cominciare; da quel giorno accettiamo donazioni tramite bonifico ([Sostieni la fondazione](wesprzyj.md)) e le mostriamo nel [registro pubblico delle entrate e delle spese](fundacja-rejestr.md). Prepareremo i regolamenti prima del primo pagamento anticipato.
 

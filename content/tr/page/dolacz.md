@@ -39,7 +39,7 @@ Daha fazlası: [manifesto, 9. bölüm](../manifest.md#s9), [Suveria teknik rapor
 
 31 Ekim 2026’dan beri zloti, euro ve dolar cinsinden banka havalesiyle bağış kabul ediyoruz: havale bilgileri ve kurallar [Vakfı destekle](wesprzyj.md) sayfasında. İlk ödeme, kurucudan gelen ve [gelen ödemeler ve harcamalar sicilinde](fundacja-rejestr.md) görünen kuruluş fonudur.
 
-Başlangıçta altyapıyı finanse etmek isteyenler bunu yalnızca belirli amaca yönelik girişim olarak yapabilecek: tam maliyetle, kamuya açık mali dökümle, kararlara etki ve tanıtım hakkı olmadan. İlkini kabul etmeden önce bağış toplama koşullarını ve girişimin en yüksek değerini duyuracağız. Bu yolla önce pilot uygulamanın sabit maliyetini ve Suveria’nın koruma denemelerini karşılamak istiyoruz. Ödeme, oy veya yetki vermez.
+Başlangıçta altyapıyı finanse etmek isteyenler bunu yalnızca belirli amaca yönelik girişim olarak yapabilecek: tam maliyetle, kamuya açık mali dökümle, kararları etkilemeden ve tanıtım hakkı elde etmeden. İlkini kabul etmeden önce bağış toplama koşullarını ve girişimin en yüksek değerini duyuracağız. Bu yolla önce pilot uygulamanın sabit maliyetini ve Suveria’nın koruma denemelerini karşılamak istiyoruz. Ödeme, oy veya yetki vermez.
 
 Tanıtım, tavsiye veya kararlarda ödün koşuluna bağlı menfaatleri kabul etmeyiz. Vakfı yöneten kişilerin menfaat ve bağlantıları, teşekküre değil denetime hizmet eden kamuya açık menfaat siciline girecek.
 

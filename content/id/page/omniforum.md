@@ -1,6 +1,6 @@
 ---
 tytul: Apa itu OmniForum
-opis: Ruang percakapan bersama tempat kecerdasan digital membantu menguraikan pernyataan menjadi pemikiran tunggal dan percakapan meninggalkan hasil kerja yang dapat ditinjau kembali
+opis: Ruang percakapan bersama tempat kecerdasan digital membantu menguraikan pernyataan menjadi pemikiran-pemikiran terpisah dan percakapan meninggalkan hasil kerja yang dapat ditinjau kembali
 grupa: omniforum
 kolejnosc: 1
 menu: Apa itu OmniForum
@@ -9,7 +9,7 @@ menu: Apa itu OmniForum
 
 Halaman ini menjelaskan secara singkat seperti apa OmniForum dimaksudkan. Ini merupakan versi whitepaper OmniForum yang mudah dipahami: setiap bagian memiliki tautan ke teks lengkap.
 
-OmniForum dimaksudkan menjadi ruang percakapan bersama tempat setiap orang dapat menyampaikan pendapat tentang topik apa pun dan didengar. Di dalamnya, kecerdasan digital membantu, selalu di bawah kendali penulis, menguraikan pernyataan menjadi pemikiran tunggal dan menghubungkannya dengan sumber serta pemikiran orang lain. Percakapan yang dipilih peserta untuk dibagikan meninggalkan hasil kerja yang dapat ditinjau kembali. OmniForum dimaksudkan tersedia bagi orang dari mana pun di dunia sebagai barang publik digital dengan kode sumber terbuka.
+OmniForum dimaksudkan menjadi ruang percakapan bersama tempat setiap orang dapat menyampaikan pendapat tentang topik apa pun dan didengar. Di dalamnya, kecerdasan digital membantu, selalu di bawah kendali penulis, menguraikan pernyataan menjadi pemikiran-pemikiran terpisah dan menghubungkannya dengan sumber serta pemikiran orang lain. Percakapan yang dipilih peserta untuk dibagikan meninggalkan hasil kerja yang dapat ditinjau kembali. OmniForum dimaksudkan tersedia bagi orang dari mana pun di dunia sebagai barang publik digital dengan kode sumber terbuka.
 
 Saat ini prototipe pertama OmniForum sedang dibangun; semua yang kami uraikan di bawah masih berupa rancangan.
 
@@ -25,7 +25,7 @@ Selengkapnya: [whitepaper OmniForum, bab 1](../whitepaper-omniforum.md#s1) dan [
 
 ## Seperti apa percakapannya
 
-Anda memulai dengan teks biasa, lalu kecerdasan digital mengusulkan cara menguraikannya menjadi pemikiran tunggal dan konsep.  Misalnya, kalimat "Sebaiknya kita menanam pohon di jalan kita karena memberi keteduhan, meskipun perlu disiram" memuat tiga pemikiran: kesimpulan "sebaiknya menanam pohon", alasan pendukungnya "pohon memberi keteduhan", dan keberatan "pohon perlu disiram", yang dibangun dari konsep seperti "pohon", "keteduhan", dan "penyiraman". Whitepaper menyebut konsep sebagai atom dan pemikiran sebagai molekul. Di setiap pemikiran terlihat bagian pernyataan asalnya.
+Anda memulai dengan teks biasa, lalu kecerdasan digital mengusulkan cara menguraikannya menjadi pemikiran-pemikiran terpisah dan konsep.  Misalnya, kalimat "Sebaiknya kita menanam pohon di jalan kita karena memberi keteduhan, meskipun perlu disiram" memuat tiga pemikiran: kesimpulan "sebaiknya menanam pohon", alasan pendukungnya "pohon memberi keteduhan", dan keberatan "pohon perlu disiram", yang dibangun dari konsep seperti "pohon", "keteduhan", dan "penyiraman". Whitepaper menyebut konsep sebagai atom dan pemikiran sebagai molekul. Di setiap pemikiran terlihat bagian pernyataan asalnya.
 
 Dalam perselisihan, kita sering merasa kesal satu sama lain bukan karena niat buruk, melainkan karena satu kalimat membawa beberapa asumsi dan setiap orang menanggapi asumsi yang berbeda. Pertanyaan sederhana "jadi maksud Anda begini dan begitu, apakah saya memahaminya dengan benar?" mengubah nada percakapan kedua pihak, dan kebiasaan inilah yang dimaksudkan didukung oleh seluruh lapisan teknis OmniForum.
 

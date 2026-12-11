@@ -63,7 +63,7 @@ More: [Foundation Principles whitepaper, chapter 3](../whitepaper-zasady-fundacj
 
 ## Work: volunteering first
 
-The foundation relies on the work of people who want to develop this direction, and on everyone being able to reduce their involvement or hand over their role. There will be no salaried jobs at the foundation.
+The foundation relies on the work of people who want to develop this direction, and on everyone being able to reduce their involvement or hand over their role. There will be no paid staff positions at the foundation.
 
 The foundation reimburses costs incurred on its tasks, but it does not pay for time. Today we can commission paid services only from outside companies, for example an accounting office. If some of the work cannot be done through volunteering, only then will we change the statute so that we can commission specific work.
 
@@ -83,7 +83,7 @@ More: [Foundation Principles whitepaper, chapter 9](../whitepaper-zasady-fundacj
 
 The statute is the foundation's law and sets the limits for the other documents: the manifesto (a commitment to people), the regulations (procedures) and the whitepapers (how things are meant to work and where the limits are). The text of 28 September 2026 is in force; we also publish earlier versions. We change it only when this is needed for the next step, not in advance.
 
-The planned changes concern the foundation's goals (Z1), paid commissions (Z2), binding votes (Z4) and the handover of responsibility (Z5); we resolved the matter of fees (Z3) without changing the statute, while protection of the basic layer of services (Z6) and digital assets after the foundation is dissolved (Z7) are proposals awaiting the founder's decision. None of these statute changes is in force yet.
+The planned changes concern the foundation's goals (Z1), commissioning paid work (Z2), binding votes (Z4) and the handover of responsibility (Z5); we resolved the matter of fees (Z3) without changing the statute, while protection of the basic layer of services (Z6) and digital assets after the foundation is dissolved (Z7) are proposals awaiting the founder's decision. None of these statute changes is in force yet.
 
 More: [statute change register](../statut/rejestr-zmian.md) and [Foundation Principles whitepaper, chapter 1](../whitepaper-zasady-fundacji.md#s1).
 

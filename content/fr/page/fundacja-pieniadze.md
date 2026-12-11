@@ -7,7 +7,7 @@ menu: Argent
 ---
 # L’argent de la fondation
 
-Cette page concerne l’argent de la fondation : d’où il peut venir, à quoi il peut être consacré et ce que vous en verrez. La page [Combien coûte Suveria](suveria-koszty.md) traite de votre argent en tant qu’utilisateur. État au 31 octobre 2026 : le premier versement est le fonds de dotation initial, c’est-à-dire les premiers fonds apportés par le fondateur pour le démarrage, visible dans le [registre des recettes et des dépenses](fundacja-rejestr.md). Depuis ce jour, nous acceptons aussi les dons par virement ([Soutenir la fondation](wesprzyj.md)). Tout ce qui suit présente les règles que nous comptons adopter sous forme de règlements.
+Cette page concerne l’argent de la fondation : d’où il peut venir, à quoi il peut être consacré et ce que vous en verrez. La page [Combien coûte Suveria](suveria-koszty.md) traite de votre argent en tant qu’utilisateur. État au 31 octobre 2026 : le premier versement est la dotation initiale, c’est-à-dire les premiers fonds apportés par le fondateur pour le démarrage, visible dans le [registre des recettes et des dépenses](fundacja-rejestr.md). Depuis ce jour, nous acceptons aussi les dons par virement ([Soutenir la fondation](wesprzyj.md)). Tout ce qui suit présente les règles que nous comptons adopter sous forme de règlements.
 
 Avant d’accepter le premier prépaiement, nous disposerons d’un règlement des services vérifié au regard du droit de la consommation, d’un avis juridique sur les coûts de paiement et les prépaiements, d’un compte séparé pour les prépaiements et de règles de remboursement des soldes.
 
@@ -37,7 +37,7 @@ Pour en savoir plus : [livre blanc sur les principes de la fondation, chapitre 
 
 La fondation ne fait pas de bénéfices sur ses services. Vous payez ce que vous utilisez réellement, avec une part honnêtement calculée des coûts communs, vous voyez ce que vous payez et vous fixez la limite de vos dépenses.
 
-Pourquoi ? Le § 10, point 4 des statuts le prévoit : les versements provenant de l’activité d’utilité publique rémunérée couvrent uniquement ses coûts. La loi sur l’activité d’utilité publique pose la même règle : un tarif supérieur aux coûts transformerait cette activité en activité économique, que la fondation n’exerce pas. Avant d’introduire des services payants, nous le vérifierons dans un avis juridique et fiscal.
+Pourquoi ? Le § 10, point 4 des statuts le prévoit : les versements provenant de l’activité d’utilité publique exercée à titre onéreux couvrent uniquement ses coûts. La loi sur l’activité d’utilité publique pose la même règle : un tarif supérieur aux coûts transformerait cette activité en activité économique, que la fondation n’exerce pas. Avant d’introduire des services payants, nous le vérifierons dans un avis juridique et fiscal.
 
 Les économies réduisent les tarifs, tandis que nous finançons le développement, les revues de sécurité et la réserve par les dons. Nous conserverons les prépaiements sur un compte bancaire séparé et ne les utiliserons pas pour couvrir les coûts de la fondation avant la prestation du service. Nous indiquons les prix en dollars, car c’est dans cette monnaie que nous achetons la puissance de calcul ; nous tenons les comptes en zlotys.
 
@@ -57,7 +57,7 @@ Pour en savoir plus : [livre blanc sur les principes de la fondation, chapitre 
 
 ## La transparence : ce que vous verrez
 
-Nous tenons sur le site de la fondation un [registre public des recettes et des dépenses](fundacja-rejestr.md), aussi à jour que possible. Chaque versement et chaque dépense y figurent avec la date, le montant et une brève description ; pour les dépenses, nous ajoutons à quoi l’argent a servi et pourquoi il était nécessaire. Nous ne nommons les donateurs que s’ils le souhaitent. Le registre ne remplace ni les livres comptables ni les états financiers. La première entrée est le fonds de dotation initial.
+Nous tenons sur le site de la fondation un [registre public des recettes et des dépenses](fundacja-rejestr.md), aussi à jour que possible. Chaque versement et chaque dépense y figurent avec la date, le montant et une brève description ; pour les dépenses, nous ajoutons à quoi l’argent a servi et pourquoi il était nécessaire. Nous ne nommons les donateurs que s’ils le souhaitent. Le registre ne remplace ni les livres comptables ni les états financiers. La première entrée est la dotation initiale.
 
 Nous montrerons aussi la part des dépenses qui réalise directement les buts statutaires, avec la structure des coûts, car la sécurité, l’entretien et l’assistance juridique ont eux aussi une valeur réelle.
 
@@ -95,7 +95,7 @@ L’enveloppe transitoire du conseil d’administration suit quatre règles :
 
 Nous prévoyons de publier chaque décision sur l’utilisation de l’enveloppe, y compris les refus, avec sa justification.
 
-La seconde voie est l’initiative à financement affecté : les donateurs et les sponsors alimentent son budget séparé. Elle peut démarrer lorsque son coût complet est couvert par des fonds déjà versés, qu’elle dispose de personnes pour la réaliser et que la réserve reste intacte. Si quelqu’un souhaite financer l’infrastructure au démarrage, nous ne l’accepterons que comme une initiative à financement affecté : avec le coût complet, un bilan public, sans influence sur les décisions ni droit à une promotion. Nous voulons ainsi couvrir d’abord le coût fixe de la phase pilote de Suveria et les premiers essais des dispositifs de sécurité.
+La seconde voie est l’initiative à financement affecté : les donateurs et les sponsors alimentent son budget séparé. Elle peut démarrer lorsque son coût complet est couvert par des fonds déjà versés, qu’elle dispose de personnes pour la réaliser et que la réserve reste intacte. Si quelqu’un souhaite financer l’infrastructure au démarrage, nous ne l’accepterons que comme une initiative à financement affecté : avec le coût complet, une reddition des comptes publique, sans influence sur les décisions ni droit à une promotion. Nous voulons ainsi couvrir d’abord le coût fixe de la phase pilote de Suveria et les premiers essais des dispositifs de sécurité.
 
 Pour en savoir plus : [livre blanc sur les principes de la fondation, chapitre 8](../whitepaper-zasady-fundacji.md#s8), [point 8.2](../whitepaper-zasady-fundacji.md#s8-2) et [point 8.3](../whitepaper-zasady-fundacji.md#s8-3) ; [manifeste, point 6.3](../manifest.md#s6-3).
 

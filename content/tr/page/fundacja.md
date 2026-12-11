@@ -23,7 +23,7 @@ Novus Ignis, hissedarı olmayan bir kuruluştur: kimseye kâr dağıtmaz; mal va
 
 | Ne | Durum |
 | --- | --- |
-| Vakfın mahkeme siciline kaydı | çalışıyor |
+| Mahkeme siciline kayıtlı vakıf | çalışıyor |
 | Vakıf senedi, manifesto ve teknik raporlar | yayımlandı |
 | Vakıf senedi değişiklik sicili | çalışıyor |
 | Suveria | tasarım |
@@ -83,7 +83,7 @@ Daha fazlası: [vakıf ilkeleri teknik raporu, 9. bölüm](../whitepaper-zasady-
 
 Vakıf senedi vakfın hukukudur; diğer belgelere sınır çizer: manifestoya (insanlara karşı taahhüt), düzenlemelere (usuller) ve teknik raporlara (nasıl işlemesi amaçlanıyor ve sınırlar nerede). 28 Eylül 2026 tarihli metin yürürlüktedir; önceki sürümleri de yayımlıyoruz. Bunu önceden değil, yalnızca sonraki adım için gerektiğinde değiştiririz.
 
-Planlanan değişiklikler vakfın amaçları (Z1), ücretli işler (Z2), bağlayıcı oylamalar (Z4) ve sorumluluk devriyle (Z5) ilgilidir; ücretler meselesini (Z3) vakıf senedini değiştirmeden çözdük. Temel hizmet katmanının korunması (Z6) ve vakıf dağıldıktan sonraki dijital mal varlığı (Z7) ise kurucunun kararına sunulan önerilerdir. Bu vakıf senedi değişikliklerinin hiçbiri henüz yürürlükte değildir.
+Planlanan değişiklikler vakfın amaçları (Z1), belirli işlerin ücret karşılığında yaptırılması (Z2), bağlayıcı oylamalar (Z4) ve sorumluluk devriyle (Z5) ilgilidir; ücretler meselesini (Z3) vakıf senedini değiştirmeden çözdük. Temel hizmet katmanının korunması (Z6) ve vakıf dağıldıktan sonraki dijital mal varlığı (Z7) ise kurucunun kararına sunulan önerilerdir. Bu vakıf senedi değişikliklerinin hiçbiri henüz yürürlükte değildir.
 
 Daha fazlası: [vakıf senedi değişiklik sicili](../statut/rejestr-zmian.md) ve [vakıf ilkeleri teknik raporu, 1. bölüm](../whitepaper-zasady-fundacji.md#s1).
 

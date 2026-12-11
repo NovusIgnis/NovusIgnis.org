@@ -21,7 +21,7 @@ Na Suveria, queremos que seja possível:
 
 - conversar sobre assuntos pessoais e profissionais, vendo onde a conversa é processada e quem pode vê-la;
 - trabalhar com os próprios documentos e arquivos, salvar os resultados e transferi-los para outros lugares em formatos abertos;
-- armazenar conversas, arquivos e a memória do assistente principalmente nos próprios dispositivos, criptografados com uma chave sob seu controle;
+- armazenar conversas, arquivos e a memória do assistente criptografados com uma chave sob seu controle, principalmente nos próprios dispositivos;
 - com seu consentimento, usar a memória de conversas anteriores e construir um Cânone Pessoal, ou seja, um conjunto de princípios e valores próprios;
 - escolher a forma de trabalho, de um modelo no próprio dispositivo a um ambiente confidencial em um servidor, sabendo contra o que cada opção protege;
 - pagar pelo uso real, com um limite de gastos definido por você;

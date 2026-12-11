@@ -1,6 +1,6 @@
 # Suveria: trabalho privado com inteligência digital
 
-Versão de 17 de novembro de 2026. Este documento desenvolve os princípios do manifesto relativos à Suveria: como queremos proteger a privacidade, como deverá funcionar o trabalho com inteligência digital, quanto custa e como verificaremos isso. A arquitetura descrita é um projeto. A referência a uma tecnologia existente ou à documentação de um fornecedor não significa que a colocamos em funcionamento na Suveria. Acrescentamos os resultados dos nossos testes no capítulo 9, sempre com data, versão da configuração e escopo da medição.
+Versão de 17 de novembro de 2026, tradução corrigida em 11 de dezembro de 2026. Este documento desenvolve os princípios do manifesto relativos à Suveria: como queremos proteger a privacidade, como deverá funcionar o trabalho com inteligência digital, quanto custa e como verificaremos isso. A arquitetura descrita é um projeto. A referência a uma tecnologia existente ou à documentação de um fornecedor não significa que a colocamos em funcionamento na Suveria. Acrescentamos os resultados dos nossos testes no capítulo 9, sempre com data, versão da configuração e escopo da medição.
 
 *Tradução realizada por inteligência digital a partir do original em polonês de 17 de novembro de 2026. Em caso de divergência entre as versões, prevalece o texto em polonês.*
 
@@ -155,11 +155,11 @@ Queremos proteger as versões de modo que a confiança não dependa de uma únic
 - cada versão deverá permitir compilações reproduzíveis a partir do código-fonte, e pelo menos duas partes independentes externas à fundação a reproduzem e confirmam publicamente que a impressão digital corresponde; até que as encontremos, identificamos a versão como não confirmada por terceiros;
 - as impressões digitais das versões aprovadas entram em um registro público ao qual só é possível acrescentar informações, e seus estados sucessivos são confirmados por testemunhas independentes;
 - uma nova versão vai para os servidores após a aprovação de várias pessoas, incluindo pelo menos uma de fora da diretoria;
-- as chaves necessárias para tratar os dados são entregues apenas ao ambiente que passou pela atestação.
+- as chaves necessárias para tratar os dados são entregues apenas ao ambiente que passou na atestação.
 
 Projetamos a opção de proteção completa para aplicativos instalados, com versões assinadas e verificáveis, proteção contra o retorno a uma versão defeituosa e armazenamento seguro das chaves, porque, no navegador, o código que verifica o servidor é fornecido pelo operador a cada vez. A versão para navegador descreve claramente seu nível inferior de proteção. As compilações reproduzíveis permitem comparar a versão com o código, mas a avaliação do próprio código e da configuração continua sendo feita por revisões, auditorias e recompensas por erros relatados, e cada incidente entra em um registro público.
 
-Para limitar a exposição do endereço do usuário, pode-se investigar a intermediação baseada em Oblivious HTTP, que separa o conhecimento do remetente do conhecimento do conteúdo da solicitação em um modelo de confiança específico.[^ohttp] O conluio entre intermediários, a correlação de tráfego e os detalhes da implementação ainda exigem avaliação; por isso, não descrevemos o simples uso desse protocolo como anonimato pleno.
+Para limitar a exposição do endereço do usuário, pode-se investigar a intermediação baseada em Oblivious HTTP, que separa o conhecimento sobre o remetente do conhecimento sobre o conteúdo da solicitação em um modelo de confiança específico.[^ohttp] O conluio entre intermediários, a correlação de tráfego e os detalhes da implementação ainda exigem avaliação; por isso, não descrevemos o simples uso desse protocolo como anonimato pleno.
 
 A criptografia e a computação confidencial não ocultam o tamanho nem o ritmo dos pacotes pelos quais a resposta é transmitida. Pesquisas de 2024–2025 mostraram que um observador da rede pode reconstruir, a partir deles, o tema e, às vezes, o conteúdo da conversa.[^weiss-keylogging][^whisper-leak] Por isso, no modo confidencial, queremos enviar a resposta em quadros de tamanho fixo e em ritmo constante, não compartilhar entre usuários a memória de cache de consultas e desativar a decodificação especulativa. Essas medidas têm algum custo em latência e capacidade de transmissão; incluiremos isso no cálculo.
 
@@ -324,7 +324,7 @@ Nesse servidor caberão duas cópias do DeepSeek, que, no cenário mundial, aten
 - A conta abrange o processamento computacional. O ambiente privado (porta de entrada, memória, arquivos), em uma ou duas máquinas confidenciais com quatro processadores virtuais e 8 GB de memória, custa na Phala cerca de 168 USD por mês por máquina, e o disco é cobrado separadamente, cerca de 10 USD por 100 GB.[^phala-cvm] Verificaremos no piloto se esse tamanho é suficiente. Com 170–340 USD mensais, isso representa, para 30 pessoas, cerca de 6–11 USD por pessoa; para 1.000 pessoas, algumas dezenas de centavos. O cálculo não inclui trabalho humano, revisões de segurança, pagamentos nem reserva para falhas.
 - As assinaturas populares custam cerca de 20 USD por mês, e o chat da DeepSeek é gratuito.[^abonamenty] Planos de 100–200 USD oferecem, em trabalho intenso com agentes, o equivalente a milhares de dólares pelos preços de tabela das APIs;[^semianalysis] não competimos em preço com esses planos. Propomos a cobrança do uso real com privacidade verificável.
 
-Situação da hipótese do manifesto em 29 de outubro de 2026: o cálculo nos aproxima dela, mas não a confirma. O processamento com confidencialidade declarada e atestação já está disponível em tabelas de preços públicas e, no perfil de uso adotado, custa cerca de 0,70–1,25 USD por pessoa por mês, portanto um pequeno grupo pode começar por ele a preço de custo e, nas nossas premissas, a infraestrutura própria pode se tornar mais barata com algo entre pouco mais de dez mil e algumas dezenas de milhares de pessoas ativas. Três fatores decidirão isso e serão verificados nos testes do capítulo 9: se a confidencialidade desses serviços passa por verificação independente, se a qualidade dos modelos disponíveis é suficiente para as tarefas que levarão as pessoas à Suveria e qual é o perfil real do tráfego. Atualizamos o cálculo a cada mudança significativa de preços e após cada teste, e preservamos as versões anteriores.
+Situação da hipótese do manifesto em 29 de outubro de 2026: o cálculo nos aproxima dela, mas não a confirma. O processamento com confidencialidade declarada e atestação já está disponível em tabelas de preços públicas e, no perfil de uso adotado, custa cerca de 0,70–1,25 USD por pessoa por mês, portanto um pequeno grupo pode começar por ele a preço de custo e, nas nossas premissas, a infraestrutura própria pode se tornar mais barata com algo entre pouco mais de dez mil e algumas dezenas de milhares de pessoas ativas. Três fatores decidirão isso e serão verificados nos testes do capítulo 9: se a confidencialidade desses serviços passa na verificação independente, se a qualidade dos modelos disponíveis é suficiente para as tarefas que levarão as pessoas à Suveria e qual é o perfil real do tráfego. Atualizamos o cálculo a cada mudança significativa de preços e após cada teste, e preservamos as versões anteriores.
 
 ### 8.2. Etapas da infraestrutura e fichas de decisão
 
@@ -388,7 +388,7 @@ Uma mudança de modelo, firmware ou método de login na conta pode exigir uma no
 - caminho para relatar um problema;
 - plano de retirada.
 
-A descoberta de uma falha leva à limitação da exposição, à informação das pessoas afetadas e a uma correção verificável.
+A descoberta de uma falha leva à limitação da exposição, à informação às pessoas afetadas e a uma correção verificável.
 
 Queremos realizar os testes abertamente. Convidamos pessoas que trabalham com segurança, criptografia, infraestrutura e aplicativos, inclusive criadores que apresentam a tecnologia ao grande público, para projetar conjuntamente as verificações e tentar romper a proteção em contas de teste separadas, com dados fictícios. Também convidamos os críticos. Não pagamos por promoção e identificamos cada colaboração conforme o [registro de benefícios](whitepaper-zasady-fundacji.md) (capítulo 7 do whitepaper de princípios da fundação). Os resultados, inclusive os malsucedidos, entram no registro de resultados. Se você quiser participar, escreva para [salve@novusignis.org](mailto:salve@novusignis.org?subject=%5BDo%C5%82%C4%85cz%5D%20Pr%C3%B3by%20Suverii) com o assunto “[Dołącz] Próby Suverii”.
 
@@ -407,7 +407,7 @@ Disponibilizaremos a primeira versão da Suveria a algumas pessoas que ajudam a 
 Permanecem por decidir:
 
 - primeiro modelo e nível de qualidade aceitável;
-- verificação independente das APIs confidenciais e das máquinas confidenciais, além da disponibilidade em jurisdições com forte proteção de dados pessoais, como a União Europeia com o RODO;
+- verificação independente das APIs confidenciais e das máquinas confidenciais, além da disponibilidade em jurisdições com forte proteção de dados pessoais, como a União Europeia com o RGPD;
 - tempo de resposta;
 - regras de chaves e memória;
 - escopo mínimo dos dados de cobrança;
@@ -426,7 +426,7 @@ Fundação Novus Ignis, Poznań, KRS 0001269575. Site e manifesto: novusignis.or
 
 [^apple-pcc]: [Apple: Private Cloud Compute](https://security.apple.com/blog/private-cloud-compute/). Descrição da arquitetura. Exemplo de vínculo entre confidencialidade, controle do software e transparência do sistema.
 
-[^ohttp]: [RFC 9458: Oblivious HTTP](https://www.rfc-editor.org/rfc/rfc9458.html). Especificação. Separação do conhecimento do remetente e da solicitação em um modelo de confiança específico; não é anonimato pleno.
+[^ohttp]: [RFC 9458: Oblivious HTTP](https://www.rfc-editor.org/rfc/rfc9458.html). Especificação. Separação do conhecimento sobre o remetente e sobre a solicitação em um modelo de confiança específico; não é anonimato pleno.
 
 [^weiss-keylogging]: [Weiss, Ayzenshteyn, Amit e Mirsky (2024): What Was Your Prompt? A Remote Keylogging Attack on AI Assistants](https://www.usenix.org/conference/usenixsecurity24/presentation/weiss). Publicação científica (USENIX Security 2024; versão preliminar arXiv 2403.09751). A partir do tamanho dos pacotes criptografados de um fluxo de resposta, um observador da rede reconstrói o tema e, parcialmente, o conteúdo da resposta do assistente. Acesso em 30/10/2026.
 

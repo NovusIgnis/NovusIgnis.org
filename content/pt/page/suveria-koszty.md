@@ -69,10 +69,10 @@ Saiba mais: [whitepaper de princípios da fundação, seção 3.1](../whitepaper
 
 - **Pagamento antecipado.** Você informa um valor, e exatamente esse valor entra no seu saldo, independentemente da forma de pagamento. Os pagamentos antecipados deverão ficar em uma conta bancária separada; não os usamos para cobrir custos da fundação antes de prestar o serviço.
 - **Limite.** Ao depositar, você define quanto quer gastar no máximo. O limite deverá funcionar como uma barreira, e não como um aviso após o ocorrido. É um requisito a ser construído e verificado, e não uma função em funcionamento.
-- **Devolução.** Deverá ser possível recuperar o saldo não utilizado a qualquer momento, futuramente com um único botão; o regulamento definirá o prazo de devolução, seus eventuais custos, o pagamento mínimo e os demais detalhes. Após o encerramento da conta ou do serviço, o saldo é devolvido automaticamente pela mesma via. Um saldo não resgatado não alimenta o orçamento da fundação.
+- **Devolução.** Deverá ser possível recuperar o saldo não utilizado a qualquer momento, futuramente com um único botão; o regulamento definirá o prazo de devolução, seus eventuais custos, o valor mínimo de depósito e os demais detalhes. Após o encerramento da conta ou do serviço, o saldo é devolvido automaticamente pela mesma via. Um saldo não resgatado não alimenta o orçamento da fundação.
 - **Arredondamento.** Ao criar uma conta, perguntamos se você quer arredondar cada cobrança para cima até o próximo dólar inteiro ou um equivalente próximo em moeda local; a diferença vai como doação para o orçamento comum. Perguntamos, em vez de selecionar por alguém, e a decisão pode ser alterada a qualquer momento com uma única configuração.
 
-A conta mostra separadamente a cobrança pelo serviço e o valor da doação. O regulamento, preparado antes de aceitar o primeiro pagamento antecipado, definirá o prazo de devolução, o pagamento mínimo e os demais detalhes.
+A conta mostra separadamente a cobrança pelo serviço e o valor da doação. O regulamento, preparado antes de aceitar o primeiro pagamento antecipado, definirá o prazo de devolução, o valor mínimo de depósito e os demais detalhes.
 
 Saiba mais: [whitepaper de princípios da fundação, seção 3.2](../whitepaper-zasady-fundacji.md#s3-2) e [seção 3.3](../whitepaper-zasady-fundacji.md#s3-3); [whitepaper da Suveria, seção 8.3](../whitepaper-suveria.md#s8-3).
 
@@ -88,7 +88,7 @@ Saiba mais: [manifesto, seção 2.4](../manifest.md#s2-4); [whitepaper da Suveri
 
 Atualizamos o cálculo a cada mudança relevante de preços e após cada teste, preservando as versões anteriores. Três fatores serão decisivos, e os verificaremos nos testes:
 
-- se a confidencialidade desses serviços passa por uma verificação independente;
+- se a confidencialidade desses serviços é confirmada por uma verificação independente;
 - se a qualidade dos modelos disponíveis é suficiente para as tarefas que levarão as pessoas à Suveria;
 - qual é o perfil real de tráfego.
 

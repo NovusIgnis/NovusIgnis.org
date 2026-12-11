@@ -28,7 +28,7 @@ Deshalb wissen wir nicht, wie viele Personen uns besucht haben, sondern nur, wie
 
 ## Wie wir zählen
 
-Jede Woche laden wir das Serverprotokoll aus dem Verwaltungsbereich von Infomaniak herunter, dem Unternehmen, das die Website betreibt, denn dort werden Protokolle nur einige Tage aufbewahrt. Am Monatsende zählt das Skript `tools/statystyki.mjs` daraus nur die oben genannten Summen und speichert sie ohne IP-Adressen und Browserbeschreibungen. Heruntergeladene Protokollkopien bewahren wir höchstens bis zum Monatsende auf und löschen sie sofort nach der Zählung. Die Regeln zur Datenverarbeitung beschreibt die Seite [Deine Daten](twoje-dane.md).
+Jede Woche laden wir das Serverprotokoll aus dem Verwaltungsbereich von Infomaniak herunter, dem Unternehmen, bei dem die Website gehostet wird, denn dort werden Protokolle nur einige Tage aufbewahrt. Am Monatsende zählt das Skript `tools/statystyki.mjs` daraus nur die oben genannten Summen und speichert sie ohne IP-Adressen und Browserbeschreibungen. Heruntergeladene Protokollkopien bewahren wir höchstens bis zum Monatsende auf und löschen sie sofort nach der Zählung. Die Regeln zur Datenverarbeitung beschreibt die Seite [Deine Daten](twoje-dane.md).
 
 ## Ergebnisse
 

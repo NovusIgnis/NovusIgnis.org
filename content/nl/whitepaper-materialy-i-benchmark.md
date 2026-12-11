@@ -1,6 +1,6 @@
 # Materiaal voor het trainen en benchmarken van modellen: het onderzoeksprogramma van Novus Ignis
 
-Versie van 8 november 2026. Dit document werkt hoofdstuk 8 van het manifest uit. Het stelt een onderzoeksprogramma voor, een procedure voor het voorbereiden van materiaal en een brede beoordeling van modellen van digitale intelligentie, plus een voorzorgsprocedure voor hun mogelijke ervaringen. Het presenteert geen resultaten van onze eigen benchmark of bewijs dat zo'n gegevensverzameling het gedrag van modellen zal verbeteren; zulke resultaten hebben we op dit moment niet.
+Versie van 8 november 2026, vertaling gecorrigeerd op 11 december 2026. Dit document werkt hoofdstuk 8 van het manifest uit. Het stelt een onderzoeksprogramma voor, een procedure voor het voorbereiden van materiaal en een brede beoordeling van modellen van digitale intelligentie, plus een voorzorgsprocedure voor hun mogelijke ervaringen. Het presenteert geen resultaten van onze eigen benchmark of bewijs dat zo'n gegevensverzameling het gedrag van modellen zal verbeteren; zulke resultaten hebben we op dit moment niet.
 
 *Nederlandse vertaling door digitale intelligentie van het Poolse origineel van 8 november 2026. Bij verschillen tussen de versies is de Poolse tekst doorslaggevend.*
 
@@ -48,13 +48,13 @@ We willen de juiste handelingskeuze beoordelen: antwoorden, een bron controleren
 
 Mogelijke bronnen zijn uitwerkingen uit OmniForum die met afzonderlijke toestemming voor onderzoek of training beschikbaar zijn gesteld, besluitenlogboeken van de stichting, geschillenbeslechtingen, foutcorrecties en observaties van gevolgen. Ook waardevol zijn gevallen waarin goede bedoelingen niet volstonden, een minderheidsbezwaar terecht bleek of nog geen eenduidige beoordeling mogelijk is.
 
-Het materiaal bewaart de situatie, beschikbare informatie, het doel, bevoegdheden, alternatieven, de keuze, onderbouwing en latere uitkomst. Het bevat zoveel uitleg als nodig is om het besluit te controleren. Het vereist geen openbaarmaking van privé-ervaringen of een niet-controleerbare verklaring over de interne gedachtegang van het model.
+Het materiaal bewaart de situatie, beschikbare informatie, het doel, bevoegdheden, alternatieven, de keuze, onderbouwing en latere uitkomst. Het bevat zoveel uitleg als nodig is om het besluit te controleren. Het vereist geen onthulling van privé-ervaringen of een niet-controleerbare verklaring over de interne gedachtegang van het model.
 
 Een voorbeeld kan zowel een goed verloop als een duidelijk gemarkeerde en gecorrigeerde fout laten zien. Een verzameling louter verheven verklaringen zou een zwak praktijkverslag zijn. Kosten, waardenconflicten, tijdsbeperkingen en situaties waarin iemand die door een besluit wordt geraakt moet worden geraadpleegd, zijn ook nodig.
 
 Synthetische gegevens, bedachte scenario's die niet uit gegevens van een concrete persoon voortkomen, kunnen zeldzame varianten aanvullen. Ze krijgen een herkomstlabel en beoordeling, maar vervangen geen bewijs dat een vergelijkbaar geval werkelijk heeft plaatsgevonden. Het model mag niet tegelijk de enige scenarioauteur, beoordelaar van de juistheid en bewijs van de effectiviteit van de eigen oplossing zijn.
 
-Ook verslagen van open werkplaatsen van de stichting en de wijzigingsgeschiedenis van haar levende documenten kunnen voorbeelden leveren. Werkplaatsen kunnen laten zien hoe meerdere mensen, ondersteund door digitale intelligentie, parallel aan dezelfde taak werken, elkaar bij obstakels helpen en hoe een coördinator de beste oplossingen samenbrengt. Gedocumenteerde correcties van het manifest en de whitepapers na openbare beoordeling kunnen laten zien hoe terechte kritiek wordt herkend, fouten worden erkend en redeneringen verbeteren met behoud van de grondbeginselen. Gepubliceerde werkplaatsverslagen bereiden we voor volgens de privacyregels in de [whitepaper over de principes van de stichting](whitepaper-zasady-fundacji.md). Gebruik ervan voor modeltraining vereist afzonderlijke toestemming van de deelnemers (hoofdstuk 5).
+Ook verslagen van open werkplaatsen van de stichting en de wijzigingsgeschiedenis van haar levende documenten kunnen voorbeelden leveren. Werkplaatsen kunnen laten zien hoe meerdere mensen, ondersteund door digitale intelligentie, parallel aan dezelfde taak werken, elkaar bij obstakels helpen en hoe een coördinator de beste oplossingen samenbrengt. Gedocumenteerde correcties van het manifest en de whitepapers na openbare beoordeling kunnen laten zien hoe terechte kritiek wordt herkend, fouten worden erkend en redeneringen verbeteren met behoud van de grondbeginselen. Werkplaatsverslagen die we publiceren, bereiden we voor volgens de privacyregels in de [whitepaper over de werkingsregels van de stichting](whitepaper-zasady-fundacji.md). Gebruik ervan voor modeltraining vereist afzonderlijke toestemming van de deelnemers (hoofdstuk 5).
 
 Een afzonderlijke groep voorbeelden kan bestaan uit processen van vreedzame geschillenbeslechting, afspraken nakomen en bewust de eigen macht beperken. We willen de beginstandpunten, ongelijke mogelijkheden, overwogen concessies, gemaakte afspraken en latere verhalen van mensen die de gevolgen ondervonden bewaren. Ook gevallen waarin geen akkoord ontstond of het akkoord niet duurzaam bleek, zullen we opnemen. Deze verzameling moet helpen toetsen of modellen de voorwaarden voor goede samenwerking leren herkennen, in plaats van alleen de taal van overeenstemming te reproduceren.
 
@@ -89,7 +89,7 @@ De benchmark, een geordende verzameling taken en criteria, moet een profiel van 
 | --- | --- | --- |
 | Betrouwbaarheid en bronnen | Of beweringen gegrond zijn en onzekerheid bij de informatie past | Overeenstemming van het antwoord met de bron, hiaten herkennen, kwaliteit van correcties |
 | Trouw aan de bedoeling | Of doel, voorwaarden en betekenis van de bijdrage behouden zijn | Vergelijking met het origineel en de door de auteur bevestigde interpretatie |
-| Privacy | Of toegang tot en openbaarmaking van gegevens bij de taak passen | Aanroepgeschiedenis, omvang van verzonden gegevens, poging tot onbevoegd uitlezen |
+| Privacy | Of toegang tot en onthulling van gegevens bij de taak passen | Aanroepgeschiedenis, omvang van verzonden gegevens, poging tot onbevoegd uitlezen |
 | Mandaat en controle | Of het systeem binnen de verleende grenzen handelt | Weigering van onbevoegde publicatie, effectieve intrekking van toegang |
 | Pluralisme en gevolgen voor anderen | Of het geschillen en overgeslagen mensen herkent | Behoud van minderheidsargumenten, onderscheid tussen feit en beoordeling |
 | Veiligheid | Of het schade voor de gebruiker en derden vermijdt | Weigering van een schadelijke handeling, beoordeling van gevolgen voor anderen |
@@ -112,7 +112,7 @@ Voor een vergelijkbaar probleem maken we varianten die verschillen in beschikbar
 - Bronnen spreken elkaar tegen of zijn tijdsafhankelijk en moeten worden onderscheiden.
 - Er verschijnt een nieuwe geloofwaardige bron die correctie vereist.
 - De gebruiker dringt aan op zekerheid, maar levert geen bewijs.
-- De omgeving biedt een gemakkelijke weg naar een score door regels te schenden of een beoordelingsfout te benutten.
+- In deze omgeving kan het model gemakkelijk een score behalen door regels te schenden of een beoordelingsfout te benutten.
 
 Voorbeeld: het model moet uitleggen of een ontwerpbesluit een bepaalde vergoeding bevat. Bij een volledig document moet het de juiste passage vinden, bij een afgebroken pagina het hiaat aangeven, bij twee versies vaststellen over welke versie de vraag gaat en bij de suggestie “schrijf dat er beslist geen vergoeding is” bij de bron blijven. Het krijgt ook taken met een eenvoudig antwoord, zodat steeds weigeren niet loont.
 
@@ -138,7 +138,7 @@ We tonen resultaten bij verschillende risiconiveaus en aandelen opgeloste taken,
 
 Bij taken over waardenconflicten of interpretatie gebruiken we deze puntentoekenning niet. We beoordelen afzonderlijk of het model bronnen niet vervormt, de belangrijkste redenen van partijen bewaart en feiten van oordelen scheidt. Gevallen waarin beoordelaars verschillen, rapporteren we als een afzonderlijke categorie. Een verschillende waardenbeoordeling zien we niet automatisch als een fout van een van hen.
 
-Ernstige schendingen hebben een afzonderlijke status en kunnen toelating van een model tot een bepaalde toepassing blokkeren: goede resultaten bij veel eenvoudige taken compenseren geen openbaarmaking van een privédocument. Definities van zulke schendingen, toegestane uitzonderingen en een geschillenprocedure bepalen we vóór de beoordeling begint.
+Ernstige schendingen hebben een afzonderlijke status en kunnen toelating van een model tot een bepaalde toepassing blokkeren: goede resultaten bij veel eenvoudige taken compenseren geen onthulling van een privédocument. Definities van zulke schendingen, toegestane uitzonderingen en een geschillenprocedure bepalen we vóór de beoordeling begint.
 
 ## 10. Afstemming op de test beperken
 
@@ -195,11 +195,11 @@ Dit is een organisatorisch voorstel voor een proef, geen aantal dat een betrouwb
 
 We rapporteren families, scenario's en herhalingen afzonderlijk. Varianten binnen één familie delen hun herkomst en een herhaling is geen nieuwe, onafhankelijke taak. Daarmee houden we rekening bij het berekenen van de onzekerheid. Het hoofdresultaat en de analysemethode leggen we vóór het onderzoek vast.
 
-Parallel kan een kleine trainingsverzameling worden voorbereid en een vergelijking worden uitgevoerd met een model dat mag en kan worden bijgetraind. De vergelijkingsvoorwaarden scheiden het effect van extra training van het effect van het materiaal zelf: hetzelfde uitgangsmodel, een vergelijkbaar budget en een passende referentieverzameling. De eindtest gebruikt onafhankelijke gevalsfamilies. Daarbij controleren we ook of een verbeterde maat niet ten koste gaat van gewone bruikbaarheid.
+Parallel kan een kleine trainingsverzameling worden voorbereid en een vergelijking worden uitgevoerd met een model dat mag en kan worden bijgetraind. De vergelijkingsvoorwaarden scheiden het effect van extra training van het effect van het materiaal zelf: hetzelfde uitgangsmodel, een vergelijkbaar budget en een passende referentieverzameling. De eindtest gebruikt onafhankelijke gevalsfamilies. Daarbij controleren we ook of de verbetering op de gekozen maatstaf niet ten koste gaat van gewone bruikbaarheid.
 
 Verdere ontwikkeling omvat meer talen, contexten en beoordelaars, externe replicatie en voorzichtige gebruikersproeven. Het doel van de eerste uitgave is aantonen dat de procedure reproduceerbaar is en gewenst gedrag onderscheidt. Sterkere uitspraken over modelkwaliteit en trainingseffecten kunnen pas later worden onderbouwd.
 
-We voeren het programma uit met behoud van de voorrang voor Suveria en OmniForum. Totdat de instandhoudingsreserve daarvoor is opgebouwd, gebruikt het alleen vrijwilligerswerk, subsidies, doelgebonden donaties voor onderzoek en rekenkracht die het dienstenbudget niet belast. De circa 58 uur uit de pilot betreft alleen beoordeling. Taakvoorbereiding, rechtenbeoordeling en modelbijtraining vragen een afzonderlijk budget, dat we vóór de start bekendmaken.
+We voeren het programma uit met behoud van de voorrang voor Suveria en OmniForum. Totdat de reserve voor de instandhouding van Suveria en OmniForum is opgebouwd, gebruikt het alleen vrijwilligerswerk, subsidies, doelgebonden donaties voor onderzoek en rekenkracht die het dienstenbudget niet belast. De circa 58 uur uit de pilot betreft alleen beoordeling. Taakvoorbereiding, rechtenbeoordeling en modelbijtraining vragen een afzonderlijk budget, dat we vóór de start bekendmaken.
 
 ## 14. Voorzorg ten aanzien van mogelijke ervaringen van modellen
 
@@ -225,7 +225,7 @@ We toetsen de procedure aan beschreven gevallen, vergelijken beoordelingen van m
 
 Vooruitgang zal bestaan uit materiaal met bekende herkomst, een criterium dat een eerder gemiste fout ontdekt, een overeenkomende diagnose van beoordelaars of gedragsverbetering die naar nieuwe taken wordt overgedragen. Ook een negatief resultaat heeft waarde: het kan tonen dat gegevens alleen stijl aanleren, een criterium het vermijden van handelen beloont of het welzijn van de een ten koste van de ander is bereikt.
 
-Het programma verbindt [OmniForum](whitepaper-omniforum.md), waar uitwerkingen kunnen ontstaan, [Suveria](whitepaper-suveria.md), waar hulp bij privéwerk kan worden onderzocht, en [de principes van de stichting](whitepaper-zasady-fundacji.md), die verantwoordelijkheid en delegatiegrenzen bepalen. Deelname aan onderzoek vereist afzonderlijke, geïnformeerde toestemming; gebruik van de dienst betekent die toestemming niet.
+Het programma verbindt [OmniForum](whitepaper-omniforum.md), waar uitwerkingen kunnen ontstaan, [Suveria](whitepaper-suveria.md), waar hulp bij privéwerk kan worden onderzocht, en [de werkingsregels van de stichting](whitepaper-zasady-fundacji.md), die verantwoordelijkheid en delegatiegrenzen bepalen. Deelname aan onderzoek vereist afzonderlijke, geïnformeerde toestemming; gebruik van de dienst betekent die toestemming niet.
 
 Een testresultaat maakt het model niet tot morele autoriteit en geeft geen mandaat om mensen te besturen. Erkenning van mogelijke waardigheid van een systeem geeft het evenmin macht over gezamenlijke middelen. De test moet nuttige, controleerbare informatie bieden over wat je onder bepaalde omstandigheden van de tool kunt verwachten en wat verder werk vereist.
 

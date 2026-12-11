@@ -53,7 +53,7 @@
   "act4": {
     "text2": "Pero esta vez...",
     "text3": "Un solo titán no basta.",
-    "text4_top": "Hace falta gente",
+    "text4_top": "Hacen falta muchos.",
     "text4_bottom": "Y somos muchos.",
     "text5": "Todos somos Prometeo.",
     "text6": "Esta vez somos el titán."
@@ -75,7 +75,7 @@
       "title": "Suveria y OmniForum",
       "r1_h": "Un espacio privado",
       "r2_h": "Comprensión compartida",
-      "r3_h": "Servicios cerca del costo"
+      "r3_h": "Servicios a precios cercanos al costo"
     },
     "col2": {
       "badge": "PILAR II · DIRECCIÓN",
@@ -164,7 +164,7 @@
       "project": "Proyecto",
       "project_text": "OmniForum tiene un primer prototipo en construcción y Suveria es un proyecto.",
       "hypothesis": "Hipótesis",
-      "hypothesis_text": "El cálculo de costos es una hipótesis por comprobar: ya un grupo pequeño puede obtener más inteligencia digital por cada dólar que en los servicios cerrados, con una privacidad que se puede verificar.",
+      "hypothesis_text": "El cálculo de costos es una hipótesis por comprobar: incluso un grupo pequeño puede obtener más inteligencia digital por cada dólar que en los servicios cerrados, con una privacidad que se puede verificar.",
       "vision": "Visión",
       "vision_text": "La gestión autónoma por parte de la inteligencia digital y los siguientes pilares son una visión.",
       "note": "Distinguimos lo que funciona de lo que es proyecto, hipótesis o visión, porque no prometemos nada que no sepamos justificar."
@@ -201,7 +201,7 @@
       "wait_note": "Basta con enviar un mensaje con el asunto ya preparado. Usaremos tu dirección solo para ese mensaje y, si nos lo pides, la eliminaremos de inmediato. <a href=\"twoje-dane.html\">Tus datos</a>",
       "read_title": "Lee más",
       "read_text": "Empieza por una breve introducción o acude al manifiesto y los whitepapers. También puedes dárselos a leer a tu modelo y preguntarle por nuestros puntos más débiles.",
-      "read_btn": "Novus Ignis en breve",
+      "read_btn": "Novus Ignis en pocas palabras",
       "read_docs": "Manifiesto y whitepapers",
       "join_title": "Ofrécete a participar",
       "join_text": "Buscamos personas que ayuden a construir las primeras versiones: desde la seguridad y el derecho hasta contar la idea. Para empezar, basta con un comentario sobre un texto.",

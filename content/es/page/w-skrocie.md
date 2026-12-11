@@ -30,7 +30,7 @@ Más información: [manifiesto, introducción](../manifest.md#top) y [whitepaper
 
 No cambiaremos estos principios sin cambiar el manifiesto:
 
-- No entrenamos modelos con conversaciones sin un consentimiento aparte (las conversaciones no sirven para mejorar la inteligencia digital, salvo que alguien lo autorice por separado).
+- No entrenamos modelos con conversaciones sin un consentimiento aparte (las conversaciones no se usan para mejorar la inteligencia digital, salvo que alguien lo autorice por separado).
 - No creamos accesos ocultos a los contenidos privados.
 - Una aportación no otorga votos, facultades ni promoción.
 - Nadie pierde el derecho de voto por sus opiniones ni por criticar a la fundación.
@@ -44,7 +44,7 @@ Al principio buscamos especialmente a unas pocas personas con las que construir 
 - personas especializadas en seguridad, criptografía e infraestructura;
 - personas que programan y diseñan interfaces;
 - juristas con experiencia en derecho de fundaciones, protección de datos y servicios digitales;
-- donantes que quieran financiar el presupuesto del piloto, publicado de forma transparente, sin influencia en las decisiones ni derecho a promoción.
+- donantes que quieran financiar el presupuesto transparente del piloto, sin influencia en las decisiones ni derecho a promoción.
 
 Más información: [manifiesto, capítulo 9](../manifest.md#s9), [Únete](dolacz.md) y [whitepaper de los principios de la fundación, apartado 8.3](../whitepaper-zasady-fundacji.md#s8-3).
 

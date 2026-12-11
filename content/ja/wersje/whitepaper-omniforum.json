@@ -2,6 +2,12 @@
  "dokument": "whitepaper-omniforum.md",
  "wersje": [
   {
+   "data": "2026-12-11",
+   "poprzednia": "2026-11-08",
+   "rodzaj": "przeklad",
+   "opis": "翻訳の修正：翻訳がポーランド語の原文により忠実になるよう、いくつかの文の表現を改め、用語の名称をサイト上の他の文書とそろえました。ポーランド語の原文は変わっていません（2026年11月8日版）。"
+  },
+  {
    "data": "2026-11-08",
    "poprzednia": "2026-10-31",
    "opis": "名称の表記を Omniforum から OmniForum に改めました。OmniActa や OmniVox と同じ表記です。それ以外に文書の内容は変わっていません。版：2026年11月8日。"

@@ -45,7 +45,7 @@ Saiba mais: [whitepaper do OmniForum, capítulo 3](../whitepaper-omniforum.md#s3
 
 A confirmação diz apenas que você reconhece seu pensamento na decomposição. Não comprova que tem razão, não significa que outras pessoas concordam com você e não é um voto. Você pode corrigir a decomposição ou deixar sua declaração inteira, sem dividi-la.
 
-Os leitores podem decompor sua declaração à sua maneira, sem esperar por você; essa decomposição é mostrada como uma interpretação do leitor, com seu nome ou pseudônimo. Só mostramos uma versão da decomposição como sua se você a confirmar; silêncio não significa concordância.
+Os leitores podem decompor sua declaração à sua maneira, sem esperar por você; essa decomposição é mostrada como uma interpretação do leitor, com o nome ou pseudônimo de quem a fez. Só mostramos uma versão da decomposição como sua se você a confirmar; silêncio não significa concordância.
 
 A conversa deverá deixar espaço para mudar de opinião sem humilhação: é possível admitir um erro, fazer outra pergunta ou encerrar sem declarar concordância. A dignidade do participante não depende de aceitar a conclusão.
 

@@ -47,7 +47,7 @@ More: [Foundation Principles whitepaper, chapter 3](../whitepaper-zasady-fundacj
 
 A fee covers the cost of a service; a donation is anything someone gives beyond that, always voluntary and shown separately, on the bill and in the books. The three most important routes are:
 
-- **Rounding up the bill.** When you create an account, we ask whether you want to round each bill up to the full dollar or a similar equivalent in your local currency. The difference goes to the shared budget and the reserve for maintaining the services. We do not select this option on anyone's behalf, and you can change your decision at any time.
+- **Rounding up the bill.** When you create an account, we ask whether you want to round each bill up to the nearest whole dollar or a similar equivalent in your local currency. The difference goes to the shared budget and the reserve for maintaining the services. We do not select this option on anyone's behalf, and you can change your decision at any time.
 - **Larger support for development.** This is a separate decision. The money goes into the shared budget, whose use is to be decided by the community; until voting is launched, the rules described below apply.
 - **Earmarked donation.** You can support a specific initiative consistent with the foundation's goals; we spend such money only on that purpose.
 

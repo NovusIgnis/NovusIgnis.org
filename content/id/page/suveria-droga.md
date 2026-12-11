@@ -51,7 +51,7 @@ Komputer agen adalah laptop yayasan. Di komputer ini juga bekerja para agen, yai
 - {otwarte} Sebagian berkas yang menjadi awal proses start sistem tidak terenkripsi dan tidak diperiksa, sedangkan pengaturan perangkat keras (BIOS) tidak dilindungi kata sandi. Siapa pun yang memegang laptop itu dapat mengubahnya.
 - {sprawdzone} Akun para agen terpisah satu sama lain: akun-akun itu tidak memiliki hak administrator, dan foldernya hanya dapat diakses pemiliknya. Diperiksa pada 7 November, sebelum akun Suveria versi percobaan dibuat: dari setiap akun, upaya menggunakan hak administrator dan menulis di folder bersama ditolak.
 - {otwarte} Setiap akun di komputer ini dapat melihat program apa yang berjalan di akun lain dan dapat tersambung ke halaman percakapan. Tanpa rahasia akses, akun itu tidak akan melihat data, jadi di sini hanya rahasia itulah yang melindungi.
-- {otwarte} Kunci kontainer tersimpan dalam berkas di komputer yang sama, dan di dekatnya juga ada bagian-bagian kunci pemulihan akses. Siapa pun yang mengambil alih akun tempat Suveria versi percobaan berjalan, atau hak administrator, akan dapat membaca semua percakapan yang tersimpan. Dalam opsi yang dituju, kunci dimaksudkan hanya berada di perangkat Anda ([whitepaper, bagian 2.2](../whitepaper-suveria.md#s2-2)).
+- {otwarte} Kunci kontainer tersimpan dalam berkas di komputer yang sama, dan di dekatnya juga ada bagian-bagian kunci pemulihan akses. Siapa pun yang mengambil alih akun tempat Suveria versi percobaan berjalan, atau hak administrator, akan dapat membaca semua percakapan yang tersimpan. Sesuai rencana, kunci dimaksudkan hanya berada di perangkat Anda ([whitepaper, bagian 2.2](../whitepaper-suveria.md#s2-2)).
 - {na-slowo} Administrator komputer, yaitu yayasan, termasuk pendiri, secara teknis dapat membaca percakapan yang tersimpan. Bahwa kami tidak melakukannya, saat ini harus diterima berdasarkan kepercayaan. Para agen bekerja di akun tanpa hak administrator. Setelah percakapan pertama, pada 10 November, kami menetapkan aturan bahwa agen tidak membuka kontainer dan tidak membaca percakapan, juga saat memperbaiki gangguan.
 - {otwarte} Saat komputer menyala, disk sudah terbuka. Siapa pun yang membawa pergi laptop yang sedang berjalan hanya akan dipisahkan dari percakapan oleh layar masuk dan pengamanan sambungan jarak jauh.
 
@@ -64,14 +64,14 @@ Komputer agen adalah laptop yayasan. Di komputer ini juga bekerja para agen, yai
 - {sprawdzone} Dalam pengesahan tercantum sambungan khusus ini dan kode sekali pakai yang kami berikan pada setiap pemeriksaan. Karena itu, pengesahan lama atau milik pihak lain tidak dapat disisipkan sebagai gantinya. Diperiksa pada 2 November dengan program kami sendiri, tanpa alat dari penyedia.
 - {sprawdzone} Log program kami tidak memuat konten percakapan. Diperiksa dalam uji penerimaan 10 November, dengan data rekaan.
 - {otwarte} Kami belum memeriksa rekaman otomatis isi memori setelah sistem mengalami gangguan, log sistem, ataupun laporan yang dikirim sistem tentang kerjanya. Semua itu bisa saja secara kebetulan memuat potongan percakapan.
-- {otwarte} Saat ini yang memeriksa penyedia adalah gerbang kami, bukan aplikasi di perangkat orang yang bercakap. Orang itu harus memercayai bahwa gerbang melakukannya dengan semestinya. Dalam opsi yang dituju, hal ini dimaksudkan dilakukan oleh aplikasi di perangkat Anda ([whitepaper, bab 3](../whitepaper-suveria.md#s3)).
+- {otwarte} Saat ini yang memeriksa penyedia adalah gerbang kami, bukan aplikasi di perangkat orang yang bercakap. Orang itu harus memercayai bahwa gerbang melakukannya dengan semestinya. Dalam rancangan yang dituju, hal ini dimaksudkan dilakukan oleh aplikasi di perangkat Anda ([whitepaper, bab 3](../whitepaper-suveria.md#s3)).
 
 ## 5. Internet
 
 {szyfrowana} Di antara gerbang dan penyedia, konten terenkripsi sampai ke dalam lingkungan konfidensial. Namun, tetap terlihat kapan dan seberapa banyak kami bercakap.
 
 - {sprawdzone} Enkripsi baru berakhir di dalam lingkungan konfidensial penyedia, bukan lebih awal di server-servernya: sambungan tercantum dalam pengesahan yang telah diperiksa.
-- {otwarte} Penyedia internet, penyedia model, dan siapa pun yang mengamati jaringan melihat data tentang percakapan, meskipun bukan kontennya: alamat jaringan, waktu, jumlah, dan ukuran pertanyaan. Penyedia model dapat menyimpannya. Dalam opsi yang dituju, alamat dimaksudkan disembunyikan oleh perantara ([whitepaper, bab 3](../whitepaper-suveria.md#s3)); saat ini perantara itu belum ada.
+- {otwarte} Penyedia internet, penyedia model, dan siapa pun yang mengamati jaringan melihat data tentang percakapan, meskipun bukan kontennya: alamat jaringan, waktu, jumlah, dan ukuran pertanyaan. Penyedia model dapat menyimpannya. Dalam rancangan yang dituju, alamat dimaksudkan disembunyikan oleh perantara ([whitepaper, bab 3](../whitepaper-suveria.md#s3)); saat ini perantara itu belum ada.
 - {otwarte} Enkripsi tidak menyembunyikan panjang pertanyaan dan jawaban, dan dari panjang itu topik terkadang dapat ditebak. Jawaban datang sekaligus, bukan kata demi kata, sehingga dari luar tidak terlihat bagaimana model "menulis". Penyeragaman panjang adalah rencana, bukan keadaan saat ini.
 
 ## 6. Penyedia model: lingkungan konfidensial
@@ -106,7 +106,7 @@ Saat ini penyedia itu adalah penyedia eksternal dengan server di AS dan El Salva
 - {na-slowo} Pengesahan server hanya senilai kejujuran produsen prosesor dan keamanan kuncinya.
 - {na-slowo} Di komputer agen, kami menerima berdasarkan kepercayaan perangkat lunak produsen laptop dan prosesor yang berjalan di bawah sistem operasi, serta sistem Fedora dan pembaruannya.
 - {otwarte} Kode Suveria versi percobaan ditulis dan dibaca silang oleh dua model kecerdasan digital. Belum ada manusia ataupun audit yang meninjaunya.
-- {otwarte} Repositori Suveria belum publik, sehingga tidak seorang pun di luar yayasan dapat memeriksa kode apa yang berjalan di komputer agen. Dalam opsi yang dituju, setiap orang dimaksudkan dapat membangun program sendiri dan membandingkan hasilnya dengan program yang berjalan ([whitepaper, bab 3](../whitepaper-suveria.md#s3)).
+- {otwarte} Repositori Suveria belum publik, sehingga tidak seorang pun di luar yayasan dapat memeriksa kode apa yang berjalan di komputer agen. Dalam rancangan yang dituju, setiap orang dimaksudkan dapat membangun program sendiri dan membandingkan hasilnya dengan program yang berjalan ([whitepaper, bab 3](../whitepaper-suveria.md#s3)).
 - {otwarte} Percobaan terpenting belum dilaksanakan: orang-orang dengan kewenangan operator mencari di dalam sistem rangkaian karakter rahasia yang disembunyikan dalam percakapan uji. Jika siapa pun menemukannya, termasuk kami, perlindungan tidak bekerja ([whitepaper, bab 9](../whitepaper-suveria.md#s9)).
 
 ## Apa artinya

@@ -75,7 +75,7 @@
       "title": "Suveria ve OmniForum",
       "r1_h": "Özel bir alan",
       "r2_h": "Ortak anlayış",
-      "r3_h": "Maliyete yakın hizmetler"
+      "r3_h": "Maliyete yakın fiyatlarla sunulan hizmetler"
     },
     "col2": {
       "badge": "II. SÜTUN · YÖN",
@@ -97,7 +97,7 @@
       "badge": "İLK ADIM · SUVERIA",
       "title": "Kendi özel dijital alanınla başlıyoruz",
       "text": "Kendine ait, rahat bir oda gibi: içeri girer, kapıyı kapatır, işlerini, düşüncelerini ve planlarını sakince düzene koyabilirsin. Suveria’yı kimsenin seni gözetlemeyeceği, dijital zekânın yalnızca sen istediğinde yardımcı olacağı şekilde tasarlıyoruz.",
-      "highlight": "Korumaya ilişkin her güvencemiz doğrulanabilir olmalı. Bunu henüz sağlayamadığımız yerde açıkça söylüyoruz.",
+      "highlight": "Korumaya ilişkin verdiğimiz her güvence doğrulanabilir olmalı. Henüz yerine getiremediğimiz bir güvence varsa bunu açıkça söylüyoruz.",
       "link": "Suveria teknik raporunu oku →"
     }
   },
@@ -107,7 +107,7 @@
   },
   "hub": {
     "badge": "NOVUS IGNIS VAKFI",
-    "title": "İnternetin temeli:<br><span class=\"gradient-text--fire\">insan onuru</span>",
+    "title": "<span class=\"gradient-text--fire\">İnsan onuruna</span><br>dayanan bir internet",
     "subtitle": "Çalışmalarımıza, en yüce değeri insan onuru ve bundan doğan mahremiyet ile özgürlük ihtiyaçları olan alternatif bir interneti birlikte oluşturarak başlıyoruz. Bu değerlerden iki çalışma yönü çıkarıyoruz: kişinin özel dijital alanı olan <strong>Suveria</strong> ve insanların buluşabileceği, birbirini anlayabileceği ve birlikte hareket edebileceği ortak, kamusal bir alan olan <strong>OmniForum</strong>.",
     "cta_manifesto": "Manifestoyu oku",
     "cta_docs": "Manifesto ve teknik raporlar",
@@ -130,7 +130,7 @@
       },
       "fundacja": {
         "badge": "VAKFIN İŞLEYİŞ İLKELERİ",
-        "desc": "Gerçek kullanıma göre ücretlendirme, bütçe, çalışma ve roller, menfaat sicili ve kurucunun yetkilerinin devri."
+        "desc": "Gerçek kullanım hesabı, bütçe, çalışma ve roller, menfaat sicili ve kurucunun yetkilerinin devri."
       },
       "benchmark": {
         "badge": "ARAŞTIRMA",

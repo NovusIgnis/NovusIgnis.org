@@ -75,7 +75,7 @@ Xem thêm: [tuyên ngôn, mục 2.5](../manifest.md#s2-5).
 
 ## Điều này có nghĩa gì với Suveria và OmniForum
 
-Từ các nguyên tắc này hình thành hai hướng bổ sung: Suveria được dự kiến là không gian riêng tư để suy nghĩ, sáng tạo, lập kế hoạch với trí tuệ số; OmniForum là không gian chung để trình bày lý lẽ và tìm hiểu góc nhìn khác. Suveria hiện là bản thiết kế, OmniForum có nguyên mẫu đầu tiên đang xây dựng. Mỗi người cần tự chọn điều giữ riêng, điều chia sẻ. Xem: [Suveria là gì](suveria.md) và [OmniForum là gì](omniforum.md).
+Từ các nguyên tắc này hình thành hai hướng bổ sung: Suveria được dự kiến là không gian riêng tư để suy nghĩ, sáng tạo, lập kế hoạch với trí tuệ số; OmniForum được dự kiến là không gian chung để trình bày lý lẽ và tìm hiểu góc nhìn khác. Suveria hiện là bản thiết kế, OmniForum có nguyên mẫu đầu tiên đang xây dựng. Mỗi người cần tự chọn điều giữ riêng, điều chia sẻ. Xem: [Suveria là gì](suveria.md) và [OmniForum là gì](omniforum.md).
 
 Xem thêm: [tuyên ngôn, “Chúng tôi đang ở đâu hôm nay”](../manifest.md#top).
 

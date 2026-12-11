@@ -2,6 +2,12 @@
  "dokument": "whitepaper-omniforum.md",
  "wersje": [
   {
+   "data": "2026-12-11",
+   "poprzednia": "2026-11-08",
+   "rodzaj": "przeklad",
+   "opis": "Correção da tradução: melhorámos a redação de várias frases para que a tradução siga mais fielmente o original polaco e uniformizámos os nomes dos conceitos com os outros textos do site. O original polaco não mudou (versão de 8 de novembro de 2026)."
+  },
+  {
    "data": "2026-11-08",
    "poprzednia": "2026-10-31",
    "opis": "Mudamos a grafia do nome Omniforum para OmniForum, assim como nos nomes OmniActa e OmniVox. Fora isso, o conteúdo do documento não mudou. Versão: 8 de novembro de 2026."

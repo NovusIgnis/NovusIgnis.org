@@ -28,7 +28,7 @@ Anggaran dasar, yaitu hukum yayasan, mencantumkan lima tujuan dalam § 5. Dua di
 
 Inilah benih Pilar II dan III dalam anggaran dasar.
 
-Perubahan anggaran dasar Z1 yang direncanakan dimaksudkan memperluas tujuan. Versi terdahulu yang telah dicabut menyebut antara lain rekayasa siklus tertutup, pertanian berkelanjutan dan kemandirian pangan, serta perwalian ruang; kami ingin kembali ke isi ini ketika diperlukan untuk langkah berikutnya. Sebelum itu, kegiatan di luar tujuan saat ini tidak dimungkinkan.
+Perubahan anggaran dasar Z1 yang direncanakan dimaksudkan memperluas tujuan. Versi terdahulu yang telah dicabut menyebut antara lain rekayasa siklus tertutup, pertanian berkelanjutan dan swasembada pangan, serta perwalian ruang; kami ingin kembali ke isi ini ketika diperlukan untuk langkah berikutnya. Sebelum itu, kegiatan di luar tujuan saat ini tidak dimungkinkan.
 
 Selengkapnya: [anggaran dasar, § 5](../statut/statut-2026-09-28.md#par-5) dan [daftar perubahan anggaran dasar, Z1](../statut/rejestr-zmian.md).
 
@@ -36,7 +36,7 @@ Selengkapnya: [anggaran dasar, § 5](../statut/statut-2026-09-28.md#par-5) dan [
 
 Kami memulai pengembangan dari Pilar I, dan dana pertama dari anggaran bersama serta sumber daya komputasi yang tersedia akan kami arahkan ke komitmen dasarnya. Peluncuran penuh Pilar II dan III serta pendanaan proyeknya dari anggaran bersama memerlukan tiga syarat sekaligus. Untuk masing-masing, kami menyatakan kapan akan dianggap terpenuhi.
 
-1. **Pemungutan suara yang berfungsi.** OmniForum dengan pemungutan suara yang mengikat, yaitu hasilnya dilaksanakan yayasan (konsultasi tidak cukup). Kami ingin mendasarkannya pada bukti tanpa pengetahuan: cara mengonfirmasi hak suara tanpa mengungkap siapa memilih apa. Pilihan direncanakan tetap rahasia, suara dapat diperiksa apakah telah diperhitungkan, dan setiap orang yang berhak memiliki satu suara yang sah dan dihitung. Terpenuhi setelah setidaknya satu pemungutan suara yang mengikat ketika uji publik berhadiah tidak berhasil memberikan suara kedua dengan hak yang sama ataupun mengaitkan suara dengan seseorang.
+1. **Pemungutan suara yang berfungsi.** OmniForum dengan pemungutan suara yang mengikat, yaitu hasilnya dilaksanakan yayasan (konsultasi tidak cukup). Kami ingin mendasarkannya pada bukti tanpa pengetahuan: cara mengonfirmasi hak suara tanpa mengungkap siapa memilih apa. Sistem ini dirancang agar pilihan tetap rahasia, suara dapat diperiksa apakah telah diperhitungkan, dan setiap orang yang berhak memiliki satu suara yang sah dan dihitung. Terpenuhi setelah setidaknya satu pemungutan suara yang mengikat ketika uji publik berhadiah tidak berhasil memberikan suara kedua dengan hak yang sama ataupun mengaitkan suara dengan seseorang.
 2. **Cadangan.** Dana yang benar-benar terkumpul untuk setidaknya enam bulan pemeliharaan Suveria dan OmniForum, tetap utuh setelah seluruh anggaran proyek baru disisihkan. Terpenuhi ketika rekening terpisah menyimpan enam kali rata-rata biaya bulanan pemeliharaan dari tiga bulan terakhir, dan jumlahnya kami tampilkan setiap bulan dalam daftar.
 3. **Keputusan komunitas.** Pemungutan suara terbuka bagi seluruh komunitas yang berhak dengan kedudukan setara. Terpenuhi ketika komunitas menyetujui usulan konkret beserta anggaran, dampak terhadap cadangan, dan kriteria penghentian.
 
@@ -58,7 +58,7 @@ Selengkapnya: [whitepaper prinsip yayasan, bagian 8.2](../whitepaper-zasady-fund
 
 ## Prinsip yang kami pegang
 
-- **Setiap tahap seharusnya memberi manfaat pada dirinya sendiri**, juga jika visi lebih jauh memerlukan perubahan. Ruang pribadi untuk bekerja, alat yang memudahkan pemahaman perselisihan, atau pelajaran yang dijelaskan dengan baik dari percobaan gagal memiliki nilai terlepas dari apa yang terjadi selanjutnya.
+- **Setiap tahap seharusnya memberi manfaat tersendiri**, juga jika visi lebih jauh memerlukan perubahan. Ruang pribadi untuk bekerja, alat yang memudahkan pemahaman perselisihan, atau pelajaran yang dijelaskan dengan baik dari percobaan gagal memiliki nilai terlepas dari apa yang terjadi selanjutnya.
 - **Pilar I mendapat prioritas.** Kami tidak akan mengubah prinsip "kami tidak meluncurkan pilar selanjutnya tanpa ketiga syarat" tanpa mengubah manifesto.
 - **Komunitas menentukan urutan.** Setelah fondasinya aman, komunitas akan menentukan urutan pekerjaan selanjutnya melalui pemungutan suara; pengembangan berkelanjutan pilar selanjutnya memerlukan keputusannya.
 - **Kami melihat melampaui diri sendiri.** Dalam menilai kegiatan, kami mempertimbangkan orang di luar komunitas kita, generasi mendatang, dan lingkungan.

@@ -27,7 +27,7 @@ Per saperne di più: [whitepaper di OmniForum, capitolo 1](../whitepaper-omnifor
 
 Cominci con un normale testo e l'intelligenza digitale propone come scomporlo in singoli pensieri e concetti.  Per esempio la frase «Vale la pena piantare alberi nella nostra via, perché fanno ombra, anche se vanno annaffiati» contiene tre pensieri: la conclusione «vale la pena piantare alberi», la sua giustificazione «gli alberi fanno ombra» e la riserva «gli alberi vanno annaffiati», costruiti da concetti come «albero», «ombra» e «annaffiare». Il whitepaper chiama i concetti atomi e i pensieri molecole. Accanto a ogni pensiero si vede da quale passo dell'intervento proviene.
 
-In una disputa spesso ci irritiamo a vicenda non per cattiva volontà, ma perché una frase porta con sé più presupposti e ognuno risponde a uno diverso. Una semplice domanda, «quindi vuoi dire questo e quest'altro, ti ho capito bene?», cambia il tono della conversazione da entrambe le parti, ed è proprio questo riflesso che deve sostenere tutto lo strato tecnico di OmniForum.
+In una disputa spesso ci irritiamo a vicenda non per cattiva volontà, ma perché una frase porta con sé più presupposti e ognuno risponde a uno diverso. Una semplice domanda, «quindi vuoi dire questo e quest'altro, ti ho capito bene?», cambia il tono della conversazione da entrambe le parti, ed è proprio questo riflesso che tutto lo strato tecnico di OmniForum deve sostenere.
 
 Poi correggi i punti in cui il modello potrebbe essersi allontanato dalla tua intenzione, confermi l'interpretazione e pubblichi consapevolmente (il whitepaper chiama questo passo laboratorio Ignis, mentre il manifesto chiama il momento stesso della pubblicazione Cerimonia Ignis). In seguito la comunità esamina il pensiero, aggiunge argomenti, fonti e riserve e cerca una conclusione condivisa (nel whitepaper: Formatio e Consensus); anche una disputa descritta onestamente è un risultato di questo lavoro. Confermare significa solo che riconosci il tuo pensiero nella scomposizione, non che hai ragione. Puoi anche lasciare il tuo intervento intero, senza suddividerlo.
 
@@ -62,7 +62,7 @@ Per saperne di più: [whitepaper di OmniForum, capitolo 8](../whitepaper-omnifor
 
 ## La privacy e le parole altrui
 
-Ogni pensiero può trovarsi in uno di tre luoghi: nello spazio privato di Suveria, in un gruppo scelto dalla persona oppure pubblicamente in OmniForum; spostarlo da uno spazio all’altro richiede sempre una conferma esplicita. Per leggere non serve un account e si può pubblicare con uno pseudonimo stabile.
+Ogni pensiero può trovarsi in uno di tre luoghi: nello spazio privato di Suveria, in un gruppo scelto dalla persona oppure pubblicamente in OmniForum; portarlo oltre richiede sempre una conferma esplicita. Per leggere non serve un account e si può pubblicare con uno pseudonimo stabile.
 
 Le persone hanno diritto alla privacy anche quando qualcun altro le cita. Se qualcuno attribuisce a una persona un intervento senza una fonte pubblica, per esempio tratto da una conversazione privata, lo si può segnalare e, fino al chiarimento, quell'intervento non è visibile pubblicamente. Un intervento con una fonte pubblica resta, ma l'autore può aggiungere accanto una rettifica o la propria posizione attuale; il diritto di cambiare idea non cancella la storia, ma permette di integrarla.
 

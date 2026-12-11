@@ -29,7 +29,7 @@ Per saperne di più: [whitepaper di OmniForum, capitolo 5](../whitepaper-omnifor
 
 La mappa deve aprirsi con calma. All'inizio vedi una sola conclusione principale con una breve descrizione della sua forza e, sotto, alcuni percorsi di giustificazione tra cui scegliere. Puoi aprire quello che risponde al tuo dubbio, tornare indietro oppure concludere; in ogni momento si può arrivare all'intervento originale. Una disputa descritta onestamente è un frutto della conversazione prezioso quanto una soluzione comune.
 
-Quando torni a un tema dopo una settimana o un anno, devi vedere solo ciò che è cambiato: nuove esperienze, correzioni, risultati delle prove e domande ancora aperte. Dopo aver esaminato le modifiche, ricevi un'indicazione chiara che non c'è altro e puoi tornare tranquillamente alle tue occupazioni.
+Quando torni a un tema dopo una settimana o un anno, la mappa deve mostrarti solo ciò che è cambiato: nuove esperienze, correzioni, risultati delle prove e domande ancora aperte. Dopo aver esaminato le modifiche, ricevi un'indicazione chiara che non c'è altro e puoi tornare tranquillamente alle tue occupazioni.
 
 Per saperne di più: [whitepaper di OmniForum, capitolo 5](../whitepaper-omniforum.md#s5) e [punto 1.1](../whitepaper-omniforum.md#s1-1).
 

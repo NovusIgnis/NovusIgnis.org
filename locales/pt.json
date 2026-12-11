@@ -10,7 +10,7 @@
     "text1_1": "No início, as pessoas se reuniam em torno do fogo.",
     "text1_2": "Dava calor, luz e comunidade.",
     "text2_1": "A inveja tomou os deuses.",
-    "text2_2": "Zeus olhava seu fogo com desprezo.",
+    "text2_2": "Zeus olhava o fogo deles com desprezo.",
     "text3_1": "E o apagou com um só sopro.",
     "text3_2": "Saber, liberdade e calor se foram.",
     "text4_1": "A humanidade voltou à escuridão.",
@@ -53,7 +53,7 @@
   "act4": {
     "text2": "Só que desta vez...",
     "text3": "Um único titã não basta.",
-    "text4_top": "É preciso mais.",
+    "text4_top": "São precisos muitos.",
     "text4_bottom": "E somos muitos.",
     "text5": "Todos somos Prometeu.",
     "text6": "Desta vez, somos o titã."
@@ -75,7 +75,7 @@
       "title": "Suveria e OmniForum",
       "r1_h": "Espaço privado",
       "r2_h": "Compreensão compartilhada",
-      "r3_h": "Serviços próximos do custo"
+      "r3_h": "Serviços a preços próximos do custo"
     },
     "col2": {
       "badge": "PILAR II · DIREÇÃO",
@@ -97,7 +97,7 @@
       "badge": "PRIMEIRO PASSO · SUVERIA",
       "title": "Começamos pelo seu espaço digital privado",
       "text": "Como um quarto seu, acolhedor: você entra, fecha a porta e pode organizar tranquilamente seus assuntos, pensamentos e planos. Projetamos a Suveria para que ninguém observe você lá e a inteligência digital só ajude quando você quiser.",
-      "highlight": "Cada afirmação que fazemos sobre proteção precisa poder ser verificada. Onde ainda não a cumprimos, dizemos isso claramente.",
+      "highlight": "Cada compromisso de proteção que assumimos deve poder ser verificado. Onde ainda não o cumprimos, dizemos isso claramente.",
       "link": "Leia o whitepaper da Suveria →"
     }
   },
@@ -159,9 +159,9 @@
     "cta_today": "Onde estamos hoje",
     "today": {
       "title": "Onde estamos hoje",
-      "works": "Em funcionamento",
+      "works": "Funciona",
       "works_text": "A fundação está registrada, e o manifesto e os whitepapers estão publicados. O botão “Tenho uma observação” funciona em cada frase dos documentos.",
-      "project": "Em projeto",
+      "project": "Projeto",
       "project_text": "O OmniForum tem um primeiro protótipo em construção, e a Suveria é um projeto.",
       "hypothesis": "Hipótese",
       "hypothesis_text": "O cálculo de custos é uma hipótese a verificar: mesmo um pequeno grupo pode ter mais inteligência digital por dólar do que em serviços fechados, com privacidade que pode ser verificada.",
@@ -200,7 +200,7 @@
       "wait_btn": "Entre na lista",
       "wait_note": "Basta enviar uma mensagem com o assunto pronto. Usaremos o endereço apenas para essa única mensagem e o removeremos imediatamente a seu pedido. <a href=\"twoje-dane.html\">Seus dados</a>",
       "read_title": "Leia mais",
-      "read_text": "Comece com uma breve introdução ou leia o manifesto e os whitepapers. Você também pode entregá-los ao seu modelo para ler e perguntar sobre nossos pontos mais fracos.",
+      "read_text": "Comece com uma breve introdução ou leia o manifesto e os whitepapers. Você também pode pedir ao seu modelo que os leia e perguntar a ele quais são os nossos pontos mais fracos.",
       "read_btn": "Novus Ignis em poucas palavras",
       "read_docs": "Manifesto e whitepapers",
       "join_title": "Inscreva-se para participar",

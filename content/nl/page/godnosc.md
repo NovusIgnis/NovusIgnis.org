@@ -37,7 +37,7 @@ In technologie moet dat het volgende betekenen:
 - Gesprekken, notities en plannen moeten in versleutelde containers blijven: verzamelingen gegevens die alleen met een sleutel kunnen worden geopend, een geheime code die uitsluitend de gebruiker kent.
 - Opslag op gekozen servers, bijvoorbeeld voor reservekopieën, moet een bewuste keuze zijn. Gegevens moeten vóór verzending op het apparaat worden versleuteld en de aanbieder moet ze bewaren in een vorm die de aanbieder zelf niet kan lezen.
 
-We streven naar volledige privacy in zo'n ruimte, ook tegenover de beheerder van de dienst, op basis van bescherming die onafhankelijk kan worden getoetst. Voor elke oplossing zullen we de reikwijdte van de bescherming, haar aannames en bekende beperkingen duidelijk beschrijven.
+We streven naar volledige privacy in zo'n ruimte, ook tegenover de operator van de dienst, op basis van bescherming die onafhankelijk kan worden getoetst. Voor elke oplossing zullen we de reikwijdte van de bescherming, haar aannames en bekende beperkingen duidelijk beschrijven.
 
 Suveria, die deze ruimte moet verwezenlijken, is nu een ontwerp.
 

@@ -253,7 +253,7 @@
         "confidential APIs",
         "confidential execution"
       ],
-      "definicja": "Processing in a hardware-isolated part of a server that its administrator cannot read, which the application can check before sending a conversation. This protection depends on processor manufacturers and has known limits.",
+      "definicja": "Processing in a hardware-isolated part of a server, a part that the server’s administrator cannot read; the application can check this before sending a conversation. This protection depends on processor manufacturers and has known limits.",
       "zrodlo": "manifest.md#s3-1",
       "zrodlo_opis": "manifesto, section 3.1"
     },
@@ -304,7 +304,7 @@
         "board's transitional pool",
         "transitional pool"
       ],
-      "definicja": "A transitional authorization for the board to fund small initiatives of the further pillars: each month the pool grows by at most 5% of new, free income after covering costs, commitments and the Pillar I safeguard, and it expires as soon as binding voting is launched.",
+      "definicja": "A transitional authorization for the board to fund small initiatives of the further pillars: each month the pool grows by at most 5% of new, unencumbered income remaining after covering costs, commitments and the Pillar I safeguard, and it expires as soon as binding voting is launched.",
       "zrodlo": "manifest.md#s6-3",
       "zrodlo_opis": "manifesto, section 6.3"
     },

@@ -15,7 +15,7 @@ Saat ini Suveria masih berupa rancangan. Semua uraian berikut menjelaskan cara k
 
 Selengkapnya: [manifesto, bagian 2.2](../manifest.md#s2-2) dan [bagian 3.1](../manifest.md#s3-1).
 
-## Pihak yang menjadi sasaran perlindungan dan batasnya
+## Ancaman dari siapa saja yang hendak diatasi oleh Suveria, dan mana yang berada di luar cakupannya?
 
 Kami melindungi konten percakapan dan berkas, riwayat serta ingatan asisten, kunci (yaitu rangkaian karakter rahasia yang membuka data terenkripsi), data penagihan, dan metadata, yaitu informasi tentang sambungan itu sendiri: waktu, alamat jaringan, dan ukuran permintaan.
 
@@ -41,7 +41,7 @@ Suveria dimaksudkan terdiri atas aplikasi pada perangkat Anda, gerbang (bagian s
 Dalam opsi yang dituju, satu pesan dimaksudkan menempuh jalur berikut:
 
 1. Aplikasi mengunduh uraian rilis yang disetujui dan memeriksa atestasi server.
-2. Aplikasi membandingkan pengesahan itu dengan kebijakan terbuka. Kunci untuk mengenkripsi pesan harus terikat padanya.
+2. Aplikasi membandingkan pengesahan itu dengan kebijakan terbuka. Kunci untuk mengenkripsi pesan harus terikat pada pengesahan itu.
 3. Hanya setelah pemeriksaan berhasil, aplikasi membuat sambungan terenkripsi. Ketidaksesuaian menghentikan pengiriman data; peralihan ke opsi lain memerlukan pilihan sadar Anda.
 4. Lingkungan memproses permintaan dengan akses terbatas ke jaringan dan alat, mengembalikan hasil, lalu menghapus data kerja sesuai kebijakan yang diterbitkan.
 5. Percakapan atau ingatan hanya disimpan dalam cakupan yang Anda pilih.

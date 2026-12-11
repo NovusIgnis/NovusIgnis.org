@@ -2,6 +2,12 @@
  "dokument": "whitepaper-materialy-i-benchmark.md",
  "wersje": [
   {
+   "data": "2026-12-11",
+   "poprzednia": "2026-11-08",
+   "rodzaj": "przeklad",
+   "opis": "Translation correction: we improved the wording of a number of sentences so that the translation follows the Polish original more closely, and we aligned the names of terms with the other texts on the site. The Polish original has not changed (version of 8 November 2026)."
+  },
+  {
    "data": "2026-11-08",
    "poprzednia": "2026-10-31",
    "opis": "We changed the spelling of the name Omniforum to OmniForum, in the same way as in the names OmniActa and OmniVox. Otherwise the content of the document has not changed. Version: 8 November 2026."

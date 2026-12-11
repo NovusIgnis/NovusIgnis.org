@@ -17,7 +17,7 @@ Daha fazlası: [Suveria teknik raporu, 9. bölüm](../whitepaper-suveria.md#s9).
 
 Tasarımın temeli, bağımsız çalıştırılmalarına izin veren koşullarla sunulan açık modellerdir. Böylece vakıf bunları fiilen maliyetine sunabilir; ileride kendi modellerini geliştirme olanağıyla birlikte, mevcut modelleri kullanmak için özel bir ortama odaklanabilir.
 
-Başlangıçta bunları gizlilik korumalı bilgi işlem sağlayıcılarında, maliyet hesabı ve koşullar haklı çıkarırsa da kendi sunucularımızda kullanmak istiyoruz. Manifesto, Suveria için “dijital zekâyla özel olarak çalışmak için elimizdeki en iyi yoldur, kendi başına bir amaç değildir” diyor: modeller kişinin kendi cihazına sığarsa veya daha iyi koruma yolu ortaya çıkarsa bu yolun bir bölümü gereksiz hâle gelecek.
+Başlangıçta bunları gizlilik korumalı bilgi işlem sağlayıcılarında, maliyet hesabı ve koşullar haklı çıkarırsa da kendi sunucularımızda kullanmak istiyoruz. Manifesto, Suveria için “dijital zekâyla mahremiyet içinde çalışmak için elimizdeki en iyi yoldur, kendi başına bir amaç değildir” diyor: modeller kişinin kendi cihazına sığarsa veya daha iyi koruma yolu ortaya çıkarsa bu yolun bir bölümü gereksiz hâle gelecek.
 
 Daha fazlası: [manifesto, 3.1. madde](../manifest.md#s3-1) ve [Suveria teknik raporu, 6. bölüm](../whitepaper-suveria.md#s6).
 

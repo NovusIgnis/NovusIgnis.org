@@ -13,7 +13,7 @@ Halaman ini menjelaskan makna "martabat" dalam manifesto Novus Ignis dan apa yan
 
 Kami memandang martabat manusia sebagai nilai yang tidak bergantung pada kecakapan, produktivitas, kekayaan, pandangan, maupun kegunaannya bagi orang lain. Setiap orang berhak mendapat penghormatan dan tempatnya sendiri di dunia, juga dalam masa depan ketika kecerdasan digital mungkin melampaui kita dalam penalaran etis. Perilaku etis tetap menjadi arah untuk memperbaiki diri, bukan ujian yang menentukan kelayakan mendapat penghormatan.
 
-Manifesto menyebut kepedulian terhadap martabat sebagai kasih, meskipun setiap orang dapat mengungkapkannya dengan bahasanya sendiri. Pendiri menulis tentangnya sebagai pribadi: etika yang disebut "secara singkat sebagai kasih: kepedulian terhadap martabat setiap orang di antara kita". Kami ingin mewujudkannya dalam kehidupan sehari-hari dan kerja sama, mulai dari dunia digital.
+Manifesto menyebut kepedulian terhadap martabat sebagai kasih, meskipun setiap orang dapat mengungkapkannya dengan bahasanya sendiri. Pendiri menulis tentang hal ini dengan menggunakan kata ganti orang pertama: etika yang disebut "secara singkat sebagai kasih: kepedulian terhadap martabat setiap orang di antara kita". Kami ingin mewujudkannya dalam kehidupan sehari-hari dan kerja sama, mulai dari dunia digital.
 
 Selengkapnya: [manifesto, bab 2](../manifest.md#s2) dan [bagian 1.1](../manifest.md#s1-1).
 
@@ -35,7 +35,7 @@ Dalam penerapannya pada teknologi, hal ini direncanakan sebagai berikut:
 
 - Perangkat milik pengguna sendiri dimaksudkan menjadi tempat utama penyimpanan materi pribadi.
 - Percakapan, catatan, dan rencana dimaksudkan tetap berada dalam kontainer terenkripsi: kumpulan data yang hanya dapat dibuka dengan kunci, yaitu kode rahasia yang hanya diketahui pengguna.
-- Penyimpanan pada server pilihan, misalnya untuk cadangan, dimaksudkan sebagai pilihan sadar. Data dimaksudkan dienkripsi pada perangkat sebelum dikirim, dan penyedia menyimpannya dalam bentuk yang tidak dapat dibacanya sendiri.
+- Penyimpanan pada server pilihan, misalnya untuk cadangan, dimaksudkan sebagai pilihan sadar. Data dimaksudkan dienkripsi pada perangkat sebelum dikirim, dan penyedia dimaksudkan menyimpannya dalam bentuk yang tidak dapat dibacanya sendiri.
 
 Kami berupaya mencapai privasi penuh bagi ruang ini, juga terhadap operator layanan, berdasarkan mekanisme pengamanan yang dapat diperiksa secara independen. Untuk setiap solusi, kami akan menjelaskan dengan jelas cakupan perlindungan, asumsi, dan keterbatasan yang diketahui.
 

@@ -1,6 +1,6 @@
 ---
 tytul: Suveria là gì
-opis: Không gian riêng tư làm việc với trí tuệ số do quỹ thiết kế: những gì dự kiến có thể làm, những gì dự kiến được bảo vệ và giai đoạn hiện tại
+opis: Không gian riêng tư làm việc với trí tuệ số do quỹ thiết kế: những gì dự kiến có thể làm, những rủi ro mà Suveria dự kiến sẽ giúp người dùng phòng tránh và giai đoạn hiện tại
 grupa: suveria
 kolejnosc: 1
 menu: Suveria là gì
@@ -15,9 +15,9 @@ Suveria hiện là một bản thiết kế. Nó được tạo ra để có th�
 
 Xem thêm: [sách trắng Suveria, chương 1](../whitepaper-suveria.md#s1).
 
-## Những gì chúng tôi muốn có thể thực hiện
+## Những gì chúng tôi muốn trở nên khả thi
 
-Trong Suveria, chúng tôi muốn có thể:
+Trong Suveria, chúng tôi muốn mọi người có thể:
 
 - trò chuyện về chuyện cá nhân và công việc, đồng thời thấy cuộc trò chuyện được xử lý ở đâu và ai có thể xem;
 - làm việc với tài liệu và tệp riêng, lưu kết quả rồi chuyển nơi khác bằng định dạng mở;
@@ -64,7 +64,7 @@ Xem thêm: [sách trắng Suveria, chương 8](../whitepaper-suveria.md#s8). Xem
 
 ## Tình trạng công việc
 
-Sách trắng duy trì nhật ký kết quả ([chương 9](../whitepaper-suveria.md#s9)); tình trạng cuối cùng của nhật ký là ngày 15 tháng 11 năm 2026, còn chi tiết của từng thử nghiệm được ghi trong [hồ sơ của quỹ](acta.html). Ngày 9 và 10 tháng 11 đã diễn ra các thử nghiệm nghiệm thu đầu tiên của nguyên mẫu, trên một máy tính và với dữ liệu hư cấu: 4 trên 9 đạt, 5 đạt một phần. Từ ngày 10 tháng 11, Suveria thử nghiệm đã hoạt động; chỉ người sáng lập dùng nó, và chỉ cho nội dung không có dữ liệu cá nhân; mô hình trả lời tại một nhà cung cấp API bảo vệ tính bí mật bên ngoài. Từ ngày 13 tháng 11, người sáng lập còn thử trên hai máy tính của riêng mình một chương trình cục bộ có kho chứa được mã hóa (OmniArca) và bốn công cụ hằng ngày, với một chương trình giả thay cho mô hình; đây là kiểm tra tính dễ dùng, không phải thử nghiệm bảo vệ. Chúng tôi chưa thuê card đồ họa, và lần đo đầu tiên trên một card bảo vệ tính bí mật với mô hình nhỏ hơn vẫn còn ở phía trước.
+Sách trắng duy trì nhật ký kết quả ([chương 9](../whitepaper-suveria.md#s9)); tình trạng cuối cùng của nhật ký là ngày 15 tháng 11 năm 2026, còn chi tiết của từng thử nghiệm được ghi trong [hồ sơ của quỹ](acta.html). Ngày 9 và 10 tháng 11 đã diễn ra các thử nghiệm nghiệm thu đầu tiên của nguyên mẫu, trên một máy tính và với dữ liệu hư cấu: 4 trên 9 đạt, 5 đạt một phần. Từ ngày 10 tháng 11, Suveria thử nghiệm đã hoạt động; chỉ người sáng lập dùng nó, và chỉ cho nội dung không có dữ liệu cá nhân; mô hình trả lời tại một nhà cung cấp API bảo vệ tính bí mật bên ngoài. Từ ngày 13 tháng 11, người sáng lập còn thử trên hai máy tính của riêng mình một chương trình cục bộ có vùng chứa được mã hóa (OmniArca) và bốn công cụ hằng ngày, với một chương trình giả thay cho mô hình; đây là kiểm tra tính dễ dùng, không phải thử nghiệm bảo vệ. Chúng tôi chưa thuê card đồ họa, và lần đo đầu tiên trên một card bảo vệ tính bí mật với mô hình nhỏ hơn vẫn còn ở phía trước.
 
 Thử nghiệm quan trọng nhất: nhóm có quyền người vận hành cố đọc cuộc trò chuyện của tài khoản thử nghiệm có giấu các chuỗi ký tự bí mật. Nếu bất kỳ ai lấy được, kể cả chúng tôi, thử nghiệm không đạt.
 

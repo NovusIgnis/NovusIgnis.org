@@ -42,7 +42,7 @@ Il whitepaper propone sei passi. Situazione al 31 ottobre 2026: è una proposta,
 1. **Elenco dei poteri e degli accessi.** Descriviamo i poteri che il fondatore ha oggi e chi ha accesso a che cosa.
 2. **Regole.** Stabiliamo le regole per la scelta delle persone, la durata dei mandati, la revoca e la responsabilità.
 3. **Rapporto di prontezza**, cioè la valutazione di persone indipendenti sulla prontezza della fondazione al trasferimento del potere. Chi valuta la pubblica come rapporto.
-4. **Modifica dello statuto.** Introduciamo mandati a termine per il consiglio di amministrazione, la partecipazione della comunità alla scelta di chi gestisce la fondazione e l'estinzione dei poteri speciali del fondatore (modifica Z5 nel registro delle modifiche dello statuto).
+4. **Modifica dello statuto.** Introduciamo mandati a termine per il consiglio di amministrazione, la partecipazione della comunità alla scelta di chi gestisce la fondazione e la graduale estinzione dei poteri speciali del fondatore (modifica Z5 nel registro delle modifiche dello statuto).
 5. **Scelta delle persone.** All'inizio il primo consiglio di amministrazione composto da più persone e con un mandato a termine è nominato dal fondatore, dopo una selezione pubblica e una consultazione. I consigli successivi sono eletti dalla comunità.
 6. **Passaggio degli accessi.** Trasferiamo gli accessi e verifichiamo se il passaggio sia davvero concluso.
 

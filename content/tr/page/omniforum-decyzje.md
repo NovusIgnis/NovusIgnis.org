@@ -42,7 +42,7 @@ Daha fazlası: [vakıf senedi, § 8](../statut/statut-2026-09-28.md#par-8), [Omn
 
 Oy hakkına giden birkaç yol tasarlıyoruz. Hiçbiri biyometri gerektirmez. Oy vermek için gereken her şeyin ücretsiz olması amaçlanıyor; oy hakkı belgesini, dijital zekâyla çalışmak için kendi özel alanın olan Suveria’nın ücretsiz bölümünde, oy pusulasından ayrı saklayacaksın.
 
-İlk resmî yolun Avrupa dijital kimlik cüzdanı olması amaçlanıyor; çünkü korunan verileri vakfa aktarmadan, uzaktan, evden yetkiyi doğrulamaya olanak verir. Dolayısıyla başlangıçta, böyle cüzdanları kullanıma sundukları ölçüde Birlik ülkelerindeki kişiler bağlayıcı oy kullanabilecek. Diğer ülkelerdekilere konuşma ve danışmalar baştan açıktır; biyometri ve merkezi veri tabanı olmayan bir yol bulduğumuzda oy yolunu ekleyeceğiz.
+İlk resmî yolun Avrupa dijital kimlik cüzdanı olması amaçlanıyor; çünkü korunan verileri vakfa aktarmadan, uzaktan, evden yetkiyi doğrulamaya olanak verir. Dolayısıyla başlangıçta, böyle cüzdanları kullanıma sundukları ölçüde Birlik ülkelerinden kişiler bağlayıcı oy kullanabilecek. Diğer ülkelerdekilere konuşma ve danışmalar baştan açıktır; biyometri ve merkezi veri tabanı olmayan bir yol bulduğumuzda oy yolunu ekleyeceğiz.
 
 Araştırmak istediğimiz yollar:
 
@@ -94,7 +94,7 @@ Daha fazlası: [OmniForum teknik raporu, 8.5. madde](../whitepaper-omniforum.md#
 - Bunların hiçbiri cihazı, yetkiyi veya oy verenin kendisini oylama kapanana kadar kontrol eden kişiye karşı korumaz.
 -  Bu da oylama düzenlemesine yazacağımız tasarım ilkesidir: hiç kimse görüşleri veya vakfa ve yönetim kuruluna eleştirisi nedeniyle oy hakkını kaybetmez. Hiçbir yolu kullanamayan, konuşma ve danışmalara tam katılmaya devam eder; biz de yeni yollar ararız.
 
-Merkezi kimlik tabanı olmadan kişi başına bir oy, gizlilik ve tüm dünyaya erişimi tam olarak nasıl bağdaştıracağımızı henüz bilmiyoruz. “Bu uzun sürebilir ve bunu açıkça söylüyoruz.”
+Merkezi kimlik tabanı olmadan kişi başına bir oy, gizlilik ve dünyanın her yerinden erişimi tam olarak nasıl bağdaştıracağımızı henüz bilmiyoruz. “Bu uzun sürebilir ve bunu açıkça söylüyoruz.”
 
 Daha fazlası: [OmniForum teknik raporu, 8.2. madde](../whitepaper-omniforum.md#s8-2), [8.6. madde](../whitepaper-omniforum.md#s8-6), [8.7. madde](../whitepaper-omniforum.md#s8-7) ve [manifesto, 5.2. madde](../manifest.md#s5-2).
 

@@ -19,7 +19,7 @@ Más información: [manifiesto, apartado 1.1](../manifest.md#s1-1) y [apartado 1
 
 ## La dignidad como punto de partida
 
-Tratamos la dignidad humana como un valor independiente de las capacidades, la productividad, el patrimonio, las opiniones y la utilidad de una persona para los demás. Toda persona merece respeto y un lugar propio en el mundo, también en un futuro en el que la inteligencia digital pudiera superarnos en el razonamiento ético.
+Tratamos la dignidad humana como un valor independiente de las capacidades, la productividad, el patrimonio, las opiniones y la utilidad de una persona para los demás. Toda persona tiene derecho al respeto y a un lugar propio en el mundo, también en un futuro en el que la inteligencia digital pudiera superarnos en el razonamiento ético.
 
 Si una persona tiene dignidad, también tiene derecho a decidir sobre sí misma. Para elegir de forma consciente hay que conocer los hechos: cuando alguien los distorsiona u oculta deliberadamente, la elección solo parece nuestra. Por eso queremos facilitar el acceso a una visión lo más amplia posible del asunto, y corresponde a cada persona decidir cuánta atención quiere dedicarle.
 

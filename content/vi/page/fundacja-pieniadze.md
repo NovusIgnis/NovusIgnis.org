@@ -23,7 +23,7 @@ Dự phòng là tiền để riêng nhằm duy trì Suveria và OmniForum nếu 
 | --- | --- | --- |
 | Tiền thuộc về người dùng | Tiền trả trước chưa dùng của người tham gia | Chỉ cho dịch vụ của họ; có thể lấy lại |
 | Tiền được giao cho mục đích cụ thể | Khoản hiến tặng có mục đích chỉ định, như thí điểm Suveria | Chỉ mục đích ấy |
-| Cam kết đã nhận | Tiền đã dành cho chi tiêu dự kiến | Chỉ chi tiêu ấy |
+| Cam kết đã đưa ra | Tiền đã dành cho chi tiêu dự kiến | Chỉ chi tiêu ấy |
 | Bảo đảm duy trì dịch vụ | Dự phòng từ hiến tặng, cả làm tròn hóa đơn | Cho điều mà thiếu thì Suveria và OmniForum ngừng hoạt động |
 | Tiền tự do phân bổ | Đóng góp không chỉ định mục tiêu (hiến tặng, tài trợ, trợ cấp, gây quỹ), sau khi trừ mọi khoản trên | Mục tiêu mới, luôn ưu tiên Trụ cột I |
 
@@ -37,15 +37,15 @@ Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 4](../whitepa
 
 Quỹ không thu lợi từ dịch vụ. Bạn trả cho sử dụng thực tế cùng phần chi phí chung tính công bằng, thấy rõ trả cho gì và tự đặt giới hạn chi tiêu.
 
-Vì sao? § 10(4) điều lệ quy định: khoản thu từ hoạt động công ích có thu phí chỉ trang trải chi phí hoạt động ấy. Luật về hoạt động công ích cũng dẫn đến điều này: phí vượt chi phí sẽ biến thành hoạt động kinh doanh mà quỹ không tiến hành. Trước thu phí, chúng tôi sẽ kiểm tra bằng ý kiến pháp lý và thuế.
+Vì sao? § 10(4) điều lệ quy định: khoản thu từ hoạt động công ích có thu phí chỉ trang trải chi phí hoạt động ấy. Luật về hoạt động công ích cũng dẫn đến điều này: phí vượt chi phí sẽ biến hoạt động ấy thành hoạt động kinh doanh mà quỹ không tiến hành. Trước thu phí, chúng tôi sẽ kiểm tra bằng ý kiến pháp lý và thuế.
 
-Tiết kiệm làm giảm phí; phát triển, rà soát an toàn và dự phòng được tài trợ bằng hiến tặng. Chúng tôi sẽ giữ tiền trả trước ở tài khoản riêng, không dùng trang trải chi phí quỹ trước khi thực hiện dịch vụ. Giá bằng đô la vì chúng tôi mua năng lực tính toán bằng tiền ấy; sổ sách bằng złoty.
+Tiết kiệm làm giảm phí; phát triển, rà soát an toàn và dự phòng được tài trợ bằng hiến tặng. Chúng tôi sẽ giữ tiền trả trước ở tài khoản ngân hàng riêng, không dùng trang trải chi phí quỹ trước khi thực hiện dịch vụ. Giá bằng đô la vì chúng tôi mua năng lực tính toán bằng tiền ấy; sổ sách bằng złoty.
 
 Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 3](../whitepaper-zasady-fundacji.md#s3) và [tuyên ngôn, mục 6.1](../manifest.md#s6-1).
 
 ## Hiến tặng: riêng và tự nguyện
 
-Phí trang trải dịch vụ; hiến tặng là mọi khoản hơn, luôn tự nguyện và hiện riêng trên hóa đơn, sổ sách. Ba đường chính:
+Phí trang trải dịch vụ; mọi khoản đóng thêm ngoài mức phí ấy đều là khoản hiến tặng, luôn tự nguyện và hiện riêng trên hóa đơn, sổ sách. Ba đường chính:
 
 - **Làm tròn hóa đơn.** Khi tạo tài khoản, chúng tôi hỏi có muốn làm tròn từng hóa đơn lên đô la nguyên hoặc mức tương đương gần đó bằng tiền địa phương. Chênh lệch vào ngân sách chung và dự phòng duy trì dịch vụ. Chúng tôi không chọn thay ai; bạn có thể đổi bất cứ lúc nào.
 - **Hỗ trợ phát triển lớn hơn.** Quyết định riêng. Tiền vào ngân sách chung dự kiến do cộng đồng quyết định cách dùng; trước khởi động biểu quyết, áp dụng nguyên tắc dưới đây.
@@ -66,9 +66,9 @@ Chúng tôi cũng sẽ cho thấy tỷ lệ chi tiêu trực tiếp thực hiệ
 | Sổ ghi các khoản đóng góp và chi tiêu | Mọi đóng góp, chi tiêu với ngày, khoản tiền, mô tả | đang hoạt động |
 | Sổ ghi nhận lợi ích | Lợi ích và mối liên hệ người quản lý hoặc quyết định chi tiêu | sẽ được tạo |
 | Nhật ký quyết định | Quyết định quan trọng: mục tiêu, phương án, cơ sở, ngân sách, kết quả | sẽ được tạo |
-| Sổ sai lầm và bài học | Sai lầm quan trọng, hệ quả, bài học | sẽ được tạo |
+| Sổ lỗi và bài học | Sai lầm quan trọng, hệ quả, bài học | sẽ được tạo |
 | Sổ ghi thay đổi điều lệ | Phiên bản điều lệ, thay đổi dự kiến kèm lý giải | đang hoạt động |
-| Sổ chỉ được thêm mục | Mã băm các sổ khác cho phép phát hiện thay đổi âm thầm | sẽ được tạo |
+| Sổ chỉ cho phép ghi thêm | Mã băm các sổ khác cho phép phát hiện thay đổi âm thầm | sẽ được tạo |
 
 Chưa sổ nào ngoài sổ ghi thay đổi điều lệ hoạt động.
 
@@ -84,7 +84,7 @@ Trụ cột I ưu tiên. Trụ cột II “Hardware” (giải pháp vật chấ
 
 Mô hình mẫu biểu quyết, cam kết chưa nộp tiền hay số dư người khác không đáp ứng.
 
-Trước đó, sáng kiến nhỏ có điểm kết thúc xác định có hai đường. Quỹ tạm thời do ban điều hành quản lý là khoản nhỏ tạm thời ban có thể dành cho sáng kiến ngắn của trụ cột tiếp theo khi biểu quyết ràng buộc cộng đồng chưa hoạt động. Sáng kiến có mục đích chỉ định là dự án được trả bằng tiền đóng riêng cho nó.
+Trước đó, sáng kiến nhỏ có điểm kết thúc xác định có hai đường. Quỹ tạm thời do ban điều hành quản lý là khoản nhỏ tạm thời ban có thể dành cho sáng kiến ngắn của trụ cột tiếp theo khi cơ chế biểu quyết có tính ràng buộc của cộng đồng chưa đi vào hoạt động. Sáng kiến có mục đích chỉ định là dự án được trả bằng tiền đóng riêng cho nó.
 
 Quỹ tạm thời do ban điều hành quản lý tuân bốn quy tắc:
 
@@ -95,7 +95,7 @@ Quỹ tạm thời do ban điều hành quản lý tuân bốn quy tắc:
 
 Chúng tôi dự kiến công bố mỗi quyết định dùng khoản này, kể cả từ chối, kèm cơ sở lý giải.
 
-Đường thứ hai là sáng kiến có mục đích chỉ định: người hiến tặng và nhà tài trợ góp ngân sách riêng. Có thể bắt đầu khi toàn bộ chi phí đã được tiền thực nộp trang trải, có người thực hiện và dự phòng còn nguyên. Nếu ai muốn tài trợ hạ tầng khởi đầu, chúng tôi chỉ nhận dưới dạng sáng kiến có mục đích chỉ định: đủ chi phí, giải trình công khai, không ảnh hưởng quyết định và không quyền quảng bá. Qua đó, trước hết chúng tôi muốn trả chi phí cố định thí điểm Suveria và thử bảo vệ đầu tiên.
+Đường thứ hai là sáng kiến có mục đích chỉ định: người hiến tặng và nhà tài trợ góp ngân sách riêng. Có thể bắt đầu khi toàn bộ chi phí đã được tiền thực nộp trang trải, có người thực hiện và dự phòng còn nguyên. Nếu ai muốn tài trợ hạ tầng khởi đầu, chúng tôi chỉ nhận dưới dạng sáng kiến có mục đích chỉ định: đủ chi phí, giải trình công khai, không ảnh hưởng quyết định và không quyền quảng bá. Qua đó, trước hết chúng tôi muốn trả chi phí cố định thí điểm Suveria và các đợt thử nghiệm đầu tiên đối với các biện pháp bảo vệ.
 
 Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 8](../whitepaper-zasady-fundacji.md#s8), [mục 8.2](../whitepaper-zasady-fundacji.md#s8-2) và [mục 8.3](../whitepaper-zasady-fundacji.md#s8-3); [tuyên ngôn, mục 6.3](../manifest.md#s6-3).
 
@@ -106,7 +106,7 @@ Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 8](../whitepa
 - Đóng tiền không cho thêm phiếu, quyền quản lý, truy cập dữ liệu người dùng hay quyền quảng bá trong dịch vụ. Bổ nhiệm vào ban điều hành vì năng lực, không bao giờ vì đóng tiền.
 - Không nhận lợi ích kèm điều kiện quảng bá, giới thiệu hoặc nhượng bộ quyết định.
 - Hỗ trợ cá nhân cho người cùng kiến tạo, như nhà ở, thực phẩm, chữa bệnh, không từ tài sản quỹ, không qua tài khoản quỹ; đi trực tiếp giữa mọi người, như qua nền tảng bảo trợ. Điều lệ cấm dùng tài sản quỹ cho thành viên cơ quan và tình nguyện viên theo nguyên tắc khác với người thứ ba. Hỗ trợ ấy cho người quản lý quỹ vào sổ ghi nhận lợi ích.
-- Số dư người dùng không được nhận lại không vào ngân sách quỹ.
+- Số dư người dùng chưa nhận lại không vào ngân sách quỹ.
 
 Xem thêm: [sách trắng về nguyên tắc của quỹ, chương 3](../whitepaper-zasady-fundacji.md#s3), [chương 6](../whitepaper-zasady-fundacji.md#s6) và [chương 7](../whitepaper-zasady-fundacji.md#s7).
 

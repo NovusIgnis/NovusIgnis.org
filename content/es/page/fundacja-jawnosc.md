@@ -11,7 +11,7 @@ Esta página cuenta cómo queremos mostrar nuestro trabajo: qué anotamos sobre 
 
 Una fundación que pide confianza a las personas debería permitir comprobar cómo toma decisiones, cómo repara errores y cómo cambia sus propias reglas. Queremos que se pueda entender quién toma las decisiones, de qué recursos dispone, de dónde procede su facultad para decidir y cómo evaluar sus acciones.
 
-**Estado al 12 de noviembre de 2026.** Funcionan cuatro registros: el registro de ingresos y gastos, el registro de modificaciones de los estatutos y, en los [registros de la fundación](acta.html), el registro de decisiones y el registro de errores. Por ahora, el registro de solo adición abarca únicamente estos registros de la fundación, y el registro de beneficios todavía no existe; a continuación describimos qué contendrán.
+**Estado al 12 de noviembre de 2026.** Funcionan cuatro registros: el registro de ingresos y gastos, el registro de modificaciones de los estatutos y, en el [archivo de la fundación](acta.html), el registro de decisiones y el registro de errores. Por ahora, el registro de solo adición abarca únicamente lo publicado en el archivo de la fundación, y el registro de beneficios todavía no existe; a continuación describimos qué contendrán.
 
 Más información: [whitepaper de los principios de la fundación, capítulo 12](../whitepaper-zasady-fundacji.md#s12) y [manifiesto, apartado 7.1](../manifest.md#s7-1).
 
@@ -21,8 +21,8 @@ Más información: [whitepaper de los principios de la fundación, capítulo 12]
 | --- | --- | --- |
 | Registro de ingresos y gastos | Cada ingreso y cada gasto con su fecha, importe y descripción | [funciona](fundacja-rejestr.md) |
 | Registro de beneficios | Los beneficios y vínculos de las personas que gestionan la fundación, deciden sobre sus gastos o la representan | se creará |
-| Registro de decisiones | Las decisiones importantes: objetivo, variantes, fundamento, presupuesto y, después, su resultado | [funciona en los registros de la fundación](acta.html) |
-| Registro de errores y conclusiones | Los errores importantes, sus efectos y lo que hemos aprendido de ellos | [funciona en los registros de la fundación](acta.html) |
+| Registro de decisiones | Las decisiones importantes: objetivo, variantes, fundamento, presupuesto y, después, su resultado | [funciona en el archivo de la fundación](acta.html) |
+| Registro de errores y conclusiones | Los errores importantes, sus efectos y lo que hemos aprendido de ellos | [funciona en el archivo de la fundación](acta.html) |
 | Registro de modificaciones de los estatutos | Las versiones de los estatutos y las modificaciones previstas con su justificación | funciona |
 | Registro de solo adición | Las huellas (sumas de comprobación breves) de los demás registros, que revelan cualquier cambio silencioso | [funciona para OmniActa](https://github.com/NovusIgnis/OmniActa/blob/main/chain.jsonl) |
 
@@ -32,7 +32,7 @@ Más información: [whitepaper de los principios de la fundación, capítulo 4](
 
 ## El registro de beneficios en palabras sencillas
 
-El registro incluirá a las personas que gestionan la fundación, deciden sobre los gastos y las contrataciones o la representan, solo en el ámbito de esas funciones. Los ingresos privados y las relaciones ajenas a la función siguen siendo privados. Registramos las prestaciones recibidas por la función: por ejemplo, un vuelo o alojamiento para una conferencia pagados por una empresa, regalos y apoyo mediante plataformas de mecenazgo y pagos directos. Mostramos de forma agregada el apoyo de particulares y por su nombre el de empresas e instituciones. La descripción agregada no exime de evaluar los conflictos de intereses, es decir, situaciones en las que alguien decide sobre un asunto de una persona o empresa de la que ha recibido algo: si quien brinda apoyo solicita un contrato de la fundación, revelamos ese vínculo.
+El registro incluirá a las personas que gestionan la fundación, deciden sobre los gastos y las contrataciones o la representan, solo en el ámbito de esas funciones. Los ingresos privados y las relaciones ajenas a la función siguen siendo privados. Registramos las prestaciones recibidas en relación con la función: por ejemplo, un vuelo o alojamiento para una conferencia pagados por una empresa, regalos y apoyo mediante plataformas de mecenazgo y pagos directos. Mostramos de forma agregada el apoyo de particulares y por su nombre el de empresas e instituciones. La descripción agregada no exime de evaluar los conflictos de intereses, es decir, situaciones en las que alguien decide sobre un asunto de una persona o empresa de la que ha recibido algo: si quien brinda apoyo solicita un contrato de la fundación, revelamos ese vínculo.
 
 ¿Qué sucede con los regalos?
 
@@ -76,7 +76,7 @@ Más información: [manifiesto, apartado 8.1](../manifest.md#s8-1) y [whitepaper
 
 ## Disputas y objeciones
 
-El objetivo es que una disputa sobre una decisión sea examinada por una persona u órgano independiente de quien la tomó y la ejecuta. Mientras la fundación tenga solo una junta directiva, publicamos cada objeción junto con la respuesta pública de la junta; cuando la junta tiene más miembros, la persona a la que se refiere el asunto se aparta de su resolución. Se puede recurrir la resolución. La protección de la privacidad puede limitar los detalles del registro público, pero no exime de responsabilidad.
+El objetivo es que una disputa sobre una decisión sea examinada por una persona u órgano independiente de quien la tomó y la ejecuta. Mientras la junta directiva sea el único órgano de la fundación, publicamos cada objeción junto con la respuesta pública de la junta; cuando la junta tiene más miembros, la persona a la que se refiere el asunto se aparta de su resolución. Se puede recurrir la resolución. La protección de la privacidad puede limitar los detalles del registro público, pero no exime de responsabilidad.
 
 Más información: [whitepaper de los principios de la fundación, apartado 12.3](../whitepaper-zasady-fundacji.md#s12-3).
 

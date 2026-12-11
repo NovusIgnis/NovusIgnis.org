@@ -62,7 +62,7 @@ More: [OmniForum whitepaper, chapter 8](../whitepaper-omniforum.md#s8).
 
 ## Privacy and other people's words
 
-Each thought can be in one of three places: in the private space of Suveria, in a group that someone has chosen themselves, or publicly in OmniForum; moving it further always requires explicit confirmation. You do not need an account to read, and you can publish under a permanent pseudonym.
+Each thought can be in one of three places: in the private space of Suveria, in a group that someone has chosen themselves, or publicly in OmniForum; moving it further always requires explicit confirmation. You do not need an account to read, and you can publish under a consistent pseudonym.
 
 People have a right to privacy also when someone else quotes them. If someone attributes a statement to another person without a public source, for example from a private conversation, this can be reported, and until the matter is clarified such a statement is not publicly visible. A statement with a public source remains, but its author can add a correction or their current position next to it; the right to change one's mind does not erase history, but it does allow history to be supplemented.
 

@@ -96,7 +96,7 @@
     "suveria": {
       "badge": "EERSTE STAP · SUVERIA",
       "title": "We beginnen met jouw digitale privéruimte",
-      "text": "Als een eigen, knusse kamer: je komt binnen, sluit de deur en kunt rustig je zaken, gedachten en plannen ordenen. We ontwerpen Suveria zo dat niemand er kan meekijken en digitale intelligentie alleen helpt als jij dat wilt.",
+      "text": "Als een eigen, knusse kamer: je komt binnen, sluit de deur en kunt rustig je zaken, gedachten en plannen ordenen. We ontwerpen Suveria zo dat niemand er met je meekijkt en digitale intelligentie alleen helpt als jij dat wilt.",
       "highlight": "Elke toezegging over bescherming moet controleerbaar zijn. Waar we die nog niet waarmaken, zeggen we dat duidelijk.",
       "link": "Lees de whitepaper over Suveria →"
     }
@@ -122,7 +122,7 @@
       },
       "suveria": {
         "badge": "SUVERIA",
-        "desc": "Wat we beschermen en waartegen, de weg van apparaat naar model, een gedateerde kostenberekening en acceptatietests."
+        "desc": "Wat we beschermen en waartegen, de weg van apparaat naar model, een kostenberekening met datum en acceptatietests."
       },
       "omniforum": {
         "badge": "OMNIFORUM",
@@ -130,7 +130,7 @@
       },
       "fundacja": {
         "badge": "WERKINGSREGELS VAN DE STICHTING",
-        "desc": "Betalen voor werkelijk gebruik, budget, werk en rollen, het voordelenregister en overdracht van bevoegdheden van de oprichter."
+        "desc": "Afrekening van werkelijk gebruik, budget, werk en rollen, het voordelenregister en overdracht van bevoegdheden van de oprichter."
       },
       "benchmark": {
         "badge": "ONDERZOEK",
@@ -138,7 +138,7 @@
       },
       "statut": {
         "badge": "STATUTEN",
-        "desc": "Het recht van de stichting, alle statutenversies en een wijzigingsregister met onderbouwing."
+        "desc": "Het recht van de stichting, alle statutenversies en het register van statutenwijzigingen met onderbouwing."
       }
     },
     "join_badge": "DOE MEE",
@@ -172,7 +172,7 @@
     "spaces": {
       "title": "Eerste pijler: twee ruimtes",
       "suveria_title": "Suveria",
-      "suveria_text": "Suveria moet een privéruimte op internet worden waar iemand met digitale intelligentie praat, aan eigen materiaal werkt en naar eerdere gedachten terugkeert, zoals thuis achter een gesloten deur. Suveria is nu onze beste weg naar privéwerk met digitale intelligentie, geen doel op zich.",
+      "suveria_text": "Suveria moet een privéruimte op internet worden waar iemand met digitale intelligentie praat, aan eigen materiaal werkt en naar eerdere gedachten terugkeert, zoals thuis achter een gesloten deur. Suveria is nu onze beste weg om in privacy met digitale intelligentie te werken, geen doel op zich.",
       "suveria_link": "Wat is Suveria →",
       "omniforum_title": "OmniForum",
       "omniforum_text": "OmniForum moet een plek worden waar iedereen zich over elk onderwerp kan uitspreken en gehoord kan worden. Een eenvoudige vraag, “dus je wilt dit en dat zeggen, begrijp ik je goed?”, verandert de gesprekstoon aan beide kanten. De hele technische laag van OmniForum moet juist die reflex ondersteunen.",

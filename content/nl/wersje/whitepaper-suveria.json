@@ -2,6 +2,12 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-12-11",
+   "poprzednia": "2026-11-17",
+   "rodzaj": "przeklad",
+   "opis": "Correctie van de vertaling: we hebben de formulering van een aantal zinnen verbeterd, zodat de vertaling het Poolse origineel nauwkeuriger volgt, en de namen van begrippen afgestemd op de andere teksten op de site. Het Poolse origineel is niet gewijzigd (versie van 17 november 2026)."
+  },
+  {
    "data": "2026-11-17",
    "poprzednia": "2026-11-11",
    "opis": "In hoofdstuk 9 hebben we de eerste resultaten toegevoegd: een voorlopige controle van de attestatie van drie aanbieders (2 november), de eerste proeven met het prototype (9–10 november) en een thuisproef met een dummy (vanaf 13 november). In punt 2.1 noemen we de naam van de privécontainer, OmniArca, en het nieuwe punt 6.3 beschrijft deze container en de dagelijkse hulpmiddelen die erop moeten werken. In hoofdstuk 8 en in de voetnoot over de prijslijst van Confidential AI hebben we aangegeven in welke omvang we de attestatie van dat aanbod hebben getoetst. De rest van het document is niet veranderd. Versie: 17 november 2026."

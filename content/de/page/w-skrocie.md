@@ -44,7 +44,7 @@ Zu Beginn suchen wir besonders einige Menschen, mit denen wir die ersten Fassung
 - Menschen aus den Bereichen Sicherheit, Kryptografie und Infrastruktur;
 - Programmierende und Fachleute für Oberflächengestaltung;
 - Fachleute für Stiftungsrecht, Datenschutz und digitale Dienste;
-- Spendende, die bereit sind, das öffentliche Budget der Pilotphase zu finanzieren, ohne Einfluss auf Entscheidungen und ohne Recht auf Werbung oder sonstige werbliche Maßnahmen.
+- Spendende, die bereit sind, das offengelegte Budget der Pilotphase zu finanzieren, ohne Einfluss auf Entscheidungen und ohne Recht auf Werbung oder sonstige werbliche Maßnahmen.
 
 Mehr: [Manifest, Kapitel 9](../manifest.md#s9), [Mitmachen](dolacz.md) und [Whitepaper zu den Arbeitsgrundsätzen der Stiftung, Abschnitt 8.3](../whitepaper-zasady-fundacji.md#s8-3).
 
