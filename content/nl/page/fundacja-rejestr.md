@@ -13,8 +13,12 @@ Hier tonen we elke storting op de rekening van de stichting en elke uitgave, met
 
 | Datum | Soort | Bedrag | Beschrijving |
 | --- | --- | --- | --- |
+| 01-12-2026 | donatie buiten de rekening | 30,00 USD | De oprichter heeft de vooruitbetaling voor Google Workspace-diensten privé betaald (rij hieronder) en het betaalde bedrag als donatie voor statutaire doelen gegeven |
+| 01-12-2026 | uitgave | 30,00 USD | Vooruitbetaling voor Google Workspace-diensten uit het programma voor niet-gouvernementele organisaties (Business Standard-pakket met de uitbreiding AI Expanded Access) voor de e-mail en documenten van de stichting; de vooruitbetaling dekt de eerste maandelijkse kosten. Betaald uit de donatie van de oprichter in de rij hierboven |
 | 17-11-2026 | donatie buiten de rekening | 5,00 USD | De oprichter heeft tegoed bij de aanbieder Tinfoil privé betaald (rij hieronder) en het betaalde bedrag als donatie voor statutaire doelen gegeven |
 | 17-11-2026 | uitgave | 5,00 USD | Tegoed bij de aanbieder Tinfoil voor vragen aan modellen in het prototype van Suveria; Tinfoil is een van de drie aanbieders waarmee we het prototype uitproberen. Betaald uit de donatie van de oprichter in de rij hierboven |
+| 12-11-2026 | donatie buiten de rekening | 59,04 USD | De oprichter heeft het Claude Team-abonnement privé betaald (rij hieronder) en het betaalde bedrag als donatie voor statutaire doelen gegeven |
+| 12-11-2026 | uitgave | 59,04 USD | Claude Team-abonnement voor één maand (Anthropic, abonnement voor organisaties: 48,00 USD en 11,04 USD btw), dat digitale intelligentie gebruikt bij het werken aan documenten, de website en het prototype van Suveria. Betaald uit de donatie van de oprichter in de rij hierboven |
 | 31-10-2026 | donatie buiten de rekening | 84,87 EUR | De oprichter heeft de hostingfactuur van de stichting privé betaald (rij hieronder) en het betaalde bedrag als donatie voor statutaire doelen gegeven |
 | 31-10-2026 | uitgave | 84,87 EUR | Hosting van de website novusignis.org voor één jaar, tot 30-10-2027 (Infomaniak, factuur 8499471: 69,00 EUR en 15,87 EUR btw). Het gratis pakket had 10 MB en bood geen serverlogboeken voor statistieken. Betaald uit de donatie van de oprichter in de rij hierboven |
 | 31-10-2026 | storting | 1.000,00 PLN | Oprichtingskapitaal ingebracht door de oprichter (§ 9(1) van de statuten) |

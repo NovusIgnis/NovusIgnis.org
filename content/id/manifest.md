@@ -1,8 +1,8 @@
 # Manifesto Yayasan Novus Ignis
 
-Versi 17 November 2026
+Versi 11 Desember 2026
 
-*Terjemahan ini dibuat oleh kecerdasan digital berdasarkan naskah asli berbahasa Polandia tertanggal 17 November 2026. Jika terdapat perbedaan, naskah berbahasa Polandia yang berlaku.*
+*Terjemahan ini dibuat oleh kecerdasan digital berdasarkan naskah asli berbahasa Polandia tertanggal 11 Desember 2026. Jika terdapat perbedaan, naskah berbahasa Polandia yang berlaku.*
 
 ## Internet yang berlandaskan martabat manusia
 
@@ -292,7 +292,7 @@ Ketika membantu komunitas, seseorang seharusnya dapat menetapkan batas privasiny
 
 Kecerdasan digital dimaksudkan mengambil alih persiapan berulang, penataan temuan, dan peringkasan perubahan setelah jeda. Dokumentasi bersama dan penyerahan tugas yang disiapkan dimaksudkan memungkinkan orang mengurangi keterlibatan dengan tenang, menyerahkan peran, atau pergi, sambil mempertahankan kesinambungan kerja. Yayasan yang tertata baik seharusnya mampu menerima bantuan seseorang dan mengembalikan waktunya untuk kehidupan sendiri.
 
-Mutu hidup kontributor yang lebih baik merupakan bagian dari arah yang ingin kami kembangkan. Pekerjaan di yayasan berlandaskan kerja sukarela dan tidak seorang pun menerima imbalan karena memegang jabatan di dalamnya. Yayasan mengganti pengeluaran yang diperlukan dan terdokumentasi untuk menjalankan tugasnya, seperti biaya perjalanan, serta menugaskan layanan yang memerlukan pelaksana profesional, misalnya akuntansi, kepada perusahaan eksternal. Jika ternyata sebagian pekerjaan, termasuk perangkat lunak, tidak dapat dilakukan secara sukarela, kami akan mengubah anggaran dasar agar yayasan juga dapat menugaskan pekerjaan tertentu dengan bayaran kepada orang di luar pengurus; perubahan ini beserta alasannya kami jelaskan dalam [daftar perubahan anggaran dasar](statut/rejestr-zmian.md). Dukungan pribadi, misalnya untuk memenuhi kebutuhan tempat tinggal, makanan, atau pengobatan, dapat mengalir dari komunitas langsung kepada orang tertentu, termasuk melalui platform patronase. Dukungan itu tidak berasal dari aset yayasan dan tidak melewati rekeningnya, sedangkan keterbukaannya dijelaskan melalui daftar manfaat pada bagian 7.1. Selama menjabat, anggota pengurus tidak menggunakan dana yayasan apa pun untuk dukungan pribadi; mereka hanya dapat menerima penggantian biaya tugas yang terdokumentasi.
+Mutu hidup kontributor yang lebih baik merupakan bagian dari arah yang ingin kami kembangkan. Pekerjaan di yayasan berlandaskan kerja sukarela dan tidak seorang pun menerima imbalan karena memegang jabatan di dalamnya. Yayasan mengganti pengeluaran yang diperlukan dan terdokumentasi untuk menjalankan tugasnya, seperti biaya perjalanan, serta dapat menugaskan layanan yang memerlukan pelaksana profesional, misalnya akuntansi, kepada perusahaan eksternal. Jika ternyata sebagian pekerjaan, termasuk perangkat lunak, tidak dapat dilakukan secara sukarela, kami akan mengubah anggaran dasar agar yayasan juga dapat menugaskan pekerjaan tertentu dengan bayaran kepada orang di luar pengurus; perubahan ini beserta alasannya kami jelaskan dalam [daftar perubahan anggaran dasar](statut/rejestr-zmian.md). Dukungan pribadi, misalnya untuk memenuhi kebutuhan tempat tinggal, makanan, atau pengobatan, dapat mengalir dari komunitas langsung kepada orang tertentu, termasuk melalui platform patronase. Dukungan itu tidak berasal dari aset yayasan dan tidak melewati rekeningnya, sedangkan keterbukaannya dijelaskan melalui daftar manfaat pada bagian 7.1. Selama menjabat, anggota pengurus tidak menggunakan dana yayasan apa pun untuk dukungan pribadi; mereka hanya dapat menerima penggantian biaya tugas yang terdokumentasi.
 
 Yayasan tidak menjadi perantara dukungan semacam ini dan tidak mengaitkan peran, tugas, ataupun hak suara dengannya. Menolak tugas berikutnya, menyerahkan peran, atau mengkritik keputusan bersama tidak memengaruhi hak seseorang dalam yayasan.
 

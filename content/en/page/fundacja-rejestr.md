@@ -13,8 +13,12 @@ Here we show every payment into the foundation's account and every expense, with
 
 | Date | Type | Amount | Description |
 | --- | --- | --- | --- |
+| 1 Dec 2026 | donation outside the account | USD 30.00 | The founder privately made an advance payment for Google Workspace services (row below) and gave it as a donation for statutory purposes |
+| 1 Dec 2026 | expense | USD 30.00 | Advance payment for Google Workspace services under the Google for Nonprofits programme (Business Standard plan with the AI Expanded Access add-on) for the foundation's email and documents; the advance payment covers the first monthly charges. Paid with the founder's donation in the row above |
 | 17 Nov 2026 | donation outside the account | USD 5.00 | The founder privately paid for credits with the provider Tinfoil (row below) and gave it as a donation for statutory purposes |
 | 17 Nov 2026 | expense | USD 5.00 | Credits with the provider Tinfoil for model queries in the Suveria prototype; Tinfoil is one of the three providers we are testing the prototype with. Paid with the founder's donation in the row above |
+| 12 Nov 2026 | donation outside the account | USD 59.04 | The founder privately paid for a Claude Team subscription (row below) and gave it as a donation for statutory purposes |
+| 12 Nov 2026 | expense | USD 59.04 | Claude Team subscription for one month (Anthropic, plan for organisations: USD 48.00 plus USD 11.04 VAT), used by digital intelligence for work on documents, the website and the Suveria prototype. Paid with the founder's donation in the row above |
 | 31 Oct 2026 | donation outside the account | EUR 84.87 | The founder privately paid the foundation's hosting invoice (row below) and gave it as a donation for statutory purposes |
 | 31 Oct 2026 | expense | EUR 84.87 | Hosting of the novusignis.org website for one year, until 30 Oct 2027 (Infomaniak, invoice 8499471: EUR 69.00 plus EUR 15.87 VAT). The free plan had 10 MB and provided no server logs for statistics. Paid with the founder's donation in the row above |
 | 31 Oct 2026 | contribution | PLN 1,000.00 | Founding fund contributed by the founder (§ 9(1) of the statute) |

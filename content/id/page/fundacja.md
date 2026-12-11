@@ -9,7 +9,7 @@ menu: Siapa kami
 
 Halaman ini menjelaskan secara singkat Yayasan Novus Ignis sebagai organisasi. Rinciannya diuraikan dalam whitepaper prinsip yayasan yang ditautkan pada setiap bagian.
 
-Kami adalah yayasan dari Poznań (KRS 0001269575) yang ingin membangun internet alternatif berlandaskan martabat manusia. Pilar pertama kami terdiri atas dua layanan yang baru sedang dibangun: Suveria, ruang pribadi untuk bekerja dengan kecerdasan digital, dan OmniForum, ruang bersama untuk percakapan, pemahaman, dan keputusan. Kami berada di awal perjalanan: yayasan telah terdaftar, dokumen telah diterbitkan, sedangkan layanan masih dikembangkan.
+Kami adalah yayasan dari Poznań (KRS 0001269575) yang ingin membangun ruang digital sebagai alternatif bagi internet masa kini, yang sepenuhnya berlandaskan pilihan sadar untuk melindungi martabat manusia. Pilar pertama kami terdiri atas dua layanan yang baru sedang dibangun: Suveria, ruang pribadi untuk bekerja dengan kecerdasan digital, dan OmniForum, ruang bersama untuk percakapan, pemahaman, dan keputusan. Kami berada di awal perjalanan: yayasan telah terdaftar, dokumen telah diterbitkan, sedangkan layanan masih dikembangkan.
 
 Semuanya bermula dari pertanyaan pendiri, Marcin Wołowski: pola perilaku kita sendiri seperti apa yang kita wariskan kepada kecerdasan digital selama pelatihannya?
 

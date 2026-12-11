@@ -1,8 +1,8 @@
 # Novus Ignis Vakfı Manifestosu
 
-17 Kasım 2026 tarihli sürüm
+11 Aralık 2026 tarihli sürüm
 
-*Bu çeviri, 17 Kasım 2026 tarihli Lehçe asıl metin temel alınarak dijital zekâ tarafından hazırlanmıştır. Farklılık olması hâlinde Lehçe metin esas alınır.*
+*Bu çeviri, 11 Aralık 2026 tarihli Lehçe asıl metin temel alınarak dijital zekâ tarafından hazırlanmıştır. Farklılık olması hâlinde Lehçe metin esas alınır.*
 
 ## İnsan onurunu temel alan bir internet
 
@@ -292,7 +292,7 @@ Vakfın işleyişinin temeli, yönümüzü kendine yakın bulan insanların gön
 
 Dijital zekânın, tekrarlanan hazırlıkları, bulguların düzenlenmesini ve aradan sonra değişikliklerin özetlenmesini üstlenmesi amaçlanıyor. Ortak belgeler ve hazırlanmış görev devirleri, çalışmanın sürekliliğini koruyarak katılımı sakince azaltmaya, rolü devretmeye veya ayrılmaya olanak vermelidir. İyi örgütlenmiş bir vakıf, birinin yardımını kabul etmeyi ve ona kendi hayatı için zamanını geri vermeyi bilmelidir.
 
-Birlikte üretenlerin yaşam kalitesinin iyileşmesi, geliştirmek istediğimiz yönün parçasıdır. Vakıftaki çalışma gönüllülüğe dayanır ve hiç kimse vakıfta bir görev üstlendiği için ücret almaz. Vakıf, yolculuk giderleri gibi görevleri sırasında yapılan belgeli ve gerekli harcamaları geri öder; muhasebe gibi profesyonel uygulayıcı gerektiren hizmetleri ise dış şirketlere verir. Yazılım da dâhil bazı işlerin gönüllülükle yapılamayacağı anlaşılırsa, vakfın yönetim kurulu dışındaki kişilere belirli işleri ücret karşılığında da verebilmesi için vakıf senedini değiştireceğiz; bu değişikliği ve gerekçesini [vakıf senedi değişiklik sicilinde](statut/rejestr-zmian.md) anlatıyoruz. Örneğin konut, gıda veya tedavi gibi ihtiyaçların karşılanması için kişisel destek, destekçilik platformları aracılığıyla da topluluktan doğrudan belirli kişilere aktarılabilir. Bu destek vakfın mal varlığından gelmez ve hesaplarından geçmez; şeffaflığını ise 7.1. maddedeki menfaat sicili anlatıyor. Yönetim kurulu üyeleri görevde oldukları sürece kişisel destek için vakfın hiçbir kaynağından yararlanmaz; yalnızca görevlerinin belgeli giderlerinin geri ödenmesini alabilirler.
+Birlikte üretenlerin yaşam kalitesinin iyileşmesi, geliştirmek istediğimiz yönün parçasıdır. Vakıftaki çalışma gönüllülüğe dayanır ve hiç kimse vakıfta bir görev üstlendiği için ücret almaz. Vakıf, yolculuk giderleri gibi görevleri sırasında yapılan belgeli ve gerekli harcamaları geri öder; muhasebe gibi profesyonel uygulayıcı gerektiren hizmetleri ise dış şirketlere verebilir. Yazılım da dâhil bazı işlerin gönüllülükle yapılamayacağı anlaşılırsa, vakfın yönetim kurulu dışındaki kişilere belirli işleri ücret karşılığında da verebilmesi için vakıf senedini değiştireceğiz; bu değişikliği ve gerekçesini [vakıf senedi değişiklik sicilinde](statut/rejestr-zmian.md) anlatıyoruz. Örneğin konut, gıda veya tedavi gibi ihtiyaçların karşılanması için kişisel destek, destekçilik platformları aracılığıyla da topluluktan doğrudan belirli kişilere aktarılabilir. Bu destek vakfın mal varlığından gelmez ve hesaplarından geçmez; şeffaflığını ise 7.1. maddedeki menfaat sicili anlatıyor. Yönetim kurulu üyeleri görevde oldukları sürece kişisel destek için vakfın hiçbir kaynağından yararlanmaz; yalnızca görevlerinin belgeli giderlerinin geri ödenmesini alabilirler.
 
 Vakıf bu tür desteğe aracılık etmez; rolleri, görevleri veya oy hakkını buna bağlamaz. Yeni bir görevi reddetmek, bir rolü devretmek veya ortak bir kararı eleştirmek, insanın vakıftaki haklarını etkilemez.
 

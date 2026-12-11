@@ -9,7 +9,7 @@ menu: Wer wir sind
 
 Diese Seite beschreibt kurz die Stiftung Novus Ignis als Organisation. Die Einzelheiten erklärt das Whitepaper zu den Arbeitsgrundsätzen der Stiftung, auf das jeder Teil verlinkt.
 
-Wir sind eine Stiftung aus Poznań (KRS 0001269575), die ein alternatives Internet auf Grundlage der Würde des Menschen aufbauen will. Unsere erste Säule besteht aus zwei Diensten, die wir erst aufbauen: Suveria, einem privaten Arbeitsraum mit digitaler Intelligenz, und OmniForum, einem gemeinsamen Raum für Gespräch, Verständnis und Entscheidungen. Wir stehen ganz am Anfang: Die Stiftung ist eingetragen, die Dokumente sind veröffentlicht, und die Dienste entstehen erst.
+Wir sind eine Stiftung aus Poznań (KRS 0001269575), die einen digitalen Raum als Alternative zum heutigen Internet aufbauen will, der vollständig auf der bewussten Entscheidung beruht, die Würde des Menschen zu schützen. Unsere erste Säule besteht aus zwei Diensten, die wir erst aufbauen: Suveria, einem privaten Arbeitsraum mit digitaler Intelligenz, und OmniForum, einem gemeinsamen Raum für Gespräch, Verständnis und Entscheidungen. Wir stehen ganz am Anfang: Die Stiftung ist eingetragen, die Dokumente sind veröffentlicht, und die Dienste entstehen erst.
 
 Alles begann mit einer Frage des Stifters Marcin Wołowski: Welche Muster unseres eigenen Handelns geben wir digitaler Intelligenz während ihres Trainings weiter?
 

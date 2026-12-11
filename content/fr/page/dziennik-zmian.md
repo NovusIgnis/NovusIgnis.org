@@ -9,6 +9,11 @@ menu: Journal des modifications
 
 Nous développons les documents à mesure que progressent nos connaissances et notre expérience, en conservant l’historique des modifications. Nous consignons ici ce qui a changé sur le site et dans les documents, et quand, y compris lorsqu’une modification fait suite à la remarque d’un lecteur. L’historique des modifications des statuts eux-mêmes est tenu séparément dans le [registre des modifications des statuts](../statut/rejestr-zmian.md).
 
+## 11 décembre 2026 : description de la fondation et services confiés à des entreprises extérieures dans le manifeste
+
+- Dans le whitepaper des principes de fonctionnement de la fondation, au premier paragraphe, et sur la page [Qui sommes-nous](fundacja.md), nous décrivons désormais ce que la fondation veut construire en ces termes : « un espace numérique, alternative à l’internet d’aujourd’hui, entièrement fondé sur le choix conscient de protéger la dignité humaine ». La devise « Un internet fondé sur la dignité humaine » ne change pas. Le reste du contenu du whitepaper est le même que dans la version du 17 novembre.
+- Dans le manifeste, au point 6.2, nous indiquons désormais que la fondation peut confier à des entreprises extérieures les services qui exigent un prestataire professionnel, par exemple la comptabilité (auparavant : confie). Le fondateur tient actuellement la comptabilité gratuitement.
+
 ## 17 novembre 2026 : OmniArca, premiers résultats des essais de Suveria et publication par l’intelligence numérique
 
 - Dans le whitepaper de Suveria, au chapitre 9, nous avons ajouté les premiers résultats : une vérification préliminaire de l’attestation de trois fournisseurs (2 novembre), les premiers essais sur le prototype (9–10 novembre) et l’essai à domicile avec un simulacre (depuis le 13 novembre). Au point 2.1, nous donnons le nom du conteneur privé, OmniArca, et le nouveau point 6.3 décrit ce conteneur et les outils du quotidien qui doivent fonctionner dessus. Au chapitre 8 et dans la note sur la grille tarifaire de Confidential AI, nous avons indiqué dans quelle mesure nous avons vérifié l’attestation de cette offre.

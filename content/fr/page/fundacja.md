@@ -9,7 +9,7 @@ menu: Qui sommes-nous
 
 Cette page décrit brièvement la Fondation Novus Ignis en tant qu’organisation. Les détails figurent dans le livre blanc sur les principes de la fondation, auquel renvoient les liens de chaque partie.
 
-Nous sommes une fondation de Poznań (KRS 0001269575) qui veut construire un internet alternatif fondé sur la dignité humaine. Notre premier pilier se compose de deux services que nous commençons à construire : Suveria, un espace privé de travail avec l’intelligence numérique, et OmniForum, un espace commun de conversation, de compréhension et de décision. Nous n’en sommes qu’au début : la fondation est enregistrée, les documents sont publiés, et les services sont encore en cours de création.
+Nous sommes une fondation de Poznań (KRS 0001269575) qui veut construire un espace numérique, alternative à l’internet d’aujourd’hui, entièrement fondé sur le choix conscient de protéger la dignité humaine. Notre premier pilier se compose de deux services que nous commençons à construire : Suveria, un espace privé de travail avec l’intelligence numérique, et OmniForum, un espace commun de conversation, de compréhension et de décision. Nous n’en sommes qu’au début : la fondation est enregistrée, les documents sont publiés, et les services sont encore en cours de création.
 
 Tout a commencé par une question du fondateur, Marcin Wołowski : quels schémas de notre propre conduite transmettons-nous à l’intelligence numérique pendant son entraînement ?
 

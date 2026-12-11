@@ -1,8 +1,8 @@
 # Manifesto of the Novus Ignis Foundation
 
-Version of 17 November 2026
+Version of 11 December 2026
 
-*Translated into English by digital intelligence from the Polish original of 17 November 2026. Where the versions differ, the Polish text prevails.*
+*Translated into English by digital intelligence from the Polish original of 11 December 2026. Where the versions differ, the Polish text prevails.*
 
 ## An internet based on human dignity
 
@@ -292,7 +292,7 @@ When helping the community, a person should be able to set the limits of their p
 
 Digital intelligence is to take over repetitive preparation, organizing findings and summarizing changes after a break. Shared documentation and well-prepared handovers of tasks are meant to make it possible to calmly reduce one's involvement, hand over a role or leave, while keeping the work going. A well-organized foundation should be able to accept someone's help and give them back time for their own life.
 
-A better quality of life for our co-creators is part of the direction we want to develop. Work at the foundation is based on volunteering, and no one is paid for holding a position in it. The foundation reimburses documented, necessary expenses incurred in carrying out its tasks, such as travel costs, and commissions services that require a professional contractor, for example accounting, from outside firms. If it turns out that some of the work, including work on software, cannot be done by volunteers, we will change the statute so that the foundation can also commission specific paid work from people outside the board; we describe this change and its justification in the [statute change register](statut/rejestr-zmian.md). Personal support, for example in meeting needs such as housing, food or medical care, can flow from the community directly to specific people, for instance through patronage platforms. It does not come from the foundation's assets and does not pass through its accounts, and its transparency is described by the register of benefits in section 7.1. As long as they hold office, board members do not use any of the foundation's funds for personal support; they can only receive reimbursement of the documented costs of their tasks.
+A better quality of life for our co-creators is part of the direction we want to develop. Work at the foundation is based on volunteering, and no one is paid for holding a position in it. The foundation reimburses documented, necessary expenses incurred in carrying out its tasks, such as travel costs, and may commission services that require a professional contractor, for example accounting, from outside firms. If it turns out that some of the work, including work on software, cannot be done by volunteers, we will change the statute so that the foundation can also commission specific paid work from people outside the board; we describe this change and its justification in the [statute change register](statut/rejestr-zmian.md). Personal support, for example in meeting needs such as housing, food or medical care, can flow from the community directly to specific people, for instance through patronage platforms. It does not come from the foundation's assets and does not pass through its accounts, and its transparency is described by the register of benefits in section 7.1. As long as they hold office, board members do not use any of the foundation's funds for personal support; they can only receive reimbursement of the documented costs of their tasks.
 
 The foundation does not act as an intermediary in such support and does not link roles, tasks or the right to vote to it. Declining a further task, handing over a role or criticizing a shared decision does not affect a person's rights in the foundation.
 

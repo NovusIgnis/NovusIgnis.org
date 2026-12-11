@@ -2,10 +2,15 @@
  "dokument": "whitepaper-zasady-fundacji.md",
  "wersje": [
   {
+   "data": "2026-12-11",
+   "poprzednia": "2026-11-17",
+   "opis": "W pierwszym akapicie zmieniliśmy zdanie o tym, co fundacja chce budować: zamiast „alternatywny internet oparty na godności człowieka” piszemy teraz „alternatywną wobec współczesnego internetu cyfrową przestrzeń, opartą w całości na świadomym wyborze ochrony godności człowieka”. Pozostała treść się nie zmieniła. Wersja: 11 grudnia 2026 r.",
+   "skrot": "b284e4b43090b7db7c451964cc1d694369d98d89"
+  },
+  {
    "data": "2026-11-17",
    "poprzednia": "2026-11-08",
-   "opis": "W punkcie 11.1 dopisaliśmy dwie zasady. Krótkie opracowania o sposobie pracy, narzędziach i wynikach własnych prac może publikować cyfrowa inteligencja według jawnej reguły, z czasem na wstrzymanie publikacji przez człowieka i z dziennym limitem. Informację o słabości zabezpieczeń publikujemy dopiero po jej naprawie, a gdy z rozwiązania korzystają inni ludzie, także po czasie potrzebnym im na aktualizację. Pozostała treść się nie zmieniła. Wersja: 17 listopada 2026 r.",
-   "skrot": "3cf37a4ff1ff4fc75c9ee87ec91c6033243ac690"
+   "opis": "W punkcie 11.1 dopisaliśmy dwie zasady. Krótkie opracowania o sposobie pracy, narzędziach i wynikach własnych prac może publikować cyfrowa inteligencja według jawnej reguły, z czasem na wstrzymanie publikacji przez człowieka i z dziennym limitem. Informację o słabości zabezpieczeń publikujemy dopiero po jej naprawie, a gdy z rozwiązania korzystają inni ludzie, także po czasie potrzebnym im na aktualizację. Pozostała treść się nie zmieniła. Wersja: 17 listopada 2026 r."
   },
   {
    "data": "2026-11-08",

@@ -9,6 +9,11 @@ menu: Diario delle modifiche
 
 Sviluppiamo i documenti insieme alle conoscenze e all'esperienza, conservando la cronologia delle modifiche. Qui annotiamo che cosa è cambiato nel sito e nei documenti e quando, anche se una modifica nasce da un'osservazione di chi legge. La cronologia delle modifiche allo statuto è separata, nel [registro delle modifiche dello statuto](../statut/rejestr-zmian.md).
 
+## 11 dicembre 2026: descrizione della fondazione e affidamento di servizi nel manifesto
+
+- Nel whitepaper sui principi di funzionamento della fondazione, nel primo paragrafo, e nella pagina [Chi siamo](fundacja.md) ora descriviamo ciò che la fondazione vuole costruire con queste parole: «uno spazio digitale alternativo all'internet di oggi, fondato interamente sulla scelta consapevole di proteggere la dignità umana». Il motto «Un internet fondato sulla dignità umana» non cambia. Il resto del contenuto del whitepaper è lo stesso della versione del 17 novembre.
+- Nel manifesto, al punto 6.2, scriviamo ora che la fondazione può affidare a ditte esterne i servizi che richiedono un professionista, per esempio la contabilità (prima: affida). Attualmente il fondatore tiene la contabilità gratuitamente.
+
 ## 17 novembre 2026: OmniArca, primi risultati delle prove di Suveria e pubblicazione da parte dell'intelligenza digitale
 
 - Nel whitepaper di Suveria, nel capitolo 9, abbiamo aggiunto i primi risultati: una verifica preliminare dell'attestazione di tre fornitori (2 novembre), le prime prove sul prototipo (9–10 novembre) e la prova domestica con un simulacro (dal 13 novembre). Al punto 2.1 indichiamo il nome del contenitore privato, OmniArca, e il nuovo punto 6.3 descrive questo contenitore e gli strumenti quotidiani che devono funzionare su di esso. Nel capitolo 8 e nella nota sul listino prezzi di Confidential AI abbiamo indicato in quale misura abbiamo verificato l'attestazione di questa offerta.

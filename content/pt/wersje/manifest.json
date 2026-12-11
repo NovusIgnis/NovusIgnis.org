@@ -2,6 +2,11 @@
  "dokument": "manifest.md",
  "wersje": [
   {
+   "data": "2026-12-11",
+   "poprzednia": "2026-11-17",
+   "opis": "Na seção 6.2, agora escrevemos que a fundação “pode contratar” empresas externas para os serviços que exigem um prestador profissional, como a contabilidade (antes: “contrata”), porque atualmente o fundador cuida da contabilidade gratuitamente. Fora isso, o conteúdo do documento não mudou. Versão: 11 de dezembro de 2026."
+  },
+  {
    "data": "2026-11-17",
    "poprzednia": "2026-11-08",
    "opis": "Na seção 3.3, acrescentamos um parágrafo sobre a própria cesta na feira: é a visão de um ecossistema em que a pessoa tem suas coisas consigo, e o serviço recebe apenas o que ela lhe entrega conscientemente; o parágrafo remete ao whitepaper da Suveria. O parágrafo “Onde estamos hoje” agora diz que a Suveria tem um protótipo local na primeira de quatro etapas de testes e que é usado por uma única pessoa, o fundador. Fora isso, o conteúdo do documento não mudou. Versão: 17 de novembro de 2026."

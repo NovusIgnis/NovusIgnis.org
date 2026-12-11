@@ -13,8 +13,12 @@ Hier zeigen wir jede Einzahlung auf das Konto der Stiftung und jede Ausgabe mit 
 
 | Datum | Art | Betrag | Beschreibung |
 | --- | --- | --- | --- |
+| 01.12.2026 | Spende außerhalb des Kontos | 30,00 USD | Der Stifter hat die Vorauszahlung für Google Workspace-Dienste (Zeile darunter) privat bezahlt und dies als Spende für satzungsgemäße Zwecke überlassen |
+| 01.12.2026 | Ausgabe | 30,00 USD | Vorauszahlung für Google Workspace-Dienste aus dem Programm für Nichtregierungsorganisationen (Business Standard-Paket mit der Erweiterung AI Expanded Access) für E-Mail und Dokumente der Stiftung; die Vorauszahlung deckt die ersten Monatsgebühren. Bezahlt durch die Spende des Stifters aus der Zeile darüber |
 | 17.11.2026 | Spende außerhalb des Kontos | 5,00 USD | Der Stifter hat Guthaben beim Anbieter Tinfoil (Zeile darunter) privat bezahlt und dies als Spende für satzungsgemäße Zwecke überlassen |
 | 17.11.2026 | Ausgabe | 5,00 USD | Guthaben beim Anbieter Tinfoil für Anfragen an Modelle im Prototyp von Suveria; Tinfoil ist einer der drei Anbieter, mit denen wir den Prototyp erproben. Bezahlt durch die Spende des Stifters aus der Zeile darüber |
+| 12.11.2026 | Spende außerhalb des Kontos | 59,04 USD | Der Stifter hat das Claude Team-Abonnement (Zeile darunter) privat bezahlt und dies als Spende für satzungsgemäße Zwecke überlassen |
+| 12.11.2026 | Ausgabe | 59,04 USD | Claude Team-Abonnement für einen Monat (Anthropic, Tarif für Organisationen: 48,00 USD und 11,04 USD MwSt.), das digitale Intelligenz für die Arbeit an Dokumenten, der Website und dem Prototyp von Suveria nutzt. Bezahlt durch die Spende des Stifters aus der Zeile darüber |
 | 31.10.2026 | Spende außerhalb des Kontos | 84,87 EUR | Der Stifter hat die Hosting-Rechnung der Stiftung (Zeile darunter) privat bezahlt und dies als Spende für satzungsgemäße Zwecke überlassen |
 | 31.10.2026 | Ausgabe | 84,87 EUR | Hosting der Website novusignis.org für ein Jahr, bis zum 30.10.2027 (Infomaniak, Rechnung 8499471: 69,00 EUR und 15,87 EUR MwSt.). Das kostenlose Paket hatte 10 MB und stellte keine Serverprotokolle für Statistiken bereit. Bezahlt durch die Spende des Stifters aus der Zeile darüber |
 | 31.10.2026 | Einzahlung | 1.000,00 PLN | Vom Stifter eingebrachter Gründungsfonds (§ 9 Abs. 1 der Satzung) |

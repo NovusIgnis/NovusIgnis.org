@@ -9,6 +9,11 @@ menu: Registro de cambios
 
 Desarrollamos los documentos a medida que crecen nuestros conocimientos y nuestra experiencia, conservando el historial de cambios. Aquí registramos qué ha cambiado en el sitio y en los documentos, y cuándo, también cuando el cambio se debe a un comentario de alguien que los lee. El historial de cambios de los propios estatutos está aparte, en el [registro de modificaciones de los estatutos](../statut/rejestr-zmian.md).
 
+## 11 de diciembre de 2026: descripción de la fundación y encargo de servicios en el manifiesto
+
+- En el whitepaper de los principios de funcionamiento de la fundación, en el primer párrafo, y en la página [Quiénes somos](fundacja.md), describimos ahora lo que la fundación quiere construir con estas palabras: «un espacio digital alternativo al internet actual, basado por completo en la elección consciente de proteger la dignidad humana». El lema «Un internet basado en la dignidad humana» no cambia. El resto del contenido del whitepaper es el mismo que en la versión del 17 de noviembre.
+- En el manifiesto, en el apartado 6.2, indicamos ahora que la fundación puede encargar a empresas externas los servicios que requieren un profesional, por ejemplo la contabilidad (antes: encarga). Actualmente el fundador lleva la contabilidad de forma gratuita.
+
 ## 17 de noviembre de 2026: OmniArca, primeros resultados de las pruebas de Suveria y publicación por parte de la inteligencia digital
 
 - En el whitepaper de Suveria, en el capítulo 9, añadimos los primeros resultados: una comprobación preliminar de la atestación de tres proveedores (2 de noviembre), las primeras pruebas en el prototipo (9–10 de noviembre) y la prueba en casa con un simulacro (desde el 13 de noviembre). En el apartado 2.1 damos el nombre del contenedor privado, OmniArca, y el nuevo apartado 6.3 describe este contenedor y las herramientas cotidianas que han de funcionar en él. En el capítulo 8 y en la nota sobre la lista de precios de Confidential AI indicamos en qué medida hemos comprobado la atestación de esta oferta.

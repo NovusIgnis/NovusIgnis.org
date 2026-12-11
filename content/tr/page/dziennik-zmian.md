@@ -9,6 +9,11 @@ menu: Değişiklik günlüğü
 
 Bilgi ve deneyimle birlikte belgeleri geliştirirken değişiklik geçmişini koruyoruz. Okur yorumundan doğanlar da dâhil sitede ve belgelerde neyin ne zaman değiştiğini burada kaydederiz. Vakıf senedinin kendi değişiklik geçmişi [vakıf senedi değişiklik sicilinde](../statut/rejestr-zmian.md) ayrıdır.
 
+## 11 Aralık 2026: vakfın tanımı ve manifestoda hizmetlerin dışarıya verilmesi
+
+- Vakıf ilkeleri teknik belgesinin ilk paragrafında ve [Biz kimiz](fundacja.md) sayfasında vakfın ne kurmak istediğini artık şu sözlerle anlatıyoruz: “günümüz internetine alternatif, tümüyle insan onurunu koruma yönündeki bilinçli seçime dayanan bir dijital alan”. “İnsan onuruna dayanan bir internet” sloganı değişmiyor. Teknik belgenin geri kalan içeriği 17 Kasım sürümündekiyle aynı.
+- Manifestonun 6.2. maddesinde artık vakfın muhasebe gibi profesyonel uygulayıcı gerektiren hizmetleri dış şirketlere verebileceğini belirtiyoruz (önceki ifade: verir). Bugün muhasebeyi kurucu ücretsiz yürütüyor.
+
 ## 17 Kasım 2026: OmniArca, Suveria denemelerinin ilk sonuçları ve dijital zekâ tarafından yayın
 
 - Suveria teknik belgesinin 9. bölümüne ilk sonuçları ekledik: üç sağlayıcının tasdikinin ön kontrolü (2 Kasım), prototip üzerindeki ilk denemeler (9–10 Kasım) ve taklitle ev denemesi (13 Kasım’dan beri). 2.1. maddede özel kapsayıcının adını veriyoruz: OmniArca; yeni 6.3. madde bu kapsayıcıyı ve üzerinde çalışması amaçlanan gündelik araçları anlatıyor. 8. bölümde ve Confidential AI fiyat listesine ilişkin dipnotta bu teklifin tasdikini ne ölçüde kontrol ettiğimizi belirttik.

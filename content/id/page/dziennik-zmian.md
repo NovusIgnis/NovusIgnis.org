@@ -9,6 +9,11 @@ menu: Catatan perubahan
 
 Kami mengembangkan dokumen seiring pengetahuan dan pengalaman, sambil mempertahankan riwayat perubahan. Di sini kami mencatat apa yang berubah pada situs serta dokumen dan kapan, juga ketika perubahan berasal dari masukan pembaca. Riwayat perubahan anggaran dasar itu sendiri tersedia terpisah dalam [daftar perubahan anggaran dasar](../statut/rejestr-zmian.md).
 
+## 11 Desember 2026: deskripsi yayasan dan penugasan layanan dalam manifesto
+
+- Dalam whitepaper prinsip yayasan, pada paragraf pertama, dan di halaman [Siapa kami](fundacja.md), kini kami menggambarkan apa yang ingin dibangun yayasan dengan kata-kata: "ruang digital sebagai alternatif bagi internet masa kini, yang sepenuhnya bertumpu pada pilihan sadar untuk melindungi martabat manusia". Semboyan "Internet yang berlandaskan martabat manusia" tidak berubah. Selebihnya, isi whitepaper sama dengan versi 17 November.
+- Dalam manifesto, pada bagian 6.2, kini kami menyatakan bahwa yayasan dapat menugaskan layanan yang memerlukan pelaksana profesional, misalnya akuntansi, kepada perusahaan eksternal (sebelumnya: menugaskan). Saat ini pendiri menangani akuntansi tanpa imbalan.
+
 ## 17 November 2026: OmniArca, hasil pertama percobaan Suveria, dan penerbitan oleh kecerdasan digital
 
 - Di whitepaper Suveria, pada bab 9, kami menambahkan hasil pertama: pemeriksaan awal atas atestasi tiga penyedia (2 November), percobaan pertama pada prototipe (9–10 November), dan percobaan rumah dengan program tiruan (sejak 13 November). Pada bagian 2.1 kami menyebutkan nama kontainer pribadi, OmniArca, dan bagian baru 6.3 menjelaskan kontainer ini serta alat sehari-hari yang akan berjalan di atasnya. Pada bab 8 dan dalam catatan kaki tentang daftar harga Confidential AI, kami menandai sejauh mana kami telah memeriksa atestasi penawaran tersebut.

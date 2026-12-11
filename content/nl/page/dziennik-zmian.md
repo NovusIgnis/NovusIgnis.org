@@ -9,6 +9,11 @@ menu: Wijzigingslogboek
 
 De documenten groeien mee met onze kennis en ervaring, met behoud van de wijzigingsgeschiedenis. Hier leggen we vast wat en wanneer op de website en in de documenten is veranderd, ook als een verandering voortkomt uit een opmerking van een lezer. De wijzigingsgeschiedenis van de statuten zelf staat afzonderlijk in het [register van statutenwijzigingen](../statut/rejestr-zmian.md).
 
+## 11 december 2026: beschrijving van de stichting en uitbesteding van diensten in het manifest
+
+- In de whitepaper over de werkingsprincipes van de stichting, in de eerste alinea, en op de pagina [Wie we zijn](fundacja.md) beschrijven we nu wat de stichting wil bouwen met de woorden: “een digitale ruimte bouwen als alternatief voor het huidige internet, volledig gebaseerd op de bewuste keuze om menselijke waardigheid te beschermen”. Het motto “Een internet gebaseerd op menselijke waardigheid” verandert niet. De overige inhoud van de whitepaper is dezelfde als in de versie van 17 november.
+- In het manifest schrijven we in paragraaf 6.2 nu dat de stichting diensten die een professionele uitvoerder vereisen, zoals boekhouding, aan externe bedrijven kan uitbesteden (voorheen: besteedt … uit). De oprichter doet de boekhouding momenteel kosteloos.
+
 ## 17 november 2026: OmniArca, eerste resultaten van de proeven met Suveria en publicatie door digitale intelligentie
 
 - In de whitepaper over Suveria hebben we in hoofdstuk 9 de eerste resultaten toegevoegd: een voorlopige controle van de attestatie van drie aanbieders (2 november), de eerste proeven op het prototype (9–10 november) en de thuisproef met een dummy (sinds 13 november). In paragraaf 2.1 noemen we de naam van de privécontainer, OmniArca, en de nieuwe paragraaf 6.3 beschrijft deze container en de dagelijkse hulpmiddelen die erop moeten werken. In hoofdstuk 8 en in de voetnoot over de prijslijst van Confidential AI hebben we aangegeven in hoeverre we de attestatie van dit aanbod hebben gecontroleerd.

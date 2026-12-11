@@ -9,6 +9,11 @@ menu: Dziennik zmian
 
 Dokumenty rozwijamy wraz z wiedzą i doświadczeniem, zachowując historię zmian. Tu zapisujemy, co i kiedy zmieniło się na stronie i w dokumentach, także wtedy, gdy zmiana wynika z uwagi czytelnika. Historia zmian samego statutu jest osobno, w [rejestrze zmian statutu](../statut/rejestr-zmian.md).
 
+## 11 grudnia 2026 r.: opis fundacji i zlecanie usług w manifeście
+
+- W whitepaperze zasad fundacji, w pierwszym akapicie, i na stronie [Kim jesteśmy](fundacja.md) opisujemy teraz, co fundacja chce budować, słowami: „alternatywną wobec współczesnego internetu cyfrową przestrzeń, opartą w całości na świadomym wyborze ochrony godności człowieka”. Hasło „Internet oparty na godności człowieka” się nie zmienia. Pozostała treść whitepapera jest taka sama jak w wersji z 17 listopada.
+- W manifeście, w punkcie 6.2, piszemy teraz, że usługi wymagające profesjonalnego wykonawcy, na przykład księgowość, fundacja może zlecać zewnętrznym firmom (było: zleca). Dziś księgowość prowadzi nieodpłatnie fundator.
+
 ## 17 listopada 2026 r.: OmniArca, pierwsze wyniki prób Suverii i publikacja przez cyfrową inteligencję
 
 - W whitepaperze Suverii, w rozdziale 9, dopisaliśmy pierwsze wyniki: wstępne sprawdzenie atestacji trzech dostawców (2 listopada), pierwsze próby na prototypie (9–10 listopada) i próbę domu z atrapą (od 13 listopada). W punkcie 2.1 podajemy nazwę prywatnego kontenera, OmniArca, a nowy punkt 6.3 opisuje ten kontener i codzienne narzędzia, które mają na nim działać. W rozdziale 8 i w przypisie o cenniku Confidential AI zaznaczyliśmy, w jakim zakresie sprawdziliśmy atestację tej oferty.

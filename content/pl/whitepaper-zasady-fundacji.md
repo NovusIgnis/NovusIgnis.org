@@ -1,10 +1,10 @@
 # Zasady działania fundacji Novus Ignis: utrzymanie, współpraca i przekazywanie władzy
 
-Wersja z 17 listopada 2026 r. Ten dokument rozwija manifest w sprawach organizacji: jak utrzymujemy usługi, jak gospodarujemy wspólnymi pieniędzmi, jak współpracujemy i jak chcemy przekazywać władzę. Opisuje zasady, które zamierzamy przyjąć jako regulaminy, oraz zmiany statutu, których będą wymagały. Sam whitepaper nie zmienia statutu, kompetencji organów fundacji ani zasad rozliczeń.
+Wersja z 11 grudnia 2026 r. Ten dokument rozwija manifest w sprawach organizacji: jak utrzymujemy usługi, jak gospodarujemy wspólnymi pieniędzmi, jak współpracujemy i jak chcemy przekazywać władzę. Opisuje zasady, które zamierzamy przyjąć jako regulaminy, oraz zmiany statutu, których będą wymagały. Sam whitepaper nie zmienia statutu, kompetencji organów fundacji ani zasad rozliczeń.
 
 ## 1. Statut, manifest, regulaminy i ten dokument
 
-Fundacja Novus Ignis z Poznania (KRS 0001269575) chce budować alternatywny internet oparty na godności człowieka. Jej pierwszy filar to dwie usługi: Suveria, prywatna przestrzeń pracy z cyfrową inteligencją, i OmniForum, wspólna przestrzeń rozmowy, rozumienia i decyzji. Ten dokument opisuje, jak fundacja zamierza decydować, rozliczać pieniądze, organizować pracę i przekazywać odpowiedzialność; wartości i kierunek opisuje manifest.
+Fundacja Novus Ignis z Poznania (KRS 0001269575) chce budować alternatywną wobec współczesnego internetu cyfrową przestrzeń, opartą w całości na świadomym wyborze ochrony godności człowieka. Jej pierwszy filar to dwie usługi: Suveria, prywatna przestrzeń pracy z cyfrową inteligencją, i OmniForum, wspólna przestrzeń rozmowy, rozumienia i decyzji. Ten dokument opisuje, jak fundacja zamierza decydować, rozliczać pieniądze, organizować pracę i przekazywać odpowiedzialność; wartości i kierunek opisuje manifest.
 
 Novus Ignis jest polską fundacją zarejestrowaną w Unii Europejskiej (Poznań). W kategoriach międzynarodowych to podmiot bez udziałowców, który nikomu nie wypłaca zysku: majątek służy wyłącznie celom ze statutu. Za usługi pobieramy opłaty najwyżej w wysokości ich rzeczywistych kosztów, a rozwój i rezerwę finansujemy z dobrowolnych darowizn.
 

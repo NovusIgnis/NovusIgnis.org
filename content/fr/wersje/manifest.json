@@ -2,6 +2,11 @@
  "dokument": "manifest.md",
  "wersje": [
   {
+   "data": "2026-12-11",
+   "poprzednia": "2026-11-17",
+   "opis": "Au point 6.2, nous indiquons désormais que la fondation « peut confier » à des entreprises extérieures les services qui exigent un prestataire professionnel, par exemple la comptabilité (auparavant : « confie »), car le fondateur tient actuellement la comptabilité gratuitement. Le reste du document n’a pas changé. Version : 11 décembre 2026."
+  },
+  {
    "data": "2026-11-17",
    "poprzednia": "2026-11-08",
    "opis": "Au point 3.3, nous avons ajouté un paragraphe sur son propre panier au marché : c’est la vision d’un écosystème dans lequel une personne garde ses affaires avec elle et où un service ne reçoit que ce qu’elle lui confie consciemment ; le paragraphe renvoie au livre blanc de Suveria. Le paragraphe « Où nous en sommes aujourd’hui » indique désormais que Suveria a un prototype local à la première des quatre étapes d’essais et qu’une seule personne l’utilise, le fondateur. Le reste du document n’a pas changé. Version : 17 novembre 2026."

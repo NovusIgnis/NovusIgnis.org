@@ -2,6 +2,11 @@
  "dokument": "whitepaper-zasady-fundacji.md",
  "wersje": [
   {
+   "data": "2026-12-11",
+   "poprzednia": "2026-11-17",
+   "opis": "Au premier paragraphe, nous avons modifié la phrase sur ce que la fondation veut construire : au lieu de « un internet alternatif fondé sur la dignité humaine », nous écrivons désormais « un espace numérique, alternative à l’internet d’aujourd’hui, entièrement fondé sur le choix conscient de protéger la dignité humaine ». Le reste du document n’a pas changé. Version : 11 décembre 2026."
+  },
+  {
    "data": "2026-11-17",
    "poprzednia": "2026-11-08",
    "opis": "Au point 11.1, nous avons ajouté deux principes. De courtes synthèses sur la manière de travailler, les outils et les résultats de nos propres travaux peuvent être publiées par l’intelligence numérique selon une règle publique, avec un délai permettant à une personne de suspendre la publication et avec une limite quotidienne. Nous ne publions une information sur une faiblesse de sécurité qu’après sa correction et, lorsque d’autres personnes utilisent la solution, également après le délai dont elles ont besoin pour la mise à jour. Le reste du document n’a pas changé. Version : 17 novembre 2026."

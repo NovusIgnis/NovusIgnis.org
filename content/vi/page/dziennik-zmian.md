@@ -9,6 +9,11 @@ menu: Nhật ký thay đổi
 
 Chúng tôi phát triển tài liệu cùng kiến thức, kinh nghiệm, giữ lịch sử thay đổi. Ở đây ghi điều đổi trên trang, tài liệu và lúc nào, cả khi từ ý kiến người đọc. Lịch sử riêng điều lệ ở [sổ ghi thay đổi điều lệ](../statut/rejestr-zmian.md).
 
+## 11 tháng 12 năm 2026: mô tả về quỹ và việc thuê dịch vụ trong tuyên ngôn
+
+- Trong sách trắng về nguyên tắc của quỹ, ở đoạn đầu tiên, và trên trang [Chúng tôi là ai](fundacja.md), nay chúng tôi mô tả điều quỹ muốn xây dựng bằng những lời sau: “một không gian số thay thế cho internet hiện nay, hoàn toàn dựa trên lựa chọn có ý thức về việc bảo vệ phẩm giá con người”. Khẩu hiệu “Internet dựa trên phẩm giá con người” không thay đổi. Phần còn lại của sách trắng giống như trong phiên bản ngày 17 tháng 11.
+- Trong tuyên ngôn, ở mục 6.2, nay chúng tôi viết rằng quỹ có thể thuê các công ty bên ngoài thực hiện các dịch vụ đòi hỏi nhà cung cấp chuyên nghiệp, như kế toán (trước đây: được thuê). Hiện nay người sáng lập đang làm công việc kế toán cho quỹ mà không nhận thù lao.
+
 ## 17 tháng 11 năm 2026: OmniArca, kết quả đầu tiên của các thử nghiệm Suveria và việc công bố bởi trí tuệ số
 
 - Trong sách trắng Suveria, ở chương 9, chúng tôi bổ sung các kết quả đầu tiên: kiểm tra sơ bộ chứng thực của ba nhà cung cấp (ngày 2 tháng 11), các thử nghiệm đầu tiên trên nguyên mẫu (ngày 9–10 tháng 11) và thử nghiệm ngôi nhà với chương trình giả (từ ngày 13 tháng 11). Ở mục 2.1, chúng tôi nêu tên kho chứa riêng tư, OmniArca, và mục 6.3 mới mô tả kho chứa này cùng các công cụ hằng ngày sẽ chạy trên đó. Ở chương 8 và trong chú thích về bảng giá Confidential AI, chúng tôi ghi rõ đã kiểm tra chứng thực của dịch vụ này đến mức nào.

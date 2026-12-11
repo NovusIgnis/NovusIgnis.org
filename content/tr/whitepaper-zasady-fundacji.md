@@ -1,12 +1,12 @@
 # Novus Ignis Vakfı’nın işleyiş ilkeleri: sürdürme, iş birliği ve yetki devri
 
-17 Kasım 2026 tarihli sürüm. Bu belge, manifestoyu örgütlenme konularında geliştirir: hizmetleri nasıl sürdürdüğümüz, ortak parayı nasıl yönettiğimiz, nasıl iş birliği yaptığımız ve yetkiyi nasıl devretmek istediğimiz. Yönetmelik olarak kabul etmeyi amaçladığımız ilkeleri ve bunların gerektireceği vakıf senedi değişikliklerini anlatır. Bu teknik raporun kendisi vakıf senedini, vakıf organlarının yetkilerini veya hesap ve muhasebe kurallarını değiştirmez.
+11 Aralık 2026 tarihli sürüm. Bu belge, manifestoyu örgütlenme konularında geliştirir: hizmetleri nasıl sürdürdüğümüz, ortak parayı nasıl yönettiğimiz, nasıl iş birliği yaptığımız ve yetkiyi nasıl devretmek istediğimiz. Yönetmelik olarak kabul etmeyi amaçladığımız ilkeleri ve bunların gerektireceği vakıf senedi değişikliklerini anlatır. Bu teknik raporun kendisi vakıf senedini, vakıf organlarının yetkilerini veya hesap ve muhasebe kurallarını değiştirmez.
 
-*Bu çeviri, 17 Kasım 2026 tarihli Lehçe özgün metne dayanarak dijital zekâ tarafından yapılmıştır. Farklılık olması halinde Lehçe metin geçerlidir.*
+*Bu çeviri, 11 Aralık 2026 tarihli Lehçe özgün metne dayanarak dijital zekâ tarafından yapılmıştır. Farklılık olması halinde Lehçe metin geçerlidir.*
 
 ## 1. Vakıf senedi, manifesto, yönetmelikler ve bu belge
 
-Poznań merkezli Novus Ignis Vakfı (KRS 0001269575), insan onuruna dayanan alternatif bir internet kurmak istiyor. İlk sütunu iki hizmettir: dijital zekâyla çalışmak için özel alan Suveria ve konuşma, anlama ve kararlar için ortak alan OmniForum. Bu belge vakfın karar almayı, paranın hesabını vermeyi, işi düzenlemeyi ve sorumluluğu devretmeyi nasıl amaçladığını anlatır; değerleri ve yönü manifesto anlatır.
+Poznań merkezli Novus Ignis Vakfı (KRS 0001269575), günümüz internetine alternatif, tümüyle insan onurunu koruma yönündeki bilinçli seçime dayanan bir dijital alan kurmak istiyor. İlk sütunu iki hizmettir: dijital zekâyla çalışmak için özel alan Suveria ve konuşma, anlama ve kararlar için ortak alan OmniForum. Bu belge vakfın karar almayı, paranın hesabını vermeyi, işi düzenlemeyi ve sorumluluğu devretmeyi nasıl amaçladığını anlatır; değerleri ve yönü manifesto anlatır.
 
 Novus Ignis, Avrupa Birliği’nde (Poznań) tescilli bir Polonya vakfıdır. Uluslararası anlamda, kimseye kâr dağıtmayan, hissedarı olmayan bir kuruluştur: mal varlığı yalnızca vakıf senedindeki amaçlara hizmet eder. Hizmetler için en fazla gerçek maliyetleri kadar ücret alır, gelişimi ve rezervi gönüllü bağışlarla finanse ederiz.
 

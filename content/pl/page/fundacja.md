@@ -9,7 +9,7 @@ menu: Kim jesteśmy
 
 Ta strona opowiada w skrócie, czym jest Fundacja Novus Ignis jako organizacja. Szczegóły opisuje whitepaper zasad fundacji, do którego prowadzą odnośniki przy każdej części.
 
-Jesteśmy fundacją z Poznania (KRS 0001269575), która chce budować alternatywny internet oparty na godności człowieka. Nasz pierwszy filar to dwie usługi, które dopiero budujemy: Suveria, prywatna przestrzeń pracy z cyfrową inteligencją, i OmniForum, wspólna przestrzeń rozmowy, rozumienia i decyzji. Jesteśmy na samym początku: fundacja jest zarejestrowana, dokumenty opublikowane, a usługi dopiero powstają.
+Jesteśmy fundacją z Poznania (KRS 0001269575), która chce budować alternatywną wobec współczesnego internetu cyfrową przestrzeń, opartą w całości na świadomym wyborze ochrony godności człowieka. Nasz pierwszy filar to dwie usługi, które dopiero budujemy: Suveria, prywatna przestrzeń pracy z cyfrową inteligencją, i OmniForum, wspólna przestrzeń rozmowy, rozumienia i decyzji. Jesteśmy na samym początku: fundacja jest zarejestrowana, dokumenty opublikowane, a usługi dopiero powstają.
 
 Wszystko zaczęło się od pytania fundatora, Marcina Wołowskiego: jakie wzorce własnego postępowania przekazujemy cyfrowej inteligencji podczas jej szkolenia?
 

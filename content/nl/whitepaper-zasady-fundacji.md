@@ -1,12 +1,12 @@
 # Werkingsregels van de Stichting Novus Ignis: instandhouding, samenwerking en machtsoverdracht
 
-Versie van 17 november 2026. Dit document werkt het manifest voor de organisatie verder uit: hoe we de diensten in stand houden, gezamenlijk geld beheren, samenwerken en de macht willen overdragen. Het beschrijft regels die we als reglementen willen aannemen en de daarvoor noodzakelijke statutenwijzigingen. De whitepaper zelf verandert de statuten, de bevoegdheden van de stichtingsorganen of de afrekenregels niet.
+Versie van 11 december 2026. Dit document werkt het manifest voor de organisatie verder uit: hoe we de diensten in stand houden, gezamenlijk geld beheren, samenwerken en de macht willen overdragen. Het beschrijft regels die we als reglementen willen aannemen en de daarvoor noodzakelijke statutenwijzigingen. De whitepaper zelf verandert de statuten, de bevoegdheden van de stichtingsorganen of de afrekenregels niet.
 
-*Nederlandse vertaling door digitale intelligentie van het Poolse origineel van 17 november 2026. Bij verschillen tussen de versies is de Poolse tekst doorslaggevend.*
+*Nederlandse vertaling door digitale intelligentie van het Poolse origineel van 11 december 2026. Bij verschillen tussen de versies is de Poolse tekst doorslaggevend.*
 
 ## 1. Statuten, manifest, reglementen en dit document
 
-De Stichting Novus Ignis uit Poznań (KRS 0001269575) wil een alternatief internet bouwen dat op menselijke waardigheid steunt. De eerste pijler bestaat uit twee diensten: Suveria, een privéruimte voor werken met digitale intelligentie, en OmniForum, een gezamenlijke ruimte voor gesprek, begrip en besluiten. Dit document beschrijft hoe de stichting wil beslissen, geld verantwoorden, werk organiseren en verantwoordelijkheid overdragen; het manifest beschrijft de waarden en richting.
+De Stichting Novus Ignis uit Poznań (KRS 0001269575) wil een digitale ruimte bouwen als alternatief voor het huidige internet, volledig gebaseerd op de bewuste keuze om menselijke waardigheid te beschermen. De eerste pijler bestaat uit twee diensten: Suveria, een privéruimte voor werken met digitale intelligentie, en OmniForum, een gezamenlijke ruimte voor gesprek, begrip en besluiten. Dit document beschrijft hoe de stichting wil beslissen, geld verantwoorden, werk organiseren en verantwoordelijkheid overdragen; het manifest beschrijft de waarden en richting.
 
 Novus Ignis is een Poolse stichting, geregistreerd in de Europese Unie (Poznań). Internationaal gezien is het een organisatie zonder aandeelhouders die aan niemand winst uitkeert: het vermogen dient uitsluitend de statutaire doelen. Voor diensten vragen we hooguit hun werkelijke kosten; ontwikkeling en reserve financieren we uit vrijwillige donaties.
 

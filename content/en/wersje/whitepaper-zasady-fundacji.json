@@ -2,6 +2,11 @@
  "dokument": "whitepaper-zasady-fundacji.md",
  "wersje": [
   {
+   "data": "2026-12-11",
+   "poprzednia": "2026-11-17",
+   "opis": "In the first paragraph we changed the sentence about what the foundation wants to build: instead of “an alternative internet based on human dignity” we now write “a digital space as an alternative to today's internet, based entirely on the conscious choice to protect human dignity”. The rest of the content has not changed. Version: 11 December 2026."
+  },
+  {
    "data": "2026-11-17",
    "poprzednia": "2026-11-08",
    "opis": "In section 11.1 we added two principles. Short write-ups on ways of working, tools and the results of our own work may be published by digital intelligence according to a public rule, with time for a person to stop the publication and with a daily limit. We publish information about a security weakness only after it has been fixed, and when other people use the solution, also after the time they need to update. The rest of the content has not changed. Version: 17 November 2026."

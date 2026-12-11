@@ -9,6 +9,11 @@ menu: Änderungsprotokoll
 
 Wir entwickeln die Dokumente mit unserem Wissen und unserer Erfahrung weiter und bewahren die Änderungsgeschichte. Hier halten wir fest, was sich wann auf der Website und in den Dokumenten geändert hat, auch wenn die Änderung auf eine Anmerkung von Lesenden zurückgeht. Die Geschichte der Satzungsänderungen wird gesondert im [Register der Satzungsänderungen](../statut/rejestr-zmian.md) geführt.
 
+## 11. Dezember 2026: Beschreibung der Stiftung und Vergabe von Leistungen im Manifest
+
+- Im Whitepaper zu den Arbeitsgrundsätzen der Stiftung, im ersten Absatz, und auf der Seite [Wer wir sind](fundacja.md) beschreiben wir jetzt, was die Stiftung aufbauen will, mit den Worten: „einen digitalen Raum als Alternative zum heutigen Internet aufbauen, der vollständig auf der bewussten Entscheidung beruht, die Würde des Menschen zu schützen“. Der Leitsatz „Ein Internet, das auf der Würde des Menschen beruht“ ändert sich nicht. Der übrige Inhalt des Whitepapers ist derselbe wie in der Fassung vom 17. November.
+- Im Manifest schreiben wir in Abschnitt 6.2 jetzt, dass die Stiftung Leistungen, die eine professionelle Ausführung erfordern, zum Beispiel die Buchhaltung, an externe Firmen vergeben kann (bisher: vergibt). Derzeit führt der Stifter die Buchhaltung unentgeltlich.
+
 ## 17. November 2026: OmniArca, erste Ergebnisse der Suveria-Versuche und Veröffentlichung durch digitale Intelligenz
 
 - Im Suveria-Whitepaper haben wir in Kapitel 9 die ersten Ergebnisse ergänzt: eine vorläufige Prüfung der Attestierung von drei Anbietern (2. November), die ersten Versuche am Prototyp (9.–10. November) und den Versuch zu Hause mit einer Attrappe (seit dem 13. November). In Abschnitt 2.1 nennen wir den Namen des privaten Containers, OmniArca, und der neue Abschnitt 6.3 beschreibt diesen Container und die Alltagswerkzeuge, die darauf laufen sollen. In Kapitel 8 und in der Fußnote zur Preisliste von Confidential AI haben wir vermerkt, in welchem Umfang wir die Attestierung dieses Angebots geprüft haben.

@@ -13,8 +13,12 @@ Burada vakfın hesabına gelen her ödemeyi ve her harcamayı tarih, tutar ve k�
 
 | Tarih | Tür | Tutar | Açıklama |
 | --- | --- | --- | --- |
+| 01.12.2026 | hesap dışında bağış | 30,00 USD | Kurucu, Google Workspace hizmetleri için ön ödemeyi (alttaki satır) özel olarak ödedi ve bunu vakıf senedindeki amaçlar için bağışladı |
+| 01.12.2026 | harcama | 30,00 USD | Vakfın e-postası ve belgeleri için sivil toplum kuruluşlarına yönelik program kapsamındaki Google Workspace hizmetlerine ön ödeme (AI Expanded Access eklentisiyle Business Standard paketi); ön ödeme ilk aylık ücretleri karşılıyor. Üstteki satırdaki kurucu bağışıyla ödendi |
 | 17.11.2026 | hesap dışında bağış | 5,00 USD | Kurucu, Tinfoil sağlayıcısındaki krediyi (alttaki satır) özel olarak ödedi ve bunu vakıf senedindeki amaçlar için bağışladı |
 | 17.11.2026 | harcama | 5,00 USD | Suveria prototipinde modellere gönderilen istekler için Tinfoil sağlayıcısında kredi; Tinfoil, prototipi birlikte denediğimiz üç sağlayıcıdan biridir. Üstteki satırdaki kurucu bağışıyla ödendi |
+| 12.11.2026 | hesap dışında bağış | 59,04 USD | Kurucu, Claude Team aboneliğini (alttaki satır) özel olarak ödedi ve bunu vakıf senedindeki amaçlar için bağışladı |
+| 12.11.2026 | harcama | 59,04 USD | Bir aylık Claude Team aboneliği (Anthropic, kuruluşlar için plan: 48,00 USD ve 11,04 USD VAT); dijital zekâ bunu belgeler, site ve Suveria prototipi üzerinde çalışırken kullanıyor. Üstteki satırdaki kurucu bağışıyla ödendi |
 | 31.10.2026 | hesap dışında bağış | 84,87 EUR | Kurucu, vakfın barındırma faturasını (alttaki satır) özel olarak ödedi ve bunu vakıf senedindeki amaçlar için bağışladı |
 | 31.10.2026 | harcama | 84,87 EUR | novusignis.org sitesinin 30.10.2027’ye kadar bir yıllık barındırılması (Infomaniak, 8499471 numaralı fatura: 69,00 EUR ve 15,87 EUR VAT). Ücretsiz pakette 10 MB vardı; istatistik için sunucu günlükleri sunmuyordu. Üstteki satırdaki kurucu bağışıyla ödendi |
 | 31.10.2026 | ödeme | 1.000,00 PLN | Kurucunun koyduğu kuruluş fonu (vakıf senedinin § 9(1) hükmü) |

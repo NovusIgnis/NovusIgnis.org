@@ -9,7 +9,7 @@ menu: Biz kimiz
 
 Bu sayfa, Novus Ignis Vakfı’nın bir kuruluş olarak ne olduğunu kısaca anlatıyor. Ayrıntıları, her bölümde bağlantısı bulunan vakıf ilkeleri teknik raporu açıklıyor.
 
-İnsan onuruna dayanan alternatif bir internet kurmak isteyen, Poznań merkezli bir vakıfız (KRS 0001269575). İlk sütunumuz, henüz kurmakta olduğumuz iki hizmettir: dijital zekâyla çalışmak için özel alan Suveria ve konuşma, anlama ve kararlar için ortak alan OmniForum. Yolun en başındayız: vakıf tescil edildi, belgeler yayımlandı, hizmetler ise henüz oluşturuluyor.
+Günümüz internetine alternatif, tümüyle insan onurunu koruma yönündeki bilinçli seçime dayanan bir dijital alan kurmak isteyen, Poznań merkezli bir vakıfız (KRS 0001269575). İlk sütunumuz, henüz kurmakta olduğumuz iki hizmettir: dijital zekâyla çalışmak için özel alan Suveria ve konuşma, anlama ve kararlar için ortak alan OmniForum. Yolun en başındayız: vakıf tescil edildi, belgeler yayımlandı, hizmetler ise henüz oluşturuluyor.
 
 Her şey kurucu Marcin Wołowski’nin bir sorusuyla başladı: eğitimi sırasında dijital zekâya kendi davranışlarımızdan hangi örüntüleri aktarıyoruz?
 

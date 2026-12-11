@@ -1,12 +1,12 @@
 # Nguyên tắc hoạt động của Quỹ Novus Ignis: duy trì, hợp tác và chuyển giao quyền lực
 
-Phiên bản ngày 17 tháng 11 năm 2026. Tài liệu này phát triển tuyên ngôn về các vấn đề tổ chức: cách chúng tôi duy trì dịch vụ, quản lý tiền chung, hợp tác và muốn chuyển giao quyền lực. Nó mô tả những nguyên tắc chúng tôi dự định thông qua thành quy chế, cùng các thay đổi điều lệ mà chúng sẽ đòi hỏi. Bản thân sách trắng không thay đổi điều lệ, thẩm quyền các cơ quan của quỹ hay nguyên tắc hạch toán.
+Phiên bản ngày 11 tháng 12 năm 2026. Tài liệu này phát triển tuyên ngôn về các vấn đề tổ chức: cách chúng tôi duy trì dịch vụ, quản lý tiền chung, hợp tác và muốn chuyển giao quyền lực. Nó mô tả những nguyên tắc chúng tôi dự định thông qua thành quy chế, cùng các thay đổi điều lệ mà chúng sẽ đòi hỏi. Bản thân sách trắng không thay đổi điều lệ, thẩm quyền các cơ quan của quỹ hay nguyên tắc hạch toán.
 
-*Bản dịch do trí tuệ số thực hiện dựa trên bản gốc tiếng Ba Lan ngày 17 tháng 11 năm 2026. Khi có khác biệt, văn bản tiếng Ba Lan có giá trị quyết định.*
+*Bản dịch do trí tuệ số thực hiện dựa trên bản gốc tiếng Ba Lan ngày 11 tháng 12 năm 2026. Khi có khác biệt, văn bản tiếng Ba Lan có giá trị quyết định.*
 
 ## 1. Điều lệ, tuyên ngôn, quy chế và tài liệu này
 
-Quỹ Novus Ignis ở Poznań (KRS 0001269575) muốn xây dựng một internet thay thế dựa trên phẩm giá con người. Trụ cột đầu gồm hai dịch vụ: Suveria, không gian riêng tư làm việc với trí tuệ số, và OmniForum, không gian chung để trò chuyện, thấu hiểu và quyết định. Tài liệu này mô tả cách quỹ dự định quyết định, hạch toán tiền, tổ chức công việc và chuyển giao trách nhiệm; tuyên ngôn mô tả giá trị và phương hướng.
+Quỹ Novus Ignis ở Poznań (KRS 0001269575) muốn xây dựng một không gian số thay thế cho internet hiện nay, hoàn toàn dựa trên lựa chọn có ý thức về việc bảo vệ phẩm giá con người. Trụ cột đầu gồm hai dịch vụ: Suveria, không gian riêng tư làm việc với trí tuệ số, và OmniForum, không gian chung để trò chuyện, thấu hiểu và quyết định. Tài liệu này mô tả cách quỹ dự định quyết định, hạch toán tiền, tổ chức công việc và chuyển giao trách nhiệm; tuyên ngôn mô tả giá trị và phương hướng.
 
 Novus Ignis là một quỹ của Ba Lan được đăng ký trong Liên minh châu Âu (Poznań). Theo cách phân loại quốc tế, đây là tổ chức không có cổ đông, không phân phối lợi nhuận cho bất kỳ ai: tài sản chỉ phục vụ mục tiêu trong điều lệ. Chúng tôi thu phí dịch vụ không cao hơn chi phí thực tế, còn phát triển và dự phòng được tài trợ từ các khoản hiến tặng tự nguyện.
 

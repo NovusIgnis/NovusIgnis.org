@@ -1,8 +1,8 @@
 # Tuyên ngôn của Quỹ Novus Ignis
 
-Phiên bản ngày 17 tháng 11 năm 2026
+Phiên bản ngày 11 tháng 12 năm 2026
 
-*Bản dịch do trí tuệ số thực hiện dựa trên bản gốc tiếng Ba Lan ngày 17 tháng 11 năm 2026. Khi có khác biệt, văn bản tiếng Ba Lan có giá trị quyết định.*
+*Bản dịch do trí tuệ số thực hiện dựa trên bản gốc tiếng Ba Lan ngày 11 tháng 12 năm 2026. Khi có khác biệt, văn bản tiếng Ba Lan có giá trị quyết định.*
 
 ## Một internet dựa trên phẩm giá con người
 
@@ -292,7 +292,7 @@ Khi giúp cộng đồng, mỗi người cần có thể đặt giới hạn ri�
 
 Trí tuệ số được định hướng đảm nhận việc chuẩn bị lặp lại, sắp xếp những nội dung đã được xác lập và tóm tắt thay đổi sau thời gian nghỉ. Tài liệu chung và việc bàn giao nhiệm vụ được chuẩn bị cần cho phép bình thản giảm mức tham gia, chuyển giao vai trò hoặc rời đi mà vẫn duy trì liên tục công việc. Một quỹ được tổ chức tốt nên biết nhận sự giúp đỡ và trả lại cho người ấy thời gian sống riêng.
 
-Chất lượng sống tốt hơn của người cùng kiến tạo là một phần hướng đi chúng tôi muốn phát triển. Công việc tại quỹ dựa trên tình nguyện và không ai nhận thù lao vì giữ chức vụ trong quỹ. Quỹ hoàn trả những chi phí cần thiết, có chứng từ, phát sinh khi làm nhiệm vụ của quỹ, chẳng hạn đi lại; còn dịch vụ đòi hỏi nhà cung cấp chuyên nghiệp, như kế toán, được thuê từ các công ty bên ngoài. Nếu một phần công việc, kể cả phần mềm, không thể hoàn thành bằng tình nguyện, chúng tôi sẽ sửa điều lệ để quỹ cũng có thể trả phí thuê những người ngoài ban điều hành thực hiện công việc cụ thể; chúng tôi mô tả thay đổi này và cơ sở lý giải trong [sổ ghi thay đổi điều lệ](statut/rejestr-zmian.md). Hỗ trợ cá nhân, chẳng hạn đáp ứng nhu cầu nhà ở, thực phẩm hay chữa bệnh, có thể đi trực tiếp từ cộng đồng đến từng người, ví dụ qua các nền tảng bảo trợ. Nguồn này không đến từ tài sản quỹ và không đi qua tài khoản quỹ; tính công khai của nó được mô tả qua sổ ghi nhận lợi ích ở mục 7.1. Thành viên ban điều hành, trong thời gian giữ chức, không dùng bất kỳ khoản tiền nào của quỹ để hỗ trợ cá nhân; họ chỉ có thể được hoàn trả chi phí có chứng từ cho nhiệm vụ của mình.
+Chất lượng sống tốt hơn của người cùng kiến tạo là một phần hướng đi chúng tôi muốn phát triển. Công việc tại quỹ dựa trên tình nguyện và không ai nhận thù lao vì giữ chức vụ trong quỹ. Quỹ hoàn trả những chi phí cần thiết, có chứng từ, phát sinh khi làm nhiệm vụ của quỹ, chẳng hạn đi lại; còn dịch vụ đòi hỏi nhà cung cấp chuyên nghiệp, như kế toán, có thể được thuê từ các công ty bên ngoài. Nếu một phần công việc, kể cả phần mềm, không thể hoàn thành bằng tình nguyện, chúng tôi sẽ sửa điều lệ để quỹ cũng có thể trả phí thuê những người ngoài ban điều hành thực hiện công việc cụ thể; chúng tôi mô tả thay đổi này và cơ sở lý giải trong [sổ ghi thay đổi điều lệ](statut/rejestr-zmian.md). Hỗ trợ cá nhân, chẳng hạn đáp ứng nhu cầu nhà ở, thực phẩm hay chữa bệnh, có thể đi trực tiếp từ cộng đồng đến từng người, ví dụ qua các nền tảng bảo trợ. Nguồn này không đến từ tài sản quỹ và không đi qua tài khoản quỹ; tính công khai của nó được mô tả qua sổ ghi nhận lợi ích ở mục 7.1. Thành viên ban điều hành, trong thời gian giữ chức, không dùng bất kỳ khoản tiền nào của quỹ để hỗ trợ cá nhân; họ chỉ có thể được hoàn trả chi phí có chứng từ cho nhiệm vụ của mình.
 
 Quỹ không làm trung gian cho sự hỗ trợ ấy và không gắn vai trò, nhiệm vụ hay quyền biểu quyết với nó. Từ chối nhiệm vụ tiếp theo, chuyển giao vai trò hoặc phê bình quyết định chung không ảnh hưởng đến quyền của mỗi người trong quỹ.
 

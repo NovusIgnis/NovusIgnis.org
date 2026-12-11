@@ -9,6 +9,11 @@ menu: Change log
 
 We develop the documents along with our knowledge and experience, keeping a history of changes. Here we record what changed on the site and in the documents, and when, including when a change follows from a reader's comment. The history of changes to the statute itself is kept separately, in the [statute change register](../statut/rejestr-zmian.md).
 
+## 11 December 2026: description of the foundation and the commissioning of services in the manifesto
+
+- In the foundation operating principles whitepaper, in the first paragraph, and on the page [Who we are](fundacja.md), we now describe what the foundation wants to build in these words: “a digital space as an alternative to today's internet, based entirely on the conscious choice to protect human dignity”. The tagline “An internet built on human dignity” does not change. The rest of the whitepaper's content is the same as in the version of 17 November.
+- In the manifesto, in section 6.2, we now say that the foundation may commission services that require a professional contractor, for example accounting, from outside firms (previously: commissions). The founder currently handles the accounting free of charge.
+
 ## 17 November 2026: OmniArca, first results of the Suveria trials and publication by digital intelligence
 
 - In the Suveria whitepaper, in chapter 9, we added the first results: a preliminary check of the attestation of three providers (2 November), the first trials on the prototype (9–10 November) and the home trial with a dummy (since 13 November). In section 2.1 we give the name of the private container, OmniArca, and the new section 6.3 describes this container and the everyday tools that are to run on it. In chapter 8 and in the footnote on the Confidential AI price list we noted to what extent we have checked the attestation of this offer.

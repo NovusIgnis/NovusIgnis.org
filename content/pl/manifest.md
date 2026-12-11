@@ -1,6 +1,6 @@
 # Manifest Fundacji Novus Ignis
 
-Wersja z 17 listopada 2026 r.
+Wersja z 11 grudnia 2026 r.
 
 ## Internet oparty na godności człowieka
 
@@ -290,7 +290,7 @@ Pomagając wspólnocie, człowiek powinien móc ustanowić granice swojej prywat
 
 Cyfrowa inteligencja ma przejmować powtarzalne przygotowania, porządkowanie ustaleń i podsumowanie zmian po przerwie. Wspólna dokumentacja i przygotowane przekazywanie zadań mają pozwalać spokojnie zmniejszyć udział, przekazać rolę lub odejść, zachowując ciągłość pracy. Dobrze zorganizowana fundacja powinna umieć przyjąć czyjąś pomoc i oddać mu czas na własne życie.
 
-Lepsza jakość życia współtwórców jest częścią kierunku, który chcemy rozwijać. Praca w fundacji opiera się na wolontariacie i nikt nie otrzymuje wynagrodzenia za pełnienie w niej funkcji. Fundacja zwraca udokumentowane, niezbędne wydatki poniesione przy jej zadaniach, takie jak koszty podróży, a usługi wymagające profesjonalnego wykonawcy, na przykład księgowość, zleca zewnętrznym firmom. Jeśli okaże się, że części prac, w tym nad oprogramowaniem, nie da się wykonać w wolontariacie, zmienimy statut tak, aby fundacja mogła też odpłatnie zlecać konkretne prace osobom spoza zarządu; tę zmianę i jej uzasadnienie opisujemy w [rejestrze zmian statutu](statut/rejestr-zmian.md). Wsparcie osobiste, na przykład w zaspokajaniu potrzeb takich jak mieszkanie, żywność czy leczenie, może płynąć od społeczności bezpośrednio do konkretnych ludzi, choćby przez serwisy patronackie. Nie pochodzi ono z majątku fundacji i nie przechodzi przez jej konta, a jego jawność opisuje rejestr korzyści w punkcie 7.1. Członkowie zarządu, dopóki pełnią funkcję, nie korzystają z żadnych środków fundacji na wsparcie osobiste; mogą jedynie otrzymać zwrot udokumentowanych kosztów swoich zadań.
+Lepsza jakość życia współtwórców jest częścią kierunku, który chcemy rozwijać. Praca w fundacji opiera się na wolontariacie i nikt nie otrzymuje wynagrodzenia za pełnienie w niej funkcji. Fundacja zwraca udokumentowane, niezbędne wydatki poniesione przy jej zadaniach, takie jak koszty podróży, a usługi wymagające profesjonalnego wykonawcy, na przykład księgowość, może zlecać zewnętrznym firmom. Jeśli okaże się, że części prac, w tym nad oprogramowaniem, nie da się wykonać w wolontariacie, zmienimy statut tak, aby fundacja mogła też odpłatnie zlecać konkretne prace osobom spoza zarządu; tę zmianę i jej uzasadnienie opisujemy w [rejestrze zmian statutu](statut/rejestr-zmian.md). Wsparcie osobiste, na przykład w zaspokajaniu potrzeb takich jak mieszkanie, żywność czy leczenie, może płynąć od społeczności bezpośrednio do konkretnych ludzi, choćby przez serwisy patronackie. Nie pochodzi ono z majątku fundacji i nie przechodzi przez jej konta, a jego jawność opisuje rejestr korzyści w punkcie 7.1. Członkowie zarządu, dopóki pełnią funkcję, nie korzystają z żadnych środków fundacji na wsparcie osobiste; mogą jedynie otrzymać zwrot udokumentowanych kosztów swoich zadań.
 
 Fundacja nie pośredniczy w takim wsparciu i nie wiąże z nim ról, zadań ani prawa głosu. Odmowa kolejnego zadania, przekazanie roli czy krytyka wspólnej decyzji nie wpływają na prawa człowieka w fundacji.
 

@@ -1,8 +1,8 @@
 # Manifest van Stichting Novus Ignis
 
-Versie van 17 november 2026
+Versie van 11 december 2026
 
-*Nederlandse vertaling door digitale intelligentie van het Poolse origineel van 17 november 2026. Bij verschillen tussen de versies is de Poolse tekst doorslaggevend.*
+*Nederlandse vertaling door digitale intelligentie van het Poolse origineel van 11 december 2026. Bij verschillen tussen de versies is de Poolse tekst doorslaggevend.*
 
 ## Een internet gebaseerd op menselijke waardigheid
 
@@ -292,7 +292,7 @@ Wie de gemeenschap helpt, moet grenzen aan de eigen privacy kunnen stellen en ki
 
 Digitale intelligentie moet herhalende voorbereidingen, het ordenen van bevindingen en het samenvatten van veranderingen na een pauze overnemen. Gedeelde documentatie en voorbereide taakoverdracht moeten het mogelijk maken je inzet rustig te verminderen, een rol over te dragen of te vertrekken, met behoud van continuïteit. Een goed georganiseerde stichting moet hulp kunnen ontvangen en mensen weer tijd voor hun eigen leven geven.
 
-Een betere levenskwaliteit van bijdragers maakt deel uit van de richting die we willen ontwikkelen. Het werk in de stichting berust op vrijwilligerswerk en niemand ontvangt een vergoeding voor het vervullen van een functie. De stichting vergoedt gedocumenteerde, noodzakelijke uitgaven voor haar taken, zoals reiskosten, en besteedt diensten die een professionele uitvoerder vereisen, zoals boekhouding, aan externe bedrijven uit. Als blijkt dat een deel van het werk, ook softwareontwikkeling, niet door vrijwilligers kan worden uitgevoerd, zullen we de statuten wijzigen zodat de stichting ook concrete betaalde opdrachten kan geven aan mensen buiten het bestuur. Die wijziging en haar onderbouwing beschrijven we in het [register van statutenwijzigingen](statut/rejestr-zmian.md). Persoonlijke steun, bijvoorbeeld voor huisvesting, voeding of behandeling, kan vanuit de gemeenschap rechtstreeks naar individuele mensen gaan, bijvoorbeeld via patronageplatforms. Ze komt niet uit het vermogen van de stichting en loopt niet via haar rekeningen. De openbaarheid ervan beschrijven we bij het voordelenregister in paragraaf 7.1. Bestuursleden mogen tijdens hun functie geen middelen van de stichting voor persoonlijke steun gebruiken; zij kunnen alleen gedocumenteerde kosten voor hun taken terugkrijgen.
+Een betere levenskwaliteit van bijdragers maakt deel uit van de richting die we willen ontwikkelen. Het werk in de stichting berust op vrijwilligerswerk en niemand ontvangt een vergoeding voor het vervullen van een functie. De stichting vergoedt gedocumenteerde, noodzakelijke uitgaven voor haar taken, zoals reiskosten, en kan diensten die een professionele uitvoerder vereisen, zoals boekhouding, aan externe bedrijven uitbesteden. Als blijkt dat een deel van het werk, ook softwareontwikkeling, niet door vrijwilligers kan worden uitgevoerd, zullen we de statuten wijzigen zodat de stichting ook concrete betaalde opdrachten kan geven aan mensen buiten het bestuur. Die wijziging en haar onderbouwing beschrijven we in het [register van statutenwijzigingen](statut/rejestr-zmian.md). Persoonlijke steun, bijvoorbeeld voor huisvesting, voeding of behandeling, kan vanuit de gemeenschap rechtstreeks naar individuele mensen gaan, bijvoorbeeld via patronageplatforms. Ze komt niet uit het vermogen van de stichting en loopt niet via haar rekeningen. De openbaarheid ervan beschrijven we bij het voordelenregister in paragraaf 7.1. Bestuursleden mogen tijdens hun functie geen middelen van de stichting voor persoonlijke steun gebruiken; zij kunnen alleen gedocumenteerde kosten voor hun taken terugkrijgen.
 
 De stichting bemiddelt niet bij zulke steun en verbindt er geen rollen, taken of stemrecht aan. Een volgende taak weigeren, een rol overdragen of een gezamenlijk besluit bekritiseren beïnvloedt iemands rechten binnen de stichting niet.
 

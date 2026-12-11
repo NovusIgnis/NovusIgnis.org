@@ -2,6 +2,11 @@
  "dokument": "manifest.md",
  "wersje": [
   {
+   "data": "2026-12-11",
+   "poprzednia": "2026-11-17",
+   "opis": "6.2. maddede vakfın muhasebe gibi profesyonel uygulayıcı gerektiren hizmetleri dış şirketlere verebileceğini artık “verebilir” sözcüğüyle ifade ediyoruz (önceki sözcük: “verir”), çünkü bugün muhasebeyi kurucu ücretsiz yürütüyor. Bunun dışında belgenin içeriği değişmedi. Sürüm: 11 Aralık 2026."
+  },
+  {
    "data": "2026-11-17",
    "poprzednia": "2026-11-08",
    "opis": "3.3. maddeye pazardaki kendi sepetimiz üzerine bir paragraf ekledik: bu, insanın eşyalarını kendi yanında tuttuğu, hizmetin ise yalnızca onun bilinçli olarak verdiğini aldığı bir ekosistemin vizyonudur; paragraf Suveria teknik raporuna yönlendirir. “Bugün bulunduğumuz nokta” paragrafı artık Suveria’nın dört deneme aşamasının ilkinde yerel bir prototipi olduğunu ve onu tek bir kişinin, kurucunun kullandığını söylüyor. Bunun dışında belgenin içeriği değişmedi. Sürüm: 17 Kasım 2026."

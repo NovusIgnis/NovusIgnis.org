@@ -1,12 +1,12 @@
 # Prinsip operasional Yayasan Novus Ignis: pemeliharaan, kerja sama, dan penyerahan kekuasaan
 
-Versi 17 November 2026. Dokumen ini mengembangkan manifesto mengenai organisasi: bagaimana kami memelihara layanan, mengelola uang bersama, bekerja sama, dan ingin menyerahkan kekuasaan. Dokumen ini menjelaskan prinsip yang hendak kami terima sebagai peraturan serta perubahan anggaran dasar yang akan diperlukan. Whitepaper ini sendiri tidak mengubah anggaran dasar, kewenangan organ yayasan, ataupun aturan penyelesaian keuangan.
+Versi 11 Desember 2026. Dokumen ini mengembangkan manifesto mengenai organisasi: bagaimana kami memelihara layanan, mengelola uang bersama, bekerja sama, dan ingin menyerahkan kekuasaan. Dokumen ini menjelaskan prinsip yang hendak kami terima sebagai peraturan serta perubahan anggaran dasar yang akan diperlukan. Whitepaper ini sendiri tidak mengubah anggaran dasar, kewenangan organ yayasan, ataupun aturan penyelesaian keuangan.
 
-*Terjemahan ini dibuat oleh kecerdasan digital berdasarkan naskah asli berbahasa Polandia tertanggal 17 November 2026. Jika terdapat perbedaan, naskah berbahasa Polandia yang berlaku.*
+*Terjemahan ini dibuat oleh kecerdasan digital berdasarkan naskah asli berbahasa Polandia tertanggal 11 Desember 2026. Jika terdapat perbedaan, naskah berbahasa Polandia yang berlaku.*
 
 ## 1. Anggaran dasar, manifesto, peraturan, dan dokumen ini
 
-Yayasan Novus Ignis dari Poznań (KRS 0001269575) ingin membangun internet alternatif yang bertumpu pada martabat manusia. Pilar pertamanya terdiri atas dua layanan: Suveria, ruang pribadi untuk bekerja dengan kecerdasan digital, dan OmniForum, ruang bersama untuk percakapan, pemahaman, dan keputusan. Dokumen ini menjelaskan cara yayasan bermaksud mengambil keputusan, mempertanggungjawabkan uang, mengatur pekerjaan, dan menyerahkan tanggung jawab; nilai dan arahnya dijelaskan dalam manifesto.
+Yayasan Novus Ignis dari Poznań (KRS 0001269575) ingin membangun ruang digital sebagai alternatif bagi internet masa kini, yang sepenuhnya bertumpu pada pilihan sadar untuk melindungi martabat manusia. Pilar pertamanya terdiri atas dua layanan: Suveria, ruang pribadi untuk bekerja dengan kecerdasan digital, dan OmniForum, ruang bersama untuk percakapan, pemahaman, dan keputusan. Dokumen ini menjelaskan cara yayasan bermaksud mengambil keputusan, mempertanggungjawabkan uang, mengatur pekerjaan, dan menyerahkan tanggung jawab; nilai dan arahnya dijelaskan dalam manifesto.
 
 Novus Ignis adalah yayasan Polandia yang terdaftar di Uni Eropa (Poznań). Dalam kategori internasional, ini merupakan entitas tanpa pemegang saham yang tidak membagikan laba kepada siapa pun: aset hanya digunakan untuk tujuan dalam anggaran dasar. Untuk layanan, kami mengenakan tarif paling tinggi sebesar biaya nyatanya, sedangkan pengembangan dan cadangan kami danai dari donasi sukarela.
 

@@ -13,8 +13,12 @@ Di sini kami menunjukkan setiap setoran ke rekening yayasan dan setiap pengeluar
 
 | Tanggal | Jenis | Jumlah | Uraian |
 | --- | --- | --- | --- |
+| 01.12.2026 | donasi di luar rekening | 30,00 USD | Pendiri membayar sendiri uang muka untuk layanan Google Workspace (baris di bawah) dan memberikannya sebagai donasi untuk tujuan yang ditetapkan dalam anggaran dasar |
+| 01.12.2026 | pengeluaran | 30,00 USD | Pembayaran di muka untuk layanan Google Workspace dari program bagi organisasi nonpemerintah (paket Business Standard dengan add-on AI Expanded Access) untuk email dan dokumen yayasan; pembayaran di muka ini menutup biaya bulanan awal. Dibayar melalui donasi pendiri pada baris di atas |
 | 17.11.2026 | donasi di luar rekening | 5,00 USD | Pendiri membayar sendiri kredit pada penyedia Tinfoil (baris di bawah) dan memberikannya sebagai donasi untuk tujuan yang ditetapkan dalam anggaran dasar |
 | 17.11.2026 | pengeluaran | 5,00 USD | Kredit pada penyedia Tinfoil untuk permintaan ke model dalam prototipe Suveria; Tinfoil adalah salah satu dari tiga penyedia yang kami gunakan untuk menguji prototipe. Dibayar melalui donasi pendiri pada baris di atas |
+| 12.11.2026 | donasi di luar rekening | 59,04 USD | Pendiri membayar sendiri langganan Claude Team (baris di bawah) dan memberikannya sebagai donasi untuk tujuan yang ditetapkan dalam anggaran dasar |
+| 12.11.2026 | pengeluaran | 59,04 USD | Langganan Claude Team selama satu bulan (Anthropic, paket untuk organisasi: 48,00 USD dan 11,04 USD PPN), yang digunakan kecerdasan digital untuk mengerjakan dokumen, situs, dan prototipe Suveria. Dibayar melalui donasi pendiri pada baris di atas |
 | 31.10.2026 | donasi di luar rekening | 84,87 EUR | Pendiri membayar sendiri faktur yayasan untuk hosting (baris di bawah) dan memberikannya sebagai donasi untuk tujuan yang ditetapkan dalam anggaran dasar |
 | 31.10.2026 | pengeluaran | 84,87 EUR | Hosting situs novusignis.org selama satu tahun hingga 30.10.2027 (Infomaniak, faktur 8499471: 69,00 EUR dan 15,87 EUR VAT). Saat itu, paket gratis memiliki 10 MB dan tidak menyediakan log server untuk statistik. Dibayar melalui donasi pendiri pada baris di atas |
 | 31.10.2026 | setoran | 1.000,00 PLN | Dana pendirian yang disumbangkan pendiri (§ 9(1) anggaran dasar) |

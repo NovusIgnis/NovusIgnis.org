@@ -1,12 +1,12 @@
 # Principi di funzionamento della Fondazione Novus Ignis: mantenimento, collaborazione e trasferimento del potere
 
-Versione del 17 novembre 2026. Questo documento sviluppa il manifesto in materia di organizzazione: come manteniamo i servizi, come gestiamo il denaro comune, come collaboriamo e come vogliamo trasferire il potere. Descrive i principi che intendiamo adottare come regolamenti e le modifiche dello statuto che essi richiederanno. Il whitepaper in sé non modifica lo statuto, le competenze degli organi della fondazione né le regole di rendicontazione.
+Versione dell'11 dicembre 2026. Questo documento sviluppa il manifesto in materia di organizzazione: come manteniamo i servizi, come gestiamo il denaro comune, come collaboriamo e come vogliamo trasferire il potere. Descrive i principi che intendiamo adottare come regolamenti e le modifiche dello statuto che essi richiederanno. Il whitepaper in sé non modifica lo statuto, le competenze degli organi della fondazione né le regole di rendicontazione.
 
-*Traduzione dell'originale polacco del 17 novembre 2026, eseguita dall'intelligenza digitale. In caso di differenze tra le versioni, prevale il testo polacco.*
+*Traduzione dell'originale polacco dell'11 dicembre 2026, eseguita dall'intelligenza digitale. In caso di differenze tra le versioni, prevale il testo polacco.*
 
 ## 1. Statuto, manifesto, regolamenti e questo documento
 
-La Fondazione Novus Ignis di Poznań (KRS 0001269575) vuole costruire un internet alternativo fondato sulla dignità umana. Il suo primo pilastro sono due servizi: Suveria, uno spazio privato per lavorare con l'intelligenza digitale, e OmniForum, uno spazio comune di conversazione, comprensione e decisioni. Questo documento descrive come la fondazione intende decidere, rendicontare il denaro, organizzare il lavoro e trasferire le responsabilità; i valori e la direzione sono descritti nel manifesto.
+La Fondazione Novus Ignis di Poznań (KRS 0001269575) vuole costruire uno spazio digitale alternativo all'internet di oggi, fondato interamente sulla scelta consapevole di proteggere la dignità umana. Il suo primo pilastro sono due servizi: Suveria, uno spazio privato per lavorare con l'intelligenza digitale, e OmniForum, uno spazio comune di conversazione, comprensione e decisioni. Questo documento descrive come la fondazione intende decidere, rendicontare il denaro, organizzare il lavoro e trasferire le responsabilità; i valori e la direzione sono descritti nel manifesto.
 
 Novus Ignis è una fondazione polacca registrata nell'Unione europea (Poznań). In termini internazionali è un ente senza soci che non distribuisce utili a nessuno: il suo patrimonio serve esclusivamente agli scopi stabiliti nello statuto. Per i servizi chiediamo tariffe non superiori ai loro costi reali, mentre lo sviluppo e la riserva li finanziamo con donazioni volontarie.
 

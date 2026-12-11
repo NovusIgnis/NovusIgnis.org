@@ -13,8 +13,12 @@ Aquí mostramos cada ingreso en la cuenta de la fundación y cada gasto, con su 
 
 | Fecha | Tipo | Importe | Descripción |
 | --- | --- | --- | --- |
+| 01.12.2026 | donación fuera de la cuenta | 30,00 USD | El fundador pagó de su bolsillo el anticipo por los servicios de Google Workspace (fila siguiente) y lo aportó como donación para los fines estatutarios |
+| 01.12.2026 | gasto | 30,00 USD | Anticipo por los servicios de Google Workspace del programa para organizaciones no gubernamentales (plan Business Standard con el complemento AI Expanded Access) para el correo y los documentos de la fundación; el anticipo cubre las primeras cuotas mensuales. Pagado con la donación del fundador de la fila anterior |
 | 17.11.2026 | donación fuera de la cuenta | 5,00 USD | El fundador pagó de su bolsillo créditos del proveedor Tinfoil (fila siguiente) y lo aportó como donación para los fines estatutarios |
 | 17.11.2026 | gasto | 5,00 USD | Créditos del proveedor Tinfoil para consultas a modelos en el prototipo de Suveria; Tinfoil es uno de los tres proveedores con los que probamos el prototipo. Pagado con la donación del fundador de la fila anterior |
+| 12.11.2026 | donación fuera de la cuenta | 59,04 USD | El fundador pagó de su bolsillo la suscripción a Claude Team (fila siguiente) y lo aportó como donación para los fines estatutarios |
+| 12.11.2026 | gasto | 59,04 USD | Suscripción a Claude Team durante un mes (Anthropic, plan para organizaciones: 48,00 USD y 11,04 USD de IVA), que utiliza la inteligencia digital para trabajar en los documentos, el sitio y el prototipo de Suveria. Pagado con la donación del fundador de la fila anterior |
 | 31.10.2026 | donación fuera de la cuenta | 84,87 EUR | El fundador pagó de su bolsillo la factura de alojamiento web de la fundación (fila siguiente) y lo aportó como donación para los fines estatutarios |
 | 31.10.2026 | gasto | 84,87 EUR | Alojamiento del sitio novusignis.org durante un año, hasta el 30.10.2027 (Infomaniak, factura 8499471: 69,00 EUR y 15,87 EUR de IVA). El plan gratuito tenía 10 MB y no proporcionaba registros del servidor para las estadísticas. Pagado con la donación del fundador de la fila anterior |
 | 31.10.2026 | ingreso | 1 000,00 PLN | Fondo fundacional aportado por el fundador (§ 9.1 de los estatutos) |

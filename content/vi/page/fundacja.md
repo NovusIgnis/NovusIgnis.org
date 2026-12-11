@@ -9,7 +9,7 @@ menu: Chúng tôi là ai
 
 Trang này kể ngắn gọn Quỹ Novus Ignis là tổ chức như thế nào. Chi tiết được mô tả trong sách trắng về nguyên tắc của quỹ, có liên kết tại mỗi phần.
 
-Quỹ Novus Ignis là một tổ chức tại Poznań (KRS 0001269575), muốn xây dựng internet thay thế dựa trên phẩm giá con người. Trụ cột đầu tiên là hai dịch vụ mới đang được xây dựng: Suveria, không gian làm việc riêng tư với trí tuệ số, và OmniForum, không gian chung cho trò chuyện, thấu hiểu và quyết định. Chúng tôi ở điểm khởi đầu: quỹ đã đăng ký, tài liệu đã công bố, còn dịch vụ đang hình thành.
+Quỹ Novus Ignis là một tổ chức tại Poznań (KRS 0001269575), muốn xây dựng một không gian số thay thế cho internet hiện nay, hoàn toàn dựa trên lựa chọn có ý thức về việc bảo vệ phẩm giá con người. Trụ cột đầu tiên là hai dịch vụ mới đang được xây dựng: Suveria, không gian làm việc riêng tư với trí tuệ số, và OmniForum, không gian chung cho trò chuyện, thấu hiểu và quyết định. Chúng tôi ở điểm khởi đầu: quỹ đã đăng ký, tài liệu đã công bố, còn dịch vụ đang hình thành.
 
 Tất cả bắt đầu từ câu hỏi của người sáng lập, Marcin Wołowski: chúng ta đang truyền những khuôn mẫu hành xử nào của chính mình cho trí tuệ số trong quá trình huấn luyện?
 

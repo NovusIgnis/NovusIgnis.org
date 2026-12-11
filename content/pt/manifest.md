@@ -1,8 +1,8 @@
 # Manifesto da Fundação Novus Ignis
 
-Versão de 17 de novembro de 2026
+Versão de 11 de dezembro de 2026
 
-*Tradução realizada por inteligência digital a partir do original em polonês de 17 de novembro de 2026. Em caso de divergência entre as versões, prevalece o texto em polonês.*
+*Tradução realizada por inteligência digital a partir do original em polonês de 11 de dezembro de 2026. Em caso de divergência entre as versões, prevalece o texto em polonês.*
 
 ## Uma internet baseada na dignidade humana
 
@@ -292,7 +292,7 @@ Ao ajudar a comunidade, cada pessoa deve poder estabelecer os limites de sua pri
 
 A inteligência digital deve assumir os preparativos repetitivos, a organização das conclusões e o resumo das mudanças após uma pausa. A documentação compartilhada e a preparação da passagem de tarefas devem permitir reduzir tranquilamente a participação, transferir uma função ou sair, preservando a continuidade do trabalho. Uma fundação bem organizada deve saber receber a ajuda de alguém e devolver a essa pessoa tempo para a própria vida.
 
-Uma qualidade de vida melhor para os colaboradores faz parte da direção que queremos desenvolver. O trabalho na fundação se baseia no voluntariado, e ninguém recebe remuneração pelo exercício de funções nela. A fundação reembolsa despesas documentadas e necessárias, incorridas em suas tarefas, como custos de viagem, e contrata empresas externas para os serviços que exigem um prestador profissional, como a contabilidade. Se ficar claro que parte do trabalho, inclusive no software, não pode ser realizada por voluntariado, alteraremos o estatuto para que a fundação também possa contratar trabalhos específicos remunerados de pessoas que não integrem a diretoria; descrevemos essa alteração e sua justificativa no [registro de alterações do estatuto](statut/rejestr-zmian.md). O apoio pessoal, por exemplo, para atender a necessidades como moradia, alimentação ou tratamento de saúde, pode vir da comunidade diretamente para pessoas específicas, inclusive por plataformas de apoio recorrente. Ele não provém do patrimônio da fundação nem passa por suas contas, e sua transparência é descrita no registro de benefícios da seção 7.1. Os integrantes da diretoria, enquanto exercerem a função, não usam nenhum recurso da fundação para apoio pessoal; podem apenas receber o reembolso dos custos documentados de suas tarefas.
+Uma qualidade de vida melhor para os colaboradores faz parte da direção que queremos desenvolver. O trabalho na fundação se baseia no voluntariado, e ninguém recebe remuneração pelo exercício de funções nela. A fundação reembolsa despesas documentadas e necessárias, incorridas em suas tarefas, como custos de viagem, e pode contratar empresas externas para os serviços que exigem um prestador profissional, como a contabilidade. Se ficar claro que parte do trabalho, inclusive no software, não pode ser realizada por voluntariado, alteraremos o estatuto para que a fundação também possa contratar trabalhos específicos remunerados de pessoas que não integrem a diretoria; descrevemos essa alteração e sua justificativa no [registro de alterações do estatuto](statut/rejestr-zmian.md). O apoio pessoal, por exemplo, para atender a necessidades como moradia, alimentação ou tratamento de saúde, pode vir da comunidade diretamente para pessoas específicas, inclusive por plataformas de apoio recorrente. Ele não provém do patrimônio da fundação nem passa por suas contas, e sua transparência é descrita no registro de benefícios da seção 7.1. Os integrantes da diretoria, enquanto exercerem a função, não usam nenhum recurso da fundação para apoio pessoal; podem apenas receber o reembolso dos custos documentados de suas tarefas.
 
 A fundação não intermedeia esse apoio nem vincula a ele funções, tarefas ou direito de voto. Recusar uma nova tarefa, transferir uma função ou criticar uma decisão comum não afeta os direitos da pessoa na fundação.
 

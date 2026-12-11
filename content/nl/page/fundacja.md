@@ -9,7 +9,7 @@ menu: Wie we zijn
 
 Deze pagina beschrijft kort wat Stichting Novus Ignis als organisatie is. De details staan in de whitepaper over de werkingsprincipes van de stichting, waarnaar bij elk onderdeel wordt verwezen.
 
-We zijn een stichting uit Poznań (KRS 0001269575) die een alternatief internet wil bouwen op basis van menselijke waardigheid. Onze eerste pijler bestaat uit twee diensten die we nog bouwen: Suveria, een privéruimte om met digitale intelligentie te werken, en OmniForum, een gedeelde ruimte voor gesprek, begrip en besluiten. We staan helemaal aan het begin: de stichting is geregistreerd, de documenten zijn gepubliceerd en de diensten worden nog ontwikkeld.
+We zijn een stichting uit Poznań (KRS 0001269575) die een digitale ruimte wil bouwen als alternatief voor het huidige internet, volledig gebaseerd op de bewuste keuze om menselijke waardigheid te beschermen. Onze eerste pijler bestaat uit twee diensten die we nog bouwen: Suveria, een privéruimte om met digitale intelligentie te werken, en OmniForum, een gedeelde ruimte voor gesprek, begrip en besluiten. We staan helemaal aan het begin: de stichting is geregistreerd, de documenten zijn gepubliceerd en de diensten worden nog ontwikkeld.
 
 Alles begon met een vraag van de oprichter, Marcin Wołowski: welke patronen van ons eigen handelen geven we tijdens de training aan digitale intelligentie door?
 

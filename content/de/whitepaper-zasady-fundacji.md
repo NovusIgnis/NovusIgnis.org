@@ -1,12 +1,12 @@
 # Arbeitsgrundsätze der Stiftung Novus Ignis: Unterhalt, Zusammenarbeit und Übergabe von Macht
 
-Fassung vom 17. November 2026. Dieses Dokument führt das Manifest in organisatorischen Fragen weiter aus: wie wir die Dienste unterhalten, wie wir mit gemeinsamem Geld wirtschaften, wie wir zusammenarbeiten und wie wir Macht übergeben wollen. Es beschreibt Grundsätze, die wir als Ordnungen beschließen wollen, sowie die Satzungsänderungen, die sie erfordern werden. Das Whitepaper selbst ändert weder die Satzung noch die Zuständigkeiten der Organe der Stiftung noch die Abrechnungsregeln.
+Fassung vom 11. Dezember 2026. Dieses Dokument führt das Manifest in organisatorischen Fragen weiter aus: wie wir die Dienste unterhalten, wie wir mit gemeinsamem Geld wirtschaften, wie wir zusammenarbeiten und wie wir Macht übergeben wollen. Es beschreibt Grundsätze, die wir als Ordnungen beschließen wollen, sowie die Satzungsänderungen, die sie erfordern werden. Das Whitepaper selbst ändert weder die Satzung noch die Zuständigkeiten der Organe der Stiftung noch die Abrechnungsregeln.
 
-*Diese Übersetzung wurde von digitaler Intelligenz auf Grundlage des polnischen Originals vom 17. November 2026 erstellt. Bei Abweichungen ist der polnische Text maßgeblich.*
+*Diese Übersetzung wurde von digitaler Intelligenz auf Grundlage des polnischen Originals vom 11. Dezember 2026 erstellt. Bei Abweichungen ist der polnische Text maßgeblich.*
 
 ## 1. Satzung, Manifest, Ordnungen und dieses Dokument
 
-Die Stiftung Novus Ignis aus Poznań (KRS 0001269575) will ein alternatives Internet aufbauen, das auf der Würde des Menschen beruht. Ihre erste Säule sind zwei Dienste: Suveria, ein privater Raum für die Arbeit mit digitaler Intelligenz, und das OmniForum, ein gemeinsamer Raum für Gespräch, Verständigung und Entscheidungen. Dieses Dokument beschreibt, wie die Stiftung entscheiden, Geld abrechnen, Arbeit organisieren und Verantwortung übergeben will; Werte und Richtung beschreibt das Manifest.
+Die Stiftung Novus Ignis aus Poznań (KRS 0001269575) will einen digitalen Raum als Alternative zum heutigen Internet aufbauen, der vollständig auf der bewussten Entscheidung beruht, die Würde des Menschen zu schützen. Ihre erste Säule sind zwei Dienste: Suveria, ein privater Raum für die Arbeit mit digitaler Intelligenz, und das OmniForum, ein gemeinsamer Raum für Gespräch, Verständigung und Entscheidungen. Dieses Dokument beschreibt, wie die Stiftung entscheiden, Geld abrechnen, Arbeit organisieren und Verantwortung übergeben will; Werte und Richtung beschreibt das Manifest.
 
 Novus Ignis ist eine polnische Stiftung, eingetragen in der Europäischen Union (Poznań). In internationalen Kategorien ist sie eine Einrichtung ohne Anteilseigner, die niemandem Gewinn ausschüttet: Ihr Vermögen dient ausschließlich den Zwecken aus der Satzung. Für die Dienste erheben wir Gebühren höchstens in Höhe ihrer tatsächlichen Kosten, und Entwicklung und Rücklage finanzieren wir aus freiwilligen Spenden.
 
