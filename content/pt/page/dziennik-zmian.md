@@ -9,6 +9,10 @@ menu: Histórico de alterações
 
 Desenvolvemos os documentos junto com o conhecimento e a experiência, preservando o histórico de alterações. Aqui registramos o que mudou no site e nos documentos, e quando, inclusive quando uma mudança resulta de uma observação de um leitor. O histórico de alterações do próprio estatuto está separado, no [registro de alterações do estatuto](../statut/rejestr-zmian.md).
 
+## 15 de dezembro de 2026: nome OmniPortal
+
+- No whitepaper da Suveria, no whitepaper de princípios de funcionamento da fundação, nas páginas [Privacidade e segurança da Suveria](suveria-prywatnosc.md), [O percurso de uma mensagem](suveria-droga.md) e [Quanto custa a Suveria](suveria-koszty.md), bem como no registro de promessas, agora chamamos de OmniPortal (antes: porta de entrada) a nossa parte da Suveria que verifica o provedor do modelo e faz a cobrança das solicitações, para que fique claro desde o primeiro contato o que é o quê. No whitepaper da Suveria, chamamos de pontos de acesso as portas de entrada dos provedores. Fora isso, o conteúdo dos documentos não mudou. A redação anterior de cada documento fica guardada no seu histórico de versões.
+
 ## 11 de dezembro de 2026: descrição da fundação e contratação de serviços no manifesto
 
 - No whitepaper de princípios de funcionamento da fundação, no primeiro parágrafo, e na página [Quem somos](fundacja.md), agora descrevemos o que a fundação quer construir com estas palavras: “um espaço digital alternativo à internet de hoje, baseado inteiramente na escolha consciente de proteger a dignidade humana”. O lema “Uma internet baseada na dignidade humana” não muda. O restante do conteúdo do whitepaper é o mesmo da versão de 17 de novembro.

@@ -9,6 +9,10 @@ menu: Dziennik zmian
 
 Dokumenty rozwijamy wraz z wiedzą i doświadczeniem, zachowując historię zmian. Tu zapisujemy, co i kiedy zmieniło się na stronie i w dokumentach, także wtedy, gdy zmiana wynika z uwagi czytelnika. Historia zmian samego statutu jest osobno, w [rejestrze zmian statutu](../statut/rejestr-zmian.md).
 
+## 15 grudnia 2026 r.: nazwa OmniPortal
+
+- W whitepaperze Suverii, w whitepaperze zasad fundacji, na podstronach [Prywatność i bezpieczeństwo Suverii](suveria-prywatnosc.md), [Droga jednej wiadomości](suveria-droga.md) i [Ile kosztuje Suveria](suveria-koszty.md) oraz w rejestrze obietnic nazywamy naszą część Suverii, która sprawdza dostawcę modelu i rozlicza żądania, OmniPortal (było: brama), żeby od pierwszego kontaktu było jasne, co jest czym. Bramy dostawców w whitepaperze Suverii nazywamy punktami dostępu. Treść dokumentów poza tym się nie zmieniła. Poprzednie brzmienie każdego dokumentu jest zachowane w jego historii wersji.
+
 ## 11 grudnia 2026 r.: opis fundacji i zlecanie usług w manifeście
 
 - W whitepaperze zasad fundacji, w pierwszym akapicie, i na stronie [Kim jesteśmy](fundacja.md) opisujemy teraz, co fundacja chce budować, słowami: „alternatywną wobec współczesnego internetu cyfrową przestrzeń, opartą w całości na świadomym wyborze ochrony godności człowieka”. Hasło „Internet oparty na godności człowieka” się nie zmienia. Pozostała treść whitepapera jest taka sama jak w wersji z 17 listopada.

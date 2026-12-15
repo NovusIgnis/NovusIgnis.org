@@ -2,6 +2,11 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-12-15",
+   "poprzednia": "2026-12-11",
+   "opis": "Ons deel van Suveria dat de aanbieder van het model controleert, het bericht voor hem versleutelt en verzoeken afrekent, noemen we nu OmniPortal (voorheen: toegangspoort). De toegangspoorten van aanbieders in hoofdstuk 9 en in de voetnoot over de prijslijst van Phala noemen we toegangspunten. Verder is de inhoud van het document niet veranderd. Versie: 15 december 2026."
+  },
+  {
    "data": "2026-12-11",
    "poprzednia": "2026-11-17",
    "rodzaj": "przeklad",

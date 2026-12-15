@@ -9,6 +9,10 @@ menu: Catatan perubahan
 
 Kami mengembangkan dokumen seiring pengetahuan dan pengalaman, sambil mempertahankan riwayat perubahan. Di sini kami mencatat apa yang berubah pada situs serta dokumen dan kapan, juga ketika perubahan berasal dari masukan pembaca. Riwayat perubahan anggaran dasar itu sendiri tersedia terpisah dalam [daftar perubahan anggaran dasar](../statut/rejestr-zmian.md).
 
+## 15 Desember 2026: nama OmniPortal
+
+- Dalam whitepaper Suveria, dalam whitepaper prinsip yayasan, di halaman [Privasi dan keamanan Suveria](suveria-prywatnosc.md), [Jalur satu pesan](suveria-droga.md), dan [Berapa biaya Suveria](suveria-koszty.md), serta dalam daftar janji, bagian Suveria milik kami yang memeriksa penyedia model dan menagih permintaan kini kami sebut OmniPortal (sebelumnya: gerbang), agar sejak kontak pertama jelas mana yang mana. Gerbang milik penyedia dalam whitepaper Suveria kami sebut titik akses. Selain itu, isi dokumen tidak berubah. Rumusan sebelumnya dari setiap dokumen tetap tersimpan dalam riwayat versinya.
+
 ## 11 Desember 2026: deskripsi yayasan dan penugasan layanan dalam manifesto
 
 - Dalam whitepaper prinsip yayasan, pada paragraf pertama, dan di halaman [Siapa kami](fundacja.md), kini kami menggambarkan apa yang ingin dibangun yayasan dengan kata-kata: "ruang digital sebagai alternatif bagi internet masa kini, yang sepenuhnya bertumpu pada pilihan sadar untuk melindungi martabat manusia". Semboyan "Internet yang berlandaskan martabat manusia" tidak berubah. Selebihnya, isi whitepaper sama dengan versi 17 November.

@@ -55,20 +55,20 @@ Ajan bilgisayarı vakfın dizüstü bilgisayarıdır. Üzerinde ayrıca ajanlar,
 - {na-slowo} Bilgisayarın yöneticisi, yani kurucu dâhil vakıf, kaydedilmiş konuşmaları teknik olarak okuyabilir. Bunu yapmadığımızı bugün söze güvenerek kabul etmek gerekiyor. Ajanlar yönetici yetkisi olmayan hesaplarda çalışır. 10 Kasım’daki ilk konuşmadan sonra, ajanların arızaları giderirken bile kapsayıcıyı açmaması ve konuşmaları okumaması kuralını benimsedik.
 - {otwarte} Bilgisayar açıkken disk zaten açıktır. Çalışır durumdaki dizüstü bilgisayarı alıp götüren biri ile konuşmalar arasında yalnızca oturum açma ekranı ve uzak bağlantıların güvenlik önlemleri kalır.
 
-## 4. Ağ geçidi
+## 4. OmniPortal
 
-{jawna} Ağ geçidi, aynı bilgisayardaki programımızdır. Konuşma sayfası ile model sağlayıcısı arasında durur: sağlayıcıyı denetler, mesajı onun için şifreler ve maliyeti hesaplar. Bu yüzden içeriği görür.
+{jawna} OmniPortal, aynı bilgisayardaki programımızdır. Konuşma sayfası ile model sağlayıcısı arasında durur: sağlayıcıyı denetler, mesajı onun için şifreler ve maliyeti hesaplar. Bu yüzden içeriği görür.
 
-- {sprawdzone} Ağ geçidi her sorudan önce sağlayıcının sunucusundan taze bir tasdik ister: sunucunun işlemcisinin imzaladığı, orada tam olarak hangi programın çalıştığını gösteren belge. Bu tasdiki kendi sabitlediğimiz değerlerle karşılaştırır; denetimlerden biri uyuşmazsa soru gönderilmez. “Önce tasdik, sonra soru” sırasını 2 Kasım’daki [ilk yol testinde](acta.html#z-2026-11-02-pierwszy-test-drogi), ağ geçidinin sonradan ondan doğduğu programla canlı olarak sınadık. Ağ geçidinin reddini kabul denemelerinde sınadık: altı farklı biçimde bozulmuş kayıtlı bir tasdik her seferinde retle sonuçlandı ve soru gönderilmedi.
-- {otwarte} Ağ geçidi her soruda, sunucunun işlemcisinde hâlâ tüm güvenlik yamalarının bulunup bulunmadığını ve üreticisinin sertifikaları iptal edip etmediğini denetlemez. Bunu ayrıca, zaman zaman denetliyoruz (6. durak).
+- {sprawdzone} OmniPortal her sorudan önce sağlayıcının sunucusundan taze bir tasdik ister: sunucunun işlemcisinin imzaladığı, orada tam olarak hangi programın çalıştığını gösteren belge. Bu tasdiki kendi sabitlediğimiz değerlerle karşılaştırır; denetimlerden biri uyuşmazsa soru gönderilmez. “Önce tasdik, sonra soru” sırasını 2 Kasım’daki [ilk yol testinde](acta.html#z-2026-11-02-pierwszy-test-drogi), OmniPortal’ın sonradan ondan doğduğu programla canlı olarak sınadık. OmniPortal’ın reddini kabul denemelerinde sınadık: altı farklı biçimde bozulmuş kayıtlı bir tasdik her seferinde retle sonuçlandı ve soru gönderilmedi.
+- {otwarte} OmniPortal her soruda, sunucunun işlemcisinde hâlâ tüm güvenlik yamalarının bulunup bulunmadığını ve üreticisinin sertifikaları iptal edip etmediğini denetlemez. Bunu ayrıca, zaman zaman denetliyoruz (6. durak).
 - {sprawdzone} Tasdikin içine bu belirli bağlantı ve her denetimde verdiğimiz tek kullanımlık bir kod yazılıdır. Bu yüzden eski ya da başkasına ait bir tasdik yerine konamaz. 2 Kasım’da, sağlayıcının araçları olmadan kendi programımızla sınandı.
 - {sprawdzone} Programlarımızın günlüklerinde konuşma içeriği yok. 10 Kasım’daki kabul denemesinde, uydurma verilerle sınandı.
 - {otwarte} Çökme sonrası otomatik bellek dökümlerini, sistem günlüğünü ve sistemin kendi işleyişi hakkında gönderdiği raporları sınamadık. Bunlar yanlışlıkla konuşma parçaları içerebilir.
-- {otwarte} Bugün sağlayıcıyı, konuşan kişinin cihazındaki uygulama değil, bizim ağ geçidimiz denetliyor. Böyle bir kişi ağ geçidinin bunu titizlikle yaptığına inanmak zorunda kalırdı. Hedeflenen yapıda bunu senin cihazındaki uygulamanın yapması amaçlanıyor ([teknik rapor, 3. bölüm](../whitepaper-suveria.md#s3)).
+- {otwarte} Bugün sağlayıcıyı, konuşan kişinin cihazındaki uygulama değil, bizim OmniPortal’ımız denetliyor. Böyle bir kişi OmniPortal’ın bunu titizlikle yaptığına inanmak zorunda kalırdı. Hedeflenen yapıda bunu senin cihazındaki uygulamanın yapması amaçlanıyor ([teknik rapor, 3. bölüm](../whitepaper-suveria.md#s3)).
 
 ## 5. İnternet
 
-{szyfrowana} Ağ geçidi ile sağlayıcı arasında içerik, gizlilik korumalı ortamın içine kadar şifrelidir. Yine de ne zaman ve ne kadar konuştuğumuz görünür.
+{szyfrowana} OmniPortal ile sağlayıcı arasında içerik, gizlilik korumalı ortamın içine kadar şifrelidir. Yine de ne zaman ve ne kadar konuştuğumuz görünür.
 
 - {sprawdzone} Şifreleme sağlayıcının sunucularında daha önce değil, ancak gizlilik korumalı ortamın içinde sona erer: bağlantı, sınanmış tasdikin içine yazılıdır.
 - {otwarte} İnternet sağlayıcısı, model sağlayıcısı ve ağı gözleyen herkes, içeriğini görmese de konuşmayla ilgili verileri görür: ağ adresini, zamanı, soruların sayısını ve büyüklüğünü. Model sağlayıcısı bunları kaydedebilir. Hedeflenen yapıda adresi bir aracının gizlemesi amaçlanıyor ([teknik rapor, 3. bölüm](../whitepaper-suveria.md#s3)); bugün böyle bir aracı yok.
@@ -81,13 +81,13 @@ Ajan bilgisayarı vakfın dizüstü bilgisayarıdır. Üzerinde ayrıca ajanlar,
 Bugün bu, programımızın soruları gönderdiği, ABD’de ve El Salvador’da sunucuları olan dış bir sağlayıcı ve DeepSeek-V4.1-Flash modelidir. Gizlilik korumalı ortam, sunucunun, yöneticisine bile kapalı olması amaçlanan yalıtılmış bölümüdür.
 
 - {sprawdzone} Sunucunun işlemcisi, belleği sunucu yöneticisinden ayıran bir kipte (Intel TDX) çalışır ve denetim günü üreticisinin kabul ettiği tüm güvenlik yamalarına sahipti. 2 ve 9 Kasım’da, işlemci üreticisinden alınan verilerle kendi programımızla sınandı.
-- {sprawdzone} Ağ geçidinin bağlandığı sunucu, sağlayıcının yayımlanmış bir sürümüne ait imajla çalışır ve yalnızca, modelin sabitlendiği yayımlanmış listedeki programlara izin verir. 2 Kasım’da ve sürüm değiştikten sonra 9 Kasım’da yeniden sınandı; imaj ayrıca 10 Kasım’da. Sağlayıcı imajı veya listeyi değiştirirse ağ geçidi göndermeyi reddeder: kabul denemelerinde, bunları kayıtlı tasdikte değiştirdiğimizde böyle davrandı.
-- {otwarte} Tasdik tek bir soruyla değil, ağ geçidinin bağlandığı sunucuyla ilgilidir. Bu yüzden belirli bir soruyu, onu hesaplayan makineye ve ekran kartlarına bağlamaz.
+- {sprawdzone} OmniPortal’ın bağlandığı sunucu, sağlayıcının yayımlanmış bir sürümüne ait imajla çalışır ve yalnızca, modelin sabitlendiği yayımlanmış listedeki programlara izin verir. 2 Kasım’da ve sürüm değiştikten sonra 9 Kasım’da yeniden sınandı; imaj ayrıca 10 Kasım’da. Sağlayıcı imajı veya listeyi değiştirirse OmniPortal göndermeyi reddeder: kabul denemelerinde, bunları kayıtlı tasdikte değiştirdiğimizde böyle davrandı.
+- {otwarte} Tasdik tek bir soruyla değil, OmniPortal’ın bağlandığı sunucuyla ilgilidir. Bu yüzden belirli bir soruyu, onu hesaplayan makineye ve ekran kartlarına bağlamaz.
 - {na-slowo} Model ekran kartlarında hesaplama yapar. Sağlayıcı bunları sunucu başlatılırken, bizim sınadığımız sürüme ait bir programla denetler; ancak bu denetimin sonucunu biz göremiyoruz.
 - {na-slowo} Sağlayıcı, soruların ve yanıtların içeriğini saklamadığını beyan ediyor. Kendisi de tasdikin, programın içeriği hiçbir zaman günlüğe yazmayacağını kanıtlamadığını belirtiyor.
 - {otwarte} Ekran kartları arasında akan verilerin şifrelenip şifrelenmediğini bilmiyoruz ([teknik rapor, 5. bölüm](../whitepaper-suveria.md#s5)).
 - {otwarte} Sağlayıcının açıklamasına göre sunucu, daha hızlı yanıt vermek için soruların başlangıçlarını tüm müşteriler için ortak olarak hatırlar. Başka bir müşteri başkasının içeriğini doğrudan almaz; ancak yanıt hızına bakarak başkasının sorusunun nasıl başladığına dair tahminlerini sınayabilir.
-- {otwarte} Gizlilik korumalı kip, sunucuya fiziksel erişimi olan birine karşı korumaz. Araştırmacılar 2025’te, böyle bir erişimle ucuz bir cihaz kullanarak tasdikin nasıl sahtesinin yapılabileceğini gösterdi: ağ geçidi onu gerçek sayardı, oysa içerik korunmuyor olurdu.
+- {otwarte} Gizlilik korumalı kip, sunucuya fiziksel erişimi olan birine karşı korumaz. Araştırmacılar 2025’te, böyle bir erişimle ucuz bir cihaz kullanarak tasdikin nasıl sahtesinin yapılabileceğini gösterdi: OmniPortal onu gerçek sayardı, oysa içerik korunmuyor olurdu.
 - {otwarte} Sunucular ABD’de ve El Salvador’da bulunuyor; hizmetin henüz Avrupa Birliği’nde bir bölgesi yok. Bu yol, sunucuların bulunduğu ve sağlayıcının faaliyet gösterdiği yerin hukukuna karşı korumaz.
 
 ## 7. Yanıt ve kayıt
@@ -111,7 +111,7 @@ Bugün bu, programımızın soruları gönderdiği, ABD’de ve El Salvador’da
 
 ## Bundan ne çıkıyor
 
-Konuşmanın içeriği bugün dört yerde okunabilir: senin cihazında, ajan bilgisayarında, ağ geçidinde ve sağlayıcının gizlilik korumalı ortamının içinde. Bunların arasındaki yolda şifrelidir. Modele yalnızca soru, konuşma ve işaretlenen notlar gider; o da yalnızca tasdikini ağ geçidinin kendisinin denetlediği ortama.
+Konuşmanın içeriği bugün dört yerde okunabilir: senin cihazında, ajan bilgisayarında, OmniPortal’da ve sağlayıcının gizlilik korumalı ortamının içinde. Bunların arasındaki yolda şifrelidir. Modele yalnızca soru, konuşma ve işaretlenen notlar gider; o da yalnızca tasdikini OmniPortal’ın kendisinin denetlediği ortama.
 
 Bugün şunlara güvenmek gerekiyor: kaydedilmiş konuşmaları okumadığı konusunda vakfa; içeriği kaydetmediği konusunda sağlayıcıya; işlemci üreticisine. Suveria deneme sürümü, ajan bilgisayarını, yönetici yetkilerini veya kapsayıcının bir kopyasını ele geçiren hiç kimseye karşı korumaz; ne zaman ve ne kadar konuşulduğunu da gizlemez. Kodu henüz bağımsız hiç kimse sınamadı. Bu yüzden yalnızca kişisel veri ve gizli konu içermeyen içerikler için kullanılıyor.
 

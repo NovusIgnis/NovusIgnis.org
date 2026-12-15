@@ -2,6 +2,11 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-12-15",
+   "poprzednia": "2026-12-11",
+   "opis": "在 Suveria 中由我们负责、用于核验模型服务商、为其加密消息并结算请求的部分，我们现在称之为 OmniPortal（原为：网关）。第 9 章和关于 Phala 价目表的脚注中的服务商网关，我们称之为端点。除此之外，文件内容没有变化。版本：2026 年 12 月 15 日。"
+  },
+  {
    "data": "2026-12-11",
    "poprzednia": "2026-11-17",
    "rodzaj": "przeklad",

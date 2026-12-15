@@ -26,7 +26,7 @@ Lingkungan konfidensial adalah bagian server yang diisolasi oleh perangkat keras
 | Administrator penyedia | tidak berlaku: pemrosesan pada perangkat | dimaksudkan melindungi: isolasi perangkat keras | pernyataan penyedia, perlu diperiksa |
 | Pengamat jaringan | tidak berlaku tanpa jaringan; lalu lintas integrasi perlu dinilai | perlindungan sebagian: konten terenkripsi, metadata memerlukan langkah terpisah | perlindungan sebagian jika kunci sambungan terikat pada atestasi |
 | Orang dengan akses fisik ke server | tidak berlaku; akses ke perangkatlah yang penting | tidak melindungi: di pusat data pihak lain penyedia memiliki akses; pada perangkat keras sendiri ada pengawasan fisik yang terlihat | tidak melindungi: penyedia memiliki akses |
-| Yayasan | tidak berlaku: yayasan tidak terlibat dalam pemrosesan | dimaksudkan melindungi: isolasi juga mencakup kami, Anda memegang kunci penyimpanan | dimaksudkan melindungi konten: gerbang, yaitu bagian kami yang menagih permintaan, tanpa melihat konten; titik berakhirnya enkripsi akan kami tunjukkan sebelum uji coba |
+| Yayasan | tidak berlaku: yayasan tidak terlibat dalam pemrosesan | dimaksudkan melindungi: isolasi juga mencakup kami, Anda memegang kunci penyimpanan | dimaksudkan melindungi konten: OmniPortal, yaitu bagian kami yang menagih permintaan, tanpa melihat konten; titik berakhirnya enkripsi akan kami tunjukkan sebelum uji coba |
 
 Keterangan: "dimaksudkan melindungi" berarti perlindungan yang dituju, "perlindungan sebagian" melindungi konten tetapi tidak semua hal di sekitarnya, "tidak melindungi" menyatakan batas dengan tegas, sedangkan "pernyataan penyedia, perlu diperiksa" berarti kami belum mengonfirmasi perlindungan sebelum memeriksanya sendiri. Administrator penyedia adalah pengelola server tempat model berjalan; pengamat jaringan melihat lalu lintas antara perangkat Anda dan server, tetapi konten terenkripsi selama pengiriman; orang dengan akses fisik dapat membuka casing server; yayasan adalah kami sebagai operator layanan.
 
@@ -36,7 +36,7 @@ Selengkapnya: [whitepaper Suveria, bab 2](../whitepaper-suveria.md#s2) dan [bagi
 
 ## Jalur pesan dalam sistem
 
-Suveria dimaksudkan terdiri atas aplikasi pada perangkat Anda, gerbang (bagian sistem kami yang menagih permintaan dan menjaga batas pengeluaran), lingkungan konfidensial dengan model, penyimpanan salinan terenkripsi, dan perantara opsional yang menyembunyikan alamat Anda.
+Suveria dimaksudkan terdiri atas aplikasi pada perangkat Anda, OmniPortal (bagian sistem kami yang menagih permintaan dan menjaga batas pengeluaran), lingkungan konfidensial dengan model, penyimpanan salinan terenkripsi, dan perantara opsional yang menyembunyikan alamat Anda.
 
 Dalam opsi yang dituju, satu pesan dimaksudkan menempuh jalur berikut:
 
@@ -46,7 +46,7 @@ Dalam opsi yang dituju, satu pesan dimaksudkan menempuh jalur berikut:
 4. Lingkungan memproses permintaan dengan akses terbatas ke jaringan dan alat, mengembalikan hasil, lalu menghapus data kerja sesuai kebijakan yang diterbitkan.
 5. Percakapan atau ingatan hanya disimpan dalam cakupan yang Anda pilih.
 
-Atestasi membantu menentukan apa yang dijalankan, tetapi tidak dengan sendirinya membuktikan bahwa kode itu aman; tinjauan kode serta kesempatan pemeriksaan independen diperlukan. Sebelum uji coba, kami akan menunjukkan dalam aplikasi titik berakhirnya enkripsi yang dikendalikan perangkat Anda dan apakah gerbang melihat konten.
+Atestasi membantu menentukan apa yang dijalankan, tetapi tidak dengan sendirinya membuktikan bahwa kode itu aman; tinjauan kode serta kesempatan pemeriksaan independen diperlukan. Sebelum uji coba, kami akan menunjukkan dalam aplikasi titik berakhirnya enkripsi yang dikendalikan perangkat Anda dan apakah OmniPortal melihat konten.
 
 Kami sangat berhati-hati ketika Anda menghubungkan sumber berisi pesan orang lain, misalnya kotak masuk surel. Pesan orang lain dapat memuat instruksi tersembunyi yang mencoba mendorong model mengungkap ingatan pribadi. Karena itu, asisten tidak boleh mengirim pesan, membuka alamat jaringan, ataupun mengubah Kanon Pribadi (kumpulan prinsip dan nilai Anda) sendiri tanpa konfirmasi manusia.
 
@@ -84,7 +84,7 @@ Selengkapnya: [whitepaper Suveria, bab 5](../whitepaper-suveria.md#s5).
 
 ## Cara kami memeriksa apakah perlindungan bekerja
 
-Percobaan terpenting: tim dengan kewenangan operator di luar lingkungan konfidensial (gerbang, disk, jaringan, log) berusaha membaca percakapan akun uji yang disisipi rangkaian karakter rahasia. Jika siapa pun berhasil mengambilnya, termasuk kami, percobaan gagal.
+Percobaan terpenting: tim dengan kewenangan operator di luar lingkungan konfidensial (OmniPortal, disk, jaringan, log) berusaha membaca percakapan akun uji yang disisipi rangkaian karakter rahasia. Jika siapa pun berhasil mengambilnya, termasuk kami, percobaan gagal.
 
 Sebelum menyebut rilis mana pun konfidensial, kami akan mendokumentasikan antara lain atestasi yang benar, penolakan pengiriman data setelah penggantian kode atau kunci, ketiadaan konten dalam log, serta penghapusan dan pemulihan. Hasilnya, termasuk kegagalan, masuk ke catatan hasil. Status pada 15 November 2026: percobaan pertama pada prototipe, pada satu komputer dan dengan data rekaan, menghasilkan 4 lulus dan 5 lulus sebagian; percobaan terpenting belum kami jalankan.
 

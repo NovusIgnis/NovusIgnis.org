@@ -2,6 +2,11 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-12-15",
+   "poprzednia": "2026-12-11",
+   "opis": "Chúng tôi nay gọi phần của mình trong Suveria, vốn kiểm tra nhà cung cấp mô hình, mã hóa thông điệp cho nhà cung cấp đó và tính phí các yêu cầu, là OmniPortal (trước đây: cổng). Ở chương 9 và trong chú thích về bảng giá Phala, chúng tôi gọi các cổng của nhà cung cấp là điểm truy cập. Ngoài ra, nội dung tài liệu không thay đổi. Phiên bản: ngày 15 tháng 12 năm 2026."
+  },
+  {
    "data": "2026-12-11",
    "poprzednia": "2026-11-17",
    "rodzaj": "przeklad",

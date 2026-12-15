@@ -26,7 +26,7 @@ Gizlilik korumalı ortam, sunucunun yöneticisinin bile içine bakamadığı, do
 | Sağlayıcının yöneticisi | uygulanmaz: cihazda işleme | koruması amaçlanıyor: donanım yalıtımı | sağlayıcı beyanı, sınanacak |
 | Ağ gözlemcisi | ağ yoksa uygulanmaz; entegrasyon trafiği değerlendirme gerektirir | kısmi koruma: içerik şifreli, meta veriler ayrı önlemler gerektirir | bağlantı anahtarı tasdike bağlıysa kısmi koruma |
 | Sunucuya fiziksel erişimi olan kişi | uygulanmaz; cihaza erişim önemlidir | korumaz: başkasının veri merkezinde sağlayıcının erişimi vardır; kendi donanımında görünür fiziksel kontrol | korumaz: sağlayıcının erişimi vardır |
-| Vakıf | uygulanmaz: vakıf işlemeye katılmaz | koruması amaçlanıyor: yalıtım bizi de kapsar, kayıt anahtarları sendedir | içeriği koruması amaçlanıyor: isteklerin hesabını yapan bölümümüz olan ağ geçidi içeriğe erişmez; şifrelemenin nerede bittiğini pilot uygulamadan önce göstereceğiz |
+| Vakıf | uygulanmaz: vakıf işlemeye katılmaz | koruması amaçlanıyor: yalıtım bizi de kapsar, kayıt anahtarları sendedir | içeriği koruması amaçlanıyor: isteklerin hesabını yapan bölümümüz olan OmniPortal içeriğe erişmez; şifrelemenin nerede bittiğini pilot uygulamadan önce göstereceğiz |
 
 Açıklama: “koruması amaçlanıyor” hedeflenen korumadır; “kısmi koruma” içeriği korur, çevresindeki her şeyi değil; “korumaz” doğrudan sınırı belirtir; “sağlayıcı beyanı, sınanacak” ise kendi doğrulamamıza kadar korumayı onaylamadığımızı gösterir. Sağlayıcının yöneticisi, modelin çalıştığı sunucuları yönetendir; ağ gözlemcisi cihazınla sunucu arasındaki trafiği görür, ancak içerik aktarım sırasında şifrelidir; fiziksel erişimi olan kişi sunucunun kasasını açabilir; vakıf ise hizmet işletmecisi olarak biziz.
 
@@ -36,7 +36,7 @@ Daha fazlası: [Suveria teknik raporu, 2. bölüm](../whitepaper-suveria.md#s2) 
 
 ## Mesaj sistemden nasıl geçer
 
-Suveria’nın cihazındaki uygulamadan, ağ geçidinden (isteklerin hesabını yapan ve harcama sınırını gözeten sistem bölümümüz), modelin bulunduğu gizlilik korumalı ortamdan, şifreli kopyaların saklanmasından ve adresini gizleyen isteğe bağlı aracıdan oluşması amaçlanıyor.
+Suveria’nın cihazındaki uygulamadan, OmniPortal’dan (isteklerin hesabını yapan ve harcama sınırını gözeten sistem bölümümüz), modelin bulunduğu gizlilik korumalı ortamdan, şifreli kopyaların saklanmasından ve adresini gizleyen isteğe bağlı aracıdan oluşması amaçlanıyor.
 
 Hedeflenen seçenekte tek mesajın şu yolu izlemesi amaçlanıyor:
 
@@ -46,7 +46,7 @@ Hedeflenen seçenekte tek mesajın şu yolu izlemesi amaçlanıyor:
 4. Ortam, ağa ve araçlara sınırlı erişimle isteği işler, sonucu döndürür ve yayımlanmış politikaya göre çalışma verilerini siler.
 5. Konuşma veya bellek yalnızca seçtiğin kapsamda kaydedilir.
 
-Tasdik neyin çalıştırıldığını saptamaya yardımcı olur; ancak tek başına bu kodun güvenli olduğunu kanıtlamaz. Kod incelemeleri ve bağımsız denetleme olanağı gerekir. Pilot uygulamadan önce uygulamada, cihazının kontrol ettiği şifrelemenin nerede bittiğini ve ağ geçidinin içeriği görüp görmediğini göstereceğiz.
+Tasdik neyin çalıştırıldığını saptamaya yardımcı olur; ancak tek başına bu kodun güvenli olduğunu kanıtlamaz. Kod incelemeleri ve bağımsız denetleme olanağı gerekir. Pilot uygulamadan önce uygulamada, cihazının kontrol ettiği şifrelemenin nerede bittiğini ve OmniPortal’ın içeriği görüp görmediğini göstereceğiz.
 
 E-posta kutusu gibi başka insanların mesajlarını içeren kaynakları bağladığında özellikle ihtiyatlıyız. Başkasının mesajı, modeli özel belleği açıklamaya yönelten gizli talimatlar içerebilir. Bu yüzden asistan, insanın onayı olmadan kendi başına mesaj gönderemez, ağ adreslerini açamaz veya Kişisel Kanon’u (ilke ve değerler derlemeni) değiştiremez.
 
@@ -84,7 +84,7 @@ Daha fazlası: [Suveria teknik raporu, 5. bölüm](../whitepaper-suveria.md#s5).
 
 ## İşlediğini nasıl sınayacağız
 
-En önemli deneme: gizlilik korumalı ortamın dışında işletmeci yetkilerine sahip ekip (ağ geçidi, diskler, ağ, günlükler), gizli karakter dizileri yerleştirilmiş test hesaplarının konuşmalarını okumaya çalışır. Biz de dâhil herhangi biri bunları çıkarırsa deneme başarısızdır.
+En önemli deneme: gizlilik korumalı ortamın dışında işletmeci yetkilerine sahip ekip (OmniPortal, diskler, ağ, günlükler), gizli karakter dizileri yerleştirilmiş test hesaplarının konuşmalarını okumaya çalışır. Biz de dâhil herhangi biri bunları çıkarırsa deneme başarısızdır.
 
 Herhangi bir sürümü gizlilik korumalı olarak adlandırmadan önce, diğerlerinin yanı sıra doğru tasdiki, kod veya anahtar değiştirildiğinde veri göndermenin reddedilmesini, günlüklerde içerik bulunmamasını, silmeyi ve geri kazanmayı belgeleyeceğiz. Başarısız olanlar dâhil sonuçlar sonuç günlüğüne girer. 15 Kasım 2026 itibarıyla: prototip üzerindeki ilk denemelerde, tek bir bilgisayarda ve uydurma verilerle, 4 deneme başarılı, 5 deneme kısmen başarılı oldu; en önemli denemeyi henüz yapmadık.
 

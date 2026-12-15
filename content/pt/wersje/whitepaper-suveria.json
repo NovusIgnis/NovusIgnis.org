@@ -2,6 +2,11 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-12-15",
+   "poprzednia": "2026-12-11",
+   "opis": "Agora chamamos de OmniPortal (antes: porta de entrada) a nossa parte da Suveria que verifica o provedor do modelo, criptografa a mensagem para ele e faz a cobrança das solicitações. No capítulo 9 e na nota sobre a tabela de preços da Phala, chamamos de pontos de acesso as portas de entrada dos provedores. Fora isso, o conteúdo do documento não mudou. Versão: 15 de dezembro de 2026."
+  },
+  {
    "data": "2026-12-11",
    "poprzednia": "2026-11-17",
    "rodzaj": "przeklad",

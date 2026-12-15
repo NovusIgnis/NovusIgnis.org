@@ -6,8 +6,8 @@
    "t": "# Suveria: prywatna praca z cyfrową inteligencją"
   },
   {
-   "h": "25ff9e84154869da520fe61d754b5d9059186a99",
-   "t": "Wersja z 17 listopada 2026 r. Dokument rozwija zasady manifestu dotyczące Suveri"
+   "h": "54c35e21d50831a00e0578deceb72b38bf81f384",
+   "t": "Wersja z 15 grudnia 2026 r. Dokument rozwija zasady manifestu dotyczące Suverii:"
   },
   {
    "h": "e43ebb1869789c4a772e39062de093ea9f63e516",
@@ -78,7 +78,7 @@
    "t": "Przed kim chroni każdy z pięciu wariantów pracy opisanych w punkcie 2.3, pokazuj"
   },
   {
-   "h": "032b49ee20b22899d69193b726dabf6666d9cceb",
+   "h": "2294fc12f7ee1a886beed001eb4b2702fba92c25",
    "t": "| Przed kim | Model lokalny na urządzeniu bez połączenia z siecią | Model lokaln"
   },
   {
@@ -186,12 +186,12 @@
    "t": "Suveria ma składać się z kilku części:"
   },
   {
-   "h": "67da072e9936c7c959ca650393445cccb5e50455",
-   "t": "- aplikacji na urządzeniu użytkownika; - bramy, która rozlicza żądania i pilnuje"
+   "h": "7c33667013f3a0bb23c5216acac176bc7ccdb8c6",
+   "t": "- aplikacji na urządzeniu użytkownika; - OmniPortalu, czyli naszej części system"
   },
   {
-   "h": "4d01bcea0d7ddbe185b9f3e1927ab01899a35fbd",
-   "t": "Brama ma działać w poufnej maszynie. Przed pilotażem pokażemy w aplikacji, w któ"
+   "h": "1c87c66fca22b59b2ba0e3e14ee0fcc0db7ddf0e",
+   "t": "OmniPortal ma działać w poufnej maszynie. Przed pilotażem pokażemy w aplikacji, "
   },
   {
    "h": "d6ffb29db8d97a51a4c61065b73b79754ee8b852",
@@ -482,7 +482,7 @@
    "t": "Na takim serwerze zmieszczą się dwie kopie DeepSeek, które w scenariuszu ogólnoś"
   },
   {
-   "h": "f4defc56dc7931c1f6bf5344204b599dabbca501",
+   "h": "7b92e46ef35d7a02cc412cb4e1fc68ae4b2ee35f",
    "t": "- Poufne maszyny z wieloma kartami są dziś publicznie dostępne w USA. W Unii Eur"
   },
   {
@@ -514,7 +514,7 @@
    "t": "Żeby rozliczać rzeczywiste użycie, mierzymy zasoby potrzebne do wykonania zadań "
   },
   {
-   "h": "2695b7ee73ffdc97527b4b3907cf4ad2c3db2a02",
+   "h": "7664cd1dc599b0ca7f430225968a1120293e70c6",
    "t": "Limit wydatków ustawiony przez uczestnika ma działać jak granica, a nie jak ostr"
   },
   {
@@ -578,7 +578,7 @@
    "t": "Próby chcemy prowadzić otwarcie. Zapraszamy osoby zajmujące się bezpieczeństwem,"
   },
   {
-   "h": "3d9550e4cf07766d6cad29ec10525c8c747cc294",
+   "h": "d4b4414e4e3a0f296f083907afb359da3fb5c3bf",
    "t": "Najważniejsza próba: zespół z uprawnieniami operatora poza poufnym środowiskiem "
   },
   {
@@ -590,11 +590,11 @@
    "t": "**Dziennik wyników.** Stan na 29 października 2026 r.: nie przeprowadziliśmy jes"
   },
   {
-   "h": "a5296127ce2ad476a99038d8324d663161609853",
+   "h": "a4b0bfa66e505579cc3f280a520b1cbbab1ec06b",
    "t": "**Wstępne sprawdzenie dostawców (2 listopada 2026 r.).** To nie są próby opisane"
   },
   {
-   "h": "a08798eecd523ac909c6cc1a74c9906522762025",
+   "h": "e432b0cb743e6816439a1c1de70d6201f0c678f9",
    "t": "**Pierwsze próby na prototypie (9–10 listopada 2026 r.).** Dziewięć prób z tego "
   },
   {
@@ -730,7 +730,7 @@
    "t": "[^tinfoil]: [Tinfoil: cennik](https://tinfoil.sh/pricing). Cennik dostawcy. Deep"
   },
   {
-   "h": "5612f064a148e6833de21c3149204d3cafa193b3",
+   "h": "2b0375ea040bf7090cf61823bae6daa9728332a3",
    "t": "[^phala-api]: [Phala: poufne modele](https://phala.com/confidential-ai-models). "
   },
   {

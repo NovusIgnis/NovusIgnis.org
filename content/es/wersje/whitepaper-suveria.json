@@ -2,6 +2,11 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-12-15",
+   "poprzednia": "2026-12-11",
+   "opis": "A nuestra parte de Suveria que comprueba al proveedor del modelo, cifra el mensaje para él y factura las solicitudes la llamamos ahora OmniPortal (antes: pasarela). A las pasarelas de los proveedores en el capítulo 9 y en la nota sobre la lista de precios de Phala las llamamos puntos de acceso. Por lo demás, el contenido del documento no ha cambiado. Versión: 15 de diciembre de 2026."
+  },
+  {
    "data": "2026-12-11",
    "poprzednia": "2026-11-17",
    "rodzaj": "przeklad",

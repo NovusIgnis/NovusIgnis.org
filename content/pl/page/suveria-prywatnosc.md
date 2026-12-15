@@ -26,7 +26,7 @@ Poufne środowisko to odizolowana sprzętowo część serwera, do której nie za
 | Administrator dostawcy | nie dotyczy: przetwarzanie na urządzeniu | ma chronić: izolacja sprzętowa | deklaracja dostawcy, do sprawdzenia |
 | Obserwator sieci | nie dotyczy bez sieci; ruch integracji wymaga oceny | ochrona częściowa: treść zaszyfrowana, metadane wymagają osobnych środków | ochrona częściowa, jeśli klucz połączenia jest związany z atestacją |
 | Osoba z fizycznym dostępem do serwera | nie dotyczy; liczy się dostęp do urządzenia | nie chroni: w cudzej serwerowni dostęp ma dostawca; na własnym sprzęcie widoczna kontrola fizyczna | nie chroni: dostęp ma dostawca |
-| Fundacja | nie dotyczy: fundacja nie uczestniczy w przetwarzaniu | ma chronić: izolacja obejmuje także nas, klucze do zapisu masz Ty | ma chronić treść: brama, czyli nasza część rozliczająca żądania, bez wglądu w treść; gdzie kończy się szyfrowanie, pokażemy przed pilotażem |
+| Fundacja | nie dotyczy: fundacja nie uczestniczy w przetwarzaniu | ma chronić: izolacja obejmuje także nas, klucze do zapisu masz Ty | ma chronić treść: OmniPortal, czyli nasza część rozliczająca żądania, bez wglądu w treść; gdzie kończy się szyfrowanie, pokażemy przed pilotażem |
 
 Legenda: „ma chronić” to zamierzona ochrona, „ochrona częściowa” chroni treść, ale nie wszystko wokół niej, „nie chroni” mówi wprost o granicy, a „deklaracja dostawcy, do sprawdzenia” oznacza, że do czasu własnej weryfikacji ochrony nie potwierdzamy. Administrator dostawcy to ten, kto zarządza serwerami, na których działa model; obserwator sieci widzi ruch między Twoim urządzeniem a serwerem, ale treść jest w drodze zaszyfrowana; osoba z fizycznym dostępem może otworzyć obudowę serwera; fundacja to my jako operator usługi.
 
@@ -36,7 +36,7 @@ Więcej: [whitepaper Suverii, rozdział 2](../whitepaper-suveria.md#s2) i [punkt
 
 ## Jak wiadomość przechodzi przez system
 
-Suveria ma składać się z aplikacji na Twoim urządzeniu, bramy (naszej części systemu, która rozlicza żądania i pilnuje limitu wydatków), poufnego środowiska z modelem, przechowywania zaszyfrowanych kopii i opcjonalnego pośrednika, który ukrywa Twój adres.
+Suveria ma składać się z aplikacji na Twoim urządzeniu, OmniPortalu (naszej części systemu, która rozlicza żądania i pilnuje limitu wydatków), poufnego środowiska z modelem, przechowywania zaszyfrowanych kopii i opcjonalnego pośrednika, który ukrywa Twój adres.
 
 W wariancie docelowym jedna wiadomość ma przechodzić taką drogę:
 
@@ -46,7 +46,7 @@ W wariancie docelowym jedna wiadomość ma przechodzić taką drogę:
 4. Środowisko przetwarza żądanie przy ograniczonym dostępie do sieci i narzędzi, zwraca wynik i usuwa dane robocze zgodnie z opublikowaną polityką.
 5. Rozmowa lub pamięć zapisuje się wyłącznie w zakresie, który wybierzesz.
 
-Atestacja pomaga stwierdzić, co uruchomiono, ale sama nie dowodzi, że ten kod jest bezpieczny; potrzebne są przeglądy kodu i możliwość niezależnego sprawdzenia. Przed pilotażem pokażemy w aplikacji, gdzie kończy się szyfrowanie kontrolowane przez Twoje urządzenie i czy brama widzi treść.
+Atestacja pomaga stwierdzić, co uruchomiono, ale sama nie dowodzi, że ten kod jest bezpieczny; potrzebne są przeglądy kodu i możliwość niezależnego sprawdzenia. Przed pilotażem pokażemy w aplikacji, gdzie kończy się szyfrowanie kontrolowane przez Twoje urządzenie i czy OmniPortal widzi treść.
 
 Szczególnie ostrożni jesteśmy, gdy podłączasz źródła z wiadomościami od innych ludzi, na przykład skrzynkę pocztową. Cudza wiadomość może zawierać ukryte polecenia, które próbują nakłonić model do ujawnienia prywatnej pamięci. Dlatego asystent nie może sam wysyłać wiadomości, otwierać adresów sieciowych ani zmieniać Osobistego Kanonu (Twojego zbioru zasad i wartości) bez potwierdzenia człowieka.
 
@@ -84,7 +84,7 @@ Więcej: [whitepaper Suverii, rozdział 5](../whitepaper-suveria.md#s5).
 
 ## Jak sprawdzimy, czy to działa
 
-Najważniejsza próba: zespół z uprawnieniami operatora poza poufnym środowiskiem (brama, dyski, sieć, logi) próbuje odczytać rozmowy kont testowych, w których ukryto tajne ciągi znaków. Jeśli wyciągnie je ktokolwiek, także my, próba się nie udała.
+Najważniejsza próba: zespół z uprawnieniami operatora poza poufnym środowiskiem (OmniPortal, dyski, sieć, logi) próbuje odczytać rozmowy kont testowych, w których ukryto tajne ciągi znaków. Jeśli wyciągnie je ktokolwiek, także my, próba się nie udała.
 
 Zanim nazwiemy jakiekolwiek wydanie poufnym, udokumentujemy między innymi poprawną atestację, odmowę wysłania danych po podmianie kodu lub klucza, brak treści w logach oraz usuwanie i odzyskiwanie. Wyniki, także nieudane, trafiają do dziennika wyników. Stan na 15 listopada 2026 r.: pierwsze próby na prototypie, na jednym komputerze i na wymyślonych danych, dały 4 zaliczone i 5 częściowo; najważniejszej próby jeszcze nie przeprowadziliśmy.
 

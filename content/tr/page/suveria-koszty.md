@@ -28,7 +28,7 @@ Daha fazlası: [vakıf ilkeleri teknik raporu, 3. bölüm](../whitepaper-zasady-
 
 Hesaplarda örnek kullanıcı varsaydık: 30 gün boyunca her gün 20 soru, her yanıt yaklaşık 600 token uzunluğunda (token, yaklaşık kısa bir sözcük kadar metin parçasıdır). Bu bir öngörü değil, deneme için yük modelidir. Fiyatlar, vergiler hariç kamuya açık fiyat listelerinden geliyor.
 
-İlk sürüm büyük olasılıkla gizlilik korumalı API kullanacak (yeterli kaynak toplarsak doğrudan kiraladığımız kendi sunucularımızda çalışabilir): dijital zekâ modeli, konuşma içeriklerini okumadığını beyan eden dış sağlayıcıda çalışır; bu beyanı kontrol edeceğiz. Buna özel ortam eklenir: ağ geçidi, bellek ve kullanıcı dosyalarıyla bir veya iki gizlilik korumalı makine. Bu maliyet sabittir; dolayısıyla küçük grupta en büyük ağırlığı taşır.
+İlk sürüm büyük olasılıkla gizlilik korumalı API kullanacak (yeterli kaynak toplarsak doğrudan kiraladığımız kendi sunucularımızda çalışabilir): dijital zekâ modeli, konuşma içeriklerini okumadığını beyan eden dış sağlayıcıda çalışır; bu beyanı kontrol edeceğiz. Buna özel ortam eklenir: OmniPortal, bellek ve kullanıcı dosyalarıyla bir veya iki gizlilik korumalı makine. Bu maliyet sabittir; dolayısıyla küçük grupta en büyük ağırlığı taşır.
 
 | Suveria’yı şu sayıda kişi kullansaydı kişi başına aylık (29.10.2026 hesabı) | 30 kişi | 100 kişi | 1000 kişi |
 | --- | --- | --- | --- |

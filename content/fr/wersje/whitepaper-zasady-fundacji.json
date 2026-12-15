@@ -2,6 +2,11 @@
  "dokument": "whitepaper-zasady-fundacji.md",
  "wersje": [
   {
+   "data": "2026-12-15",
+   "poprzednia": "2026-12-11",
+   "opis": "Nous appelons désormais OmniPortal (auparavant : passerelle) notre partie de Suveria qui vérifie le fournisseur du modèle et facture les requêtes. Le contenu du document n’a pas changé par ailleurs. Version : 15 décembre 2026."
+  },
+  {
    "data": "2026-12-11",
    "poprzednia": "2026-11-17",
    "opis": "Au premier paragraphe, nous avons modifié la phrase sur ce que la fondation veut construire : au lieu de « un internet alternatif fondé sur la dignité humaine », nous écrivons désormais « un espace numérique, alternative à l’internet d’aujourd’hui, entièrement fondé sur le choix conscient de protéger la dignité humaine ». Correction de la traduction : nous avons amélioré la formulation de plusieurs phrases afin que la traduction suive plus fidèlement l’original polonais, et harmonisé les noms des notions avec les autres textes du site. Le reste du document n’a pas changé. Version : 11 décembre 2026."

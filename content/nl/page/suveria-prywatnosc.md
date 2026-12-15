@@ -26,7 +26,7 @@ Een vertrouwelijke omgeving is een door hardware afgeschermd deel van een server
 | Beheerder van de aanbieder | niet van toepassing: verwerking op het apparaat | moet beschermen: hardwarematige afscherming | verklaring van de aanbieder, te toetsen |
 | Netwerkwaarnemer | niet van toepassing zonder netwerk; verkeer van integraties moet worden beoordeeld | gedeeltelijke bescherming: inhoud versleuteld, metadata vereisen afzonderlijke maatregelen | gedeeltelijke bescherming als de verbindingssleutel aan de attestatie is gebonden |
 | Iemand met fysieke toegang tot de server | niet van toepassing; toegang tot het apparaat is bepalend | beschermt niet: in een extern datacentrum heeft de aanbieder toegang; bij eigen hardware zichtbare fysieke controle | beschermt niet: de aanbieder heeft toegang |
-| Stichting | niet van toepassing: de stichting neemt niet aan de verwerking deel | moet beschermen: de afscherming geldt ook tegenover ons en jij hebt de opslagsleutels | moet de inhoud beschermen: de toegangspoort, ons onderdeel dat verzoeken afrekent, zonder inzage in de inhoud; waar de versleuteling eindigt, tonen we vóór de pilot |
+| Stichting | niet van toepassing: de stichting neemt niet aan de verwerking deel | moet beschermen: de afscherming geldt ook tegenover ons en jij hebt de opslagsleutels | moet de inhoud beschermen: OmniPortal, ons onderdeel dat verzoeken afrekent, zonder inzage in de inhoud; waar de versleuteling eindigt, tonen we vóór de pilot |
 
 Legenda: “moet beschermen” betekent beoogde bescherming; “gedeeltelijke bescherming” beschermt de inhoud, maar niet alles eromheen; “beschermt niet” benoemt de grens rechtstreeks; “verklaring van de aanbieder, te toetsen” betekent dat we de bescherming pas na eigen verificatie bevestigen. De beheerder van de aanbieder beheert de servers waarop het model draait; een netwerkwaarnemer ziet het verkeer tussen je apparaat en de server, maar de inhoud is onderweg versleuteld; iemand met fysieke toegang kan de serverbehuizing openen; de stichting zijn wij als operator van de dienst.
 
@@ -36,7 +36,7 @@ Meer: [whitepaper Suveria, hoofdstuk 2](../whitepaper-suveria.md#s2) en [paragra
 
 ## Hoe een bericht door het systeem gaat
 
-Suveria moet bestaan uit een toepassing op je apparaat, een toegangspoort (ons systeemonderdeel dat verzoeken afrekent en de uitgavenlimiet bewaakt), een vertrouwelijke omgeving met het model, opslag van versleutelde kopieën en een optionele tussenpersoon die je adres verbergt.
+Suveria moet bestaan uit een toepassing op je apparaat, OmniPortal (ons systeemonderdeel dat verzoeken afrekent en de uitgavenlimiet bewaakt), een vertrouwelijke omgeving met het model, opslag van versleutelde kopieën en een optionele tussenpersoon die je adres verbergt.
 
 In de beoogde variant moet één bericht de volgende route afleggen:
 
@@ -46,7 +46,7 @@ In de beoogde variant moet één bericht de volgende route afleggen:
 4. De omgeving verwerkt het verzoek met beperkte toegang tot het netwerk en hulpmiddelen, geeft het resultaat terug en verwijdert werkgegevens volgens het gepubliceerde beleid.
 5. Het gesprek of geheugen wordt alleen opgeslagen voor zover jij dat kiest.
 
-Attestatie helpt vaststellen wat er is gestart, maar bewijst op zichzelf niet dat die code veilig is; daarvoor zijn codebeoordelingen en de mogelijkheid van onafhankelijke toetsing nodig. Vóór de pilot zullen we in de toepassing laten zien waar de door je apparaat gecontroleerde versleuteling eindigt en of de toegangspoort de inhoud ziet.
+Attestatie helpt vaststellen wat er is gestart, maar bewijst op zichzelf niet dat die code veilig is; daarvoor zijn codebeoordelingen en de mogelijkheid van onafhankelijke toetsing nodig. Vóór de pilot zullen we in de toepassing laten zien waar de door je apparaat gecontroleerde versleuteling eindigt en of OmniPortal de inhoud ziet.
 
 We zijn extra voorzichtig wanneer je bronnen met berichten van andere mensen aansluit, bijvoorbeeld een postvak. Een bericht van een ander kan verborgen instructies bevatten die het model ertoe proberen te brengen privégeheugen prijs te geven. Daarom mag de assistent zonder menselijke bevestiging niet zelfstandig berichten versturen, netwerkadressen openen of de Persoonlijke Canon (je verzameling beginselen en waarden) veranderen.
 
@@ -84,7 +84,7 @@ Meer: [whitepaper Suveria, hoofdstuk 5](../whitepaper-suveria.md#s5).
 
 ## Hoe we toetsen of het werkt
 
-De belangrijkste proef: een team met operatorrechten buiten de vertrouwelijke omgeving (toegangspoort, schijven, netwerk, logboeken) probeert de gesprekken van testaccounts te lezen, waarin geheime tekenreeksen zijn verborgen. Als wie dan ook ze achterhaalt, ook wij, is de proef mislukt.
+De belangrijkste proef: een team met operatorrechten buiten de vertrouwelijke omgeving (OmniPortal, schijven, netwerk, logboeken) probeert de gesprekken van testaccounts te lezen, waarin geheime tekenreeksen zijn verborgen. Als wie dan ook ze achterhaalt, ook wij, is de proef mislukt.
 
 Voordat we een softwareversie vertrouwelijk noemen, zullen we onder meer de juiste attestatie documenteren, de weigering gegevens te verzenden na vervanging van code of sleutel, de afwezigheid van inhoud in logboeken en het verwijderen en herstellen. Resultaten, ook de mislukte, komen in het resultatenlogboek. Stand op 15 november 2026: de eerste proeven op het prototype, op één computer en met verzonnen gegevens, leverden 4 geslaagde en 5 gedeeltelijk geslaagde proeven op; de belangrijkste proef hebben we nog niet uitgevoerd.
 

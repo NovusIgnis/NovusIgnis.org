@@ -9,6 +9,10 @@ menu: Change log
 
 We develop the documents along with our knowledge and experience, keeping a history of changes. Here we record what changed on the site and in the documents, and when, including when a change follows from a reader's comment. The history of changes to the statute itself is kept separately, in the [statute change register](../statut/rejestr-zmian.md).
 
+## 15 December 2026: the name OmniPortal
+
+- In the Suveria whitepaper, in the foundation operating principles whitepaper, on the pages [Suveria privacy and security](suveria-prywatnosc.md), [The path of a single message](suveria-droga.md) and [How much Suveria costs](suveria-koszty.md), and in the “Our promises” register, we now call our part of Suveria that checks the model provider and bills requests OmniPortal (previously: gateway), so that it is clear from first contact what is what. In the Suveria whitepaper, we call the providers' gateways endpoints. Otherwise the content of the documents has not changed. The previous wording of each document is kept in its version history.
+
 ## 11 December 2026: description of the foundation and the commissioning of services in the manifesto
 
 - In the foundation operating principles whitepaper, in the first paragraph, and on the page [Who we are](fundacja.md), we now describe what the foundation wants to build in these words: “a digital space as an alternative to today's internet, based entirely on the conscious choice to protect human dignity”. The tagline “An internet built on human dignity” does not change. The rest of the whitepaper's content is the same as in the version of 17 November.

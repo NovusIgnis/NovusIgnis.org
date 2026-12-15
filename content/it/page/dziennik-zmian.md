@@ -9,6 +9,10 @@ menu: Diario delle modifiche
 
 Sviluppiamo i documenti insieme alle conoscenze e all'esperienza, conservando la cronologia delle modifiche. Qui annotiamo che cosa è cambiato nel sito e nei documenti e quando, anche se una modifica nasce da un'osservazione di chi legge. La cronologia delle modifiche allo statuto è separata, nel [registro delle modifiche dello statuto](../statut/rejestr-zmian.md).
 
+## 15 dicembre 2026: nome OmniPortal
+
+- Nel whitepaper di Suveria, nel whitepaper sui principi di funzionamento della fondazione, nelle pagine [Privacy e sicurezza di Suveria](suveria-prywatnosc.md), [Il percorso di un messaggio](suveria-droga.md) e [Quanto costa Suveria](suveria-koszty.md) e nel registro delle promesse chiamiamo ora OmniPortal (prima: gateway) la nostra parte di Suveria che verifica il fornitore del modello e contabilizza le richieste, perché fin dal primo contatto sia chiaro che cosa è cosa. Nel whitepaper di Suveria chiamiamo punti di accesso i gateway dei fornitori. Per il resto il contenuto dei documenti non è cambiato. La formulazione precedente di ogni documento resta nella sua cronologia delle versioni.
+
 ## 11 dicembre 2026: descrizione della fondazione e affidamento di servizi nel manifesto
 
 - Nel whitepaper sui principi di funzionamento della fondazione, nel primo paragrafo, e nella pagina [Chi siamo](fundacja.md) ora descriviamo ciò che la fondazione vuole costruire con queste parole: «uno spazio digitale alternativo all'internet di oggi, fondato interamente sulla scelta consapevole di proteggere la dignità umana». Il motto «Un internet fondato sulla dignità umana» non cambia. Il resto del contenuto del whitepaper è lo stesso della versione del 17 novembre.

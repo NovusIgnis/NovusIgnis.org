@@ -28,7 +28,7 @@ Más información: [whitepaper de los principios de la fundación, capítulo 3](
 
 Para los cálculos tomamos una persona usuaria de ejemplo: 20 preguntas al día, cada respuesta de unos 600 tokens (un token es un fragmento de texto, aproximadamente una palabra corta), todos los días durante 30 días. Es un modelo de carga para una prueba, no una previsión. Los precios proceden de listas públicas, sin impuestos.
 
-La primera versión probablemente usará una API confidencial (si reunimos fondos suficientes, puede funcionar desde el principio en servidores propios alquilados): el modelo de inteligencia digital funciona en un proveedor externo que declara que no lee el contenido de las conversaciones, y nosotros verificaremos esa declaración. A ello se suma el entorno privado: una o dos máquinas confidenciales con la pasarela, la memoria y los archivos de las personas usuarias. Este costo es fijo, por lo que pesa más en un grupo pequeño.
+La primera versión probablemente usará una API confidencial (si reunimos fondos suficientes, puede funcionar desde el principio en servidores propios alquilados): el modelo de inteligencia digital funciona en un proveedor externo que declara que no lee el contenido de las conversaciones, y nosotros verificaremos esa declaración. A ello se suma el entorno privado: una o dos máquinas confidenciales con OmniPortal, la memoria y los archivos de las personas usuarias. Este costo es fijo, por lo que pesa más en un grupo pequeño.
 
 | Costo mensual por persona según el número de personas que usaran Suveria (cálculo del 29.10.2026) | 30 personas | 100 personas | 1000 personas |
 | --- | --- | --- | --- |

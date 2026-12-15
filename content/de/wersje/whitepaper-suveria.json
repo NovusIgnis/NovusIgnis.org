@@ -2,6 +2,11 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-12-15",
+   "poprzednia": "2026-12-11",
+   "opis": "Unseren Teil von Suveria, der den Modellanbieter prüft, die Nachricht für ihn verschlüsselt und Anfragen abrechnet, nennen wir jetzt OmniPortal (bisher: Gateway). Die Gateways der Anbieter in Kapitel 9 und in der Fußnote zur Preisliste von Phala nennen wir Zugangspunkte. Ansonsten hat sich der Inhalt des Dokuments nicht geändert. Fassung: 15. Dezember 2026."
+  },
+  {
    "data": "2026-12-11",
    "poprzednia": "2026-11-17",
    "rodzaj": "przeklad",

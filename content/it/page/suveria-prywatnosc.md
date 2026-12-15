@@ -26,7 +26,7 @@ Un ambiente confidenziale è una parte del server isolata a livello hardware, ne
 | Chi amministra i server del fornitore | non applicabile: elaborazione sul dispositivo | deve proteggere: isolamento hardware | dichiarazione del fornitore, da verificare |
 | Chi osserva la rete | non applicabile senza rete; il traffico delle integrazioni richiede una valutazione | protezione parziale: contenuto cifrato, i metadati richiedono misure distinte | protezione parziale, se la chiave della connessione è vincolata all'attestazione |
 | Una persona con accesso fisico al server | non applicabile; conta l'accesso al dispositivo | non protegge: in un centro dati altrui il fornitore ha accesso; sul proprio hardware, controllo fisico visibile | non protegge: il fornitore ha accesso |
-| La fondazione | non applicabile: la fondazione non partecipa all'elaborazione | deve proteggere: l'isolamento riguarda anche noi, le chiavi dei dati salvati le hai tu | deve proteggere il contenuto: il gateway, cioè la nostra componente che contabilizza le richieste, senza accesso al contenuto; mostreremo dove termina la cifratura prima del progetto pilota |
+| La fondazione | non applicabile: la fondazione non partecipa all'elaborazione | deve proteggere: l'isolamento riguarda anche noi, le chiavi dei dati salvati le hai tu | deve proteggere il contenuto: OmniPortal, cioè la nostra componente che contabilizza le richieste, senza accesso al contenuto; mostreremo dove termina la cifratura prima del progetto pilota |
 
 Legenda: «deve proteggere» indica la protezione prevista, «protezione parziale» protegge il contenuto ma non tutto ciò che lo circonda, «non protegge» esplicita un limite e «dichiarazione del fornitore, da verificare» significa che non confermiamo la protezione finché non l'abbiamo verificata di persona. Chi amministra i server del fornitore gestisce i server su cui gira il modello; chi osserva la rete vede il traffico tra il tuo dispositivo e il server, ma il contenuto è cifrato durante il transito; una persona con accesso fisico può aprire l'involucro del server; la fondazione siamo noi in quanto gestori del servizio.
 
@@ -36,7 +36,7 @@ Per saperne di più: [whitepaper di Suveria, capitolo 2](../whitepaper-suveria.m
 
 ## Come un messaggio attraversa il sistema
 
-Suveria deve essere composta da un'applicazione sul tuo dispositivo, un gateway (la nostra componente del sistema che contabilizza le richieste e fa rispettare il limite di spesa), un ambiente confidenziale con il modello, un sistema di archiviazione delle copie cifrate e un intermediario facoltativo che nasconde il tuo indirizzo.
+Suveria deve essere composta da un'applicazione sul tuo dispositivo, OmniPortal (la nostra componente del sistema che contabilizza le richieste e fa rispettare il limite di spesa), un ambiente confidenziale con il modello, un sistema di archiviazione delle copie cifrate e un intermediario facoltativo che nasconde il tuo indirizzo.
 
 Nella variante a regime, un messaggio deve seguire questo percorso:
 
@@ -46,7 +46,7 @@ Nella variante a regime, un messaggio deve seguire questo percorso:
 4. L'ambiente elabora la richiesta con accesso limitato alla rete e agli strumenti, restituisce il risultato ed elimina i dati di lavoro secondo la politica pubblicata.
 5. La conversazione o la memoria viene salvata soltanto nella misura che scegli.
 
-L'attestazione aiuta a stabilire che cosa è stato avviato, ma da sola non dimostra che quel codice sia sicuro; servono revisioni del codice e la possibilità di una verifica indipendente. Prima del progetto pilota mostreremo nell'applicazione dove termina la cifratura controllata dal tuo dispositivo e se il gateway vede il contenuto.
+L'attestazione aiuta a stabilire che cosa è stato avviato, ma da sola non dimostra che quel codice sia sicuro; servono revisioni del codice e la possibilità di una verifica indipendente. Prima del progetto pilota mostreremo nell'applicazione dove termina la cifratura controllata dal tuo dispositivo e se OmniPortal vede il contenuto.
 
 Usiamo particolare cautela quando colleghi fonti con messaggi di altre persone, per esempio una casella di posta. Un messaggio altrui può contenere istruzioni nascoste che cercano di indurre il modello a rivelare la memoria privata. Per questo l'assistente non può autonomamente inviare messaggi, aprire indirizzi di rete o modificare il Canone Personale (la tua raccolta di principi e valori) senza la conferma di una persona.
 
@@ -84,7 +84,7 @@ Per saperne di più: [whitepaper di Suveria, capitolo 5](../whitepaper-suveria.m
 
 ## Come verificheremo se funziona
 
-La prova più importante: un gruppo con i permessi del gestore al di fuori dell'ambiente confidenziale (gateway, dischi, rete, log) tenta di leggere le conversazioni di account di prova in cui sono state nascoste sequenze segrete di caratteri. Se qualcuno riesce a estrarle, noi compresi, la prova è fallita.
+La prova più importante: un gruppo con i permessi del gestore al di fuori dell'ambiente confidenziale (OmniPortal, dischi, rete, log) tenta di leggere le conversazioni di account di prova in cui sono state nascoste sequenze segrete di caratteri. Se qualcuno riesce a estrarle, noi compresi, la prova è fallita.
 
 Prima di definire confidenziale una qualsiasi versione, documenteremo fra l'altro l'attestazione corretta, il rifiuto di inviare dati dopo la sostituzione del codice o della chiave, l'assenza di contenuti nei log e le operazioni di eliminazione e recupero. I risultati, anche quelli negativi, confluiscono nel diario dei risultati. Situazione al 15 novembre 2026: le prime prove sul prototipo, su un solo computer e su dati inventati, hanno dato 4 superate e 5 in parte; la prova più importante non l'abbiamo ancora svolta.
 

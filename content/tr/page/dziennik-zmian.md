@@ -9,6 +9,10 @@ menu: Değişiklik günlüğü
 
 Bilgi ve deneyimle birlikte belgeleri geliştirirken değişiklik geçmişini koruyoruz. Okur yorumundan doğanlar da dâhil sitede ve belgelerde neyin ne zaman değiştiğini burada kaydederiz. Vakıf senedinin kendi değişiklik geçmişi [vakıf senedi değişiklik sicilinde](../statut/rejestr-zmian.md) ayrıdır.
 
+## 15 Aralık 2026: OmniPortal adı
+
+- Suveria teknik belgesinde, vakıf ilkeleri teknik belgesinde, [Suveria’da mahremiyet ve güvenlik](suveria-prywatnosc.md), [Tek bir mesajın yolu](suveria-droga.md) ve [Suveria’nın maliyeti ne kadar](suveria-koszty.md) sayfalarında ve sözler sicilinde, ilk temastan itibaren neyin ne olduğu açık olsun diye Suveria’nın model sağlayıcısını denetleyen ve isteklerin ücret hesabını yapan bize ait kısmına artık OmniPortal diyoruz (önceki ad: ağ geçidi). Suveria teknik belgesinde sağlayıcıların ağ geçitlerine erişim noktası diyoruz. Bunun dışında belgelerin içeriği değişmedi. Her belgenin önceki metni sürüm geçmişinde korunuyor.
+
 ## 11 Aralık 2026: vakfın tanımı ve manifestoda hizmetlerin dışarıya verilmesi
 
 - Vakıf ilkeleri teknik belgesinin ilk paragrafında ve [Biz kimiz](fundacja.md) sayfasında vakfın ne kurmak istediğini artık şu sözlerle anlatıyoruz: “günümüz internetine alternatif, tümüyle insan onurunu koruma yönündeki bilinçli seçime dayanan bir dijital alan”. “İnsan onuruna dayanan bir internet” sloganı değişmiyor. Teknik belgenin geri kalan içeriği 17 Kasım sürümündekiyle aynı.

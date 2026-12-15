@@ -55,20 +55,20 @@ O computador dos agentes é um notebook da fundação. Nele também trabalham os
 - {na-slowo} O administrador do computador, ou seja, a fundação, incluindo o fundador, pode tecnicamente ler as conversas salvas. Hoje é preciso confiar na nossa palavra de que não fazemos isso. Os agentes trabalham em contas sem privilégios de administrador. Após a primeira conversa, em 10 de novembro, adotamos a regra de que os agentes não abrem o contêiner nem leem conversas, inclusive ao corrigir falhas.
 - {otwarte} Quando o computador está ligado, o disco já está aberto. Quem levar o notebook em funcionamento estará separado das conversas apenas pela tela de login e pelas proteções das conexões remotas.
 
-## 4. Porta de entrada
+## 4. OmniPortal
 
-{jawna} A porta de entrada é um programa nosso nesse mesmo computador. Ela fica entre a página de conversa e o provedor do modelo: verifica o provedor, criptografa a mensagem para ele e calcula o custo. Por isso, vê o conteúdo.
+{jawna} O OmniPortal é um programa nosso nesse mesmo computador. Ele fica entre a página de conversa e o provedor do modelo: verifica o provedor, criptografa a mensagem para ele e calcula o custo. Por isso, vê o conteúdo.
 
-- {sprawdzone} Antes de cada pergunta, a porta de entrada pede ao servidor do provedor um comprovante novo (atestação): uma declaração assinada pelo processador do servidor sobre qual programa exatamente está em execução ali. Ela o compara com valores que nós mesmos fixamos e, se alguma verificação não confere, a pergunta não é enviada. A ordem “primeiro o comprovante, depois a pergunta” foi verificada ao vivo no [primeiro teste do percurso](acta.html#z-2026-11-02-pierwszy-test-drogi), em 2 de novembro, com o programa que depois deu origem à porta de entrada. A recusa da porta de entrada foi verificada nos testes de aceitação: um comprovante gravado, adulterado de seis maneiras, levou à recusa todas as vezes, e a pergunta não foi enviada.
-- {otwarte} A cada pergunta, a porta de entrada não verifica se o processador do servidor ainda tem todas as correções de segurança nem se o fabricante revogou certificados. Isso verificamos separadamente, de tempos em tempos (etapa 6).
+- {sprawdzone} Antes de cada pergunta, o OmniPortal pede ao servidor do provedor um comprovante novo (atestação): uma declaração assinada pelo processador do servidor sobre qual programa exatamente está em execução ali. Ele o compara com valores que nós mesmos fixamos e, se alguma verificação não confere, a pergunta não é enviada. A ordem “primeiro o comprovante, depois a pergunta” foi verificada ao vivo no [primeiro teste do percurso](acta.html#z-2026-11-02-pierwszy-test-drogi), em 2 de novembro, com o programa que depois deu origem ao OmniPortal. A recusa do OmniPortal foi verificada nos testes de aceitação: um comprovante gravado, adulterado de seis maneiras, levou à recusa todas as vezes, e a pergunta não foi enviada.
+- {otwarte} A cada pergunta, o OmniPortal não verifica se o processador do servidor ainda tem todas as correções de segurança nem se o fabricante revogou certificados. Isso verificamos separadamente, de tempos em tempos (etapa 6).
 - {sprawdzone} No comprovante ficam registrados esta conexão específica e um código de uso único que informamos a cada verificação. Por isso, não é possível usar no lugar dele um comprovante antigo ou alheio. Verificado em 2 de novembro com um programa próprio, sem ferramentas do provedor.
 - {sprawdzone} Nos registros de eventos dos nossos programas não há conteúdo das conversas. Verificado no teste de aceitação de 10 de novembro, com dados fictícios.
 - {otwarte} Não verificamos as gravações automáticas do estado da memória após uma falha, o registro de eventos do sistema nem os relatórios que o sistema envia sobre seu funcionamento. Eles podem conter, por acaso, trechos da conversa.
-- {otwarte} Hoje, quem verifica o provedor é a nossa porta de entrada, e não um aplicativo no dispositivo da pessoa que conversa. Essa pessoa teria de acreditar que a porta de entrada faz isso com rigor. O objetivo é que isso seja feito por um aplicativo no seu dispositivo ([whitepaper, capítulo 3](../whitepaper-suveria.md#s3)).
+- {otwarte} Hoje, quem verifica o provedor é o nosso OmniPortal, e não um aplicativo no dispositivo da pessoa que conversa. Essa pessoa teria de acreditar que o OmniPortal faz isso com rigor. O objetivo é que isso seja feito por um aplicativo no seu dispositivo ([whitepaper, capítulo 3](../whitepaper-suveria.md#s3)).
 
 ## 5. Internet
 
-{szyfrowana} Entre a porta de entrada e o provedor, o conteúdo é criptografado até o interior do ambiente confidencial. Mas é possível ver quando e quanto conversamos.
+{szyfrowana} Entre o OmniPortal e o provedor, o conteúdo é criptografado até o interior do ambiente confidencial. Mas é possível ver quando e quanto conversamos.
 
 - {sprawdzone} A criptografia só termina dentro do ambiente confidencial do provedor, e não antes, nos servidores dele: a conexão está registrada no comprovante verificado.
 - {otwarte} O provedor de internet, o provedor do modelo e qualquer pessoa que observe a rede veem dados sobre a conversa, embora não seu conteúdo: o endereço de rede, o horário, o número e o tamanho das perguntas. O provedor do modelo pode guardá-los. O objetivo é que um intermediário oculte o endereço ([whitepaper, capítulo 3](../whitepaper-suveria.md#s3)); hoje ele não existe.
@@ -81,13 +81,13 @@ O computador dos agentes é um notebook da fundação. Nele também trabalham os
 Hoje, trata-se de um provedor externo com servidores nos Estados Unidos e em El Salvador, para o qual nosso programa envia as perguntas, e do modelo DeepSeek-V4.1-Flash. O ambiente confidencial é uma parte isolada do servidor que deverá ficar fechada até para o administrador dele.
 
 - {sprawdzone} O processador do servidor trabalha em um modo que isola a memória em relação ao administrador do servidor (Intel TDX) e, no dia da verificação, tinha todas as correções de segurança reconhecidas pelo fabricante. Verificado em 2 e 9 de novembro com um programa próprio, com dados obtidos do fabricante do processador.
-- {sprawdzone} O servidor ao qual a porta de entrada se conecta funciona com uma imagem de uma versão publicada pelo provedor e só admite programas de uma lista publicada, na qual o modelo está fixado. Verificado em 2 de novembro e novamente após a troca de versão, em 9 de novembro; a imagem também em 10 de novembro. Se o provedor mudasse a imagem ou a lista, a porta de entrada se recusaria a enviar: foi o que ela fez nos testes de aceitação, quando as alteramos no comprovante gravado.
-- {otwarte} O comprovante se refere ao servidor ao qual a porta de entrada se conecta, e não a cada pergunta. Portanto, não vincula uma pergunta específica à máquina e às placas de vídeo que a processam.
+- {sprawdzone} O servidor ao qual o OmniPortal se conecta funciona com uma imagem de uma versão publicada pelo provedor e só admite programas de uma lista publicada, na qual o modelo está fixado. Verificado em 2 de novembro e novamente após a troca de versão, em 9 de novembro; a imagem também em 10 de novembro. Se o provedor mudasse a imagem ou a lista, o OmniPortal se recusaria a enviar: foi o que ele fez nos testes de aceitação, quando as alteramos no comprovante gravado.
+- {otwarte} O comprovante se refere ao servidor ao qual o OmniPortal se conecta, e não a cada pergunta. Portanto, não vincula uma pergunta específica à máquina e às placas de vídeo que a processam.
 - {na-slowo} O modelo faz os cálculos em placas de vídeo. O provedor as verifica na inicialização do servidor com um programa que faz parte da versão que verificamos, mas não vemos o resultado desse controle.
 - {na-slowo} O provedor declara que não armazena o conteúdo das perguntas e respostas. Ele próprio ressalta que o comprovante não prova que o programa nunca gravará conteúdo em um registro de eventos.
 - {otwarte} Não sabemos se os dados que circulam entre as placas de vídeo são criptografados ([whitepaper, capítulo 5](../whitepaper-suveria.md#s5)).
 - {otwarte} Segundo a descrição do provedor, o servidor guarda os inícios das perguntas para responder mais rápido, de forma compartilhada entre todos os clientes. Outro cliente não receberá o conteúdo alheio diretamente, mas, pela velocidade da resposta, pode testar suposições sobre como começa a pergunta de outra pessoa.
-- {otwarte} O modo confidencial não protege contra alguém que tenha acesso físico ao servidor. Em 2025, pesquisadores mostraram como, com esse acesso, falsificar um comprovante com um dispositivo barato: a porta de entrada o consideraria verdadeiro, embora o conteúdo não estivesse protegido.
+- {otwarte} O modo confidencial não protege contra alguém que tenha acesso físico ao servidor. Em 2025, pesquisadores mostraram como, com esse acesso, falsificar um comprovante com um dispositivo barato: o OmniPortal o consideraria verdadeiro, embora o conteúdo não estivesse protegido.
 - {otwarte} Os servidores ficam nos Estados Unidos e em El Salvador, e o serviço ainda não tem uma região na União Europeia. Este percurso não protege contra a lei do lugar onde os servidores estão e onde o provedor atua.
 
 ## 7. Resposta e armazenamento
@@ -111,7 +111,7 @@ Hoje, trata-se de um provedor externo com servidores nos Estados Unidos e em El 
 
 ## O que isso significa
 
-Hoje, o conteúdo da conversa pode ser lido em quatro lugares: no seu dispositivo, no computador dos agentes, na porta de entrada e dentro do ambiente confidencial do provedor. No caminho entre eles, é criptografado. Ao modelo chegam apenas a pergunta, a conversa e as notas marcadas, e só para um ambiente cujo comprovante a própria porta de entrada verificou.
+Hoje, o conteúdo da conversa pode ser lido em quatro lugares: no seu dispositivo, no computador dos agentes, no OmniPortal e dentro do ambiente confidencial do provedor. No caminho entre eles, é criptografado. Ao modelo chegam apenas a pergunta, a conversa e as notas marcadas, e só para um ambiente cujo comprovante o próprio OmniPortal verificou.
 
 Hoje é preciso confiar que a fundação não lê as conversas salvas, que o provedor não guarda o conteúdo, e confiar no fabricante do processador. A Suveria de teste não protege contra quem assumir o controle do computador dos agentes, dos privilégios de administrador ou de uma cópia do contêiner, e não oculta quando e quanto se conversa. Ninguém independente verificou o código ainda. Por isso, ela serve exclusivamente para conteúdos sem dados pessoais e sem assuntos confidenciais.
 

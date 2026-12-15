@@ -55,20 +55,20 @@ Komputer agentów to laptop fundacji. Pracują na nim także agenci, czyli progr
 - {na-slowo} Administrator komputera, czyli fundacja, w tym fundator, może technicznie odczytać zapisane rozmowy. Że tego nie robimy, trzeba dziś przyjąć na słowo. Agenci pracują na kontach bez uprawnień administratora. Po pierwszej rozmowie, 10 listopada, przyjęliśmy zasadę, że agenci nie otwierają kontenera i nie czytają rozmów, także przy naprawianiu usterek.
 - {otwarte} Gdy komputer jest włączony, dysk jest już otwarty. Kto zabierze działający laptop, od rozmów będzie oddzielony tylko ekranem logowania i zabezpieczeniami połączeń zdalnych.
 
-## 4. Brama
+## 4. OmniPortal
 
-{jawna} Brama to nasz program na tym samym komputerze. Stoi między stroną rozmowy a dostawcą modelu: sprawdza dostawcę, szyfruje dla niego wiadomość i liczy koszt. Dlatego widzi treść.
+{jawna} OmniPortal to nasz program na tym samym komputerze. Stoi między stroną rozmowy a dostawcą modelu: sprawdza dostawcę, szyfruje dla niego wiadomość i liczy koszt. Dlatego widzi treść.
 
-- {sprawdzone} Przed każdym pytaniem brama prosi serwer dostawcy o świeże poświadczenie (atestację): zaświadczenie podpisane przez procesor serwera, jaki dokładnie program tam działa. Porównuje je z wartościami, które sami przypięliśmy, i gdy któraś kontrola się nie zgadza, pytanie nie wychodzi. Kolejność „najpierw poświadczenie, potem pytanie” sprawdziliśmy na żywo w [pierwszym teście drogi](acta.html#z-2026-11-02-pierwszy-test-drogi) 2 listopada, programem, z którego potem powstała brama. Odmowę bramy sprawdziliśmy w próbach odbiorowych: nagrane poświadczenie zepsute na sześć sposobów za każdym razem kończyło się odmową, a pytanie nie wychodziło.
-- {otwarte} Przy każdym pytaniu brama nie sprawdza, czy procesor serwera ma nadal wszystkie poprawki bezpieczeństwa ani czy jego producent nie unieważnił certyfikatów. To sprawdzamy osobno, od czasu do czasu (stacja 6).
+- {sprawdzone} Przed każdym pytaniem OmniPortal prosi serwer dostawcy o świeże poświadczenie (atestację): zaświadczenie podpisane przez procesor serwera, jaki dokładnie program tam działa. Porównuje je z wartościami, które sami przypięliśmy, i gdy któraś kontrola się nie zgadza, pytanie nie wychodzi. Kolejność „najpierw poświadczenie, potem pytanie” sprawdziliśmy na żywo w [pierwszym teście drogi](acta.html#z-2026-11-02-pierwszy-test-drogi) 2 listopada, programem, z którego potem powstał OmniPortal. Odmowę OmniPortalu sprawdziliśmy w próbach odbiorowych: nagrane poświadczenie zepsute na sześć sposobów za każdym razem kończyło się odmową, a pytanie nie wychodziło.
+- {otwarte} Przy każdym pytaniu OmniPortal nie sprawdza, czy procesor serwera ma nadal wszystkie poprawki bezpieczeństwa ani czy jego producent nie unieważnił certyfikatów. To sprawdzamy osobno, od czasu do czasu (stacja 6).
 - {sprawdzone} W poświadczenie wpisane jest to konkretne połączenie i jednorazowy kod, który podajemy przy każdym sprawdzeniu. Starego ani cudzego poświadczenia nie da się więc podstawić. Sprawdzone 2 listopada własnym programem, bez narzędzi dostawcy.
 - {sprawdzone} W dziennikach naszych programów nie ma treści rozmów. Sprawdzone w próbie odbiorowej 10 listopada, na wymyślonych danych.
 - {otwarte} Nie sprawdziliśmy automatycznych zapisów stanu pamięci po awarii, dziennika systemowego ani raportów, które system wysyła o swojej pracy. Mogą przypadkiem zawierać fragmenty rozmowy.
-- {otwarte} Dziś dostawcę sprawdza nasza brama, a nie aplikacja na urządzeniu osoby, która rozmawia. Taka osoba musiałaby wierzyć, że brama robi to rzetelnie. Docelowo ma to robić aplikacja na Twoim urządzeniu ([whitepaper, rozdział 3](../whitepaper-suveria.md#s3)).
+- {otwarte} Dziś dostawcę sprawdza nasz OmniPortal, a nie aplikacja na urządzeniu osoby, która rozmawia. Taka osoba musiałaby wierzyć, że OmniPortal robi to rzetelnie. Docelowo ma to robić aplikacja na Twoim urządzeniu ([whitepaper, rozdział 3](../whitepaper-suveria.md#s3)).
 
 ## 5. Internet
 
-{szyfrowana} Między bramą a dostawcą treść jest zaszyfrowana aż do wnętrza poufnego środowiska. Widać jednak, kiedy i ile rozmawiamy.
+{szyfrowana} Między OmniPortalem a dostawcą treść jest zaszyfrowana aż do wnętrza poufnego środowiska. Widać jednak, kiedy i ile rozmawiamy.
 
 - {sprawdzone} Szyfrowanie kończy się dopiero wewnątrz poufnego środowiska dostawcy, a nie wcześniej na jego serwerach: połączenie jest wpisane w sprawdzone poświadczenie.
 - {otwarte} Dostawca internetu, dostawca modelu i każdy, kto obserwuje sieć, widzą dane o rozmowie, choć nie jej treść: adres sieciowy, czas, liczbę i wielkość pytań. Dostawca modelu może je zapisywać. Docelowo adres ma ukrywać pośrednik ([whitepaper, rozdział 3](../whitepaper-suveria.md#s3)); dziś go nie ma.
@@ -81,13 +81,13 @@ Komputer agentów to laptop fundacji. Pracują na nim także agenci, czyli progr
 Dziś to zewnętrzny dostawca z serwerami w USA i w Salwadorze, do którego nasz program wysyła pytania, i model DeepSeek-V4.1-Flash. Poufne środowisko to odizolowana część serwera, która ma być zamknięta nawet przed jego administratorem.
 
 - {sprawdzone} Procesor serwera pracuje w trybie, który odcina pamięć od administratora serwera (Intel TDX), i w dniu sprawdzenia miał wszystkie poprawki bezpieczeństwa, które jego producent uznawał. Sprawdzone 2 i 9 listopada własnym programem, na danych pobranych od producenta procesora.
-- {sprawdzone} Serwer, z którym łączy się brama, działa na obrazie z opublikowanego wydania dostawcy i dopuszcza tylko programy z opublikowanej listy, na której przypięty jest model. Sprawdzone 2 listopada i ponownie po zmianie wydania, 9 listopada; obraz także 10 listopada. Gdyby dostawca zmienił obraz albo listę, brama odmówi wysłania: tak zachowała się w próbach odbiorowych, gdy zmieniliśmy je w nagranym poświadczeniu.
-- {otwarte} Poświadczenie dotyczy serwera, z którym brama się łączy, a nie pojedynczego pytania. Nie wiąże więc konkretnego pytania z maszyną i kartami graficznymi, które je liczą.
+- {sprawdzone} Serwer, z którym łączy się OmniPortal, działa na obrazie z opublikowanego wydania dostawcy i dopuszcza tylko programy z opublikowanej listy, na której przypięty jest model. Sprawdzone 2 listopada i ponownie po zmianie wydania, 9 listopada; obraz także 10 listopada. Gdyby dostawca zmienił obraz albo listę, OmniPortal odmówi wysłania: tak zachował się w próbach odbiorowych, gdy zmieniliśmy je w nagranym poświadczeniu.
+- {otwarte} Poświadczenie dotyczy serwera, z którym OmniPortal się łączy, a nie pojedynczego pytania. Nie wiąże więc konkretnego pytania z maszyną i kartami graficznymi, które je liczą.
 - {na-slowo} Model liczy na kartach graficznych. Dostawca sprawdza je przy starcie serwera programem, który należy do sprawdzanego przez nas wydania, ale samego wyniku tej kontroli nie widzimy.
 - {na-slowo} Dostawca deklaruje, że nie przechowuje treści pytań i odpowiedzi. Sam zaznacza, że poświadczenie nie dowodzi, że program nigdy nie zapisze treści do dziennika.
 - {otwarte} Nie wiemy, czy dane płynące między kartami graficznymi są szyfrowane ([whitepaper, rozdział 5](../whitepaper-suveria.md#s5)).
 - {otwarte} Według opisu dostawcy serwer zapamiętuje początki pytań, żeby odpowiadać szybciej, wspólnie dla wszystkich klientów. Inny klient nie dostanie cudzej treści wprost, ale po szybkości odpowiedzi może sprawdzać przypuszczenia, jak zaczyna się cudze pytanie.
-- {otwarte} Tryb poufny nie chroni przed kimś, kto ma fizyczny dostęp do serwera. W 2025 r. badacze pokazali, jak przy takim dostępie tanim urządzeniem podrobić poświadczenie: brama uznałaby je za prawdziwe, choć treść nie byłaby chroniona.
+- {otwarte} Tryb poufny nie chroni przed kimś, kto ma fizyczny dostęp do serwera. W 2025 r. badacze pokazali, jak przy takim dostępie tanim urządzeniem podrobić poświadczenie: OmniPortal uznałby je za prawdziwe, choć treść nie byłaby chroniona.
 - {otwarte} Serwery stoją w USA i w Salwadorze, a usługa nie ma jeszcze regionu w Unii Europejskiej. Przed prawem miejsca, w którym stoją serwery i działa dostawca, ta droga nie chroni.
 
 ## 7. Odpowiedź i zapis
@@ -111,7 +111,7 @@ Dziś to zewnętrzny dostawca z serwerami w USA i w Salwadorze, do którego nasz
 
 ## Co z tego wynika
 
-Treść rozmowy jest dziś czytelna w czterech miejscach: na Twoim urządzeniu, na komputerze agentów, w bramie i wewnątrz poufnego środowiska dostawcy. W drodze między nimi jest zaszyfrowana. Do modelu trafia tylko pytanie, rozmowa i zaznaczone notatki, i tylko do środowiska, którego poświadczenie brama sama sprawdziła.
+Treść rozmowy jest dziś czytelna w czterech miejscach: na Twoim urządzeniu, na komputerze agentów, w OmniPortalu i wewnątrz poufnego środowiska dostawcy. W drodze między nimi jest zaszyfrowana. Do modelu trafia tylko pytanie, rozmowa i zaznaczone notatki, i tylko do środowiska, którego poświadczenie OmniPortal sam sprawdził.
 
 Trzeba dziś ufać: fundacji, że nie czyta zapisanych rozmów; dostawcy, że nie zapisuje treści; producentowi procesora. Suveria próbna nie chroni przed nikim, kto przejmie komputer agentów, uprawnienia administratora albo kopię kontenera, i nie ukrywa, kiedy i ile się rozmawia. Kodu nie sprawdził jeszcze nikt niezależny. Dlatego służy wyłącznie do treści bez danych osobowych i bez spraw poufnych.
 

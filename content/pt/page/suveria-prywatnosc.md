@@ -26,7 +26,7 @@ Um ambiente confidencial é uma parte do servidor isolada por hardware, cujo con
 | Administrador do provedor | não se aplica: processamento no dispositivo | deverá proteger: isolamento por hardware | declaração do provedor, a verificar |
 | Observador da rede | não se aplica sem rede; o tráfego das integrações exige avaliação | proteção parcial: conteúdo criptografado, metadados exigem medidas separadas | proteção parcial, se a chave da conexão estiver vinculada à atestação |
 | Pessoa com acesso físico ao servidor | não se aplica; importa o acesso ao dispositivo | não protege: em um centro de dados externo, o provedor tem acesso; em equipamento próprio, controle físico visível | não protege: o provedor tem acesso |
-| Fundação | não se aplica: a fundação não participa do processamento | deverá proteger: o isolamento também nos abrange, as chaves de armazenamento ficam com você | deverá proteger o conteúdo: a porta de entrada, nossa parte responsável pela cobrança das solicitações, sem acesso ao conteúdo; mostraremos onde termina a criptografia antes do piloto |
+| Fundação | não se aplica: a fundação não participa do processamento | deverá proteger: o isolamento também nos abrange, as chaves de armazenamento ficam com você | deverá proteger o conteúdo: o OmniPortal, nossa parte responsável pela cobrança das solicitações, sem acesso ao conteúdo; mostraremos onde termina a criptografia antes do piloto |
 
 Legenda: “deverá proteger” é a proteção pretendida; “proteção parcial” protege o conteúdo, mas não tudo ao redor dele; “não protege” declara um limite; e “declaração do provedor, a verificar” significa que não confirmamos a proteção até nossa própria verificação. O administrador do provedor é quem gerencia os servidores nos quais o modelo funciona; o observador da rede vê o tráfego entre seu dispositivo e o servidor, mas o conteúdo é criptografado durante a transmissão; a pessoa com acesso físico pode abrir o gabinete do servidor; a fundação somos nós como operadores do serviço.
 
@@ -36,7 +36,7 @@ Saiba mais: [whitepaper da Suveria, capítulo 2](../whitepaper-suveria.md#s2) e 
 
 ## Como uma mensagem percorre o sistema
 
-A Suveria deverá ser composta pelo aplicativo no seu dispositivo, pela porta de entrada (nossa parte do sistema que contabiliza as solicitações e controla o limite de gastos), por um ambiente confidencial com o modelo, pelo armazenamento de cópias criptografadas e por um intermediário opcional que oculta seu endereço.
+A Suveria deverá ser composta pelo aplicativo no seu dispositivo, pelo OmniPortal (nossa parte do sistema que contabiliza as solicitações e controla o limite de gastos), por um ambiente confidencial com o modelo, pelo armazenamento de cópias criptografadas e por um intermediário opcional que oculta seu endereço.
 
 Na opção pretendida como destino, uma mensagem deverá seguir este percurso:
 
@@ -46,7 +46,7 @@ Na opção pretendida como destino, uma mensagem deverá seguir este percurso:
 4. O ambiente processa a solicitação com acesso limitado à rede e às ferramentas, devolve o resultado e remove os dados de trabalho conforme a política publicada.
 5. A conversa ou a memória só é salva no escopo escolhido por você.
 
-A atestação ajuda a determinar o que foi colocado em execução, mas não comprova, por si só, que esse código é seguro; são necessárias revisões do código e a possibilidade de verificação independente. Antes do piloto, mostraremos no aplicativo onde termina a criptografia controlada pelo seu dispositivo e se a porta de entrada vê o conteúdo.
+A atestação ajuda a determinar o que foi colocado em execução, mas não comprova, por si só, que esse código é seguro; são necessárias revisões do código e a possibilidade de verificação independente. Antes do piloto, mostraremos no aplicativo onde termina a criptografia controlada pelo seu dispositivo e se o OmniPortal vê o conteúdo.
 
 Temos cuidado especial quando você conecta fontes com mensagens de outras pessoas, como uma caixa de e-mail. Uma mensagem de outra pessoa pode conter instruções ocultas que tentam induzir o modelo a revelar a memória privada. Por isso, o assistente não pode enviar mensagens, abrir endereços de rede nem alterar o Cânone Pessoal (seu conjunto de princípios e valores) por conta própria sem confirmação humana.
 
@@ -84,7 +84,7 @@ Saiba mais: [whitepaper da Suveria, capítulo 5](../whitepaper-suveria.md#s5).
 
 ## Como verificaremos se funciona
 
-O teste mais importante: uma equipe com permissões de operador fora do ambiente confidencial (porta de entrada, discos, rede, registros de eventos) tenta ler conversas de contas de teste nas quais foram escondidas sequências secretas de caracteres. Se qualquer pessoa conseguir extraí-las, inclusive nós, o teste terá falhado.
+O teste mais importante: uma equipe com permissões de operador fora do ambiente confidencial (OmniPortal, discos, rede, registros de eventos) tenta ler conversas de contas de teste nas quais foram escondidas sequências secretas de caracteres. Se qualquer pessoa conseguir extraí-las, inclusive nós, o teste terá falhado.
 
 Antes de chamar qualquer versão de confidencial, documentaremos, entre outros pontos, a atestação correta, a recusa do envio de dados após a troca indevida do código ou da chave, a ausência de conteúdo nos registros de eventos e os processos de remoção e recuperação. Os resultados, inclusive negativos, entram no registro de resultados. Situação em 15 de novembro de 2026: os primeiros testes no protótipo, em um único computador e com dados fictícios, tiveram 4 aprovados e 5 parcialmente; ainda não realizamos o teste mais importante.
 

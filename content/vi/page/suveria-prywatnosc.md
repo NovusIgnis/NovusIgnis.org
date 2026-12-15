@@ -26,7 +26,7 @@ Môi trường bảo vệ tính bí mật là phần máy chủ cô lập bằng
 | Quản trị viên nhà cung cấp | không áp dụng: xử lý trên thiết bị | dự kiến bảo vệ: cô lập phần cứng | tuyên bố nhà cung cấp, cần kiểm tra |
 | Người quan sát mạng | không áp dụng khi không nối mạng; lưu lượng tích hợp cần đánh giá | bảo vệ một phần: nội dung mã hóa, siêu dữ liệu cần biện pháp riêng | bảo vệ một phần nếu khóa kết nối gắn với chứng thực |
 | Người tiếp cận vật lý máy chủ | không áp dụng; quan trọng là truy cập thiết bị | không bảo vệ: nhà cung cấp có quyền vào trung tâm dữ liệu của họ; trên phần cứng riêng, có giám sát vật lý thấy được | không bảo vệ: nhà cung cấp có quyền tiếp cận |
-| Quỹ Novus Ignis | không áp dụng: quỹ không tham gia xử lý | dự kiến bảo vệ: sự cô lập bao gồm cả chúng tôi, bạn giữ khóa lưu trữ | dự kiến bảo vệ nội dung: cổng, tức phần của chúng tôi tính phí yêu cầu, không xem nội dung; chúng tôi sẽ chỉ rõ điểm mã hóa kết thúc trước thí điểm |
+| Quỹ Novus Ignis | không áp dụng: quỹ không tham gia xử lý | dự kiến bảo vệ: sự cô lập bao gồm cả chúng tôi, bạn giữ khóa lưu trữ | dự kiến bảo vệ nội dung: OmniPortal, tức phần của chúng tôi tính phí yêu cầu, không xem nội dung; chúng tôi sẽ chỉ rõ điểm mã hóa kết thúc trước thí điểm |
 
 Chú giải: “dự kiến bảo vệ” là sự bảo vệ có chủ đích; “bảo vệ một phần” bảo vệ nội dung nhưng không phải mọi thứ xung quanh; “không bảo vệ” nói rõ giới hạn; “tuyên bố nhà cung cấp, cần kiểm tra” nghĩa là chưa xác nhận bảo vệ cho đến khi tự kiểm chứng. Quản trị viên nhà cung cấp quản lý máy chủ chạy mô hình; người quan sát mạng thấy lưu lượng giữa thiết bị bạn và máy chủ nhưng nội dung được mã hóa khi truyền; người tiếp cận vật lý có thể mở vỏ máy chủ; quỹ là chúng tôi với tư cách bên vận hành dịch vụ.
 
@@ -36,7 +36,7 @@ Xem thêm: [sách trắng Suveria, chương 2](../whitepaper-suveria.md#s2) và 
 
 ## Thông điệp đi qua hệ thống thế nào
 
-Suveria được dự kiến gồm ứng dụng trên thiết bị bạn, cổng (phần hệ thống của chúng tôi tính phí yêu cầu và giữ hạn mức chi tiêu), môi trường bảo vệ tính bí mật chứa mô hình, nơi lưu bản sao mã hóa và bên chuyển tiếp tùy chọn ẩn địa chỉ bạn.
+Suveria được dự kiến gồm ứng dụng trên thiết bị bạn, OmniPortal (phần hệ thống của chúng tôi tính phí yêu cầu và giữ hạn mức chi tiêu), môi trường bảo vệ tính bí mật chứa mô hình, nơi lưu bản sao mã hóa và bên chuyển tiếp tùy chọn ẩn địa chỉ bạn.
 
 Trong phương án đích, một thông điệp được dự kiến đi theo đường:
 
@@ -46,7 +46,7 @@ Trong phương án đích, một thông điệp được dự kiến đi theo đ
 4. Môi trường xử lý yêu cầu với quyền mạng và công cụ có giới hạn, trả kết quả, xóa dữ liệu làm việc theo chính sách đã công bố.
 5. Cuộc trò chuyện hoặc ký ức chỉ lưu trong phạm vi bạn chọn.
 
-Chứng thực giúp xác định điều đã khởi chạy, nhưng tự nó không chứng minh mã an toàn; cần rà soát mã và khả năng kiểm tra độc lập. Trước thí điểm, chúng tôi sẽ cho thấy trong ứng dụng điểm kết thúc mã hóa do thiết bị bạn kiểm soát và cổng có thấy nội dung hay không.
+Chứng thực giúp xác định điều đã khởi chạy, nhưng tự nó không chứng minh mã an toàn; cần rà soát mã và khả năng kiểm tra độc lập. Trước thí điểm, chúng tôi sẽ cho thấy trong ứng dụng điểm kết thúc mã hóa do thiết bị bạn kiểm soát và OmniPortal có thấy nội dung hay không.
 
 Chúng tôi đặc biệt thận trọng khi bạn kết nối nguồn có thông điệp của người khác, như hộp thư. Thông điệp người khác có thể chứa lệnh ẩn cố khiến mô hình tiết lộ ký ức riêng. Vì thế, trợ lý không được tự gửi thông điệp, mở địa chỉ mạng hay sửa Bộ Nguyên tắc Cá nhân (tập hợp nguyên tắc và giá trị của bạn) khi chưa có con người xác nhận.
 
@@ -84,7 +84,7 @@ Xem thêm: [sách trắng Suveria, chương 5](../whitepaper-suveria.md#s5).
 
 ## Cách chúng tôi sẽ kiểm tra hoạt động
 
-Thử nghiệm quan trọng nhất: nhóm có quyền bên vận hành ngoài môi trường bảo vệ tính bí mật (cổng, đĩa, mạng, nhật ký) cố đọc cuộc trò chuyện tài khoản thử nghiệm có giấu chuỗi ký tự bí mật. Nếu bất kỳ ai lấy được, kể cả chúng tôi, thử nghiệm không đạt.
+Thử nghiệm quan trọng nhất: nhóm có quyền bên vận hành ngoài môi trường bảo vệ tính bí mật (OmniPortal, đĩa, mạng, nhật ký) cố đọc cuộc trò chuyện tài khoản thử nghiệm có giấu chuỗi ký tự bí mật. Nếu bất kỳ ai lấy được, kể cả chúng tôi, thử nghiệm không đạt.
 
 Trước khi gọi phiên bản nào là bảo vệ tính bí mật, chúng tôi sẽ ghi bằng chứng, trong số các nội dung khác, về chứng thực đúng, từ chối gửi sau khi mã hoặc khóa bị đổi, không có nội dung trong nhật ký, cùng xóa và khôi phục. Kết quả, cả không đạt, vào nhật ký kết quả. Tình trạng ngày 15 tháng 11 năm 2026: các thử nghiệm đầu tiên trên nguyên mẫu, trên một máy tính và với dữ liệu hư cấu, cho kết quả 4 đạt và 5 đạt một phần; thử nghiệm quan trọng nhất vẫn chưa thực hiện.
 

@@ -9,6 +9,10 @@ menu: Journal des modifications
 
 Nous développons les documents à mesure que progressent nos connaissances et notre expérience, en conservant l’historique des modifications. Nous consignons ici ce qui a changé sur le site et dans les documents, et quand, y compris lorsqu’une modification fait suite à la remarque d’un lecteur. L’historique des modifications des statuts eux-mêmes est tenu séparément dans le [registre des modifications des statuts](../statut/rejestr-zmian.md).
 
+## 15 décembre 2026 : nom OmniPortal
+
+- Dans le whitepaper de Suveria, dans le whitepaper des principes de fonctionnement de la fondation, sur les pages [Vie privée et sécurité dans Suveria](suveria-prywatnosc.md), [Le parcours d’un message](suveria-droga.md) et [Combien coûte Suveria](suveria-koszty.md), ainsi que dans le registre des promesses, nous appelons désormais OmniPortal (auparavant : passerelle) notre partie de Suveria qui vérifie le fournisseur du modèle et facture les requêtes, afin que l’on sache clairement, dès le premier contact, ce qui est quoi. Dans le whitepaper de Suveria, nous appelons points d’accès les passerelles des fournisseurs. Le contenu des documents n’a pas changé par ailleurs. La formulation précédente de chaque document est conservée dans son historique des versions.
+
 ## 11 décembre 2026 : description de la fondation et services confiés à des entreprises extérieures dans le manifeste
 
 - Dans le whitepaper des principes de fonctionnement de la fondation, au premier paragraphe, et sur la page [Qui sommes-nous](fundacja.md), nous décrivons désormais ce que la fondation veut construire en ces termes : « un espace numérique, alternative à l’internet d’aujourd’hui, entièrement fondé sur le choix conscient de protéger la dignité humaine ». La devise « Un internet fondé sur la dignité humaine » ne change pas. Le reste du contenu du whitepaper est le même que dans la version du 17 novembre.

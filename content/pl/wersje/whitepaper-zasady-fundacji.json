@@ -2,6 +2,12 @@
  "dokument": "whitepaper-zasady-fundacji.md",
  "wersje": [
   {
+   "data": "2026-12-15",
+   "poprzednia": "2026-12-11",
+   "opis": "Naszą część Suverii, która sprawdza dostawcę modelu i rozlicza żądania, nazywamy teraz OmniPortal (było: brama). Treść dokumentu poza tym się nie zmieniła. Wersja: 15 grudnia 2026 r.",
+   "skrot": "1ffa810fe7f3355cd4a3f7f5ee1e2916ae7489f2"
+  },
+  {
    "data": "2026-12-11",
    "poprzednia": "2026-11-17",
    "opis": "W pierwszym akapicie zmieniliśmy zdanie o tym, co fundacja chce budować: zamiast „alternatywny internet oparty na godności człowieka” piszemy teraz „alternatywną wobec współczesnego internetu cyfrową przestrzeń, opartą w całości na świadomym wyborze ochrony godności człowieka”. Pozostała treść się nie zmieniła. Wersja: 11 grudnia 2026 r.",

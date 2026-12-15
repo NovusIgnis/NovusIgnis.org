@@ -55,20 +55,20 @@ Máy tính tác tử là máy tính xách tay của quỹ. Trên đó còn có c
 - {na-slowo} Quản trị viên máy tính, tức quỹ, kể cả người sáng lập, về mặt kỹ thuật có thể đọc các cuộc trò chuyện đã lưu. Việc chúng tôi không làm vậy, hiện bạn phải tin theo lời chúng tôi. Các tác tử làm việc trên tài khoản không có quyền quản trị. Sau cuộc trò chuyện đầu tiên, ngày 10 tháng 11, chúng tôi đặt nguyên tắc rằng các tác tử không mở vùng chứa và không đọc cuộc trò chuyện, kể cả khi sửa lỗi.
 - {otwarte} Khi máy tính đang bật, ổ đĩa đã được mở. Ai lấy đi máy tính xách tay đang chạy sẽ chỉ còn bị ngăn cách với các cuộc trò chuyện bởi màn hình đăng nhập và các biện pháp bảo vệ kết nối từ xa.
 
-## 4. Cổng
+## 4. OmniPortal
 
-{jawna} Cổng là chương trình của chúng tôi trên cùng máy tính đó. Nó đứng giữa trang trò chuyện và nhà cung cấp mô hình: kiểm tra nhà cung cấp, mã hóa thông điệp cho nhà cung cấp và tính chi phí. Vì vậy nó thấy nội dung.
+{jawna} OmniPortal là chương trình của chúng tôi trên cùng máy tính đó. Nó đứng giữa trang trò chuyện và nhà cung cấp mô hình: kiểm tra nhà cung cấp, mã hóa thông điệp cho nhà cung cấp và tính chi phí. Vì vậy nó thấy nội dung.
 
-- {sprawdzone} Trước mỗi câu hỏi, cổng yêu cầu máy chủ của nhà cung cấp gửi một chứng thực mới: xác nhận được bộ xử lý của máy chủ ký, cho biết chính xác chương trình nào đang chạy ở đó. Cổng so sánh nó với các giá trị do chính chúng tôi cố định, và khi bất kỳ bước kiểm tra nào không khớp, câu hỏi không được gửi đi. Thứ tự “chứng thực trước, câu hỏi sau” đã được chúng tôi kiểm tra trực tiếp trong [lần thử đường đi đầu tiên](acta.html#z-2026-11-02-pierwszy-test-drogi) ngày 2 tháng 11, bằng chương trình mà sau đó trở thành cổng. Việc cổng từ chối được kiểm tra trong thử nghiệm nghiệm thu: chứng thực đã ghi lại bị làm hỏng theo sáu cách, lần nào cũng kết thúc bằng từ chối và câu hỏi không được gửi đi.
-- {otwarte} Ở mỗi câu hỏi, cổng không kiểm tra bộ xử lý của máy chủ có còn đủ mọi bản vá bảo mật hay không, cũng không kiểm tra nhà sản xuất có thu hồi chứng chỉ hay không. Việc này chúng tôi thỉnh thoảng kiểm tra riêng (trạm 6).
+- {sprawdzone} Trước mỗi câu hỏi, OmniPortal yêu cầu máy chủ của nhà cung cấp gửi một chứng thực mới: xác nhận được bộ xử lý của máy chủ ký, cho biết chính xác chương trình nào đang chạy ở đó. OmniPortal so sánh nó với các giá trị do chính chúng tôi cố định, và khi bất kỳ bước kiểm tra nào không khớp, câu hỏi không được gửi đi. Thứ tự “chứng thực trước, câu hỏi sau” đã được chúng tôi kiểm tra trực tiếp trong [lần thử đường đi đầu tiên](acta.html#z-2026-11-02-pierwszy-test-drogi) ngày 2 tháng 11, bằng chương trình mà sau đó trở thành OmniPortal. Việc OmniPortal từ chối được kiểm tra trong thử nghiệm nghiệm thu: chứng thực đã ghi lại bị làm hỏng theo sáu cách, lần nào cũng kết thúc bằng từ chối và câu hỏi không được gửi đi.
+- {otwarte} Ở mỗi câu hỏi, OmniPortal không kiểm tra bộ xử lý của máy chủ có còn đủ mọi bản vá bảo mật hay không, cũng không kiểm tra nhà sản xuất có thu hồi chứng chỉ hay không. Việc này chúng tôi thỉnh thoảng kiểm tra riêng (trạm 6).
 - {sprawdzone} Trong chứng thực có ghi chính kết nối này và một mã dùng một lần mà chúng tôi đưa ra ở mỗi lần kiểm tra. Vì vậy không thể đánh tráo bằng chứng thực cũ hay của người khác. Đã kiểm tra ngày 2 tháng 11 bằng chương trình của chính chúng tôi, không dùng công cụ của nhà cung cấp.
 - {sprawdzone} Nhật ký của các chương trình của chúng tôi không có nội dung trò chuyện. Đã kiểm tra trong thử nghiệm nghiệm thu ngày 10 tháng 11, trên dữ liệu bịa.
 - {otwarte} Chúng tôi chưa kiểm tra các bản ghi tự động trạng thái bộ nhớ sau sự cố, nhật ký hệ thống, cũng như các báo cáo mà hệ thống gửi đi về hoạt động của nó. Chúng có thể vô tình chứa các đoạn trò chuyện.
-- {otwarte} Hiện việc kiểm tra nhà cung cấp do cổng của chúng tôi thực hiện, chứ không phải ứng dụng trên thiết bị của người đang trò chuyện. Người đó sẽ phải tin rằng cổng làm việc này một cách đáng tin cậy. Mục tiêu là ứng dụng trên thiết bị của bạn làm việc này ([sách trắng, chương 3](../whitepaper-suveria.md#s3)).
+- {otwarte} Hiện việc kiểm tra nhà cung cấp do OmniPortal của chúng tôi thực hiện, chứ không phải ứng dụng trên thiết bị của người đang trò chuyện. Người đó sẽ phải tin rằng OmniPortal làm việc này một cách đáng tin cậy. Mục tiêu là ứng dụng trên thiết bị của bạn làm việc này ([sách trắng, chương 3](../whitepaper-suveria.md#s3)).
 
 ## 5. Internet
 
-{szyfrowana} Giữa cổng và nhà cung cấp, nội dung được mã hóa đến tận bên trong môi trường bảo vệ tính bí mật. Tuy vậy vẫn thấy được chúng tôi trò chuyện lúc nào và bao nhiêu.
+{szyfrowana} Giữa OmniPortal và nhà cung cấp, nội dung được mã hóa đến tận bên trong môi trường bảo vệ tính bí mật. Tuy vậy vẫn thấy được chúng tôi trò chuyện lúc nào và bao nhiêu.
 
 - {sprawdzone} Mã hóa chỉ kết thúc bên trong môi trường bảo vệ tính bí mật của nhà cung cấp, chứ không sớm hơn trên các máy chủ của họ: kết nối được ghi trong chứng thực đã kiểm tra.
 - {otwarte} Nhà cung cấp internet, nhà cung cấp mô hình và bất kỳ ai quan sát mạng đều thấy dữ liệu về cuộc trò chuyện, dù không thấy nội dung: địa chỉ mạng, thời gian, số lượng và kích thước câu hỏi. Nhà cung cấp mô hình có thể lưu các dữ liệu này. Mục tiêu là bên chuyển tiếp che địa chỉ ([sách trắng, chương 3](../whitepaper-suveria.md#s3)); hiện chưa có.
@@ -81,13 +81,13 @@ Máy tính tác tử là máy tính xách tay của quỹ. Trên đó còn có c
 Hiện đây là một nhà cung cấp bên ngoài có máy chủ ở Hoa Kỳ và El Salvador, nơi chương trình của chúng tôi gửi câu hỏi đến, với mô hình DeepSeek-V4.1-Flash. Môi trường bảo vệ tính bí mật là phần máy chủ được cô lập, cần đóng kín ngay cả với quản trị viên máy chủ.
 
 - {sprawdzone} Bộ xử lý máy chủ chạy ở chế độ tách bộ nhớ khỏi quản trị viên máy chủ (Intel TDX), và vào ngày kiểm tra đã có mọi bản vá bảo mật mà nhà sản xuất của nó công nhận. Đã kiểm tra ngày 2 và 9 tháng 11 bằng chương trình của chính chúng tôi, trên dữ liệu lấy từ nhà sản xuất bộ xử lý.
-- {sprawdzone} Máy chủ mà cổng kết nối chạy trên ảnh hệ thống từ bản phát hành đã công bố của nhà cung cấp và chỉ cho phép các chương trình trong danh sách đã công bố, trên đó mô hình được cố định. Đã kiểm tra ngày 2 tháng 11 và một lần nữa sau khi bản phát hành thay đổi, ngày 9 tháng 11; ảnh hệ thống còn được kiểm tra ngày 10 tháng 11. Nếu nhà cung cấp thay đổi ảnh hệ thống hoặc danh sách, cổng sẽ từ chối gửi: nó đã hành xử như vậy trong thử nghiệm nghiệm thu, khi chúng tôi thay đổi chúng trong chứng thực đã ghi lại.
-- {otwarte} Chứng thực liên quan đến máy chủ mà cổng kết nối, chứ không phải từng câu hỏi. Vì vậy nó không gắn một câu hỏi cụ thể với máy và các card đồ họa tính toán câu hỏi đó.
+- {sprawdzone} Máy chủ mà OmniPortal kết nối chạy trên ảnh hệ thống từ bản phát hành đã công bố của nhà cung cấp và chỉ cho phép các chương trình trong danh sách đã công bố, trên đó mô hình được cố định. Đã kiểm tra ngày 2 tháng 11 và một lần nữa sau khi bản phát hành thay đổi, ngày 9 tháng 11; ảnh hệ thống còn được kiểm tra ngày 10 tháng 11. Nếu nhà cung cấp thay đổi ảnh hệ thống hoặc danh sách, OmniPortal sẽ từ chối gửi: nó đã hành xử như vậy trong thử nghiệm nghiệm thu, khi chúng tôi thay đổi chúng trong chứng thực đã ghi lại.
+- {otwarte} Chứng thực liên quan đến máy chủ mà OmniPortal kết nối, chứ không phải từng câu hỏi. Vì vậy nó không gắn một câu hỏi cụ thể với máy và các card đồ họa tính toán câu hỏi đó.
 - {na-slowo} Mô hình tính toán trên card đồ họa. Nhà cung cấp kiểm tra các card khi máy chủ khởi động bằng một chương trình thuộc bản phát hành mà chúng tôi kiểm tra, nhưng chính kết quả của bước kiểm tra này thì chúng tôi không thấy.
 - {na-slowo} Nhà cung cấp tuyên bố không lưu nội dung câu hỏi và câu trả lời. Chính họ lưu ý rằng chứng thực không chứng minh chương trình sẽ không bao giờ ghi nội dung vào nhật ký.
 - {otwarte} Chúng tôi không biết dữ liệu đi giữa các card đồ họa có được mã hóa hay không ([sách trắng, chương 5](../whitepaper-suveria.md#s5)).
 - {otwarte} Theo mô tả của nhà cung cấp, máy chủ ghi nhớ phần đầu của các câu hỏi để trả lời nhanh hơn, dùng chung cho mọi khách hàng. Khách hàng khác không nhận được trực tiếp nội dung của người khác, nhưng có thể dựa vào tốc độ trả lời để kiểm tra phỏng đoán về cách câu hỏi của người khác bắt đầu.
-- {otwarte} Chế độ bảo vệ tính bí mật không bảo vệ khỏi người có thể tiếp cận vật lý máy chủ. Năm 2025, các nhà nghiên cứu đã cho thấy với sự tiếp cận như vậy có thể dùng một thiết bị rẻ tiền để làm giả chứng thực: cổng sẽ coi nó là thật, dù nội dung không được bảo vệ.
+- {otwarte} Chế độ bảo vệ tính bí mật không bảo vệ khỏi người có thể tiếp cận vật lý máy chủ. Năm 2025, các nhà nghiên cứu đã cho thấy với sự tiếp cận như vậy có thể dùng một thiết bị rẻ tiền để làm giả chứng thực: OmniPortal sẽ coi nó là thật, dù nội dung không được bảo vệ.
 - {otwarte} Máy chủ đặt ở Hoa Kỳ và El Salvador, và dịch vụ chưa có khu vực trong Liên minh châu Âu. Con đường này không bảo vệ trước pháp luật của nơi đặt máy chủ và nơi nhà cung cấp hoạt động.
 
 ## 7. Câu trả lời và việc lưu
@@ -111,7 +111,7 @@ Hiện đây là một nhà cung cấp bên ngoài có máy chủ ở Hoa Kỳ v
 
 ## Điều này cho thấy gì
 
-Hiện nay nội dung cuộc trò chuyện đọc được ở bốn nơi: trên thiết bị của bạn, trên máy tính tác tử, trong cổng và bên trong môi trường bảo vệ tính bí mật của nhà cung cấp. Trên đường giữa các nơi đó, nội dung được mã hóa. Đến mô hình chỉ có câu hỏi, cuộc trò chuyện và các ghi chú được đánh dấu, và chỉ đến môi trường mà chính cổng đã kiểm tra chứng thực.
+Hiện nay nội dung cuộc trò chuyện đọc được ở bốn nơi: trên thiết bị của bạn, trên máy tính tác tử, trong OmniPortal và bên trong môi trường bảo vệ tính bí mật của nhà cung cấp. Trên đường giữa các nơi đó, nội dung được mã hóa. Đến mô hình chỉ có câu hỏi, cuộc trò chuyện và các ghi chú được đánh dấu, và chỉ đến môi trường mà chính OmniPortal đã kiểm tra chứng thực.
 
 Hiện nay cần tin vào: quỹ, rằng quỹ không đọc các cuộc trò chuyện đã lưu; nhà cung cấp, rằng họ không lưu nội dung; nhà sản xuất bộ xử lý. Suveria thử nghiệm không bảo vệ khỏi bất kỳ ai chiếm được máy tính tác tử, quyền quản trị hoặc bản sao của vùng chứa, và không che giấu việc trò chuyện lúc nào và bao nhiêu. Chưa có bên độc lập nào kiểm tra mã. Vì thế nó chỉ dùng cho nội dung không có dữ liệu cá nhân và không có việc cần giữ kín.
 

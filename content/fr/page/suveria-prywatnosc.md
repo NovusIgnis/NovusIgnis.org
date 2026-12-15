@@ -26,7 +26,7 @@ Un environnement confidentiel est une zone du serveur isolée au niveau matérie
 | Administrateur du fournisseur | sans objet : traitement sur l’appareil | doit protéger : isolation matérielle | déclaration du fournisseur, à vérifier |
 | Observateur du réseau | sans objet sans réseau ; le trafic des intégrations doit être évalué | protection partielle : contenu chiffré, métadonnées nécessitant des mesures distinctes | protection partielle, si la clé de connexion est liée à l’attestation |
 | Personne ayant un accès physique au serveur | sans objet ; l’accès à l’appareil est ce qui compte | ne protège pas : dans le centre de données d’un tiers, le fournisseur a accès ; sur notre propre matériel, contrôle physique visible | ne protège pas : le fournisseur a accès |
-| Fondation | sans objet : la fondation ne participe pas au traitement | doit protéger : l’isolation s’applique aussi à nous, vous détenez les clés du stockage | doit protéger le contenu : la passerelle, c’est-à-dire notre composant qui facture les requêtes, n’accède pas au contenu ; avant la phase pilote, nous montrerons où le chiffrement prend fin |
+| Fondation | sans objet : la fondation ne participe pas au traitement | doit protéger : l’isolation s’applique aussi à nous, vous détenez les clés du stockage | doit protéger le contenu : OmniPortal, c’est-à-dire notre composant qui facture les requêtes, n’accède pas au contenu ; avant la phase pilote, nous montrerons où le chiffrement prend fin |
 
 Légende : « doit protéger » désigne la protection prévue, « protection partielle » protège le contenu mais pas tout ce qui l’entoure, « ne protège pas » indique explicitement une limite, et « déclaration du fournisseur, à vérifier » signifie que nous ne confirmons pas la protection avant de l’avoir vérifiée nous-mêmes. L’administrateur du fournisseur est la personne qui gère les serveurs sur lesquels fonctionne le modèle ; l’observateur du réseau voit le trafic entre votre appareil et le serveur, mais le contenu est chiffré pendant le transit ; une personne ayant un accès physique peut ouvrir le boîtier du serveur ; la fondation, c’est nous en tant qu’opérateur du service.
 
@@ -36,7 +36,7 @@ Pour en savoir plus : [livre blanc de Suveria, chapitre 2](../whitepaper-suveri
 
 ## Comment un message traverse le système
 
-Suveria doit se composer d’une application sur votre appareil, d’une passerelle (notre partie du système qui facture les requêtes et fait respecter la limite de dépenses), d’un environnement confidentiel contenant le modèle, du stockage des copies chiffrées et d’un relais facultatif qui masque votre adresse.
+Suveria doit se composer d’une application sur votre appareil, d’OmniPortal (notre partie du système qui facture les requêtes et fait respecter la limite de dépenses), d’un environnement confidentiel contenant le modèle, du stockage des copies chiffrées et d’un relais facultatif qui masque votre adresse.
 
 Dans la variante cible, un message doit suivre ce chemin :
 
@@ -46,7 +46,7 @@ Dans la variante cible, un message doit suivre ce chemin :
 4. L’environnement traite la requête avec un accès limité au réseau et aux outils, renvoie le résultat et supprime les données de travail conformément à la politique publiée.
 5. La conversation ou la mémoire n’est enregistrée que dans les limites que vous choisissez.
 
-L’attestation aide à établir ce qui a été exécuté, mais elle ne prouve pas à elle seule que ce code est sûr ; des revues de code et une possibilité de vérification indépendante sont nécessaires. Avant la phase pilote, nous montrerons dans l’application où prend fin le chiffrement contrôlé par votre appareil et si la passerelle voit le contenu.
+L’attestation aide à établir ce qui a été exécuté, mais elle ne prouve pas à elle seule que ce code est sûr ; des revues de code et une possibilité de vérification indépendante sont nécessaires. Avant la phase pilote, nous montrerons dans l’application où prend fin le chiffrement contrôlé par votre appareil et si OmniPortal voit le contenu.
 
 Nous sommes particulièrement prudents lorsque vous connectez des sources contenant les messages d’autres personnes, par exemple une boîte de messagerie. Le message d’un tiers peut contenir des instructions cachées qui tentent de pousser le modèle à révéler la mémoire privée. C’est pourquoi l’assistant ne peut, de lui-même, envoyer des messages, ouvrir des adresses réseau ni modifier le Canon personnel (votre ensemble de principes et de valeurs) sans confirmation humaine.
 
@@ -84,7 +84,7 @@ Pour en savoir plus : [livre blanc de Suveria, chapitre 5](../whitepaper-suveri
 
 ## Comment nous vérifierons que cela fonctionne
 
-L’essai le plus important : une équipe disposant des prérogatives de l’opérateur à l’extérieur de l’environnement confidentiel (passerelle, disques, réseau, journaux) tente de lire les conversations de comptes de test dans lesquelles des chaînes de caractères secrètes ont été cachées. Si quiconque les extrait, y compris nous, l’essai a échoué.
+L’essai le plus important : une équipe disposant des prérogatives de l’opérateur à l’extérieur de l’environnement confidentiel (OmniPortal, disques, réseau, journaux) tente de lire les conversations de comptes de test dans lesquelles des chaînes de caractères secrètes ont été cachées. Si quiconque les extrait, y compris nous, l’essai a échoué.
 
 Avant de qualifier une version de confidentielle, nous documenterons notamment une attestation correcte, le refus d’envoyer des données après substitution du code ou de la clé, l’absence de contenu dans les journaux, ainsi que la suppression et la récupération. Les résultats, y compris les échecs, sont consignés dans le journal des résultats. État au 15 novembre 2026 : les premiers essais sur le prototype, sur un seul ordinateur et sur des données fictives, ont donné 4 réussis et 5 partiellement ; nous n’avons pas encore réalisé l’essai le plus important.
 

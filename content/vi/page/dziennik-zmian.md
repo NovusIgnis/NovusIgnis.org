@@ -9,6 +9,10 @@ menu: Nhật ký thay đổi
 
 Chúng tôi phát triển tài liệu cùng kiến thức, kinh nghiệm, giữ lịch sử thay đổi. Ở đây ghi điều đổi trên trang, tài liệu và lúc nào, cả khi từ ý kiến người đọc. Lịch sử riêng điều lệ ở [sổ ghi thay đổi điều lệ](../statut/rejestr-zmian.md).
 
+## 15 tháng 12 năm 2026: tên gọi OmniPortal
+
+- Trong sách trắng Suveria, trong sách trắng về nguyên tắc của quỹ, trên các trang [Quyền riêng tư và an toàn Suveria](suveria-prywatnosc.md), [Đường đi của một thông điệp](suveria-droga.md) và [Chi phí Suveria](suveria-koszty.md), và trong sổ ghi các lời hứa, chúng tôi nay gọi phần của mình trong Suveria, vốn kiểm tra nhà cung cấp mô hình và tính phí các yêu cầu, là OmniPortal (trước đây: cổng), để ngay từ lần tiếp xúc đầu tiên đã rõ đâu là gì. Trong sách trắng Suveria, chúng tôi gọi các cổng của nhà cung cấp là điểm truy cập. Ngoài ra, nội dung các tài liệu không thay đổi. Cách diễn đạt trước đây của mỗi tài liệu được lưu trong lịch sử phiên bản của nó.
+
 ## 11 tháng 12 năm 2026: mô tả về quỹ và việc thuê dịch vụ trong tuyên ngôn
 
 - Trong sách trắng về nguyên tắc của quỹ, ở đoạn đầu tiên, và trên trang [Chúng tôi là ai](fundacja.md), nay chúng tôi mô tả điều quỹ muốn xây dựng bằng những lời sau: “một không gian số thay thế cho internet hiện nay, hoàn toàn dựa trên lựa chọn có ý thức về việc bảo vệ phẩm giá con người”. Khẩu hiệu “Internet dựa trên phẩm giá con người” không thay đổi. Phần còn lại của sách trắng giống như trong phiên bản ngày 17 tháng 11.

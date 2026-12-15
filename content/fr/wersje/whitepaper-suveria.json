@@ -2,6 +2,11 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-12-15",
+   "poprzednia": "2026-12-11",
+   "opis": "Nous appelons désormais OmniPortal (auparavant : passerelle) notre partie de Suveria qui vérifie le fournisseur du modèle, chiffre le message pour lui et facture les requêtes. Au chapitre 9 et dans la note sur la grille tarifaire de Phala, nous appelons points d’accès les passerelles des fournisseurs. Le contenu du document n’a pas changé par ailleurs. Version : 15 décembre 2026."
+  },
+  {
    "data": "2026-12-11",
    "poprzednia": "2026-11-17",
    "rodzaj": "przeklad",

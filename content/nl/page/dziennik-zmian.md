@@ -9,6 +9,10 @@ menu: Wijzigingslogboek
 
 De documenten groeien mee met onze kennis en ervaring, met behoud van de wijzigingsgeschiedenis. Hier leggen we vast wat en wanneer op de website en in de documenten is veranderd, ook als een verandering voortkomt uit een opmerking van een lezer. De wijzigingsgeschiedenis van de statuten zelf staat afzonderlijk in het [register van statutenwijzigingen](../statut/rejestr-zmian.md).
 
+## 15 december 2026: naam OmniPortal
+
+- In de whitepaper over Suveria, in de whitepaper over de werkingsprincipes van de stichting, op de subpagina's [Privacy en beveiliging van Suveria](suveria-prywatnosc.md), [De route van één bericht](suveria-droga.md) en [Wat kost Suveria](suveria-koszty.md) en in het register van beloften noemen we ons deel van Suveria dat de aanbieder van het model controleert en verzoeken afrekent nu OmniPortal (voorheen: toegangspoort), zodat vanaf het eerste contact duidelijk is wat wat is. De toegangspoorten van aanbieders in de whitepaper over Suveria noemen we toegangspunten. Verder is de inhoud van de documenten niet veranderd. De vorige tekst van elk document blijft bewaard in zijn versiegeschiedenis.
+
 ## 11 december 2026: beschrijving van de stichting en uitbesteding van diensten in het manifest
 
 - In de whitepaper over de werkingsprincipes van de stichting, in de eerste alinea, en op de pagina [Wie we zijn](fundacja.md) beschrijven we nu wat de stichting wil bouwen met de woorden: “een digitale ruimte bouwen als alternatief voor het huidige internet, volledig gebaseerd op de bewuste keuze om menselijke waardigheid te beschermen”. Het motto “Een internet gebaseerd op menselijke waardigheid” verandert niet. De overige inhoud van de whitepaper is dezelfde als in de versie van 17 november.

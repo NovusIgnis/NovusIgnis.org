@@ -26,7 +26,7 @@ A confidential environment is a hardware-isolated part of a server that not even
 | The provider's administrator | not applicable: processing on the device | is to protect: hardware isolation | provider's declaration, to be verified |
 | A network observer | not applicable without a network; integration traffic requires assessment | partial protection: content encrypted, metadata require separate measures | partial protection, if the connection key is bound to attestation |
 | A person with physical access to the server | not applicable; what matters is access to the device | does not protect: in someone else's data center the provider has access; with our own hardware, visible physical oversight | does not protect: the provider has access |
-| The foundation | not applicable: the foundation does not take part in processing | is to protect: the isolation also covers us, and you hold the keys to stored data | is to protect the content: the gateway, that is, our part that bills requests, without insight into the content; we will show where encryption ends before the pilot |
+| The foundation | not applicable: the foundation does not take part in processing | is to protect: the isolation also covers us, and you hold the keys to stored data | is to protect the content: OmniPortal, that is, our part that bills requests, without insight into the content; we will show where encryption ends before the pilot |
 
 Legend: “is to protect” means intended protection, “partial protection” protects the content but not everything around it, “does not protect” states a limit plainly, and “provider's declaration, to be verified” means that we do not confirm the protection until we have verified it ourselves. The provider's administrator is whoever manages the servers on which the model runs; a network observer sees the traffic between your device and the server, but the content is encrypted in transit; a person with physical access can open the server's chassis; the foundation is us as the operator of the service.
 
@@ -36,7 +36,7 @@ More: [Suveria whitepaper, chapter 2](../whitepaper-suveria.md#s2) and [section 
 
 ## How a message travels through the system
 
-Suveria is to consist of an app on your device, a gateway (our part of the system, which bills requests and enforces the spending limit), a confidential environment with the model, storage of encrypted copies and an optional relay that hides your address.
+Suveria is to consist of an app on your device, OmniPortal (our part of the system, which bills requests and enforces the spending limit), a confidential environment with the model, storage of encrypted copies and an optional relay that hides your address.
 
 In the target option, a single message is to travel this path:
 
@@ -46,7 +46,7 @@ In the target option, a single message is to travel this path:
 4. The environment processes the request with limited access to the network and tools, returns the result and deletes working data in accordance with the published policy.
 5. The conversation or memory is saved only to the extent you choose.
 
-Attestation helps establish what has been launched, but does not by itself prove that this code is secure; what is needed are code reviews and the possibility of independent verification. Before the pilot, we will show in the app where the encryption controlled by your device ends and whether the gateway sees the content.
+Attestation helps establish what has been launched, but does not by itself prove that this code is secure; what is needed are code reviews and the possibility of independent verification. Before the pilot, we will show in the app where the encryption controlled by your device ends and whether OmniPortal sees the content.
 
 We are especially careful when you connect sources containing messages from other people, for example a mailbox. Someone else's message may contain hidden instructions that try to get the model to reveal private memory. That is why the assistant cannot on its own send messages, open web addresses or change the Personal Canon (your collection of principles and values) without a person's confirmation.
 
@@ -84,7 +84,7 @@ More: [Suveria whitepaper, chapter 5](../whitepaper-suveria.md#s5).
 
 ## How we will check whether it works
 
-The most important trial: a team with operator privileges outside the confidential environment (gateway, disks, network, logs) tries to read the conversations of test accounts in which secret character strings have been hidden. If anyone extracts them, including us, the trial has failed.
+The most important trial: a team with operator privileges outside the confidential environment (OmniPortal, disks, network, logs) tries to read the conversations of test accounts in which secret character strings have been hidden. If anyone extracts them, including us, the trial has failed.
 
 Before we call any release confidential, we will document, among other things, correct attestation, refusal to send data after the code or key has been swapped, no content in logs, and deletion and recovery. The results, including the failed ones, go into the results log. Status as of 15 November 2026: the first trials on the prototype, on a single computer and on made-up data, gave 4 passed and 5 partially passed; we have not yet carried out the most important trial.
 

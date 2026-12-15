@@ -28,7 +28,7 @@ Meer: [whitepaper over de werkingsregels van de stichting, hoofdstuk 3](../white
 
 Voor de berekeningen namen we een voorbeeldgebruiker: 20 vragen per dag, elk antwoord ongeveer 600 tokens lang (een token is een stukje tekst, ongeveer een kort woord), elke dag gedurende 30 dagen. Dit is een belastingsmodel voor een proef, geen voorspelling. De prijzen komen uit openbare prijslijsten, zonder belastingen.
 
-De eerste softwareversie zal waarschijnlijk een vertrouwelijke API gebruiken (als we voldoende geld verzamelen, kan ze meteen op eigen gehuurde servers draaien): het model van digitale intelligentie draait bij een externe aanbieder die verklaart de gespreksinhoud niet te lezen; wij zullen die verklaring toetsen. Daarbij komt een privéomgeving: één of twee vertrouwelijke machines met de toegangspoort, het geheugen en de bestanden van gebruikers. Die kosten zijn vast en wegen daarom bij een kleine groep het zwaarst.
+De eerste softwareversie zal waarschijnlijk een vertrouwelijke API gebruiken (als we voldoende geld verzamelen, kan ze meteen op eigen gehuurde servers draaien): het model van digitale intelligentie draait bij een externe aanbieder die verklaart de gespreksinhoud niet te lezen; wij zullen die verklaring toetsen. Daarbij komt een privéomgeving: één of twee vertrouwelijke machines met OmniPortal, het geheugen en de bestanden van gebruikers. Die kosten zijn vast en wegen daarom bij een kleine groep het zwaarst.
 
 | Per persoon per maand als Suveria zou worden gebruikt door (berekening van 29-10-2026) | 30 personen | 100 personen | 1.000 personen |
 | --- | --- | --- | --- |

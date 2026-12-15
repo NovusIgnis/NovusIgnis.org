@@ -78,24 +78,24 @@
    "t": "- {sprawdzone} Do modelu trafia tylko to, co powinno: pytanie z wierszem daty i "
   },
   {
-   "h": "308b6c66be2bc41ffca6e87de90b568162364463",
-   "t": "## 4. Brama"
+   "h": "f1b25744a1a7538b17bccc2e819b280723213427",
+   "t": "## 4. OmniPortal"
   },
   {
-   "h": "1c284ff51c50895e9ff80e4f9d10551ae36aed9f",
-   "t": "{jawna} Brama to nasz program na tym samym komputerze. Stoi między stroną rozmow"
+   "h": "948473c68f29ff23d11ad7b2052d15de67ac3e1f",
+   "t": "{jawna} OmniPortal to nasz program na tym samym komputerze. Stoi między stroną r"
   },
   {
-   "h": "616eaa11be4c7c13c38781c3cda0289f9db0b982",
-   "t": "- {sprawdzone} Przed każdym pytaniem brama prosi serwer dostawcy o świeże poświa"
+   "h": "27419555475d37d6c0a2ee2fade46f375fc071c7",
+   "t": "- {sprawdzone} Przed każdym pytaniem OmniPortal prosi serwer dostawcy o świeże p"
   },
   {
    "h": "2a00491de99d821d8cfc4bc7c5780898f616810e",
    "t": "## 5. Internet"
   },
   {
-   "h": "6fbcecfc15522a29a45ab41deef8405927e0264b",
-   "t": "{szyfrowana} Między bramą a dostawcą treść jest zaszyfrowana aż do wnętrza poufn"
+   "h": "896a2fbf67c8919fb45c80dd117954c60709951f",
+   "t": "{szyfrowana} Między OmniPortalem a dostawcą treść jest zaszyfrowana aż do wnętrz"
   },
   {
    "h": "f1c5e7e00b15cc02e522091ca04fd6756a24cbf8",
@@ -114,7 +114,7 @@
    "t": "Dziś to zewnętrzny dostawca z serwerami w USA i w Salwadorze, do którego nasz pr"
   },
   {
-   "h": "328427891d69348699f8395422c325e2faaeced1",
+   "h": "e15ba1fdf179151f0d538f3975c59604bd199d05",
    "t": "- {sprawdzone} Procesor serwera pracuje w trybie, który odcina pamięć od adminis"
   },
   {
@@ -146,7 +146,7 @@
    "t": "## Co z tego wynika"
   },
   {
-   "h": "18fd7cfaefee33840699241da8b24eca79a41b28",
+   "h": "53949ab7bfefccc50cd02456a67f22fb7d9e317a",
    "t": "Treść rozmowy jest dziś czytelna w czterech miejscach: na Twoim urządzeniu, na k"
   },
   {

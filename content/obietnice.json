@@ -25,8 +25,8 @@
     "en": "Tools and knowledge as digital public goods under the Digital Public Goods Alliance standard, with open code and documentation"
    },
    "zostalo": {
-    "pl": "Kryteriów standardu Digital Public Goods Alliance nikt jeszcze nie przeszedł, a kod prototypów Suverii (kontener, brama, strona próbna) nie jest publiczny.",
-    "en": "No one has yet gone through the criteria of the Digital Public Goods Alliance standard, and the code of the Suveria prototypes (container, gateway, trial page) is not public."
+    "pl": "Kryteriów standardu Digital Public Goods Alliance nikt jeszcze nie przeszedł, a kod prototypów Suverii (kontener, OmniPortal, strona próbna) nie jest publiczny.",
+    "en": "No one has yet gone through the criteria of the Digital Public Goods Alliance standard, and the code of the Suveria prototypes (container, OmniPortal, trial page) is not public."
    }
   },
   {
@@ -326,8 +326,8 @@
     "en": "Security promises backed by verifiable code and hardware attestation"
    },
    "zostalo": {
-    "pl": "Skrypty sprawdzania atestacji i kod bramy nie są opublikowane (lokalne repozytorium Suveria nie ma zdalnej kopii, sprawdzone 12.11).",
-    "en": "The attestation-checking scripts and the gateway code are not published (the local Suveria repository has no remote copy, checked on 12 November)."
+    "pl": "Skrypty sprawdzania atestacji i kod OmniPortalu nie są opublikowane (lokalne repozytorium Suveria nie ma zdalnej kopii, sprawdzone 12.11).",
+    "en": "The attestation-checking scripts and OmniPortal's code are not published (the local Suveria repository has no remote copy, checked on 12 November)."
    }
   },
   {
@@ -1313,8 +1313,8 @@
     "en": "Publication of the prototypes' code once they are ready for trials"
    },
    "zostalo": {
-    "pl": "Suveria próbna jest w próbie od 10.11, więc warunek „gotowa do prób” już zaszedł, a jej kod (kontener, brama, strona) nadal nie jest publiczny.",
-    "en": "The trial Suveria has been in trial since 10 November, so the condition “ready for trials” has already been met, yet its code (container, gateway, page) is still not public."
+    "pl": "Suveria próbna jest w próbie od 10.11, więc warunek „gotowa do prób” już zaszedł, a jej kod (kontener, OmniPortal, strona) nadal nie jest publiczny.",
+    "en": "The trial Suveria has been in trial since 10 November, so the condition “ready for trials” has already been met, yet its code (container, OmniPortal, page) is still not public."
    }
   },
   {
@@ -2540,8 +2540,8 @@
     "en": "A change of protection option only by the user's conscious decision, and moving to a weaker one by a separate decision; an attestation mismatch stops data from being sent; one surface may combine several modes only if, before sending, one can see where the data goes and what rules apply"
    },
    "zostalo": {
-    "pl": "Rozbieżność atestacji zatrzymuje wysłanie w bramie, ale Suveria próbna ma jeden wariant, więc nie ma wyboru wariantu, pytania użytkownika przy niedostępności ani widoku przed wysłaniem, dokąd trafią dane; tę rolę pełni dziś tylko karta ochrony.",
-    "en": "An attestation mismatch stops sending in the gateway, but the trial Suveria has one option, so there is no choice of option, no question to the user when it is unavailable and no view, before sending, of where the data will go; today only the protection card fills this role."
+    "pl": "Rozbieżność atestacji zatrzymuje wysłanie w OmniPortalu, ale Suveria próbna ma jeden wariant, więc nie ma wyboru wariantu, pytania użytkownika przy niedostępności ani widoku przed wysłaniem, dokąd trafią dane; tę rolę pełni dziś tylko karta ochrony.",
+    "en": "An attestation mismatch stops sending in OmniPortal, but the trial Suveria has one option, so there is no choice of option, no question to the user when it is unavailable and no view, before sending, of where the data will go; today only the protection card fills this role."
    }
   },
   {
@@ -2646,12 +2646,12 @@
    "stan": "w toku",
    "akta": [],
    "tekst": {
-    "pl": "Przed pilotażem aplikacja pokazuje, gdzie kończy się szyfrowanie kontrolowane przez urządzenie użytkownika i czy brama widzi treść, a jeśli tak, to tylko wewnątrz poufnego środowiska; brama działa w poufnej maszynie",
-    "en": "Before the pilot, the app shows where the encryption controlled by the user's device ends and whether the gateway sees the content, and if so, only inside the confidential environment; the gateway runs in a confidential machine"
+    "pl": "Przed pilotażem aplikacja pokazuje, gdzie kończy się szyfrowanie kontrolowane przez urządzenie użytkownika i czy OmniPortal widzi treść, a jeśli tak, to tylko wewnątrz poufnego środowiska; OmniPortal działa w poufnej maszynie",
+    "en": "Before the pilot, the app shows where the encryption controlled by the user's device ends and whether OmniPortal sees the content, and if so, only inside the confidential environment; OmniPortal runs in a confidential machine"
    },
    "zostalo": {
-    "pl": "Miejsce odszyfrowania jest opisane dla Suverii próbnej na stronie, nie w aplikacji, a strona nie jest jeszcze opublikowana. Brama działa na komputerze agentów, a nie w poufnej maszynie, i widzi treść, więc dzisiejszy stan różni się od tego, co obietnica zapowiada na pilotaż.",
-    "en": "The place of decryption is described for the trial Suveria on a web page, not in the app, and the page has not yet been published. The gateway runs on the agents' computer, not in a confidential machine, and sees the content, so today's state differs from what the promise announces for the pilot."
+    "pl": "Miejsce odszyfrowania jest opisane dla Suverii próbnej na stronie, nie w aplikacji, a strona nie jest jeszcze opublikowana. OmniPortal działa na komputerze agentów, a nie w poufnej maszynie, i widzi treść, więc dzisiejszy stan różni się od tego, co obietnica zapowiada na pilotaż.",
+    "en": "The place of decryption is described for the trial Suveria on a web page, not in the app, and the page has not yet been published. OmniPortal runs on the agents' computer, not in a confidential machine, and sees the content, so today's state differs from what the promise announces for the pilot."
    },
    "strony": [
     "suveria-droga"
@@ -2673,8 +2673,8 @@
     "en": "Before sending, the app checks attestation according to a public policy, with the recipient's key bound to the attestation, and only the environment that passed attestation receives the keys to the data; only the scope selected for the work goes to the model; the session description says where the content becomes readable, what limits the operator's insight and what happens to the data after the result; we delete working data according to a published policy"
    },
    "zostalo": {
-    "pl": "Atestację sprawdza brama, nie aplikacja na urządzeniu; polityka atestacji bramy (policy.json dla wydania v0.16.9) jest niepubliczna, a polityki usuwania danych roboczych nie ma.",
-    "en": "Attestation is checked by the gateway, not by an app on the device; the gateway's attestation policy (policy.json for release v0.16.9) is not public, and there is no policy for deleting working data."
+    "pl": "Atestację sprawdza OmniPortal, nie aplikacja na urządzeniu; polityka atestacji OmniPortalu (policy.json dla wydania v0.16.9) jest niepubliczna, a polityki usuwania danych roboczych nie ma.",
+    "en": "Attestation is checked by OmniPortal, not by an app on the device; OmniPortal's attestation policy (policy.json for release v0.16.9) is not public, and there is no policy for deleting working data."
    },
    "strony": [
     "suveria-droga"
@@ -2807,8 +2807,8 @@
     "en": "Billing, diagnostics and bug reports work without the content of conversations, and the billing meter collects only the data needed to check the cost"
    },
    "zostalo": {
-    "pl": "Diagnostyka bez treści działa w Suverii próbnej, ale brama, która prowadzi księgę wydatków, widzi treść, zrzutów pamięci i telemetrii nie sprawdzono, a narzędzia zgłaszania błędów w aplikacji nie ma.",
-    "en": "Diagnostics without content work in the trial Suveria, but the gateway, which keeps the expense ledger, sees the content, memory dumps and telemetry have not been checked, and there is no bug reporting tool in the app."
+    "pl": "Diagnostyka bez treści działa w Suverii próbnej, ale OmniPortal, który prowadzi księgę wydatków, widzi treść, zrzutów pamięci i telemetrii nie sprawdzono, a narzędzia zgłaszania błędów w aplikacji nie ma.",
+    "en": "Diagnostics without content work in the trial Suveria, but OmniPortal, which keeps the expense ledger, sees the content, memory dumps and telemetry have not been checked, and there is no bug reporting tool in the app."
    }
   },
   {
@@ -3023,8 +3023,8 @@
     "en": "We carry out actions only with permissions for a specific purpose and time; outside tools send only what the user has agreed to and show where it goes; outside actions, expenses, publications and deletions require proportionate confirmations and a log of actions available to the user"
    },
    "zostalo": {
-    "pl": "Suveria próbna nie wykonuje żadnych czynności poza rozmową; jedyny wydatek, pytanie do modelu, ogranicza kwota w bramie.",
-    "en": "The trial Suveria performs no actions beyond conversation; the only expense, a question to the model, is limited by the amount in the gateway."
+    "pl": "Suveria próbna nie wykonuje żadnych czynności poza rozmową; jedyny wydatek, pytanie do modelu, ogranicza kwota w OmniPortalu.",
+    "en": "The trial Suveria performs no actions beyond conversation; the only expense, a question to the model, is limited by the amount in OmniPortal."
    }
   },
   {
@@ -3127,8 +3127,8 @@
     "en": "In the pilot we check whether a private environment in one or two confidential machines with 4 virtual CPUs and 8 GB of memory is enough"
    },
    "zostalo": {
-    "pl": "Prywatnego środowiska w poufnych maszynach nie ma; brama i kontener Suverii próbnej działają na komputerze agentów.",
-    "en": "There is no private environment in confidential machines; the gateway and the container of the trial Suveria run on the agents' computer."
+    "pl": "Prywatnego środowiska w poufnych maszynach nie ma; OmniPortal i kontener Suverii próbnej działają na komputerze agentów.",
+    "en": "There is no private environment in confidential machines; OmniPortal and the container of the trial Suveria run on the agents' computer."
    }
   },
   {
@@ -3245,12 +3245,12 @@
     "2026-11-11-suveria-decyzje-i-przeglady-domu"
    ],
    "tekst": {
-    "pl": "Limit wydatków działa jak granica, a nie ostrzeżenie po fakcie: przed wysłaniem żądania brama rezerwuje jego największy dopuszczalny koszt z uwzględnieniem żądań w toku, ogranicza liczbę równoległych żądań i długość odpowiedzi, a po zakończeniu rozlicza koszt rzeczywisty i zwalnia resztę rezerwy",
-    "en": "The spending limit works as a boundary, not a warning after the fact: before sending a request, the gateway reserves its highest permissible cost, taking requests in progress into account, limits the number of parallel requests and the length of the response, and after completion settles the actual cost and releases the rest of the reservation"
+    "pl": "Limit wydatków działa jak granica, a nie ostrzeżenie po fakcie: przed wysłaniem żądania OmniPortal rezerwuje jego największy dopuszczalny koszt z uwzględnieniem żądań w toku, ogranicza liczbę równoległych żądań i długość odpowiedzi, a po zakończeniu rozlicza koszt rzeczywisty i zwalnia resztę rezerwy",
+    "en": "The spending limit works as a boundary, not a warning after the fact: before sending a request, OmniPortal reserves its highest permissible cost, taking requests in progress into account, limits the number of parallel requests and the length of the response, and after completion settles the actual cost and releases the rest of the reservation"
    },
    "zostalo": {
-    "pl": "Rezerwacja działa w bramie Suverii próbnej jednej osoby z kwotą 1 USD, ale nikt nie porównał jej z rachunkiem u dostawcy ani nie sprawdził pod obciążeniem, a WPS §8.3 nadal mówi, że to „nie działająca funkcja”.",
-    "en": "The reservation works in the gateway of the trial Suveria of one person with an amount of USD 1, but no one has compared it with the provider's bill or checked it under load, and WPS §8.3 still says that this is “not a working feature”."
+    "pl": "Rezerwacja działa w OmniPortalu Suverii próbnej jednej osoby z kwotą 1 USD, ale nikt nie porównał jej z rachunkiem u dostawcy ani nie sprawdził pod obciążeniem, a WPS §8.3 nadal mówi, że to „nie działająca funkcja”.",
+    "en": "The reservation works in OmniPortal of the trial Suveria of one person with an amount of USD 1, but no one has compared it with the provider's bill or checked it under load, and WPS §8.3 still says that this is “not a working feature”."
    }
   },
   {
@@ -3415,8 +3415,8 @@
     "2026-11-09-proby-odbiorowe-suverii"
    ],
    "tekst": {
-    "pl": "Najważniejsza próba: zespół z uprawnieniami operatora poza poufnym środowiskiem (brama, dyski, sieć, logi) próbuje odczytać rozmowy kont testowych z ukrytymi tajnymi ciągami, a jeśli wyciągnie je ktokolwiek, także my, próba się nie udała; przy pierwszym wydaniu to pierwszy wynik, który publikujemy, z opisem tego, co udało się operatorowi",
-    "en": "The most important trial: a team with operator permissions outside the confidential environment (gateway, disks, network, logs) tries to read the conversations of test accounts with hidden secret strings, and if anyone extracts them, including us, the trial has failed; at the first release this is the first result we publish, with a description of what the operator managed to do"
+    "pl": "Najważniejsza próba: zespół z uprawnieniami operatora poza poufnym środowiskiem (OmniPortal, dyski, sieć, logi) próbuje odczytać rozmowy kont testowych z ukrytymi tajnymi ciągami, a jeśli wyciągnie je ktokolwiek, także my, próba się nie udała; przy pierwszym wydaniu to pierwszy wynik, który publikujemy, z opisem tego, co udało się operatorowi",
+    "en": "The most important trial: a team with operator permissions outside the confidential environment (OmniPortal, disks, network, logs) tries to read the conversations of test accounts with hidden secret strings, and if anyone extracts them, including us, the trial has failed; at the first release this is the first result we publish, with a description of what the operator managed to do"
    },
    "zostalo": {
     "pl": "Najważniejszej próby nie było, a jej karty nie ma.",

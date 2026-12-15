@@ -26,7 +26,7 @@ Eine vertrauliche Umgebung ist ein hardwareseitig abgeschotteter Teil eines Serv
 | Administration des Anbieters | entfällt: Verarbeitung auf dem Gerät | soll schützen: Hardware-Isolation | Deklaration des Anbieters, zu überprüfen |
 | Netzwerkbeobachtende | entfällt ohne Netzwerk; Datenverkehr von Anbindungen erfordert eine Bewertung | teilweiser Schutz: Inhalte verschlüsselt, Metadaten erfordern eigene Maßnahmen | teilweiser Schutz, wenn der Verbindungsschlüssel an die Attestierung gebunden ist |
 | Person mit physischem Zugang zum Server | entfällt; entscheidend ist der Zugang zum Gerät | schützt nicht: Im fremden Rechenzentrum hat der Anbieter Zugang; auf eigener Hardware sichtbare physische Kontrolle | schützt nicht: Der Anbieter hat Zugang |
-| Stiftung | entfällt: Die Stiftung ist an der Verarbeitung nicht beteiligt | soll schützen: Die Isolation gilt auch gegenüber uns, die Schlüssel zum Speichern hast du | soll Inhalte schützen: Gateway, also unser Teil zur Abrechnung der Anfragen, ohne Einblick in Inhalte; wo die Verschlüsselung endet, zeigen wir vor der Pilotphase |
+| Stiftung | entfällt: Die Stiftung ist an der Verarbeitung nicht beteiligt | soll schützen: Die Isolation gilt auch gegenüber uns, die Schlüssel zum Speichern hast du | soll Inhalte schützen: OmniPortal, also unser Teil zur Abrechnung der Anfragen, ohne Einblick in Inhalte; wo die Verschlüsselung endet, zeigen wir vor der Pilotphase |
 
 Legende: „soll schützen“ bezeichnet den beabsichtigten Schutz, „teilweiser Schutz“ schützt die Inhalte, aber nicht alles darum herum, „schützt nicht“ benennt ausdrücklich eine Grenze, und „Deklaration des Anbieters, zu überprüfen“ bedeutet, dass wir den Schutz bis zur eigenen Verifizierung nicht bestätigen. Die Administration des Anbieters verwaltet die Server, auf denen das Modell läuft; Netzwerkbeobachtende sehen den Datenverkehr zwischen deinem Gerät und dem Server, aber die Inhalte sind unterwegs verschlüsselt; eine Person mit physischem Zugang kann das Servergehäuse öffnen; die Stiftung sind wir als Betreiber des Dienstes.
 
@@ -36,7 +36,7 @@ Mehr: [Whitepaper zu Suveria, Kapitel 2](../whitepaper-suveria.md#s2) und [Absch
 
 ## Wie eine Nachricht das System durchläuft
 
-Suveria soll aus einer Anwendung auf deinem Gerät, einem Gateway (unserem Teil des Systems, der Anfragen abrechnet und das Ausgabenlimit durchsetzt), einer vertraulichen Umgebung mit dem Modell, der Speicherung verschlüsselter Kopien und einer optionalen Zwischenstation bestehen, die deine Adresse verbirgt.
+Suveria soll aus einer Anwendung auf deinem Gerät, OmniPortal (unserem Teil des Systems, der Anfragen abrechnet und das Ausgabenlimit durchsetzt), einer vertraulichen Umgebung mit dem Modell, der Speicherung verschlüsselter Kopien und einer optionalen Zwischenstation bestehen, die deine Adresse verbirgt.
 
 In der angestrebten Variante soll eine Nachricht diesen Weg nehmen:
 
@@ -46,7 +46,7 @@ In der angestrebten Variante soll eine Nachricht diesen Weg nehmen:
 4. Die Umgebung verarbeitet die Anfrage mit beschränktem Zugang zu Netzwerk und Werkzeugen, gibt das Ergebnis zurück und löscht die Arbeitsdaten gemäß der veröffentlichten Richtlinie.
 5. Das Gespräch oder das Gedächtnis wird nur in dem Umfang gespeichert, den du wählst.
 
-Die Attestierung hilft festzustellen, was gestartet wurde, beweist aber für sich allein nicht, dass dieser Code sicher ist; nötig sind Codeprüfungen und die Möglichkeit unabhängiger Überprüfung. Vor der Pilotphase werden wir in der Anwendung zeigen, wo die von deinem Gerät kontrollierte Verschlüsselung endet und ob das Gateway die Inhalte sieht.
+Die Attestierung hilft festzustellen, was gestartet wurde, beweist aber für sich allein nicht, dass dieser Code sicher ist; nötig sind Codeprüfungen und die Möglichkeit unabhängiger Überprüfung. Vor der Pilotphase werden wir in der Anwendung zeigen, wo die von deinem Gerät kontrollierte Verschlüsselung endet und ob OmniPortal die Inhalte sieht.
 
 Besonders vorsichtig sind wir, wenn du Quellen mit Nachrichten anderer Menschen anbindest, etwa ein E-Mail-Postfach. Eine fremde Nachricht kann versteckte Anweisungen enthalten, die das Modell dazu bringen sollen, privates Gedächtnis offenzulegen. Deshalb darf der Assistent nicht selbst Nachrichten senden, Netzwerkadressen öffnen oder den Persönlichen Kanon (deine Sammlung von Grundsätzen und Werten) ändern, ohne dass ein Mensch dies bestätigt.
 
@@ -84,7 +84,7 @@ Mehr: [Whitepaper zu Suveria, Kapitel 5](../whitepaper-suveria.md#s5).
 
 ## Wie wir prüfen werden, ob es funktioniert
 
-Der wichtigste Versuch: Ein Team mit Betreiberberechtigungen außerhalb der vertraulichen Umgebung (Gateway, Datenträger, Netzwerk, Protokolle) versucht, die Gespräche von Testkonten auszulesen, in denen geheime Zeichenfolgen versteckt sind. Wenn irgendjemand sie ausliest, auch wir, ist der Versuch gescheitert.
+Der wichtigste Versuch: Ein Team mit Betreiberberechtigungen außerhalb der vertraulichen Umgebung (OmniPortal, Datenträger, Netzwerk, Protokolle) versucht, die Gespräche von Testkonten auszulesen, in denen geheime Zeichenfolgen versteckt sind. Wenn irgendjemand sie ausliest, auch wir, ist der Versuch gescheitert.
 
 Bevor wir eine Fassung als vertraulich bezeichnen, werden wir unter anderem korrekte Attestierung, die Verweigerung des Datenversands nach dem Austausch von Code oder Schlüssel, das Fehlen von Inhalten in Protokollen sowie Löschen und Wiederherstellen dokumentieren. Die Ergebnisse, auch gescheiterte, kommen ins Ergebnisprotokoll. Stand am 15. November 2026: Die ersten Versuche am Prototyp, auf einem einzigen Rechner und mit erfundenen Daten, ergaben 4 bestandene und 5 teilweise bestandene; den wichtigsten Versuch haben wir noch nicht durchgeführt.
 

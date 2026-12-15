@@ -2,6 +2,11 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-12-15",
+   "poprzednia": "2026-12-11",
+   "opis": "Suveria’nın model sağlayıcısını denetleyen, mesajı onun için şifreleyen ve isteklerin ücret hesabını yapan bize ait kısmına artık OmniPortal diyoruz (önceki ad: ağ geçidi). 9. bölümde ve Phala fiyat listesine ilişkin dipnotta sağlayıcıların ağ geçitlerine erişim noktası diyoruz. Bunun dışında belgenin içeriği değişmedi. Sürüm: 15 Aralık 2026."
+  },
+  {
    "data": "2026-12-11",
    "poprzednia": "2026-11-17",
    "rodzaj": "przeklad",

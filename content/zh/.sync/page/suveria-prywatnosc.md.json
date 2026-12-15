@@ -34,7 +34,7 @@
    "t": "Poufne środowisko to odizolowana sprzętowo część serwera, do której nie zajrzy n"
   },
   {
-   "h": "8ae33c7d6deab592998b5e4dd146a70f8c8d75d6",
+   "h": "13823ffdde6960f088e00bef3a6a9a47c8fa2de8",
    "t": "| Przed kim ma chronić | Model na Twoim urządzeniu | Poufne środowisko na serwer"
   },
   {
@@ -54,8 +54,8 @@
    "t": "## Jak wiadomość przechodzi przez system"
   },
   {
-   "h": "1896a907fb40de2f9393e2ab1b0f8264b6b8ec11",
-   "t": "Suveria ma składać się z aplikacji na Twoim urządzeniu, bramy (naszej części sys"
+   "h": "94ed59316d8411c894fd860dbdddb4dc5147d96c",
+   "t": "Suveria ma składać się z aplikacji na Twoim urządzeniu, OmniPortalu (naszej częś"
   },
   {
    "h": "755db2adce9a0dd9a2c1a654aba17f355cda771b",
@@ -66,7 +66,7 @@
    "t": "1. Aplikacja pobiera opis zatwierdzonego wydania i sprawdza atestację serwera. 2"
   },
   {
-   "h": "6f711678ef48173998866ec5e8a037f19054259e",
+   "h": "942b15b798ccd4704078e5cf24abe17bbd411c27",
    "t": "Atestacja pomaga stwierdzić, co uruchomiono, ale sama nie dowodzi, że ten kod je"
   },
   {
@@ -142,7 +142,7 @@
    "t": "## Jak sprawdzimy, czy to działa"
   },
   {
-   "h": "3d9550e4cf07766d6cad29ec10525c8c747cc294",
+   "h": "d4b4414e4e3a0f296f083907afb359da3fb5c3bf",
    "t": "Najważniejsza próba: zespół z uprawnieniami operatora poza poufnym środowiskiem "
   },
   {

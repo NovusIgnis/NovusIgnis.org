@@ -28,7 +28,7 @@ Więcej: [whitepaper zasad fundacji, rozdział 3](../whitepaper-zasady-fundacji.
 
 Do obliczeń przyjęliśmy przykładowego użytkownika: 20 pytań dziennie, każda odpowiedź o długości ok. 600 tokenów (token to kawałek tekstu, mniej więcej krótkie słowo), codziennie przez 30 dni. To model obciążenia do próby, nie prognoza. Ceny pochodzą z jawnych cenników, bez podatków.
 
-Pierwsze wydanie najpewniej skorzysta z poufnego API (jeśli zbierzemy dość środków, może od razu działać na wynajętych własnych serwerach): model cyfrowej inteligencji działa u zewnętrznego dostawcy, który deklaruje, że nie czyta treści rozmów, a my tę deklarację będziemy sprawdzać. Do tego dochodzi prywatne środowisko: jedna lub dwie poufne maszyny z bramą, pamięcią i plikami użytkowników. Ten koszt jest stały, więc przy małej grupie waży najwięcej.
+Pierwsze wydanie najpewniej skorzysta z poufnego API (jeśli zbierzemy dość środków, może od razu działać na wynajętych własnych serwerach): model cyfrowej inteligencji działa u zewnętrznego dostawcy, który deklaruje, że nie czyta treści rozmów, a my tę deklarację będziemy sprawdzać. Do tego dochodzi prywatne środowisko: jedna lub dwie poufne maszyny z OmniPortalem, pamięcią i plikami użytkowników. Ten koszt jest stały, więc przy małej grupie waży najwięcej.
 
 | Na osobę miesięcznie, gdyby z Suverii korzystało (rachunek z 29.10.2026) | 30 osób | 100 osób | 1000 osób |
 | --- | --- | --- | --- |

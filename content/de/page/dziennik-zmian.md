@@ -9,6 +9,10 @@ menu: Änderungsprotokoll
 
 Wir entwickeln die Dokumente mit unserem Wissen und unserer Erfahrung weiter und bewahren die Änderungsgeschichte. Hier halten wir fest, was sich wann auf der Website und in den Dokumenten geändert hat, auch wenn die Änderung auf eine Anmerkung von Lesenden zurückgeht. Die Geschichte der Satzungsänderungen wird gesondert im [Register der Satzungsänderungen](../statut/rejestr-zmian.md) geführt.
 
+## 15. Dezember 2026: Name OmniPortal
+
+- Im Suveria-Whitepaper, im Whitepaper zu den Arbeitsgrundsätzen der Stiftung, auf den Seiten [Privatsphäre und Sicherheit in Suveria](suveria-prywatnosc.md), [Der Weg einer Nachricht](suveria-droga.md) und [Was Suveria kostet](suveria-koszty.md) sowie im Register der Versprechen nennen wir unseren Teil von Suveria, der den Modellanbieter prüft und Anfragen abrechnet, jetzt OmniPortal (bisher: Gateway), damit vom ersten Kontakt an klar ist, was was ist. Die Gateways der Anbieter im Suveria-Whitepaper nennen wir Zugangspunkte. Ansonsten hat sich der Inhalt der Dokumente nicht geändert. Der bisherige Wortlaut jedes Dokuments bleibt in seiner Versionsgeschichte erhalten.
+
 ## 11. Dezember 2026: Beschreibung der Stiftung und Vergabe von Leistungen im Manifest
 
 - Im Whitepaper zu den Arbeitsgrundsätzen der Stiftung, im ersten Absatz, und auf der Seite [Wer wir sind](fundacja.md) beschreiben wir jetzt, was die Stiftung aufbauen will, mit den Worten: „einen digitalen Raum als Alternative zum heutigen Internet aufbauen, der vollständig auf der bewussten Entscheidung beruht, die Würde des Menschen zu schützen“. Der Leitsatz „Ein Internet, das auf der Würde des Menschen beruht“ ändert sich nicht. Der übrige Inhalt des Whitepapers ist derselbe wie in der Fassung vom 17. November.

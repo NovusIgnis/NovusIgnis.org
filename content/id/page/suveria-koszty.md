@@ -28,7 +28,7 @@ Selengkapnya: [whitepaper prinsip yayasan, bab 3](../whitepaper-zasady-fundacji.
 
 Untuk perhitungan, kami mengasumsikan contoh pengguna: 20 pertanyaan per hari, setiap jawaban sepanjang sekitar 600 token (token adalah bagian teks, kira-kira satu kata pendek), setiap hari selama 30 hari. Ini merupakan model beban untuk percobaan, bukan prediksi. Harga berasal dari daftar harga terbuka, belum termasuk pajak.
 
-Rilis pertama kemungkinan besar menggunakan API konfidensial (jika cukup dana terkumpul, rilis itu mungkin langsung berjalan pada server sendiri yang disewa): model kecerdasan digital berjalan pada penyedia eksternal yang menyatakan tidak membaca konten percakapan, dan kami akan memeriksa pernyataan itu. Di luar itu ada lingkungan pribadi: satu atau dua mesin konfidensial dengan gerbang, ingatan, dan berkas pengguna. Biaya ini tetap, sehingga paling besar pengaruhnya pada kelompok kecil.
+Rilis pertama kemungkinan besar menggunakan API konfidensial (jika cukup dana terkumpul, rilis itu mungkin langsung berjalan pada server sendiri yang disewa): model kecerdasan digital berjalan pada penyedia eksternal yang menyatakan tidak membaca konten percakapan, dan kami akan memeriksa pernyataan itu. Di luar itu ada lingkungan pribadi: satu atau dua mesin konfidensial dengan OmniPortal, ingatan, dan berkas pengguna. Biaya ini tetap, sehingga paling besar pengaruhnya pada kelompok kecil.
 
 | Per orang per bulan, jika Suveria digunakan oleh (perhitungan 29.10.2026) | 30 orang | 100 orang | 1000 orang |
 | --- | --- | --- | --- |

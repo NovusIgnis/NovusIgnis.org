@@ -28,7 +28,7 @@ Mehr: [Whitepaper zu den Arbeitsgrundsätzen der Stiftung, Kapitel 3](../whitepa
 
 Für die Berechnung haben wir eine beispielhafte Nutzung angenommen: 20 Fragen täglich, jede Antwort ca. 600 Token lang (ein Token ist ein Textstück, ungefähr ein kurzes Wort), jeden Tag über 30 Tage. Das ist ein Lastmodell für einen Versuch und keine Prognose. Die Preise stammen aus öffentlichen Preislisten, ohne Steuern.
 
-Die erste Fassung wird höchstwahrscheinlich eine vertrauliche API nutzen (wenn wir genug Mittel aufbringen, kann sie von Anfang an auf eigenen gemieteten Servern laufen): Das Modell digitaler Intelligenz läuft bei einem externen Anbieter, der erklärt, die Gesprächsinhalte nicht zu lesen, und wir werden diese Deklaration überprüfen. Hinzu kommt eine private Umgebung: eine oder zwei vertrauliche Maschinen mit Gateway, Gedächtnis und Dateien der Nutzenden. Diese Kosten sind fix, deshalb fallen sie bei einer kleinen Gruppe am stärksten ins Gewicht.
+Die erste Fassung wird höchstwahrscheinlich eine vertrauliche API nutzen (wenn wir genug Mittel aufbringen, kann sie von Anfang an auf eigenen gemieteten Servern laufen): Das Modell digitaler Intelligenz läuft bei einem externen Anbieter, der erklärt, die Gesprächsinhalte nicht zu lesen, und wir werden diese Deklaration überprüfen. Hinzu kommt eine private Umgebung: eine oder zwei vertrauliche Maschinen mit OmniPortal, Gedächtnis und Dateien der Nutzenden. Diese Kosten sind fix, deshalb fallen sie bei einer kleinen Gruppe am stärksten ins Gewicht.
 
 | Pro Person und Monat, wenn Suveria genutzt würde von (Rechnung vom 29.10.2026) | 30 Personen | 100 Personen | 1.000 Personen |
 | --- | --- | --- | --- |

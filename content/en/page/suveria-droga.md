@@ -55,20 +55,20 @@ The agents' computer is the foundation's laptop. Agents also work on it, that is
 - {na-slowo} The computer's administrator, that is, the foundation, including the founder, can technically read the stored conversations. That we do not do so has to be taken on trust today. The agents work under accounts without administrator privileges. After the first conversation, on 10 November, we adopted the rule that agents do not open the container and do not read conversations, also when fixing faults.
 - {otwarte} When the computer is on, the disk is already unlocked. Whoever takes the running laptop will be separated from the conversations only by the login screen and the safeguards on remote connections.
 
-## 4. The gateway
+## 4. OmniPortal
 
-{jawna} The gateway is our program on the same computer. It stands between the conversation page and the model provider: it checks the provider, encrypts the message for it and calculates the cost. That is why it sees the content.
+{jawna} OmniPortal is our program on the same computer. It stands between the conversation page and the model provider: it checks the provider, encrypts the message for it and calculates the cost. That is why it sees the content.
 
-- {sprawdzone} Before every question the gateway asks the provider's server for a fresh attestation: a statement, signed by the server's processor, of exactly which program is running there. It compares it with values we have pinned ourselves, and if any check does not match, the question is not sent. We checked the order “attestation first, then the question” live in the [first test of the path](acta.html#z-2026-11-02-pierwszy-test-drogi) on 2 November, with the program from which the gateway was later built. We checked the gateway's refusal in the acceptance trials: a recorded attestation broken in six different ways ended in refusal every time, and the question was not sent.
-- {otwarte} With each question, the gateway does not check whether the server's processor still has all its security patches, or whether its manufacturer has revoked any certificates. We check this separately, from time to time (station 6).
+- {sprawdzone} Before every question OmniPortal asks the provider's server for a fresh attestation: a statement, signed by the server's processor, of exactly which program is running there. It compares it with values we have pinned ourselves, and if any check does not match, the question is not sent. We checked the order “attestation first, then the question” live in the [first test of the path](acta.html#z-2026-11-02-pierwszy-test-drogi) on 2 November, with the program from which OmniPortal was later built. We checked OmniPortal's refusal in the acceptance trials: a recorded attestation broken in six different ways ended in refusal every time, and the question was not sent.
+- {otwarte} With each question, OmniPortal does not check whether the server's processor still has all its security patches, or whether its manufacturer has revoked any certificates. We check this separately, from time to time (station 6).
 - {sprawdzone} The attestation has this specific connection written into it, along with a one-time code that we supply with each check. So an old attestation, or someone else's, cannot be substituted. Checked on 2 November with our own program, without the provider's tools.
 - {sprawdzone} The logs of our programs contain no conversation content. Checked in the acceptance trial on 10 November, on made-up data.
 - {otwarte} We have not checked the memory dumps saved automatically after a crash, the system log or the reports the system sends about its operation. They may accidentally contain fragments of a conversation.
-- {otwarte} Today the provider is checked by our gateway, not by an app on the device of the person having the conversation. That person would have to believe that the gateway does this reliably. In the target design this is to be done by an app on your device ([whitepaper, chapter 3](../whitepaper-suveria.md#s3)).
+- {otwarte} Today the provider is checked by our OmniPortal, not by an app on the device of the person having the conversation. That person would have to believe that OmniPortal does this reliably. In the target design this is to be done by an app on your device ([whitepaper, chapter 3](../whitepaper-suveria.md#s3)).
 
 ## 5. The internet
 
-{szyfrowana} Between the gateway and the provider, the content is encrypted all the way into the confidential environment. What can be seen, however, is when and how much we talk.
+{szyfrowana} Between OmniPortal and the provider, the content is encrypted all the way into the confidential environment. What can be seen, however, is when and how much we talk.
 
 - {sprawdzone} The encryption ends only inside the provider's confidential environment, not earlier on its servers: the connection is written into the attestation we checked.
 - {otwarte} The internet provider, the model provider and anyone observing the network see data about the conversation, though not its content: the network address, the time, and the number and size of the questions. The model provider can record them. In the target design the address is to be hidden by a relay ([whitepaper, chapter 3](../whitepaper-suveria.md#s3)); today there is none.
@@ -81,13 +81,13 @@ The agents' computer is the foundation's laptop. Agents also work on it, that is
 Today this is an external provider with servers in the USA and in El Salvador, to which our program sends questions, and the DeepSeek-V4.1-Flash model. A confidential environment is an isolated part of a server that is meant to be closed even to its administrator.
 
 - {sprawdzone} The server's processor runs in a mode that cuts the memory off from the server's administrator (Intel TDX), and on the day of the check it had all the security patches its manufacturer recognized. Checked on 2 and 9 November with our own program, on data downloaded from the processor manufacturer.
-- {sprawdzone} The server the gateway connects to runs on an image from the provider's published release and allows only programs from a published list, on which the model is pinned. Checked on 2 November and again after the release changed, on 9 November; the image also on 10 November. Should the provider change the image or the list, the gateway will refuse to send: that is how it behaved in the acceptance trials when we changed them in a recorded attestation.
-- {otwarte} The attestation concerns the server the gateway connects to, not an individual question. So it does not bind a specific question to the machine and the GPUs that process it.
+- {sprawdzone} The server OmniPortal connects to runs on an image from the provider's published release and allows only programs from a published list, on which the model is pinned. Checked on 2 November and again after the release changed, on 9 November; the image also on 10 November. Should the provider change the image or the list, OmniPortal will refuse to send: that is how it behaved in the acceptance trials when we changed them in a recorded attestation.
+- {otwarte} The attestation concerns the server OmniPortal connects to, not an individual question. So it does not bind a specific question to the machine and the GPUs that process it.
 - {na-slowo} The model runs on GPUs. The provider checks them when the server starts, with a program that belongs to the release we check, but we do not see the result of that check itself.
 - {na-slowo} The provider declares that it does not store the content of questions and answers. It notes itself that the attestation does not prove that the program will never write content to a log.
 - {otwarte} We do not know whether the data flowing between the GPUs is encrypted ([whitepaper, chapter 5](../whitepaper-suveria.md#s5)).
 - {otwarte} According to the provider's description, the server keeps the beginnings of questions in memory, shared among all customers, so that it can answer faster. Another customer will not receive someone else's content directly, but from the speed of the answer they can test guesses about how someone else's question begins.
-- {otwarte} Confidential mode does not protect against someone who has physical access to the server. In 2025 researchers showed how, with such access, an attestation can be forged with a cheap device: the gateway would accept it as genuine, even though the content would not be protected.
+- {otwarte} Confidential mode does not protect against someone who has physical access to the server. In 2025 researchers showed how, with such access, an attestation can be forged with a cheap device: OmniPortal would accept it as genuine, even though the content would not be protected.
 - {otwarte} The servers are in the USA and in El Salvador, and the service does not yet have a region in the European Union. This path offers no protection against the law of the place where the servers stand and the provider operates.
 
 ## 7. The answer and its storage
@@ -111,7 +111,7 @@ Today this is an external provider with servers in the USA and in El Salvador, t
 
 ## What follows from this
 
-Today the content of a conversation is readable in four places: on your device, on the agents' computer, in the gateway and inside the provider's confidential environment. On the way between them it is encrypted. Only the question, the conversation and the selected notes go to the model, and only to an environment whose attestation the gateway has checked itself.
+Today the content of a conversation is readable in four places: on your device, on the agents' computer, in OmniPortal and inside the provider's confidential environment. On the way between them it is encrypted. Only the question, the conversation and the selected notes go to the model, and only to an environment whose attestation OmniPortal has checked itself.
 
 Today it takes trust: in the foundation, that it does not read stored conversations; in the provider, that it does not store content; and in the processor manufacturer. The trial Suveria offers no protection against anyone who takes over the agents' computer, administrator privileges or a copy of the container, and it does not hide when and how much conversation takes place. No one independent has checked the code yet. That is why it is used only for content without personal data and without confidential matters.
 

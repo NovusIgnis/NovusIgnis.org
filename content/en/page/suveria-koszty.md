@@ -28,7 +28,7 @@ More: [Foundation Principles whitepaper, chapter 3](../whitepaper-zasady-fundacj
 
 For the calculation we assumed an example user: 20 questions a day, each answer about 600 tokens long (a token is a piece of text, roughly a short word), every day for 30 days. This is a load model for a trial, not a forecast. The prices come from public price lists, excluding taxes.
 
-The first release will most likely use a confidential API (if we raise enough funds, it may run on our own rented servers from the start): the digital intelligence model runs at an external provider that declares it does not read the content of conversations, and we will verify this declaration. On top of that comes a private environment: one or two confidential machines with the gateway, memory and users' files. This cost is fixed, so with a small group it weighs the most.
+The first release will most likely use a confidential API (if we raise enough funds, it may run on our own rented servers from the start): the digital intelligence model runs at an external provider that declares it does not read the content of conversations, and we will verify this declaration. On top of that comes a private environment: one or two confidential machines with OmniPortal, memory and users' files. This cost is fixed, so with a small group it weighs the most.
 
 | Per person per month, if Suveria were used by (calculation of 29 October 2026) | 30 people | 100 people | 1,000 people |
 | --- | --- | --- | --- |

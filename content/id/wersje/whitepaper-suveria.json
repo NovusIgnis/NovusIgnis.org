@@ -2,6 +2,11 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-12-15",
+   "poprzednia": "2026-12-11",
+   "opis": "Bagian Suveria milik kami yang memeriksa penyedia model, mengenkripsi pesan untuknya, dan menagih permintaan kini kami sebut OmniPortal (sebelumnya: gerbang). Gerbang milik penyedia pada bab 9 dan dalam catatan kaki tentang daftar harga Phala kami sebut titik akses. Selain itu, isi dokumen tidak berubah. Versi: 15 Desember 2026."
+  },
+  {
    "data": "2026-12-11",
    "poprzednia": "2026-11-17",
    "rodzaj": "przeklad",

@@ -2,6 +2,11 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-12-15",
+   "poprzednia": "2026-12-11",
+   "opis": "Ora chiamiamo OmniPortal (prima: gateway) la nostra parte di Suveria che verifica il fornitore del modello, cifra il messaggio per lui e contabilizza le richieste. Nel capitolo 9 e nella nota sul listino prezzi di Phala chiamiamo punti di accesso i gateway dei fornitori. Per il resto il contenuto del documento non è cambiato. Versione: 15 dicembre 2026."
+  },
+  {
    "data": "2026-12-11",
    "poprzednia": "2026-11-17",
    "rodzaj": "przeklad",

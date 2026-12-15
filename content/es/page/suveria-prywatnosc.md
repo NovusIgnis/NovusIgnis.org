@@ -26,7 +26,7 @@ Un entorno confidencial es una parte del servidor aislada por hardware, en la qu
 | Quien administra los servidores del proveedor | no aplica: procesamiento en el dispositivo | ha de proteger: aislamiento por hardware | declaración del proveedor, por verificar |
 | Quien observa la red | no aplica sin red; el tráfico de las integraciones requiere evaluación | protección parcial: contenido cifrado, los metadatos requieren medidas aparte | protección parcial, si la clave de conexión está vinculada a la atestación |
 | Persona con acceso físico al servidor | no aplica; lo que cuenta es el acceso al dispositivo | no protege: en un centro de datos ajeno, el proveedor tiene acceso; en hardware propio, control físico visible | no protege: el proveedor tiene acceso |
-| Fundación | no aplica: la fundación no participa en el procesamiento | ha de proteger: el aislamiento también nos abarca y tú tienes las claves para guardar los datos | ha de proteger el contenido: la pasarela, es decir, nuestra parte que factura las solicitudes, sin acceso al contenido; mostraremos dónde termina el cifrado antes del piloto |
+| Fundación | no aplica: la fundación no participa en el procesamiento | ha de proteger: el aislamiento también nos abarca y tú tienes las claves para guardar los datos | ha de proteger el contenido: OmniPortal, es decir, nuestra parte que factura las solicitudes, sin acceso al contenido; mostraremos dónde termina el cifrado antes del piloto |
 
 Leyenda: «ha de proteger» es la protección prevista; «protección parcial» protege el contenido, pero no todo lo que lo rodea; «no protege» expresa directamente un límite; y «declaración del proveedor, por verificar» significa que no confirmamos la protección hasta haberla verificado por nuestra cuenta. Quien administra los servidores del proveedor gestiona aquellos en los que funciona el modelo; quien observa la red ve el tráfico entre tu dispositivo y el servidor, pero el contenido está cifrado en tránsito; una persona con acceso físico puede abrir la carcasa del servidor; la fundación somos nosotros como operador del servicio.
 
@@ -36,7 +36,7 @@ Más información: [whitepaper de Suveria, capítulo 2](../whitepaper-suveria.md
 
 ## Cómo viaja un mensaje por el sistema
 
-Suveria ha de constar de una aplicación en tu dispositivo, una pasarela (nuestra parte del sistema, que factura las solicitudes y controla el límite de gasto), un entorno confidencial con el modelo, almacenamiento de copias cifradas y un intermediario opcional que oculta tu dirección.
+Suveria ha de constar de una aplicación en tu dispositivo, OmniPortal (nuestra parte del sistema, que factura las solicitudes y controla el límite de gasto), un entorno confidencial con el modelo, almacenamiento de copias cifradas y un intermediario opcional que oculta tu dirección.
 
 En la variante objetivo, cada mensaje ha de seguir este recorrido:
 
@@ -46,7 +46,7 @@ En la variante objetivo, cada mensaje ha de seguir este recorrido:
 4. El entorno procesa la solicitud con acceso limitado a la red y las herramientas, devuelve el resultado y elimina los datos de trabajo según la política publicada.
 5. La conversación o la memoria solo se guarda en la medida que elijas.
 
-La atestación ayuda a determinar qué se ha ejecutado, pero por sí sola no demuestra que ese código sea seguro; hacen falta revisiones del código y la posibilidad de verificarlo de forma independiente. Antes del piloto mostraremos en la aplicación dónde termina el cifrado controlado por tu dispositivo y si la pasarela ve el contenido.
+La atestación ayuda a determinar qué se ha ejecutado, pero por sí sola no demuestra que ese código sea seguro; hacen falta revisiones del código y la posibilidad de verificarlo de forma independiente. Antes del piloto mostraremos en la aplicación dónde termina el cifrado controlado por tu dispositivo y si OmniPortal ve el contenido.
 
 Actuamos con especial cautela cuando conectas fuentes con mensajes de otras personas, por ejemplo un buzón de correo. Un mensaje ajeno puede contener instrucciones ocultas que intentan inducir al modelo a revelar la memoria privada. Por eso el asistente no puede enviar mensajes, abrir direcciones de red ni modificar el Canon Personal (tu conjunto de principios y valores) por su cuenta sin la confirmación de una persona.
 
@@ -84,7 +84,7 @@ Más información: [whitepaper de Suveria, capítulo 5](../whitepaper-suveria.md
 
 ## Cómo comprobaremos si funciona
 
-La prueba más importante: un equipo con facultades de operador fuera del entorno confidencial (pasarela, discos, red, registros) intenta leer las conversaciones de cuentas de prueba en las que se han ocultado cadenas secretas de caracteres. Si alguien las extrae, incluso nosotros, la prueba ha fallado.
+La prueba más importante: un equipo con facultades de operador fuera del entorno confidencial (OmniPortal, discos, red, registros) intenta leer las conversaciones de cuentas de prueba en las que se han ocultado cadenas secretas de caracteres. Si alguien las extrae, incluso nosotros, la prueba ha fallado.
 
 Antes de llamar confidencial a cualquier versión, documentaremos, entre otras cosas, la atestación correcta, la negativa a enviar datos tras sustituir el código o la clave, la ausencia de contenido en los registros y la eliminación y recuperación. Los resultados, también los fallidos, se incorporan al registro de resultados. Estado al 15 de noviembre de 2026: las primeras pruebas en el prototipo, en una sola computadora y con datos inventados, dieron 4 superadas y 5 parcialmente; aún no hemos realizado la prueba más importante.
 

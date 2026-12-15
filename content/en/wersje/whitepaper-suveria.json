@@ -2,6 +2,11 @@
  "dokument": "whitepaper-suveria.md",
  "wersje": [
   {
+   "data": "2026-12-15",
+   "poprzednia": "2026-12-11",
+   "opis": "We now call our part of Suveria that checks the model provider, encrypts the message for it and bills requests OmniPortal (previously: gateway). In chapter 9 and in the footnote on the Phala price list, we call the providers' gateways endpoints. Otherwise the content of the document has not changed. Version: 15 December 2026."
+  },
+  {
    "data": "2026-12-11",
    "poprzednia": "2026-11-17",
    "rodzaj": "przeklad",
