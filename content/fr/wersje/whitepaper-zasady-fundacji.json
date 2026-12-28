@@ -2,6 +2,11 @@
  "dokument": "whitepaper-zasady-fundacji.md",
  "wersje": [
   {
+   "data": "2026-12-28",
+   "poprzednia": "2026-12-15",
+   "opis": "Au chapitre 9, nous avons modifié deux phrases. L’inventaire des prérogatives particulières du fondateur et des accès est désormais publié (auparavant : annonce de sa publication d’ici le 31 décembre 2026). Nous avons aussi corrigé la phrase sur les comptes : les domaines et le site sont enregistrés au nom de la fondation, et une partie des outils qu’utilisent les agents fonctionne aujourd’hui sur des comptes personnels du fondateur (auparavant, nous écrivions que tous les comptes, domaines et services étaient enregistrés au nom de la fondation). Le reste du contenu n’a pas changé. Version : 28 décembre 2026."
+  },
+  {
    "data": "2026-12-15",
    "poprzednia": "2026-12-11",
    "opis": "Nous appelons désormais OmniPortal (auparavant : passerelle) notre partie de Suveria qui vérifie le fournisseur du modèle et facture les requêtes. Le contenu du document n’a pas changé par ailleurs. Version : 15 décembre 2026."

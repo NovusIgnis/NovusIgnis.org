@@ -37,7 +37,7 @@ Per saperne di più: [manifesto, punto 7.1](../manifest.md#s7-1) e [whitepaper s
 
 Il trasferimento deve essere efficace sulla carta e nella pratica. Non basta modificare lo statuto: le persone che assumono la responsabilità devono anche ricevere l'accesso ai conti, ai domini, ai repository (i luoghi in cui conserviamo il codice), all'infrastruttura e alle chiavi.
 
-Il whitepaper propone sei passi. Situazione al 31 ottobre 2026: è una proposta, nessuno di questi passi è ancora concluso; l'elenco dei poteri del fondatore nel capitolo 9 del whitepaper è l'inizio del primo.
+Il whitepaper propone sei passi. Situazione al 28 dicembre 2026: è una proposta. Abbiamo compiuto il primo passo pubblicando l'[elenco dei poteri e degli accessi](fundacja-spis-uprawnien.md); nessuno degli altri è ancora concluso.
 
 1. **Elenco dei poteri e degli accessi.** Descriviamo i poteri che il fondatore ha oggi e chi ha accesso a che cosa.
 2. **Regole.** Stabiliamo le regole per la scelta delle persone, la durata dei mandati, la revoca e la responsabilità.

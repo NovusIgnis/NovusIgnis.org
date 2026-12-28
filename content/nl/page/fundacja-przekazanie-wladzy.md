@@ -37,7 +37,7 @@ Meer: [manifest, paragraaf 7.1](../manifest.md#s7-1) en [whitepaper over de werk
 
 De overdracht moet op papier en in de praktijk doeltreffend zijn. Een statutenwijziging volstaat niet: de mensen die verantwoordelijkheid overnemen, moeten ook toegang krijgen tot rekeningen, domeinen, repositories (plekken waar we code bewaren), infrastructuur en sleutels.
 
-De whitepaper stelt zes stappen voor. Stand op 31 oktober 2026: dit is een voorstel en nog geen van de stappen is afgerond; het overzicht van de bevoegdheden van de oprichter in hoofdstuk 9 van de whitepaper is het begin van de eerste stap.
+De whitepaper stelt zes stappen voor. Stand op 28 december 2026: dit is een voorstel. De eerste stap hebben we gezet door de [inventaris van bevoegdheden en toegangen](fundacja-spis-uprawnien.md) te publiceren; van de overige stappen is er nog geen afgerond.
 
 1. **Overzicht van bevoegdheden en toegang.** We beschrijven welke bevoegdheden de oprichter nu heeft en wie waartoe toegang heeft.
 2. **Regels.** We bepalen regels voor de keuze van mensen, ambtstermijnen, ontslag en verantwoordelijkheid.

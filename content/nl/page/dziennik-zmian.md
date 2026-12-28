@@ -9,6 +9,11 @@ menu: Wijzigingslogboek
 
 De documenten groeien mee met onze kennis en ervaring, met behoud van de wijzigingsgeschiedenis. Hier leggen we vast wat en wanneer op de website en in de documenten is veranderd, ook als een verandering voortkomt uit een opmerking van een lezer. De wijzigingsgeschiedenis van de statuten zelf staat afzonderlijk in het [register van statutenwijzigingen](../statut/rejestr-zmian.md).
 
+## 28 december 2026: inventaris van bevoegdheden en toegangen
+
+- De nieuwe pagina [Inventaris van bevoegdheden en toegangen](fundacja-spis-uprawnien.md) laat zien welke bijzondere bevoegdheden de oprichter heeft, wie waartoe toegang heeft, wat agenten van digitale intelligentie mogen doen en hoe we toegang intrekken. Dit is de eerste stap naar de overdracht van verantwoordelijkheid, aangekondigd in het manifest (paragraaf 7.1).
+- In de whitepaper over de werkingsprincipes van de stichting (hoofdstuk 9) en op de pagina [Macht overdragen](fundacja-przekazanie-wladzy.md) staat in plaats van de aankondiging van de inventaris nu de informatie dat hij gepubliceerd is. In de whitepaper hebben we ook de zin over de accounts verbeterd: een deel van de hulpmiddelen die de agenten gebruiken, draait vandaag op privéaccounts van de oprichter.
+
 ## 15 december 2026: naam OmniPortal
 
 - In de whitepaper over Suveria, in de whitepaper over de werkingsprincipes van de stichting, op de subpagina's [Privacy en beveiliging van Suveria](suveria-prywatnosc.md), [De route van één bericht](suveria-droga.md) en [Wat kost Suveria](suveria-koszty.md) en in het register van beloften noemen we ons deel van Suveria dat de aanbieder van het model controleert en verzoeken afrekent nu OmniPortal (voorheen: toegangspoort), zodat vanaf het eerste contact duidelijk is wat wat is. De toegangspoorten van aanbieders in de whitepaper over Suveria noemen we toegangspunten. Verder is de inhoud van de documenten niet veranderd. De vorige tekst van elk document blijft bewaard in zijn versiegeschiedenis.

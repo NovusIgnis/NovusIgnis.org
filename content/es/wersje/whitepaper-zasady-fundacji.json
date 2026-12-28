@@ -2,6 +2,11 @@
  "dokument": "whitepaper-zasady-fundacji.md",
  "wersje": [
   {
+   "data": "2026-12-28",
+   "poprzednia": "2026-12-15",
+   "opis": "En el capítulo 9 hemos cambiado dos frases. La relación de las facultades especiales del fundador y de los accesos ya está publicada (antes: anuncio de su publicación a más tardar el 31 de diciembre de 2026). También hemos corregido la frase sobre las cuentas: los dominios y el sitio web están registrados a nombre de la fundación, y parte de las herramientas que usan los agentes funciona hoy en cuentas personales del fundador (antes escribíamos que todas las cuentas, dominios y servicios estaban registrados a nombre de la fundación). El resto del contenido no ha cambiado. Versión: 28 de diciembre de 2026."
+  },
+  {
    "data": "2026-12-15",
    "poprzednia": "2026-12-11",
    "opis": "A nuestra parte de Suveria que comprueba al proveedor del modelo y factura las solicitudes la llamamos ahora OmniPortal (antes: pasarela). Por lo demás, el contenido del documento no ha cambiado. Versión: 15 de diciembre de 2026."

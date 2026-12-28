@@ -9,6 +9,11 @@ menu: Dziennik zmian
 
 Dokumenty rozwijamy wraz z wiedzą i doświadczeniem, zachowując historię zmian. Tu zapisujemy, co i kiedy zmieniło się na stronie i w dokumentach, także wtedy, gdy zmiana wynika z uwagi czytelnika. Historia zmian samego statutu jest osobno, w [rejestrze zmian statutu](../statut/rejestr-zmian.md).
 
+## 28 grudnia 2026 r.: spis uprawnień i dostępów
+
+- Nowa strona [Spis uprawnień i dostępów](fundacja-spis-uprawnien.md) pokazuje, jakie szczególne uprawnienia ma fundator, kto ma dostęp do czego, co wolno agentom cyfrowej inteligencji i jak dostęp odbieramy. To pierwszy krok do przekazania odpowiedzialności, zapowiedziany w manifeście (punkt 7.1).
+- W whitepaperze zasad fundacji (rozdział 9) i na stronie [Przekazywanie władzy](fundacja-przekazanie-wladzy.md) zamiast zapowiedzi spisu jest informacja o jego publikacji. W whitepaperze poprawiliśmy też zdanie o kontach: część narzędzi, z których korzystają agenci, działa dziś na prywatnych kontach fundatora.
+
 ## 15 grudnia 2026 r.: nazwa OmniPortal
 
 - W whitepaperze Suverii, w whitepaperze zasad fundacji, na podstronach [Prywatność i bezpieczeństwo Suverii](suveria-prywatnosc.md), [Droga jednej wiadomości](suveria-droga.md) i [Ile kosztuje Suveria](suveria-koszty.md) oraz w rejestrze obietnic nazywamy naszą część Suverii, która sprawdza dostawcę modelu i rozlicza żądania, OmniPortal (było: brama), żeby od pierwszego kontaktu było jasne, co jest czym. Bramy dostawców w whitepaperze Suverii nazywamy punktami dostępu. Treść dokumentów poza tym się nie zmieniła. Poprzednie brzmienie każdego dokumentu jest zachowane w jego historii wersji.

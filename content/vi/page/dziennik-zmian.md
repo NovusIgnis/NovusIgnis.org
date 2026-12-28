@@ -9,6 +9,11 @@ menu: Nhật ký thay đổi
 
 Chúng tôi phát triển tài liệu cùng kiến thức, kinh nghiệm, giữ lịch sử thay đổi. Ở đây ghi điều đổi trên trang, tài liệu và lúc nào, cả khi từ ý kiến người đọc. Lịch sử riêng điều lệ ở [sổ ghi thay đổi điều lệ](../statut/rejestr-zmian.md).
 
+## 28 tháng 12 năm 2026: danh sách quyền hạn và quyền truy cập
+
+- Trang mới [Danh sách quyền hạn và quyền truy cập](fundacja-spis-uprawnien.md) cho biết người sáng lập có những quyền hạn đặc biệt nào, ai có quyền truy cập vào đâu, các tác tử trí tuệ số được phép làm gì và chúng tôi thu hồi quyền truy cập như thế nào. Đây là bước đầu tiên hướng tới việc chuyển giao trách nhiệm, đã được báo trước trong tuyên ngôn (mục 7.1).
+- Trong sách trắng về nguyên tắc của quỹ (chương 9) và trên trang [Chuyển giao quyền lực](fundacja-przekazanie-wladzy.md), lời báo trước về danh sách được thay bằng thông tin rằng danh sách đã được công bố. Trong sách trắng, chúng tôi cũng sửa câu về tài khoản: một phần công cụ mà các tác tử sử dụng hiện nay chạy trên tài khoản cá nhân của người sáng lập.
+
 ## 15 tháng 12 năm 2026: tên gọi OmniPortal
 
 - Trong sách trắng Suveria, trong sách trắng về nguyên tắc của quỹ, trên các trang [Quyền riêng tư và an toàn Suveria](suveria-prywatnosc.md), [Đường đi của một thông điệp](suveria-droga.md) và [Chi phí Suveria](suveria-koszty.md), và trong sổ ghi các lời hứa, chúng tôi nay gọi phần của mình trong Suveria, vốn kiểm tra nhà cung cấp mô hình và tính phí các yêu cầu, là OmniPortal (trước đây: cổng), để ngay từ lần tiếp xúc đầu tiên đã rõ đâu là gì. Trong sách trắng Suveria, chúng tôi gọi các cổng của nhà cung cấp là điểm truy cập. Ngoài ra, nội dung các tài liệu không thay đổi. Cách diễn đạt trước đây của mỗi tài liệu được lưu trong lịch sử phiên bản của nó.

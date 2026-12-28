@@ -422,7 +422,7 @@ const pages = [...slugSet].sort().filter(slug => {
   let group = (ref.grupa || '').trim();
   if (!GROUPS.includes(group)) { warn('content/' + (meta[SRC] ? SRC : langs[0]) + '/' + file + ': ' + (group ? 'nieznana grupa „' + group + '”' : 'brak pola grupa') + ' (dozwolone: ' + GROUPS.join(', ') + '); strona trafi do „Inne” na mapie strony i nie pojawi się w menu'); group = ''; }
   const order = Number(ref.kolejnosc);
-  return { kind: 'page', id: slug, slug, file, html: slug + '.html', langs, meta, body, title, menu, group, order: Number.isFinite(order) && ref.kolejnosc !== undefined ? order : 999 };
+  return { kind: 'page', id: slug, slug, file, html: slug + '.html', langs, meta, body, title, menu, group, order: Number.isFinite(order) && ref.kolejnosc !== undefined ? order : 999, ...(ref.zapas ? { fallback: ref.zapas } : {}) };
 });
 const mapaEntry = { kind: 'page', id: 'mapa-strony', slug: 'mapa-strony', generated: true, html: 'mapa-strony.html', langs: LANGS.slice(), group: 'skroty', order: 900 };
 const homeEntry = { kind: 'home', id: 'home', html: '', langs: LANGS.slice() };
@@ -553,7 +553,7 @@ const siteData = {
   ui: Object.fromEntries(LANGS.map(l => [l, { not_translated: locales[l].doc?.not_translated || '', reading_original: locales[l].doc?.reading_original || '', source_name: locales[l].doc?.source_name || '', remark: locales[l].doc?.remark || {}, mail: locales[l].mail || {}, ask: locales[l].ask || {}, compare: locales[l].doc?.compare || {} }]))
 };
 for (const d of docs) siteData.docs[d.id] = { path: d.html, langs: d.langs, titles: {} };
-for (const p of pages) siteData.pages[p.slug] = { path: p.html, langs: p.langs, titles: p.title, menu: p.menu, desc: {}, group: p.group, order: p.order };
+for (const p of pages) siteData.pages[p.slug] = { path: p.html, langs: p.langs, titles: p.title, menu: p.menu, desc: {}, group: p.group, order: p.order, ...(p.fallback ? { fallback: p.fallback } : {}) };
 siteData.pages[mapaEntry.slug] = { path: mapaEntry.html, langs: mapaEntry.langs, titles: Object.fromEntries(LANGS.map(l => [l, locales[l].sitemap?.title || 'Mapa strony'])), menu: Object.fromEntries(LANGS.map(l => [l, locales[l].sitemap?.title || 'Mapa strony'])), desc: Object.fromEntries(LANGS.map(l => [l, locales[l].sitemap?.desc || ''])), group: mapaEntry.group, order: mapaEntry.order, generated: true };
 if (slownikEntry) {
   const byLang = fn => Object.fromEntries(glossLangs.map(l => [l, fn(locales[l])]));
@@ -586,7 +586,7 @@ function makeCtx(entry, lang, pagePath) {
         const target = path.posix.normalize(path.posix.join(path.posix.dirname(entry.file), p));
         const te = byFile.get(target);
         if (!te) { this.warn('odnośnik do nieznanego pliku ' + href); return '<a href="' + esc(href) + '"' + t + '>' + textHtml + '</a>'; }
-        const tl = te.langs.includes(lang) ? lang : (te.langs.includes(SRC) ? SRC : te.langs[0]);
+        const tl = te.langs.includes(lang) ? lang : te.fallback && te.langs.includes(te.fallback) ? te.fallback : (te.langs.includes(SRC) ? SRC : te.langs[0]);
         const url = relPath(pagePath, tl + '/' + te.html) + (hash ? '#' + hash : '');
         const mark = tl !== lang ? ' <span class="doc-lang-mark">(' + tl.toUpperCase() + ')</span>' : '';
         return '<a href="' + esc(url) + '"' + t + (tl !== lang ? ' hreflang="' + tl + '"' : '') + '>' + textHtml + '</a>' + mark;

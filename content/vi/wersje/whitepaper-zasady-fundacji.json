@@ -2,6 +2,11 @@
  "dokument": "whitepaper-zasady-fundacji.md",
  "wersje": [
   {
+   "data": "2026-12-28",
+   "poprzednia": "2026-12-15",
+   "opis": "Ở chương 9, chúng tôi đã thay đổi hai câu. Danh sách quyền hạn đặc biệt của người sáng lập và các quyền truy cập nay đã được công bố (trước đây: lời báo trước rằng danh sách sẽ được công bố chậm nhất ngày 31 tháng 12 năm 2026). Chúng tôi cũng sửa câu về tài khoản: tên miền và trang web được đăng ký đứng tên quỹ, còn một phần công cụ mà các tác tử sử dụng hiện nay chạy trên tài khoản cá nhân của người sáng lập (trước đây chúng tôi viết rằng mọi tài khoản, tên miền và dịch vụ đều được đăng ký đứng tên quỹ). Phần nội dung còn lại không thay đổi. Phiên bản: ngày 28 tháng 12 năm 2026."
+  },
+  {
    "data": "2026-12-15",
    "poprzednia": "2026-12-11",
    "opis": "Chúng tôi nay gọi phần của mình trong Suveria, vốn kiểm tra nhà cung cấp mô hình và tính phí các yêu cầu, là OmniPortal (trước đây: cổng). Ngoài ra, nội dung tài liệu không thay đổi. Phiên bản: ngày 15 tháng 12 năm 2026."

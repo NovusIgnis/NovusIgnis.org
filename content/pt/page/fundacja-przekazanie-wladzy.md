@@ -37,7 +37,7 @@ Saiba mais: [manifesto, seção 7.1](../manifest.md#s7-1) e [whitepaper de princ
 
 A transferência deverá ser efetiva no papel e na prática. Não basta alterar o estatuto: as pessoas que assumem a responsabilidade também precisam receber acesso às contas, aos domínios, aos repositórios (lugares onde guardamos o código), à infraestrutura e às chaves.
 
-O whitepaper propõe seis etapas. Situação em 31 de outubro de 2026: é uma proposta, nenhuma dessas etapas foi concluída ainda; o inventário dos poderes do fundador no capítulo 9 do whitepaper é o início da primeira.
+O whitepaper propõe seis etapas. Situação em 28 de dezembro de 2026: é uma proposta. Realizamos a primeira etapa ao publicar a [lista de poderes e acessos](fundacja-spis-uprawnien.md); nenhuma das outras foi concluída ainda.
 
 1. **Inventário dos poderes e acessos.** Descrevemos quais poderes o fundador tem hoje e quem tem acesso a quê.
 2. **Princípios.** Definimos os princípios de escolha das pessoas, duração dos mandatos, destituição e responsabilidade.

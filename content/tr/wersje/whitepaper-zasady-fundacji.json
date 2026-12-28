@@ -2,6 +2,11 @@
  "dokument": "whitepaper-zasady-fundacji.md",
  "wersje": [
   {
+   "data": "2026-12-28",
+   "poprzednia": "2026-12-15",
+   "opis": "9. bölümde iki cümleyi değiştirdik. Kurucunun özel yetkilerinin ve erişimlerin listesi artık yayımlandı (önceki ifade: listenin 31 Aralık 2026’ya kadar yayımlanacağı duyurusu). Hesaplarla ilgili cümleyi de düzelttik: alan adları ve site vakıf adına kayıtlıdır, ajanların kullandığı araçların bir kısmı ise bugün kurucunun kişisel hesaplarında çalışıyor (önceden bütün hesapların, alan adlarının ve hizmetlerin vakfa kayıtlı olduğunu yazıyorduk). İçeriğin geri kalanı değişmedi. Sürüm: 28 Aralık 2026."
+  },
+  {
    "data": "2026-12-15",
    "poprzednia": "2026-12-11",
    "opis": "Suveria’nın model sağlayıcısını denetleyen ve isteklerin ücret hesabını yapan bize ait kısmına artık OmniPortal diyoruz (önceki ad: ağ geçidi). Bunun dışında belgenin içeriği değişmedi. Sürüm: 15 Aralık 2026."

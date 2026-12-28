@@ -37,7 +37,7 @@ Pour en savoir plus : [manifeste, point 7.1](../manifest.md#s7-1) et [livre bla
 
 La transmission doit être effective sur le papier et dans la pratique. Modifier les statuts ne suffit pas : les personnes qui reprennent la responsabilité doivent aussi recevoir l’accès aux comptes bancaires, aux domaines, aux dépôts (les lieux où nous conservons le code), à l’infrastructure et aux clés.
 
-Le livre blanc propose six étapes. État au 31 octobre 2026 : c’est une proposition, et aucune de ces étapes n’est encore achevée ; la liste des prérogatives du fondateur au chapitre 9 du livre blanc est le début de la première.
+Le livre blanc propose six étapes. État au 28 décembre 2026 : c’est une proposition. Nous avons franchi la première étape en publiant [l’inventaire des prérogatives et des accès](fundacja-spis-uprawnien.md) ; aucune des autres n’est encore achevée.
 
 1. **La liste des prérogatives et des accès.** Nous décrivons les prérogatives actuelles du fondateur et les accès de chacun.
 2. **Les règles.** Nous définissons les règles de sélection des personnes, de durée des mandats, de révocation et de responsabilité.

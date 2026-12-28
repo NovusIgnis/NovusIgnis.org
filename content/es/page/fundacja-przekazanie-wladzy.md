@@ -37,7 +37,7 @@ Más información: [manifiesto, apartado 7.1](../manifest.md#s7-1) y [whitepaper
 
 La transferencia ha de ser efectiva sobre el papel y en la práctica. No basta con modificar los estatutos: quienes asumen la responsabilidad también deben recibir acceso a las cuentas, los dominios, los repositorios (los lugares donde guardamos el código), la infraestructura y las claves.
 
-El whitepaper propone seis pasos. Estado al 31 de octubre de 2026: es una propuesta y ninguno de esos pasos está todavía terminado; la lista de facultades del fundador en el capítulo 9 del whitepaper es el comienzo del primero.
+El whitepaper propone seis pasos. Estado al 28 de diciembre de 2026: es una propuesta. Hemos dado el primer paso al publicar la [relación de facultades y accesos](fundacja-spis-uprawnien.md); ninguno de los demás está todavía terminado.
 
 1. **Lista de facultades y accesos.** Describimos qué facultades tiene hoy el fundador y quién tiene acceso a qué.
 2. **Reglas.** Fijamos las reglas de elección de las personas, de los mandatos, de la destitución y de la responsabilidad.

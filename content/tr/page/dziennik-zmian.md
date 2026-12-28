@@ -9,6 +9,11 @@ menu: Değişiklik günlüğü
 
 Bilgi ve deneyimle birlikte belgeleri geliştirirken değişiklik geçmişini koruyoruz. Okur yorumundan doğanlar da dâhil sitede ve belgelerde neyin ne zaman değiştiğini burada kaydederiz. Vakıf senedinin kendi değişiklik geçmişi [vakıf senedi değişiklik sicilinde](../statut/rejestr-zmian.md) ayrıdır.
 
+## 28 Aralık 2026: yetki ve erişim listesi
+
+- Yeni [Yetki ve erişim listesi](fundacja-spis-uprawnien.md) sayfası, kurucunun hangi özel yetkilere sahip olduğunu, kimin neye erişimi olduğunu, dijital zekâ ajanlarının neleri yapmasına izin verildiğini ve erişimi nasıl geri aldığımızı gösteriyor. Bu, manifestoda (7.1. madde) duyurulan, sorumluluğun devrine giden ilk adımdır.
+- Vakıf ilkeleri teknik belgesinde (9. bölüm) ve [Yetki devri](fundacja-przekazanie-wladzy.md) sayfasında, listenin yayımlanacağı duyurusunun yerini listenin yayımlandığı bilgisi aldı. Teknik belgede hesaplarla ilgili cümleyi de düzelttik: ajanların kullandığı araçların bir kısmı bugün kurucunun kişisel hesaplarında çalışıyor.
+
 ## 15 Aralık 2026: OmniPortal adı
 
 - Suveria teknik belgesinde, vakıf ilkeleri teknik belgesinde, [Suveria’da mahremiyet ve güvenlik](suveria-prywatnosc.md), [Tek bir mesajın yolu](suveria-droga.md) ve [Suveria’nın maliyeti ne kadar](suveria-koszty.md) sayfalarında ve sözler sicilinde, ilk temastan itibaren neyin ne olduğu açık olsun diye Suveria’nın model sağlayıcısını denetleyen ve isteklerin ücret hesabını yapan bize ait kısmına artık OmniPortal diyoruz (önceki ad: ağ geçidi). Suveria teknik belgesinde sağlayıcıların ağ geçitlerine erişim noktası diyoruz. Bunun dışında belgelerin içeriği değişmedi. Her belgenin önceki metni sürüm geçmişinde korunuyor.

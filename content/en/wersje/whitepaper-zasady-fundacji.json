@@ -2,6 +2,11 @@
  "dokument": "whitepaper-zasady-fundacji.md",
  "wersje": [
   {
+   "data": "2026-12-28",
+   "poprzednia": "2026-12-15",
+   "opis": "In chapter 9 we changed two sentences. The list of the founder's special powers and of access rights has now been published (previously: an announcement that it would be published by 31 December 2026). We also corrected the sentence about accounts: the domains and the website are registered to the foundation, and some of the tools the agents use run today on the founder's personal accounts (previously we wrote that all accounts, domains and services are registered to the foundation). The rest of the content has not changed. Version: 28 December 2026."
+  },
+  {
    "data": "2026-12-15",
    "poprzednia": "2026-12-11",
    "opis": "We now call our part of Suveria that checks the model provider and bills requests OmniPortal (previously: gateway). Otherwise the content of the document has not changed. Version: 15 December 2026."

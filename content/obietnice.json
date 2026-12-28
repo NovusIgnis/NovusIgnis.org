@@ -1053,7 +1053,7 @@
    "miejsce": "§7.1",
    "kotwica": "s7-1",
    "rodzaj": "zobowiązanie",
-   "stan": "w toku",
+   "stan": "zrobione",
    "akta": [
     "2026-11-04-spis-dostepow"
    ],
@@ -1062,9 +1062,12 @@
     "en": "A list of the founder's powers and of all access rights"
    },
    "zostalo": {
-    "pl": "Szkic jest wewnętrzny i z 4.11, więc nie obejmuje dostępów powstałych później (aplikacje GitHub z 8.11, bramka poczty, komputer agentów, konta w społecznościach z 11–12.11); termin publikacji 31.12.2026.",
-    "en": "The draft is internal and dates from 4 November, so it does not cover access rights created later (GitHub apps from 8 November, the mail gateway, the agents' computer, accounts in online communities from 11–12 November); the publication deadline is 31 December 2026."
-   }
+    "pl": "Opublikowany 28 grudnia 2026 r. na stronie „Spis uprawnień i dostępów”. Opisuje rodzaje dostępu, a nie każde konto z osobna.",
+    "en": "Published on 28 December 2026 on the page “List of powers and access rights”. It describes types of access, not each account separately."
+   },
+   "strony": [
+    "fundacja-spis-uprawnien"
+   ]
   },
   {
    "id": "M-7.1-plan-przekazania",
@@ -1079,8 +1082,8 @@
     "en": "A plan for handing over responsibility, with the date of the first review and regular reports"
    },
    "zostalo": {
-    "pl": "Zależy od spisu uprawnień.",
-    "en": "It depends on the list of powers."
+    "pl": "Spis uprawnień i dostępów jest gotowy. Planu jeszcze nie ma; termin pierwszej wersji to 31 marca 2027 r.",
+    "en": "The list of powers and access rights is ready. The plan does not exist yet; the first version is due by 31 March 2027."
    }
   },
   {
@@ -4107,8 +4110,8 @@
     "en": "All of the foundation's accounts, domains and services are registered to the foundation and its email address, not to the founder's private identity"
    },
    "zostalo": {
-    "pl": "Słowo „wszystkie” nie ma dowodu: spis dostępów jest szkicem z 4.11, praca agentów i teczka zatwierdzeń są dziś na prywatnym koncie claude.ai (plan przejścia na konto Team fundacji z 12.11, dziennik sesji Sprzęt), a instrukcja zakładania strony fundacji na Facebooku przewiduje profil osobisty (dziennik sesji Outreach, 11.11).",
-    "en": "The word “all” has no evidence: the list of access rights is a draft from 4 November, the agents' work and the approvals folder are today on a private claude.ai account (the plan of 12 November to move to the foundation's Team account, Equipment session log), and the instructions for setting up the foundation's Facebook page assume a personal profile (Outreach session log, 11 November)."
+    "pl": "28 grudnia 2026 r. poprawiliśmy to zdanie w whitepaperze: na fundację są zarejestrowane domeny i strona, a część narzędzi, z których korzystają agenci, działa dziś na prywatnych kontach fundatora. Zastąpienie ich kontami fundacji jest w planie, bez daty.",
+    "en": "On 28 December 2026 we corrected this sentence in the whitepaper: the domains and the website are registered to the foundation, and some of the tools the agents use run today on the founder's private accounts. Replacing them with the foundation's accounts is planned, without a date."
    }
   },
   {

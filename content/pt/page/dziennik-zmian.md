@@ -9,6 +9,11 @@ menu: Histórico de alterações
 
 Desenvolvemos os documentos junto com o conhecimento e a experiência, preservando o histórico de alterações. Aqui registramos o que mudou no site e nos documentos, e quando, inclusive quando uma mudança resulta de uma observação de um leitor. O histórico de alterações do próprio estatuto está separado, no [registro de alterações do estatuto](../statut/rejestr-zmian.md).
 
+## 28 de dezembro de 2026: lista de poderes e acessos
+
+- A nova página [Lista de poderes e acessos](fundacja-spis-uprawnien.md) mostra quais poderes especiais o fundador tem, quem tem acesso a quê, o que os agentes de inteligência digital podem fazer e como retiramos o acesso. É o primeiro passo para a transferência de responsabilidade, anunciado no manifesto (seção 7.1).
+- No whitepaper de princípios de funcionamento da fundação (capítulo 9) e na página [Transferência de poder](fundacja-przekazanie-wladzy.md), em vez do anúncio da lista há a informação sobre a sua publicação. No whitepaper, também corrigimos a frase sobre as contas: parte das ferramentas usadas pelos agentes funciona hoje em contas pessoais do fundador.
+
 ## 15 de dezembro de 2026: nome OmniPortal
 
 - No whitepaper da Suveria, no whitepaper de princípios de funcionamento da fundação, nas páginas [Privacidade e segurança da Suveria](suveria-prywatnosc.md), [O percurso de uma mensagem](suveria-droga.md) e [Quanto custa a Suveria](suveria-koszty.md), bem como no registro de promessas, agora chamamos de OmniPortal (antes: porta de entrada) a nossa parte da Suveria que verifica o provedor do modelo e faz a cobrança das solicitações, para que fique claro desde o primeiro contato o que é o quê. No whitepaper da Suveria, chamamos de pontos de acesso as portas de entrada dos provedores. Fora isso, o conteúdo dos documentos não mudou. A redação anterior de cada documento fica guardada no seu histórico de versões.

@@ -37,7 +37,7 @@ Mehr: [Manifest, Abschnitt 7.1](../manifest.md#s7-1) und [Whitepaper zu den Arbe
 
 Die Übergabe soll auf dem Papier und in der Praxis wirksam sein. Eine Satzungsänderung reicht nicht: Die Personen, die Verantwortung übernehmen, müssen auch Zugang zu Konten, Domains, Repositorien (Orten, an denen wir Code speichern), Infrastruktur und Schlüsseln erhalten.
 
-Das Whitepaper schlägt sechs Schritte vor. Stand am 31. Oktober 2026: Das ist ein Vorschlag, keiner dieser Schritte ist bereits abgeschlossen; die Aufstellung der Befugnisse des Stifters in Kapitel 9 des Whitepapers ist der Anfang des ersten Schritts.
+Das Whitepaper schlägt sechs Schritte vor. Stand am 28. Dezember 2026: Das ist ein Vorschlag. Den ersten Schritt haben wir getan, indem wir das [Verzeichnis der Befugnisse und Zugänge](fundacja-spis-uprawnien.md) veröffentlicht haben; von den übrigen ist noch keiner abgeschlossen.
 
 1. **Aufstellung der Befugnisse und Zugänge.** Wir beschreiben, welche Befugnisse der Stifter heute hat und wer worauf zugreifen kann.
 2. **Regeln.** Wir legen Regeln für die Auswahl von Personen, Amtszeiten, Abberufung und Verantwortung fest.

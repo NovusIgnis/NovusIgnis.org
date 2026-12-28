@@ -9,6 +9,11 @@ menu: Änderungsprotokoll
 
 Wir entwickeln die Dokumente mit unserem Wissen und unserer Erfahrung weiter und bewahren die Änderungsgeschichte. Hier halten wir fest, was sich wann auf der Website und in den Dokumenten geändert hat, auch wenn die Änderung auf eine Anmerkung von Lesenden zurückgeht. Die Geschichte der Satzungsänderungen wird gesondert im [Register der Satzungsänderungen](../statut/rejestr-zmian.md) geführt.
 
+## 28. Dezember 2026: Verzeichnis der Befugnisse und Zugänge
+
+- Die neue Seite [Verzeichnis der Befugnisse und Zugänge](fundacja-spis-uprawnien.md) zeigt, welche besonderen Befugnisse der Stifter hat, wer worauf Zugang hat, was Agenten der digitalen Intelligenz dürfen und wie wir Zugänge entziehen. Das ist der erste Schritt zur Übergabe der Verantwortung, den wir im Manifest (Abschnitt 7.1) angekündigt haben.
+- Im Whitepaper zu den Arbeitsgrundsätzen der Stiftung (Kapitel 9) und auf der Seite [Übergabe der Macht](fundacja-przekazanie-wladzy.md) steht anstelle der Ankündigung des Verzeichnisses die Information über seine Veröffentlichung. Im Whitepaper haben wir außerdem den Satz über die Konten berichtigt: Ein Teil der Werkzeuge, die die Agenten nutzen, läuft heute über private Benutzerkonten des Stifters.
+
 ## 15. Dezember 2026: Name OmniPortal
 
 - Im Suveria-Whitepaper, im Whitepaper zu den Arbeitsgrundsätzen der Stiftung, auf den Seiten [Privatsphäre und Sicherheit in Suveria](suveria-prywatnosc.md), [Der Weg einer Nachricht](suveria-droga.md) und [Was Suveria kostet](suveria-koszty.md) sowie im Register der Versprechen nennen wir unseren Teil von Suveria, der den Modellanbieter prüft und Anfragen abrechnet, jetzt OmniPortal (bisher: Gateway), damit vom ersten Kontakt an klar ist, was was ist. Die Gateways der Anbieter im Suveria-Whitepaper nennen wir Zugangspunkte. Ansonsten hat sich der Inhalt der Dokumente nicht geändert. Der bisherige Wortlaut jedes Dokuments bleibt in seiner Versionsgeschichte erhalten.

@@ -37,7 +37,7 @@ Więcej: [manifest, punkt 7.1](../manifest.md#s7-1) i [whitepaper zasad fundacji
 
 Przekazanie ma być skuteczne na papierze i w praktyce. Nie wystarczy zmienić statut: osoby, które przejmują odpowiedzialność, muszą też dostać dostęp do rachunków, domen, repozytoriów (miejsc, w których przechowujemy kod), infrastruktury i kluczy.
 
-Whitepaper proponuje sześć kroków. Stan na 31 października 2026 r.: to propozycja, żaden z tych kroków nie jest jeszcze zakończony; spis uprawnień fundatora w rozdziale 9 whitepapera to początek pierwszego.
+Whitepaper proponuje sześć kroków. Stan na 28 grudnia 2026 r.: to propozycja. Pierwszy krok zrobiliśmy, publikując [spis uprawnień i dostępów](fundacja-spis-uprawnien.md); żaden z pozostałych nie jest jeszcze zakończony.
 
 1. **Spis uprawnień i dostępów.** Opisujemy, jakie uprawnienia ma dziś fundator i kto ma dostęp do czego.
 2. **Zasady.** Ustalamy zasady wyboru osób, kadencji, odwołania i odpowiedzialności.

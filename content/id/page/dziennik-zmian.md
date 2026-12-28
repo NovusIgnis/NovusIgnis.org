@@ -9,6 +9,11 @@ menu: Catatan perubahan
 
 Kami mengembangkan dokumen seiring pengetahuan dan pengalaman, sambil mempertahankan riwayat perubahan. Di sini kami mencatat apa yang berubah pada situs serta dokumen dan kapan, juga ketika perubahan berasal dari masukan pembaca. Riwayat perubahan anggaran dasar itu sendiri tersedia terpisah dalam [daftar perubahan anggaran dasar](../statut/rejestr-zmian.md).
 
+## 28 Desember 2026: inventaris kewenangan dan akses
+
+- Halaman baru [Inventaris kewenangan dan akses](fundacja-spis-uprawnien.md) menunjukkan kewenangan khusus apa saja yang dimiliki pendiri, siapa memiliki akses ke apa, apa yang boleh dilakukan para agen kecerdasan digital, dan bagaimana kami mencabut akses. Ini langkah pertama menuju penyerahan tanggung jawab, yang telah diumumkan dalam manifesto (bagian 7.1).
+- Dalam whitepaper prinsip yayasan (bab 9) dan di halaman [Penyerahan kekuasaan](fundacja-przekazanie-wladzy.md), pengumuman tentang inventaris yang akan dipublikasikan diganti dengan informasi bahwa inventaris itu sudah dipublikasikan. Dalam whitepaper kami juga membetulkan kalimat tentang akun: sebagian alat yang digunakan para agen saat ini berjalan di akun pribadi pendiri.
+
 ## 15 Desember 2026: nama OmniPortal
 
 - Dalam whitepaper Suveria, dalam whitepaper prinsip yayasan, di halaman [Privasi dan keamanan Suveria](suveria-prywatnosc.md), [Jalur satu pesan](suveria-droga.md), dan [Berapa biaya Suveria](suveria-koszty.md), serta dalam daftar janji, bagian Suveria milik kami yang memeriksa penyedia model dan menagih permintaan kini kami sebut OmniPortal (sebelumnya: gerbang), agar sejak kontak pertama jelas mana yang mana. Gerbang milik penyedia dalam whitepaper Suveria kami sebut titik akses. Selain itu, isi dokumen tidak berubah. Rumusan sebelumnya dari setiap dokumen tetap tersimpan dalam riwayat versinya.

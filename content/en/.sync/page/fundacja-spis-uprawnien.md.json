@@ -1,0 +1,169 @@
+{
+ "source": "content/pl/page/fundacja-spis-uprawnien.md",
+ "paragraphs": [
+  {
+   "h": "0296a45d212b012690a67fe4a950a76702fb6808",
+   "t": "# Spis szczególnych uprawnień fundatora i dostępów"
+  },
+  {
+   "h": "1e45e10cbd5ea846074a549ae37e8fb040c86e0e",
+   "t": "Stan na 28 grudnia 2026 r."
+  },
+  {
+   "h": "e1ff73f4fbcd64e696343f0b9f8f9856fe7b6ef3",
+   "t": "Fundację Novus Ignis założył i prowadzi dziś jeden człowiek, Marcin Wołowski. W "
+  },
+  {
+   "h": "bf5098fbd1546a2c955a153d68b05c1b6c321671",
+   "t": "**W skrócie:**"
+  },
+  {
+   "h": "c049bf07487cef4868131181af6a94994b8f490a",
+   "t": "- Fundator jest jedynym członkiem zarządu i sam podejmuje wszystkie decyzje w im"
+  },
+  {
+   "h": "2e144dfda0c868076c5668c02d5a0345b1cb43b8",
+   "t": "Opisujemy rodzaje dostępu. Nie podajemy nazw kont, adresów urządzeń ani szczegół"
+  },
+  {
+   "h": "d21c91ecd3d7a72debd6f08748172ab8671c49d7",
+   "t": "## 1. Uprawnienia fundatora zapisane w statucie"
+  },
+  {
+   "h": "2a0e038049666276bb8a5ad69cc31fdd3afb6b29",
+   "t": "| Uprawnienie | Podstawa | Co to znaczy w praktyce | | --- | --- | --- | | Powoł"
+  },
+  {
+   "h": "d4de2db97651eb451100472acbee58766dd2ddca",
+   "t": "Zarząd działa na czas nieoznaczony (§ 13 ust. 4), więc te uprawnienia nie wygasa"
+  },
+  {
+   "h": "33f0decc3f7ed5188715002fdc1235e73a2ac701",
+   "t": "## 2. Uprawnienia, które fundator ma jako jedyny członek zarządu"
+  },
+  {
+   "h": "1e6f62cab48e28bdbdc26be4fc413667944e3576",
+   "t": "Należą do zarządu, a nie do fundatora. Dopóki zarząd jest jednoosobowy, wykonuje"
+  },
+  {
+   "h": "7b7888c90a52c9efdd6c5ede08abb0de83129b46",
+   "t": "| Uprawnienie | Podstawa | | --- | --- | | Kieruje fundacją i reprezentuje ją na"
+  },
+  {
+   "h": "708cf91f0a87ad8f6ff5a12b6003818481deb119",
+   "t": "### Co te uprawnienia ogranicza"
+  },
+  {
+   "h": "8836216d71169afcda234fb8f044f5bfd7fbccd5",
+   "t": "- Członkowie zarządu nie dostają wynagrodzenia, tylko zwrot udokumentowanych, ni"
+  },
+  {
+   "h": "61aba93b8f21f1d0a01105324d4fd8533d5f74f2",
+   "t": "### Czego statut dziś nie rozstrzyga"
+  },
+  {
+   "h": "ab84780973aa23e014b9e25045a789a1c99a8fce",
+   "t": "- kadencji zarządu; - zastępstwa, gdyby fundator nie mógł działać; - organu, któ"
+  },
+  {
+   "h": "c93b400d06443fc479caddcc22fd2b1aae8b1d01",
+   "t": "Kierunek zmian opisuje punkt Z5 w [rejestrze zmian statutu](../statut/rejestr-zm"
+  },
+  {
+   "h": "918281ecfbc31d2eeac3cb1238ee2f0332c1508a",
+   "t": "## 3. Kto ma dostęp do czego"
+  },
+  {
+   "h": "d65cc49d1f763b84a2648245fe6a621910adad3c",
+   "t": "„Pełny” oznacza możliwość zmiany ustawień, haseł i uprawnień innych."
+  },
+  {
+   "h": "17a32ea3b79a365b8a52675b7c76f644e8b3f552",
+   "t": "| Obszar | Fundator | Agenci cyfrowej inteligencji | | --- | --- | --- | | Rejes"
+  },
+  {
+   "h": "105debb2f0a2b8f5bae51072edd04738bd40448e",
+   "t": "Suveria na komputerze innej osoby nie wysyła jej rozmów do fundacji. Poznajemy z"
+  },
+  {
+   "h": "5a13a109d43dde5dc4aa030510eec9969b15a969",
+   "t": "Osoby inne niż fundator: dziś nikt poza fundatorem nie ma dostępu do ustawień ko"
+  },
+  {
+   "h": "394e159fc71409a2ec2b4a7212a096d8e9294ba9",
+   "t": "## 4. Konta fundacji i konta prywatne"
+  },
+  {
+   "h": "e3f08e2ead779d557bb516ca592a255e14cf5471",
+   "t": "Zasada: konta, domeny i usługi fundacji są zarejestrowane na fundację i jej adre"
+  },
+  {
+   "h": "944cc6ce759bed54cc7916a49a0c3d5d83fbe1e2",
+   "t": "| Co | Stan | | --- | --- | | Domeny | na fundację | | Hosting, organizacja z re"
+  },
+  {
+   "h": "7bd83448f363a958c85ec23c0b27674ab5419243",
+   "t": "Przy przekazaniu odpowiedzialności prywatnych kont się nie przekazuje. Trzeba je"
+  },
+  {
+   "h": "95bd7646559143fbeaedd35f30171d9d39ba8f14",
+   "t": "## 5. Co wolno agentom"
+  },
+  {
+   "h": "8d443d1b985e6f8cc86facbb7ed60dbbbfd97146",
+   "t": "Fundacja pracuje z agentami cyfrowej inteligencji, którzy mają stałe role: koord"
+  },
+  {
+   "h": "5dff48ba4e409b40a9fdbcb9cb8fae99d74e2517",
+   "t": "| Poziom | Co obejmuje dziś | | --- | --- | | **Po zatwierdzeniu.** Fundator zat"
+  },
+  {
+   "h": "32596a0ad47c356b61a28556c6cafccb9f0a8389",
+   "t": "Czego agenci nie robią sami:"
+  },
+  {
+   "h": "9a27caec255137aedab5a9fed62f517f93096ed8",
+   "t": "- nie wydają pieniędzy i nie składają oświadczeń w imieniu fundacji; - nie wpisu"
+  },
+  {
+   "h": "9054c8fe842cd1b568470fec248729781e7c9d41",
+   "t": "Część tych granic wymusza technika: osobne konta, zapora, zaszyfrowane klucze i "
+  },
+  {
+   "h": "ddff5eaec1bf1867416c4e3d9e1319a9da8aec3f",
+   "t": "## 6. Co się stanie, gdy fundator nie będzie mógł działać"
+  },
+  {
+   "h": "931d11fc5aeffeb295a28f1f8f6cdacf3a5888a8",
+   "t": "**Stan dziś:** nikt inny nie może podpisać umowy, wykonać przelewu, odnowić dome"
+  },
+  {
+   "h": "f0599ccc0c1b5660cd0c97dc3c2a028052d826ab",
+   "t": "Część dostępów ma zabezpieczenie zapasowe, do którego w razie potrzeby dotrze za"
+  },
+  {
+   "h": "24db967701637a33cf2d959088caed0643236020",
+   "t": "Plan ciągłości i druga osoba w zarządzie należą do pierwszych zadań fundacji. To"
+  },
+  {
+   "h": "984aa329ba479b2b91589f0d9313bdf1335f0e3b",
+   "t": "## 7. Jak odbieramy i przekazujemy dostęp"
+  },
+  {
+   "h": "c8500dd31179f3cb697798a8c5c657b108fa4b4b",
+   "t": "| Rodzaj dostępu | Sposób | Stan | | --- | --- | --- | | Dostęp agenta do usługi"
+  },
+  {
+   "h": "13a873036ea1d3735a69d9d2255fc7cb5b544c79",
+   "t": "## 8. Co dalej"
+  },
+  {
+   "h": "31fb516a5c79f5f0584e650a241528f45c1af122",
+   "t": "| Do kiedy | Co | Stan | | --- | --- | --- | | 31 marca 2027 r. | pierwsza wersj"
+  },
+  {
+   "h": "bbc45acb5c4348bd97fdbc7ae3431d23c7df16b1",
+   "t": "Spis poprawiamy, gdy zmieni się osoba, rodzaj dostępu albo zakres samodzielności"
+  }
+ ]
+}

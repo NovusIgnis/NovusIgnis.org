@@ -53,6 +53,7 @@ menu: Czym jest Suveria   # etykieta w menu (opcjonalnie; domyślnie tytuł)
 
 - `slug` to nazwa pliku (małe litery bez polskich znaków, cyfry, myślniki). Pliki zaczynające się od `_` generator pomija (robocze). Nazwy `index`, `mapa-strony` i `slownik` są zarezerwowane.
 - `grupa` i `kolejnosc` bierze z pliku w języku źródłowym; `tytul`, `opis` i `menu` z każdego języka osobno.
+- `zapas: en` (nieobowiązkowe): w językach bez przekładu tej podstrony odnośniki prowadzą do wersji angielskiej zamiast polskiej.
 - Jeśli tekst nie zaczyna się od nagłówka `# `, tytuł z metadanych staje się nagłówkiem strony.
 - Spis treści z boku pojawia się, gdy są co najmniej trzy nagłówki `##`.
 - **Mapa strony** (`<język>/mapa-strony.html`) jest generowana: pokazuje wszystkie podstrony pogrupowane według `grupa`, a strona bez grupy lub z nieznaną grupą trafia do „Inne strony”.

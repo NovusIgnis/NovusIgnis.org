@@ -9,6 +9,11 @@ menu: Journal des modifications
 
 Nous développons les documents à mesure que progressent nos connaissances et notre expérience, en conservant l’historique des modifications. Nous consignons ici ce qui a changé sur le site et dans les documents, et quand, y compris lorsqu’une modification fait suite à la remarque d’un lecteur. L’historique des modifications des statuts eux-mêmes est tenu séparément dans le [registre des modifications des statuts](../statut/rejestr-zmian.md).
 
+## 28 décembre 2026 : inventaire des prérogatives et des accès
+
+- La nouvelle page [Inventaire des prérogatives et des accès](fundacja-spis-uprawnien.md) montre quelles prérogatives particulières a le fondateur, qui a accès à quoi, ce que les agents d’intelligence numérique sont autorisés à faire et comment nous retirons un accès. C’est la première étape vers la transmission des responsabilités, annoncée dans le manifeste (point 7.1).
+- Dans le whitepaper des principes de fonctionnement de la fondation (chapitre 9) et sur la page [La transmission du pouvoir](fundacja-przekazanie-wladzy.md), l’annonce de l’inventaire est remplacée par l’information sur sa publication. Dans le whitepaper, nous avons aussi corrigé la phrase sur les comptes : une partie des outils qu’utilisent les agents fonctionne aujourd’hui sur des comptes personnels du fondateur.
+
 ## 15 décembre 2026 : nom OmniPortal
 
 - Dans le whitepaper de Suveria, dans le whitepaper des principes de fonctionnement de la fondation, sur les pages [Vie privée et sécurité dans Suveria](suveria-prywatnosc.md), [Le parcours d’un message](suveria-droga.md) et [Combien coûte Suveria](suveria-koszty.md), ainsi que dans le registre des promesses, nous appelons désormais OmniPortal (auparavant : passerelle) notre partie de Suveria qui vérifie le fournisseur du modèle et facture les requêtes, afin que l’on sache clairement, dès le premier contact, ce qui est quoi. Dans le whitepaper de Suveria, nous appelons points d’accès les passerelles des fournisseurs. Le contenu des documents n’a pas changé par ailleurs. La formulation précédente de chaque document est conservée dans son historique des versions.

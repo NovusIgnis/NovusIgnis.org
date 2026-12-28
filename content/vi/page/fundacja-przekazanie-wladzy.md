@@ -37,7 +37,7 @@ Xem thêm: [tuyên ngôn, mục 7.1](../manifest.md#s7-1) và [sách trắng v�
 
 Chuyển giao cần hiệu lực trên giấy lẫn thực tế. Sửa điều lệ chưa đủ: người tiếp nhận cần có truy cập tài khoản, tên miền, kho mã (nơi lưu mã), hạ tầng và khóa.
 
-Sách trắng đề xuất sáu bước. Tình trạng ngày 31 tháng 10 năm 2026: là đề xuất, chưa bước nào hoàn tất; danh mục quyền người sáng lập ở chương 9 sách trắng là khởi đầu bước thứ nhất.
+Sách trắng đề xuất sáu bước. Tình trạng ngày 28 tháng 12 năm 2026: là đề xuất. Chúng tôi đã thực hiện bước thứ nhất bằng việc công bố [danh sách quyền hạn và quyền truy cập](fundacja-spis-uprawnien.md); chưa bước nào trong các bước còn lại hoàn tất.
 
 1. **Danh mục quyền và truy cập.** Mô tả quyền hiện tại người sáng lập, ai truy cập gì.
 2. **Quy tắc.** Xác định cách chọn người, nhiệm kỳ, bãi nhiệm và trách nhiệm.

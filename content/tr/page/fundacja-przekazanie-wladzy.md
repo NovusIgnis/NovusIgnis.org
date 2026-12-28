@@ -37,7 +37,7 @@ Daha fazlası: [manifesto, 7.1. madde](../manifest.md#s7-1) ve [vakıf ilkeleri 
 
 Devrin kâğıt üzerinde ve uygulamada etkili olması amaçlanıyor. Vakıf senedini değiştirmek yetmez: sorumluluk devralanlar hesaplara, alan adlarına, depolara (kodu sakladığımız yerlere), altyapıya ve anahtarlara da erişmelidir.
 
-Teknik rapor altı adım öneriyor. 31 Ekim 2026 itibarıyla: bu bir öneridir; adımların hiçbiri henüz tamamlanmadı. Teknik raporun 9. bölümündeki kurucunun yetkileri listesi ilkinin başlangıcıdır.
+Teknik rapor altı adım öneriyor. 28 Aralık 2026 itibarıyla: bu bir öneridir. İlk adımı [yetki ve erişim listesini](fundacja-spis-uprawnien.md) yayımlayarak attık; diğer adımların hiçbiri henüz tamamlanmadı.
 
 1. **Yetki ve erişim listesi.** Kurucunun bugün hangi yetkilere sahip olduğunu ve kimin neye eriştiğini anlatırız.
 2. **İlkeler.** Kişilerin seçimi, görev süreleri, görevden alma ve sorumluluk ilkelerini belirleriz.

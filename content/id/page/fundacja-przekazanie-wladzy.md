@@ -37,7 +37,7 @@ Selengkapnya: [manifesto, bagian 7.1](../manifest.md#s7-1) dan [whitepaper prins
 
 Penyerahan dimaksudkan efektif di atas kertas dan dalam praktik. Mengubah anggaran dasar saja tidak cukup: orang yang mengambil alih tanggung jawab juga harus mendapat akses ke rekening, domain, repositori (tempat menyimpan kode), infrastruktur, dan kunci.
 
-Whitepaper mengusulkan enam langkah. Status pada 31 Oktober 2026: ini usulan, belum ada satu pun langkah yang selesai; daftar kewenangan pendiri pada bab 9 whitepaper merupakan awal langkah pertama.
+Whitepaper mengusulkan enam langkah. Status pada 28 Desember 2026: ini usulan. Langkah pertama telah kami lakukan dengan memublikasikan [inventaris kewenangan dan akses](fundacja-spis-uprawnien.md); belum ada satu pun dari langkah lainnya yang selesai.
 
 1. **Daftar kewenangan dan akses.** Kami menjelaskan kewenangan pendiri saat ini dan siapa yang memiliki akses ke apa.
 2. **Aturan.** Kami menetapkan aturan pemilihan orang, masa jabatan, pemberhentian, dan tanggung jawab.

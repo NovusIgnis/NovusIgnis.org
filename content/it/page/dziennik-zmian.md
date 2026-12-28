@@ -9,6 +9,11 @@ menu: Diario delle modifiche
 
 Sviluppiamo i documenti insieme alle conoscenze e all'esperienza, conservando la cronologia delle modifiche. Qui annotiamo che cosa è cambiato nel sito e nei documenti e quando, anche se una modifica nasce da un'osservazione di chi legge. La cronologia delle modifiche allo statuto è separata, nel [registro delle modifiche dello statuto](../statut/rejestr-zmian.md).
 
+## 28 dicembre 2026: elenco dei poteri e degli accessi
+
+- La nuova pagina [Elenco dei poteri e degli accessi](fundacja-spis-uprawnien.md) mostra quali poteri speciali ha il fondatore, chi ha accesso a che cosa, che cosa possono fare gli agenti di intelligenza digitale e come revochiamo gli accessi. È il primo passo verso il trasferimento delle responsabilità, annunciato nel manifesto (punto 7.1).
+- Nel whitepaper sui principi di funzionamento della fondazione (capitolo 9) e nella pagina [Trasferimento del potere](fundacja-przekazanie-wladzy.md), al posto dell'annuncio dell'elenco c'è l'informazione sulla sua pubblicazione. Nel whitepaper abbiamo anche corretto la frase sugli account: una parte degli strumenti usati dagli agenti funziona oggi su account personali del fondatore.
+
 ## 15 dicembre 2026: nome OmniPortal
 
 - Nel whitepaper di Suveria, nel whitepaper sui principi di funzionamento della fondazione, nelle pagine [Privacy e sicurezza di Suveria](suveria-prywatnosc.md), [Il percorso di un messaggio](suveria-droga.md) e [Quanto costa Suveria](suveria-koszty.md) e nel registro delle promesse chiamiamo ora OmniPortal (prima: gateway) la nostra parte di Suveria che verifica il fornitore del modello e contabilizza le richieste, perché fin dal primo contatto sia chiaro che cosa è cosa. Nel whitepaper di Suveria chiamiamo punti di accesso i gateway dei fornitori. Per il resto il contenuto dei documenti non è cambiato. La formulazione precedente di ogni documento resta nella sua cronologia delle versioni.

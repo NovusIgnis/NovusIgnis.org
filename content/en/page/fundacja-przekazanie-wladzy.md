@@ -37,7 +37,7 @@ More: [manifesto, section 7.1](../manifest.md#s7-1) and [Foundation Principles w
 
 The handover is meant to be effective on paper and in practice. Changing the statute is not enough: the people taking over responsibility must also receive access to bank accounts, domains, repositories (places where we store code), infrastructure and keys.
 
-The whitepaper proposes six steps. As of 31 October 2026: this is a proposal, and none of these steps has been completed yet; the list of the founder's powers in chapter 9 of the whitepaper is the beginning of the first.
+The whitepaper proposes six steps. As of 28 December 2026: this is a proposal. We have taken the first step by publishing the [list of powers and access rights](fundacja-spis-uprawnien.md); none of the others has been completed yet.
 
 1. **A list of powers and access.** We describe what powers the founder has today and who has access to what.
 2. **Rules.** We set rules for selecting people, terms of office, dismissal and accountability.

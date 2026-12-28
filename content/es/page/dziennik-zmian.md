@@ -9,6 +9,11 @@ menu: Registro de cambios
 
 Desarrollamos los documentos a medida que crecen nuestros conocimientos y nuestra experiencia, conservando el historial de cambios. Aquí registramos qué ha cambiado en el sitio y en los documentos, y cuándo, también cuando el cambio se debe a un comentario de alguien que los lee. El historial de cambios de los propios estatutos está aparte, en el [registro de modificaciones de los estatutos](../statut/rejestr-zmian.md).
 
+## 28 de diciembre de 2026: relación de facultades y accesos
+
+- La nueva página [Relación de facultades y accesos](fundacja-spis-uprawnien.md) muestra qué facultades especiales tiene el fundador, quién tiene acceso a qué, qué pueden hacer los agentes de inteligencia digital y cómo retiramos los accesos. Es el primer paso hacia la transferencia de responsabilidades, anunciado en el manifiesto (apartado 7.1).
+- En el whitepaper de los principios de funcionamiento de la fundación (capítulo 9) y en la página [Transferencia del poder](fundacja-przekazanie-wladzy.md), en lugar del anuncio de la relación figura la información sobre su publicación. En el whitepaper también hemos corregido la frase sobre las cuentas: parte de las herramientas que usan los agentes funciona hoy en cuentas personales del fundador.
+
 ## 15 de diciembre de 2026: nombre OmniPortal
 
 - En el whitepaper de Suveria, en el whitepaper de los principios de funcionamiento de la fundación, en las páginas [Privacidad y seguridad de Suveria](suveria-prywatnosc.md), [El recorrido de un mensaje](suveria-droga.md) y [Cuánto cuesta Suveria](suveria-koszty.md), así como en el registro de promesas, llamamos ahora OmniPortal (antes: pasarela) a nuestra parte de Suveria que comprueba al proveedor del modelo y factura las solicitudes, para que desde el primer contacto quede claro qué es cada cosa. A las pasarelas de los proveedores en el whitepaper de Suveria las llamamos puntos de acceso. Por lo demás, el contenido de los documentos no ha cambiado. La redacción anterior de cada documento se conserva en su historial de versiones.

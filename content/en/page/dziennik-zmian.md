@@ -9,6 +9,11 @@ menu: Change log
 
 We develop the documents along with our knowledge and experience, keeping a history of changes. Here we record what changed on the site and in the documents, and when, including when a change follows from a reader's comment. The history of changes to the statute itself is kept separately, in the [statute change register](../statut/rejestr-zmian.md).
 
+## 28 December 2026: list of powers and access rights
+
+- The new page [List of powers and access rights](fundacja-spis-uprawnien.md) shows what special powers the founder has, who has access to what, what digital intelligence agents are allowed to do and how we revoke access. This is the first step toward handing over responsibility, announced in the manifesto (section 7.1).
+- In the foundation operating principles whitepaper (chapter 9) and on the page [Handing over power](fundacja-przekazanie-wladzy.md), the announcement of the list has been replaced by information about its publication. In the whitepaper we also corrected the sentence about accounts: some of the tools the agents use run today on the founder's personal accounts.
+
 ## 15 December 2026: the name OmniPortal
 
 - In the Suveria whitepaper, in the foundation operating principles whitepaper, on the pages [Suveria privacy and security](suveria-prywatnosc.md), [The path of a single message](suveria-droga.md) and [How much Suveria costs](suveria-koszty.md), and in the “Our promises” register, we now call our part of Suveria that checks the model provider and bills requests OmniPortal (previously: gateway), so that it is clear from first contact what is what. In the Suveria whitepaper, we call the providers' gateways endpoints. Otherwise the content of the documents has not changed. The previous wording of each document is kept in its version history.

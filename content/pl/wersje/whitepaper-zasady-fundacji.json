@@ -2,6 +2,12 @@
  "dokument": "whitepaper-zasady-fundacji.md",
  "wersje": [
   {
+   "data": "2026-12-28",
+   "poprzednia": "2026-12-15",
+   "opis": "W rozdziale 9 zmieniliśmy dwa zdania. Spis szczególnych uprawnień fundatora i dostępów jest już opublikowany (wcześniej: zapowiedź do 31 grudnia 2026 r.). Poprawiliśmy też zdanie o kontach: na fundację są zarejestrowane domeny i strona, a część narzędzi, z których korzystają agenci, działa dziś na prywatnych kontach fundatora (wcześniej pisaliśmy, że wszystkie konta, domeny i usługi są zarejestrowane na fundację). Pozostała treść się nie zmieniła. Wersja: 28 grudnia 2026 r.",
+   "skrot": "67bb14113b8821993d6d1d5bc16d2e38ee98aed8"
+  },
+  {
    "data": "2026-12-15",
    "poprzednia": "2026-12-11",
    "opis": "Naszą część Suverii, która sprawdza dostawcę modelu i rozlicza żądania, nazywamy teraz OmniPortal (było: brama). Treść dokumentu poza tym się nie zmieniła. Wersja: 15 grudnia 2026 r.",
